@@ -1,0 +1,687 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T13:21:04Z",
+  "articles": [
+    {
+      "pmid": "43106313",
+      "title_ar": "Sinonasal microbiome restructuring in chronic rhinosinusitis with nasal polyps without prior corticosteroid and antibiotics exposure.",
+      "title_en": "Sinonasal microbiome restructuring in chronic rhinosinusitis with nasal polyps without prior corticosteroid and antibiotics exposure.",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "pub_date": "2026-Nov-28",
+      "doi": "10.1007/s00405-026-10856-y",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106313/",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00405-026-10856-y.pdf",
+      "study_design": "Prospective controlled study, n=54 (27 CRSwNP, 27 healthy controls)",
+      "summary_ar": "قارنت هذه الدراسة prospective sinonasal microbiome لدى 27 مريضًا بـCRSwNP و27 healthy controls، مع استبعاد استخدام systemic أو topical corticosteroids وantibiotics خلال 8 أسابيع قبل أخذ العينات. جُمعت middle meatus swabs بتوجيه endoscopy وحُللت باستخدام full-length 16S rRNA gene sequencing بتقنية Oxford Nanopore. لم تختلف alpha diversity بين المجموعتين، بينما أظهر تحليل beta diversity اختلافًا متواضعًا لكنه دال في تركيب المجتمع الميكروبي، وفسّر disease status نحو 3–4% من التباين. بعد ضبط العوامل المصاحبة وتصحيح تعدد الاختبارات، كان Snodgrassella الجنس الوحيد الأقل وفرة بصورة دالة لدى مجموعة CRSwNP. لم تبقَ اختلافات على مستوى phylum أو species دالة بعد تصحيح false discovery rate، وظهرت في تحليل استكشافي ارتباطات بين Actinobacteria وBacteroidetes وSNOT-22. تشير النتائج إلى تغيرات ميكروبية محدودة ومتغايرة بين الأفراد، ولا تثبت علاقة سببية أو أثرًا علاجيًا.",
+      "summary_en": "This prospective controlled study compared the sinonasal microbiome in 27 patients with CRSwNP and 27 healthy controls, excluding systemic or topical corticosteroids and antibiotics for at least 8 weeks before sampling.\nEndoscopically guided middle meatus swabs were analyzed using full-length 16S rRNA gene sequencing with Oxford Nanopore.\nAlpha diversity was similar between groups, while beta diversity showed a modest difference in community composition; disease status explained approximately 3–4% of variation.\nAfter adjustment for clinical factors and multiple testing, Snodgrassella was the only genus significantly less abundant in CRSwNP.\nNo phylum- or species-level differences remained significant after false discovery rate correction.\nExploratory correlations linked Actinobacteria and Bacteroidetes with SNOT-22, but the findings do not establish causality or treatment implications.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة السريرية حاليًا، ولا تبرر استخدام microbiome testing أو تعديل العلاج لدى مرضى CRSwNP.",
+      "practice_change_en": "These findings do not change clinical practice or justify microbiome testing or treatment changes for patients with CRSwNP today.",
+      "future_impact_ar": "قد تساعد دراسات أكبر وطويلة الأمد في تحديد ما إذا كانت التغيرات الميكروبية المحددة مرتبطة بنمط CRSwNP أو بمساره السريري.",
+      "future_impact_en": "Larger longitudinal studies may determine whether specific microbiome changes are associated with CRSwNP phenotypes or clinical course.",
+      "why_important_ar": "تقلل الدراسة احتمال أن تكون التغيرات الميكروبية المرصودة ناتجة فقط عن التعرض الحديث لـcorticosteroids أو antibiotics.",
+      "why_important_en": "The study helps address whether reported microbiome differences may simply reflect recent corticosteroid or antibiotic exposure.",
+      "vs_previous_ar": "على خلاف دراسات قد تتأثر بالعلاج الحديث، استبعدت هذه الدراسة التعرض لـcorticosteroids وantibiotics لمدة 8 أسابيع، ووجدت اختلافًا محدودًا دون نقص في alpha diversity.",
+      "vs_previous_en": "Unlike studies potentially confounded by recent treatment, this study excluded corticosteroid and antibiotic exposure for 8 weeks and found modest compositional differences without reduced alpha diversity.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective controlled ذات تصميم جيد، لكنها صغيرة وتُظهر أثرًا ميكروبيًا متواضعًا لا يغيّر التدبير السريري؛ لذا تقدم معرفة مفيدة أكثر من دليل تطبيقي.",
+      "stars_reason_en": "This is a well-designed prospective controlled study, but its small sample and modest microbiome effect do not alter clinical management; it offers useful rather than practice-changing evidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تقلل confounding الدوائي وتوضح أثر التباين بين الأفراد وتصحيح تعدد الاختبارات عند تفسير microbiome research.",
+      "jc_reason_en": "It merits journal club discussion because it reduces medication confounding and illustrates the importance of interindividual variation and multiple-testing correction in microbiome research.",
+      "watch": true,
+      "watch_detail_ar": "تستحق full-length 16S rRNA gene sequencing باستخدام Oxford Nanopore المتابعة بوصفها تقنية توصيف ميكروبي قد تساعد على تحسين تحليل المجتمعات الميكروبية مستقبلًا.",
+      "watch_detail_en": "Full-length 16S rRNA gene sequencing with Oxford Nanopore is worth tracking as a microbiome-profiling technology that may refine future community analyses.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج النتائج إلى دراسات أكبر ومتعددة المراكز وطويلة الأمد تربط التغيرات الميكروبية بالـphenotypes والنتائج السريرية وتختبر السببية.",
+      "research_gap_en": "Larger multicenter longitudinal studies are needed to link microbiome changes with clinical phenotypes and outcomes and to test causality.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن sinonasal microbiome لدى مرضى chronic rhinosinusitis with nasal polyps، أو CRSwNP. السؤال المهم هو ما إذا كانت الاختلافات الميكروبية التي رصدتها دراسات سابقة تعكس المرض نفسه، أم أنها قد تتأثر باستخدام corticosteroids أو antibiotics. في هذه الدراسة prospective، شمل الباحثون 27 مريضًا بـCRSwNP و27 healthy controls، واشترطوا عدم استخدام systemic أو topical corticosteroids أو antibiotics لمدة لا تقل عن 8 أسابيع قبل أخذ العينات. أُخذت middle meatus swabs بتوجيه endoscopy، ثم أُجري full-length 16S rRNA gene sequencing باستخدام Oxford Nanopore.\n\nكانت الأعراض أشد لدى مرضى CRSwNP، لكن alpha diversity لم تختلف بين المجموعتين. أما beta diversity، أي الاختلاف في تركيب المجتمع الميكروبي، فأظهرت فرقًا دالًا لكنه متواضع؛ إذ فسّر disease status نحو 3 إلى 4% فقط من التباين. وبعد ضبط عدة عوامل سريرية وتصحيح تعدد الاختبارات، بقي Snodgrassella الجنس الوحيد الأقل وفرة بصورة دالة لدى مرضى CRSwNP. ولم تبقَ فروق على مستوى phylum أو species دالة بعد false discovery rate correction. كما رصد تحليل استكشافي ارتباطات بين Actinobacteria وBacteroidetes وSNOT-22، لكن لا يمكن اعتبار هذه الارتباطات دليلًا على السببية.\n\nما أهمية ذلك؟ توفر الدراسة تحليلًا يقلل أثر التعرض الدوائي الحديث، وتدعم فكرة أن CRSwNP قد يرتبط بتغيرات محدودة في تركيب المجتمع الميكروبي، لا بانخفاض واضح في التنوع. لكنها لا تغيّر الممارسة اليوم، ولا تبرر إجراء microbiome testing أو اختيار علاج بناءً على هذه النتائج. ويحد من قوة الاستنتاج حجم العينة الصغير، والأثر المتواضع، والتباين الكبير بين الأفراد. تستحق الدراسة النقاش في journal club لأنها تبرز أهمية ضبط confounders وتصحيح تعدد الاختبارات. والخطوة التالية هي دراسات أكبر وطويلة الأمد تربط هذه التغيرات بالـphenotypes والنتائج السريرية، وتختبر ما إذا كانت تسهم فعلًا في المرض.",
+      "audio_script_en": "Today we review a study of the sinonasal microbiome in chronic rhinosinusitis with nasal polyps, or CRSwNP. Earlier microbiome studies may be confounded by corticosteroid or antibiotic use, so this study asked whether differences could be characterized under conditions that minimize recent medication exposure. The prospective study included 27 patients with CRSwNP and 27 healthy controls. Participants had used no systemic or topical corticosteroids or antibiotics for at least eight weeks before sampling. Endoscopically guided middle meatus swabs were analyzed using full-length 16S rRNA gene sequencing with Oxford Nanopore.\n\nAs expected, patients with CRSwNP had greater symptom burden. However, alpha diversity did not differ between groups. Beta diversity, which reflects differences in community composition, showed a statistically significant but modest difference. Disease status explained only about 3 to 4 percent of the observed variation. After adjustment for clinical factors and correction for multiple testing, Snodgrassella was the only genus that remained significantly less abundant in CRSwNP. No phylum- or species-level differences remained significant after false discovery rate correction. Exploratory analyses also found associations between Actinobacteria and Bacteroidetes and SNOT-22 scores, but these correlations do not establish causation.\n\nThe study matters because it reduces the potential influence of recent corticosteroid and antibiotic exposure. Its findings suggest that CRSwNP may be associated with subtle changes in microbial community composition, rather than a clear reduction in bacterial diversity. There is no immediate practice change: these results do not support routine microbiome testing or treatment decisions based on specific bacterial taxa. The small sample, modest effect size, and considerable interindividual variability limit clinical interpretation. This is a useful journal club paper because it highlights medication confounding and the importance of multiple-testing correction in microbiome studies. Larger longitudinal studies are needed to determine whether microbial patterns track with CRSwNP phenotypes and outcomes, and whether they contribute causally to disease.",
+      "mcq": [
+        {
+          "q_ar": "ما نتيجة الدراسة بشأن alpha diversity لدى مرضى CRSwNP مقارنةً بـhealthy controls؟",
+          "q_en": "What did the study find about alpha diversity in CRSwNP compared with healthy controls?",
+          "options_ar": [
+            "أ) كانت أقل بوضوح لدى مرضى CRSwNP",
+            "ب) لم يختلف مستوى alpha diversity بين المجموعتين",
+            "ج) كانت أعلى لدى مرضى CRSwNP",
+            "د) لم تُقَس alpha diversity"
+          ],
+          "options_en": [
+            "A) It was clearly lower in CRSwNP",
+            "B) Alpha diversity did not differ between groups",
+            "C) It was higher in CRSwNP",
+            "D) Alpha diversity was not measured"
+          ],
+          "answer": 1,
+          "explanation_ar": "لم تجد الدراسة فرقًا في alpha diversity، رغم وجود اختلاف متواضع في beta diversity.",
+          "explanation_en": "The study found no difference in alpha diversity, despite a modest difference in beta diversity."
+        },
+        {
+          "q_ar": "أي genus بقي أقل وفرة بصورة دالة لدى CRSwNP بعد ضبط العوامل وتصحيح تعدد الاختبارات؟",
+          "q_en": "Which genus remained significantly less abundant in CRSwNP after adjustment and multiple-testing correction?",
+          "options_ar": [
+            "أ) Actinobacteria",
+            "ب) Bacteroidetes",
+            "ج) Snodgrassella",
+            "د) لم يبقَ أي genus دالًا"
+          ],
+          "options_en": [
+            "A) Actinobacteria",
+            "B) Bacteroidetes",
+            "C) Snodgrassella",
+            "D) No genus remained significant"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان Snodgrassella الجنس الوحيد الذي بقي أقل وفرة بصورة دالة بعد الضبط وتصحيح تعدد الاختبارات.",
+          "explanation_en": "Snodgrassella was the only genus that remained significantly less abundant after adjustment and multiple-testing correction."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب لأثر disease status على beta diversity في هذه الدراسة؟",
+          "q_en": "What is the most appropriate interpretation of the effect of disease status on beta diversity?",
+          "options_ar": [
+            "أ) فسّر معظم التباين في المجتمع الميكروبي",
+            "ب) فسّر نحو 3–4% من التباين، ما يشير إلى أثر متواضع",
+            "ج) أثبت أن microbiome يسبب CRSwNP",
+            "د) لم يظهر أي اختلاف في تركيب المجتمع الميكروبي"
+          ],
+          "options_en": [
+            "A) It explained most of the variation in the microbial community",
+            "B) It explained about 3–4% of variation, indicating a modest effect",
+            "C) It proved that the microbiome causes CRSwNP",
+            "D) It showed no difference in community composition"
+          ],
+          "answer": 1,
+          "explanation_ar": "فسّر disease status نحو 3–4% فقط من التباين؛ وهذا يدعم وجود اختلاف محدود ولا يثبت السببية.",
+          "explanation_en": "Disease status explained only about 3–4% of variation, supporting a modest difference without establishing causality."
+        }
+      ]
+    },
+    {
+      "pmid": "43106319",
+      "title_ar": "Coblation-assisted dilatation versus modified Maddern procedure in subglottic stenosis",
+      "title_en": "Coblation-assisted dilatation versus modified Maddern procedure in subglottic stenosis",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "pub_date": "2026-Nov-28",
+      "doi": "10.1007/s00405-026-10687-x",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106319/",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00405-026-10687-x.pdf",
+      "study_design": "Randomized clinical trial n=30",
+      "summary_ar": "قارنت هذه الدراسة العشوائية بين modified Maddern procedure وcoblation-assisted dilatation لدى 30 مريضًا لديهم grade II أو III subglottic و/أو upper tracheal stenosis. شمل modified Maddern procedure استئصال الندبة الدائري باستخدام coblation مع mucosal grafting وstenting، بينما اعتمدت المجموعة الأخرى على coblation-assisted dilatation. تحسنت درجات Dyspnea Index في المجموعتين مقارنة بخط الأساس (p<0.001)، وكان التحسن أكبر في مجموعة modified Maddern procedure. أظهر endoscopic evaluation نسبة أعلى من grade I stenosis في مجموعة modified Maddern عند جميع مواعيد المتابعة، وهي 3 أسابيع و3 أشهر و6 أشهر. بلغ procedural success نسبة 80% مع modified Maddern procedure مقابل 60% مع coblation-assisted dilatation، لكن الفرق لم يكن ذا دلالة إحصائية (p=0.273). تشير النتائج إلى فائدة محتملة أكثر دوامًا لـmodified Maddern procedure، مع بقاء coblation-assisted dilatation خيارًا أقل تدخلاً وذا نتائج مقبولة.",
+      "summary_en": "This randomized trial compared the modified Maddern procedure with coblation-assisted dilatation in 30 patients with grade II or III subglottic and/or upper tracheal stenosis.\nThe modified Maddern procedure involved circumferential coblation-assisted scar resection, mucosal grafting, and stenting.\nDyspnea Index scores improved significantly from baseline in both groups (p<0.001), with greater improvement in the modified Maddern group.\nEndoscopic assessments at 3 weeks, 3 months, and 6 months found a higher proportion of grade I stenosis after the modified Maddern procedure.\nProcedural success was 80% versus 60%, respectively, but this difference was not statistically significant (p=0.273).\nBoth approaches improved symptoms and airway patency; the findings suggest, but do not establish, a durability advantage for the modified Maddern procedure.",
+      "practice_change_ar": "لا تدعم هذه الدراسة تغيير الممارسة الحالية، لكنها تجعل modified Maddern procedure خيارًا يستحق النقاش للحالات المناسبة مع توضيح عدم ثبوت تفوقه إحصائيًا.",
+      "practice_change_en": "This study does not justify an immediate change in practice, but makes the modified Maddern procedure a reasonable option to discuss in selected cases while its superiority remains unproven.",
+      "future_impact_ar": "قد تساعد تجارب أكبر وذات متابعة أطول في تحديد ما إذا كان mucosal grafting وstenting يحسّنان دوام السيطرة على stenosis مقارنة بـdilatation وحده.",
+      "future_impact_en": "Larger trials with longer follow-up could determine whether mucosal grafting and stenting improve stenosis durability compared with dilatation alone.",
+      "why_important_ar": "تقدم الدراسة مقارنة عشوائية مباشرة بين نهجين جراحيين لعلاج subglottic وupper tracheal stenosis، وهي حالة قد تتطلب تدخلات متكررة.",
+      "why_important_en": "The study provides a direct randomized comparison of two surgical approaches for subglottic and upper tracheal stenosis, a condition that may require repeated interventions.",
+      "vs_previous_ar": "على خلاف الاعتماد على نتائج السلاسل السريرية وحدها، تقارن هذه الدراسة النهجين عشوائيًا، لكنها لا تثبت تفوقًا إحصائيًا لأي منهما في procedural success.",
+      "vs_previous_en": "Unlike evidence based only on clinical series, this study randomly compares the two approaches, but does not establish a statistically significant advantage in procedural success.",
+      "stars": 3,
+      "stars_reason_ar": "تجربة عشوائية، ما يمنح التصميم قوة جيدة، لكن حجم العينة صغير والفرق في procedural success غير دال إحصائيًا؛ لذا تضيف معرفة مفيدة دون تغيير الممارسة.",
+      "stars_reason_en": "The randomized design is a strength, but the sample is small and the difference in procedural success is not statistically significant; it adds useful knowledge without changing practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion because it randomly compares a procedure involving mucosal grafting and stenting with dilatation, yielding promising but inconclusive clinical results.",
+      "watch": true,
+      "watch_detail_ar": "ينبغي متابعة استخدام coblation في استئصال الندبة وتوسيع airway، مع تقييم السلامة والدوام والنتائج مقارنة بالنهج الجراحي البديل.",
+      "watch_detail_en": "Track the use of coblation for scar resection and airway dilatation, including its safety, durability, and outcomes relative to the alternative surgical approach.",
+      "watch_type": "device",
+      "research_gap_ar": "هناك حاجة إلى تجارب متعددة المراكز أكبر مع متابعة أطول وقياس معدلات تكرار stenosis والحاجة إلى إعادة التدخل والمضاعفات.",
+      "research_gap_en": "Larger multicenter trials with longer follow-up should assess stenosis recurrence, need for reintervention, and complications.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نراجع اليوم تجربة عشوائية تقارن بين modified Maddern procedure وcoblation-assisted dilatation لعلاج subglottic وupper tracheal stenosis من الدرجة الثانية أو الثالثة. شملت الدراسة 30 مريضًا، ووزعتهم بالتساوي بين العلاجين.\n\nفي مجموعة modified Maddern procedure، أُجري استئصال دائري للندبة باستخدام coblation، ثم mucosal grafting وstenting. أما المجموعة الأخرى فعولجت بـcoblation-assisted dilatation. تابع الباحثون airway patency باستخدام endoscopic evaluation بعد ثلاثة أسابيع، وثلاثة أشهر، وستة أشهر، كما قاسوا الأعراض باستخدام Dyspnea Index.\n\nتحسنت درجات Dyspnea Index في المجموعتين مقارنة بخط الأساس، وكان التحسن أكبر في مجموعة modified Maddern procedure. كذلك، أظهر endoscopic evaluation نسبة أعلى من grade I stenosis في هذه المجموعة عند جميع مواعيد المتابعة. أما procedural success، الذي شمل decannulation عند الحاجة أو عدم الحاجة إلى tracheostomy مع تنفس مريح دون dyspnea، فبلغ 80% بعد modified Maddern procedure مقابل 60% بعد coblation-assisted dilatation. مع ذلك، لم يكن الفرق ذا دلالة إحصائية؛ إذ بلغ p-value 0.273.\n\nالخلاصة العملية أن كلا النهجين حسّن airway patency وdyspnea، ولا تثبت هذه الدراسة الصغيرة تفوقًا حاسمًا لأحدهما. تشير النتائج إلى اتجاه نحو نتائج أكثر دوامًا مع modified Maddern procedure، ربما بسبب mucosal resurfacing وtemporary stenting، لكن ذلك يحتاج إلى تأكيد. يمكن أن يبقى coblation-assisted dilatation خيارًا أقل تدخلاً بنتائج مقبولة، مع اختيار النهج بحسب حالة المريض وخبرة الفريق.\n\nتستحق الدراسة النقاش في journal club لأنها تقدم مقارنة عشوائية مباشرة، لكن حجم العينة ومحدودية مدة المتابعة يحدان من الثقة في تقدير الفروق. نحتاج إلى تجارب أكبر ومتعددة المراكز تقيس recurrence، والحاجة إلى إعادة التدخل، والمضاعفات على مدى أطول. كما يجدر متابعة coblation كأداة في جراحة airway، من دون اعتبار هذه النتائج سببًا كافيًا لتغيير الممارسة اليوم.",
+      "audio_script_en": "Today we review a randomized trial comparing the modified Maddern procedure with coblation-assisted dilatation for grade II or III subglottic and upper tracheal stenosis. The trial enrolled 30 patients, with 15 assigned to each treatment.\n\nThe modified Maddern procedure involved circumferential coblation-assisted scar resection followed by mucosal grafting and stenting. The comparator was coblation-assisted dilatation. Airway patency was assessed endoscopically at 3 weeks, 3 months, and 6 months, and symptoms were measured with the Dyspnea Index.\n\nDyspnea Index scores improved significantly from baseline in both groups, with greater improvement in the modified Maddern group. Endoscopic assessments also showed a higher proportion of grade I stenosis in that group at each follow-up. Procedural success—defined as decannulation when applicable, or no need for tracheostomy, together with effortless breathing without dyspnea—was achieved in 80% of modified Maddern patients and 60% of those receiving coblation-assisted dilatation. However, the difference was not statistically significant, with a p-value of 0.273.\n\nThe practical takeaway is that both approaches improved airway patency and dyspnea, and this small trial does not establish a definitive winner. The results suggest a possible durability advantage for the modified Maddern procedure, potentially related to mucosal resurfacing and temporary stenting, but that needs confirmation. Coblation-assisted dilatation remains a less invasive option with acceptable outcomes, and treatment choice should account for the patient and the surgical team’s experience.\n\nThis is suitable for journal club because it offers a randomized head-to-head comparison, but the small sample and limited follow-up restrict confidence in the size and durability of any difference. Larger multicenter trials should evaluate recurrence, reintervention, and complications over a longer period. Coblation is worth tracking as an airway surgical tool, but these results alone do not warrant a change in practice today.",
+      "mcq": [
+        {
+          "q_ar": "ما التصميم البحثي وحجم العينة في هذه الدراسة؟",
+          "q_en": "What were the study design and sample size?",
+          "options_ar": [
+            "أ) تجربة عشوائية شملت 30 مريضًا",
+            "ب) دراسة أترابية مستقبلية شملت 300 مريض",
+            "ج) سلسلة حالات استعادية شملت 8 مرضى",
+            "د) مراجعة منهجية لـ15 دراسة"
+          ],
+          "options_en": [
+            "A) Randomized trial with 30 patients",
+            "B) Prospective cohort of 300 patients",
+            "C) Retrospective case series of 8 patients",
+            "D) Systematic review of 15 studies"
+          ],
+          "answer": 0,
+          "explanation_ar": "كانت هذه تجربة عشوائية شملت 30 مريضًا، وُزعوا بالتساوي بين مجموعتي العلاج.",
+          "explanation_en": "This was a randomized trial of 30 patients, allocated equally between the two treatment groups."
+        },
+        {
+          "q_ar": "ما النسبة التي حققت procedural success بعد modified Maddern procedure؟",
+          "q_en": "What proportion achieved procedural success after the modified Maddern procedure?",
+          "options_ar": [
+            "أ) 40%",
+            "ب) 60%",
+            "ج) 80%",
+            "د) 100%"
+          ],
+          "options_en": [
+            "A) 40%",
+            "B) 60%",
+            "C) 80%",
+            "D) 100%"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغ procedural success نسبة 80% في مجموعة modified Maddern procedure مقابل 60% في مجموعة coblation-assisted dilatation.",
+          "explanation_en": "Procedural success was 80% in the modified Maddern group versus 60% in the coblation-assisted dilatation group."
+        },
+        {
+          "q_ar": "ما القيد الأساسي عند تفسير الفرق في procedural success بين المجموعتين؟",
+          "q_en": "What is the main limitation when interpreting the difference in procedural success between groups?",
+          "options_ar": [
+            "أ) لم تُقَس الأعراض بعد العلاج",
+            "ب) لم يكن الفرق ذا دلالة إحصائية وكان حجم العينة صغيرًا",
+            "ج) لم تتضمن الدراسة مرضى لديهم stenosis",
+            "د) لم تُجرَ أي متابعة endoscopic"
+          ],
+          "options_en": [
+            "A) Symptoms were not measured after treatment",
+            "B) The difference was not statistically significant, and the sample was small",
+            "C) The study included no patients with stenosis",
+            "D) No endoscopic follow-up was performed"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان الفرق بين 80% و60% غير دال إحصائيًا (p=0.273)، كما أن الدراسة ضمت 30 مريضًا فقط.",
+          "explanation_en": "The 80% versus 60% difference was not statistically significant (p=0.273), and the study included only 30 patients."
+        }
+      ]
+    },
+    {
+      "pmid": "43106322",
+      "title_ar": "Septoplasty with or without inferior turbinate reduction: intranasal trigeminal sensitivity in patients seeking surgery and the surgical outcomes.",
+      "title_en": "Septoplasty with or without inferior turbinate reduction: intranasal trigeminal sensitivity in patients seeking surgery and the surgical outcomes.",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "pub_date": "2026-Nov-28",
+      "doi": "10.1007/s00405-026-10716-9",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106322/",
+      "pdf_url": null,
+      "study_design": "Prospective controlled surgical cohort; 51 patients and 52 controls",
+      "summary_ar": "قيّمت هذه الدراسة intranasal trigeminal sensitivity باستخدام lateralization test لدى 51 مريضًا لديهم nasal septal deviation، قبل septoplasty وبعدها بستة أشهر، مع مجموعتي controls. كانت درجات lateralization test قبل الجراحة أقل لدى المرضى مقارنةً بالـ controls، من دون فرق بين الجهة المنحرفة والجهة المقابلة. لم تتغير الحساسية بعد septoplasty لدى المرضى من دون inferior turbinate hypertrophy، لكنها تحسنت لدى من خضعوا أيضًا لـ inferior turbinate reduction. تحسّن nasal airflow ودرجات NOSE questionnaire بعد الجراحة، لكن 15.7% لم يشعروا بتحسن ذاتي. لم تُظهر النتائج تدهورًا في intranasal trigeminal sensitivity بعد septoplasty لدى معظم المرضى. ولا يمكن فصل أثر inferior turbinate reduction عن الأثر المحتمل لـ postoperative intranasal corticosteroids.",
+      "summary_en": "The study assessed intranasal trigeminal sensitivity with the lateralization test in 51 patients with nasal septal deviation before and six months after surgery, alongside two control groups.\nBefore surgery, patients had lower test scores than controls, with no difference between the deviated and non-deviated sides.\nSensitivity remained unchanged after septoplasty alone but improved in patients who also underwent inferior turbinate reduction.\nObjective nasal airflow and NOSE questionnaire scores improved after surgery.\nHowever, 15.7% of patients reported no subjective improvement.\nThe findings suggest septoplasty did not impair sensitivity in most patients; the cause of improvement after turbinate reduction remains uncertain.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة الحالية، لكنها تدعم طمأنة المرضى بأن septoplasty لم تُظهر تدهورًا في intranasal trigeminal sensitivity لدى معظمهم.",
+      "practice_change_en": "These findings do not change current practice, but support reassuring patients that septoplasty was not associated with worsened intranasal trigeminal sensitivity in most patients.",
+      "future_impact_ar": "قد تساعد دراسات أكبر ومضبوطة في تحديد ما إذا كان تحسن الحساسية بعد inferior turbinate reduction ناتجًا عن الإجراء أم عن postoperative intranasal corticosteroids.",
+      "future_impact_en": "Larger controlled studies may clarify whether sensitivity improvement after inferior turbinate reduction is attributable to the procedure or to postoperative intranasal corticosteroids.",
+      "why_important_ar": "تضيف الدراسة قياسًا وظيفيًا للحساسية الأنفية إلى تقييم نتائج septoplasty، إلى جانب تدفق الهواء والأعراض التي يبلغ عنها المرضى.",
+      "why_important_en": "The study adds a functional measure of nasal sensitivity to septoplasty outcomes, alongside airflow and patient-reported symptoms.",
+      "vs_previous_ar": "توسّع الدراسة المعرفة السابقة عبر فحص intranasal trigeminal sensitivity قبل الجراحة وبعدها، لكنها لا تثبت أن إضافة inferior turbinate reduction هي سبب التحسن.",
+      "vs_previous_en": "The study extends prior knowledge by assessing intranasal trigeminal sensitivity before and after surgery, but does not establish that adding inferior turbinate reduction caused the improvement.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective controlled cohort مفيدة سريريًا، لكنها صغيرة وغير عشوائية، ولا تفصل أثر inferior turbinate reduction عن postoperative corticosteroids؛ لذا تضيف معرفة دون تغيير الممارسة.",
+      "stars_reason_en": "This prospective controlled cohort provides clinically useful information, but its small, nonrandomized design cannot separate the effect of inferior turbinate reduction from postoperative corticosteroids; it adds knowledge without changing practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it links septoplasty outcomes to a functional sensitivity measure and raises an important question about interpreting improvement after combined surgery.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة مستقبلية أكبر تقارن septoplasty وحدها مع septoplasty وinferior turbinate reduction، مع ضبط استخدام intranasal corticosteroids وقياس intranasal trigeminal sensitivity.",
+      "research_gap_en": "A larger prospective study should compare septoplasty alone with septoplasty plus inferior turbinate reduction while controlling intranasal corticosteroid use and measuring intranasal trigeminal sensitivity.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن septoplasty مع أو من دون inferior turbinate reduction، وتركز على intranasal trigeminal sensitivity، أي استجابة الإحساس داخل الأنف. شملت الدراسة 51 مريضًا لديهم nasal septal deviation وخضعوا للتقييم قبل الجراحة وبعدها بستة أشهر، إضافة إلى مجموعتين للمقارنة تضمان أشخاصًا لديهم انحراف من دون أعراض وأصحاء. استخدم الباحثون lateralization test، كما قيّموا تدفق الهواء باستخدام 4-phase rhinomanometry والأعراض عبر NOSE questionnaire.\n\nقبل الجراحة، كانت درجات lateralization test لدى المرضى أقل من درجات controls، ولم يظهر فرق بين الجهة المنحرفة والجهة الأخرى. بعد septoplasty وحدها، لم تتغير درجات الحساسية. أما لدى المرضى الذين جمعوا بين nasal septal deviation وinferior turbinate hypertrophy وخضعوا أيضًا لـ inferior turbinate reduction، فقد تحسنت الدرجات. تحسّن تدفق الهواء وNOSE questionnaire إجمالًا، لكن 15.7% من المرضى لم يبلغوا عن تحسن ذاتي.\n\nالرسالة العملية أن الدراسة لا تُظهر تدهور intranasal trigeminal sensitivity لدى معظم المرضى بعد septoplasty. إلا أنها لا تثبت أن inferior turbinate reduction هي سبب التحسن في مجموعة الجراحة المشتركة؛ إذ قد يكون لـ postoperative intranasal corticosteroids دور أيضًا. تصميم الدراسة prospective controlled cohort، وهو مفيد لكنه صغير وغير عشوائي، لذلك لا يغيّر الممارسة الحالية. تستحق النتائج النقاش لأنها تضيف مقياسًا وظيفيًا إلى تقييم الجراحة، وتؤكد الحاجة إلى دراسات أكبر تضبط استخدام corticosteroids وتقارن الإجراءات مباشرة.",
+      "audio_script_en": "Today’s study examines septoplasty with or without inferior turbinate reduction and focuses on intranasal trigeminal sensitivity, a measure of sensory function inside the nose. The investigators enrolled 51 patients with nasal septal deviation who were assessed before surgery and six months afterward. They also included two comparison groups: asymptomatic individuals with septal deviation and healthy controls. Sensitivity was measured with the lateralization test; nasal airflow and symptoms were evaluated with 4-phase rhinomanometry and the NOSE questionnaire.\n\nAt baseline, patients had lower lateralization test scores than controls, with no difference between the deviated and non-deviated sides. After septoplasty alone, sensitivity scores were unchanged. In the group with nasal septal deviation and inferior turbinate hypertrophy, scores improved after combined surgery. Overall, nasal airflow and NOSE questionnaire results improved, although 15.7% of patients reported no subjective improvement.\n\nThe practical takeaway is that septoplasty was not associated with worsening intranasal trigeminal sensitivity in most patients. The improvement observed after combined surgery cannot be confidently attributed to inferior turbinate reduction, because postoperative intranasal corticosteroids may also have contributed. This prospective controlled cohort offers useful but limited evidence: it is small and nonrandomized, so it does not change current practice. The study is worth discussing because it adds a functional sensory outcome to surgical assessment and highlights the need for larger studies that control for corticosteroid use and directly compare surgical approaches.",
+      "mcq": [
+        {
+          "q_ar": "ما الاختبار المستخدم لقياس intranasal trigeminal sensitivity؟",
+          "q_en": "Which test was used to assess intranasal trigeminal sensitivity?",
+          "options_ar": [
+            "أ) NOSE questionnaire",
+            "ب) lateralization test",
+            "ج) 4-phase rhinomanometry",
+            "د) CT scan"
+          ],
+          "options_en": [
+            "A) NOSE questionnaire",
+            "B) Lateralization test",
+            "C) 4-phase rhinomanometry",
+            "D) CT scan"
+          ],
+          "answer": 1,
+          "explanation_ar": "استُخدم lateralization test بوصفه اختبارًا نفسيًا فيزيائيًا لقياس intranasal trigeminal sensitivity.",
+          "explanation_en": "The lateralization test was used as a psychophysical measure of intranasal trigeminal sensitivity."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بالحساسية بعد septoplasty وحدها؟",
+          "q_en": "What happened to sensitivity after septoplasty alone?",
+          "options_ar": [
+            "أ) تحسنت بوضوح لدى جميع المرضى",
+            "ب) تدهورت لدى معظم المرضى",
+            "ج) بقيت من دون تغير",
+            "د) أصبحت مماثلة دائمًا لدرجات controls"
+          ],
+          "options_en": [
+            "A) It clearly improved in all patients",
+            "B) It worsened in most patients",
+            "C) It remained unchanged",
+            "D) It always became equivalent to control scores"
+          ],
+          "answer": 2,
+          "explanation_ar": "لم تتغير درجات lateralization test بعد septoplasty لدى مجموعة المرضى من دون inferior turbinate hypertrophy.",
+          "explanation_en": "Lateralization test scores did not change after septoplasty in the group without inferior turbinate hypertrophy."
+        },
+        {
+          "q_ar": "ما العامل الذي يمنع الجزم بأن inferior turbinate reduction سببت تحسن الحساسية؟",
+          "q_en": "What prevents concluding that inferior turbinate reduction caused the sensitivity improvement?",
+          "options_ar": [
+            "أ) غياب أي مجموعة controls",
+            "ب) احتمال تأثير postoperative intranasal corticosteroids",
+            "ج) عدم إجراء septoplasty",
+            "د) قياس الحساسية قبل الجراحة فقط"
+          ],
+          "options_en": [
+            "A) There were no control groups",
+            "B) Possible effects of postoperative intranasal corticosteroids",
+            "C) Septoplasty was not performed",
+            "D) Sensitivity was measured only before surgery"
+          ],
+          "answer": 1,
+          "explanation_ar": "لم تستطع الدراسة فصل أثر inferior turbinate reduction عن الأثر المحتمل لـ postoperative intranasal corticosteroids.",
+          "explanation_en": "The study could not distinguish the effect of inferior turbinate reduction from the potential effect of postoperative intranasal corticosteroids."
+        }
+      ]
+    },
+    {
+      "pmid": "43108866",
+      "title_ar": "What is the next frontier for olfaction research? Current practice, translational challenges, and future directions.",
+      "title_en": "What is the next frontier for olfaction research? Current practice, translational challenges, and future directions.",
+      "journal": "Current opinion in otolaryngology & head and neck surgery",
+      "pub_date": "2026-Nov-30",
+      "doi": "10.1097/MOO.0000000000001167",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108866/",
+      "pdf_url": null,
+      "study_design": "Narrative review",
+      "summary_ar": "تستعرض هذه المقالة تطورات تشخيص وعلاج olfactory dysfunction، التي حظيت باهتمام أكبر بعد جائحة COVID-19. يظل psychophysical testing المعيار السريري المرجعي، بينما قد تقلل الاختبارات المختصرة والآلية الاعتماد على الفاحص. قد تضيف الطرق electrophysiological والتصوير معلومات مكملة، لكن فائدتها السريرية لم تُحسم بعد. تحسنت olfactory function مع العلاجات المعدّلة للمرض، خصوصًا في chronic rhinosinusitis وcystic fibrosis، بينما يبقى olfactory training الخيار الأفضل دعمًا عند غياب علاج نوعي. أظهرت platelet-rich plasma نتائج واعدة في controlled trials، لكن olfactory implants ما زالت تجريبية. تؤكد المراجعة أن الأولوية هي إثبات reproducibility والفائدة للمريض، ومقارنة التقنيات والعلاجات الجديدة بالمعايير الحالية.",
+      "summary_en": "This review examines advances in olfactory diagnosis and treatment, an area brought into sharper focus by the COVID-19 pandemic.\nPsychophysical testing remains the clinical reference standard; abbreviated and automated tests may reduce examiner dependence.\nElectrophysiological and imaging approaches could provide complementary information, but their clinical utility is still uncertain.\nDisease-modifying treatments have improved olfactory function, particularly in chronic rhinosinusitis and cystic fibrosis.\nFor dysfunction without a disease-specific treatment, olfactory training remains the best-supported option; platelet-rich plasma is promising, while olfactory implants remain experimental.\nThe authors emphasize demonstrating reproducibility, meaningful patient benefit, and added value over current standards.",
+      "practice_change_ar": "لا تقترح المراجعة تغييرًا فوريًا في الممارسة؛ يظل psychophysical testing وolfactory training الخيارين المرجعيين بحسب الحالة.",
+      "practice_change_en": "The review does not recommend an immediate practice change; psychophysical testing and olfactory training remain the established approaches, as appropriate to the clinical context.",
+      "future_impact_ar": "ينبغي أن تحدد الدراسات المستقبلية ما إذا كانت الاختبارات والعلاجات الناشئة قابلة للتكرار وتحقق فائدة ملموسة تتجاوز الرعاية الحالية.",
+      "future_impact_en": "Future studies should establish whether emerging tests and treatments are reproducible and provide meaningful benefit beyond current care.",
+      "why_important_ar": "تلخص المقالة ما هو راسخ وما يزال تجريبيًا في تقييم وعلاج اضطرابات الشم، وتحدد فجوة الانتقال من الابتكار إلى الممارسة.",
+      "why_important_en": "The review distinguishes established from experimental approaches to olfactory dysfunction and highlights the gap between innovation and routine clinical use.",
+      "vs_previous_ar": "بدل تقديم تدخل جديد، تركز المراجعة على محدودية الترجمة السريرية للتقنيات وتدعو إلى تقييم قيمتها مقارنة بالمعايير القائمة.",
+      "vs_previous_en": "Rather than introducing a new intervention, the review focuses on the limited translation of emerging technologies into practice and calls for comparison with existing standards.",
+      "stars": 3,
+      "stars_reason_ar": "هذه مراجعة سردية وليست دراسة تدخلية، لذا لا تقدم دليلًا أوليًا قويًا؛ لكنها تجمع معلومات سريرية مفيدة وتوضح أن معظم الابتكارات لم تثبت بعد قيمة إضافية كافية لتغيير الممارسة.",
+      "stars_reason_en": "This is a narrative review rather than an interventional study, so it provides no strong primary evidence; it offers useful clinical synthesis but notes that most innovations have not yet shown sufficient added value to change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion because it contrasts established and experimental approaches and raises questions about how clinical value should be measured in olfaction research.",
+      "watch": true,
+      "watch_detail_ar": "تستحق platelet-rich plasma وolfactory implants المتابعة، مع ضرورة انتظار أدلة إضافية على الفعالية والسلامة والقيمة مقارنة بالعلاجات الحالية.",
+      "watch_detail_en": "Platelet-rich plasma and olfactory implants are worth tracking, while awaiting further evidence of efficacy, safety, and benefit over current care.",
+      "watch_type": "technology",
+      "research_gap_ar": "توجد حاجة إلى دراسات قابلة للتكرار تقيس نتائج تهم المرضى وتقارن الاختبارات والعلاجات الناشئة مباشرةً بالمعايير السريرية الحالية.",
+      "research_gap_en": "Reproducible studies are needed that measure patient-relevant outcomes and directly compare emerging tests and treatments with current clinical standards.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه المراجعة مستقبل أبحاث الشم، وهو مجال ازداد الاهتمام به بعد جائحة COVID-19. والسؤال الأساسي ليس فقط ما التقنيات الجديدة المتاحة، بل ما إذا كانت تضيف فائدة حقيقية للمريض وتستحق إدخالها في الممارسة اليومية.\n\nفي التشخيص، يظل psychophysical testing هو المعيار السريري المرجعي. وقد تساعد الاختبارات المختصرة والآلية على تقليل الاعتماد على الفاحص وتحسين سهولة التطبيق. أما electrophysiological methods ووسائل التصوير، فقد توفر معلومات مكملة، لكن فائدتها السريرية لم تتضح بما يكفي حتى الآن.\n\nفي العلاج، تشير المراجعة إلى تحسن olfactory function مع العلاجات المعدّلة للمرض، خصوصًا لدى مرضى chronic rhinosinusitis وcystic fibrosis. وعندما لا يوجد علاج نوعي لسبب اضطراب الشم، يبقى olfactory training التدخل الأكثر دعمًا بالأدلة. كما أن platelet-rich plasma أظهر نتائج واعدة في controlled trials، بينما لا تزال olfactory implants تجريبية ولا ينبغي اعتبارها رعاية روتينية.\n\nهذه مراجعة سردية وليست تجربة سريرية جديدة، لذلك لا تقدم دليلًا أوليًا يغيّر الممارسة مباشرة. لكنها مفيدة سريريًا لأنها تميز بين الممارسات الراسخة والتدخلات التي تحتاج إلى مزيد من التقييم. ولهذا تستحق ثلاث نجوم وثقة متوسطة، كما أنها مناسبة للنقاش في journal club.\n\nالخلاصة العملية هي الاستمرار في استخدام psychophysical testing وolfactory training بحسب الحالة، وعدم افتراض أن التقنية الجديدة مفيدة لمجرد أنها مبتكرة. وينبغي أن تركز الأبحاث المقبلة على reproducibility، والنتائج التي تهم المرضى، والمقارنة المباشرة مع المعايير الحالية. ومن المهم متابعة platelet-rich plasma وolfactory implants، مع انتظار بيانات أوضح حول الفعالية والسلامة والقيمة الإضافية.",
+      "audio_script_en": "This review asks what the next frontier in olfaction research should be. Interest in the field increased substantially during the COVID-19 pandemic, but the authors argue that the main challenge is no longer simply developing new tools. It is demonstrating that they improve clinical decisions or patient outcomes.\n\nFor diagnosis, psychophysical testing remains the clinical reference standard. Abbreviated and automated tests may make assessment easier to deliver and reduce dependence on the examiner. Electrophysiological methods and imaging could offer complementary information, but their clinical utility is not yet established.\n\nOn the treatment side, disease-modifying approaches have improved olfactory function, particularly in chronic rhinosinusitis and cystic fibrosis. When there is no established disease-specific treatment, olfactory training remains the best-supported intervention. Platelet-rich plasma has shown promising results in controlled trials, but it needs further evaluation. Olfactory implants remain experimental and are not established routine care.\n\nThis is a narrative review, not a new clinical trial, so it does not provide primary evidence that changes practice today. Its value is in summarizing the state of the field and clarifying which approaches are established, promising, or still uncertain. A three-star rating and moderate confidence are appropriate: it is useful for clinicians, but it does not justify a major change in management. It is also a good journal-club topic because it invites discussion about how emerging tests and treatments should be evaluated.\n\nFor current practice, continue to use psychophysical testing and olfactory training as appropriate, and avoid equating technological novelty with proven clinical benefit. Future research should prioritize reproducibility, patient-relevant outcomes, and direct comparisons with current standards. Platelet-rich plasma and olfactory implants are worth watching, but stronger evidence is needed before their role in routine care can be defined.",
+      "mcq": [
+        {
+          "q_ar": "ما الاختبار الذي يظل المعيار السريري المرجعي لتقييم وظيفة الشم وفقًا للمراجعة؟",
+          "q_en": "Which test remains the clinical reference standard for assessing olfactory function according to the review?",
+          "options_ar": [
+            "أ) التصوير وحده",
+            "ب) psychophysical testing",
+            "ج) electrophysiological testing وحده",
+            "د) olfactory implants"
+          ],
+          "options_en": [
+            "A) Imaging alone",
+            "B) Psychophysical testing",
+            "C) Electrophysiological testing alone",
+            "D) Olfactory implants"
+          ],
+          "answer": 1,
+          "explanation_ar": "تذكر المراجعة أن psychophysical testing يظل المعيار السريري المرجعي، مع احتمال أن تقدم الاختبارات الأخرى معلومات مكملة.",
+          "explanation_en": "The review identifies psychophysical testing as the clinical reference standard; other approaches may provide complementary information."
+        },
+        {
+          "q_ar": "ما التدخل الأفضل دعمًا لاضطراب الشم عندما لا يتوفر علاج نوعي للمرض؟",
+          "q_en": "Which intervention is best supported for olfactory dysfunction when no disease-specific treatment is available?",
+          "options_ar": [
+            "أ) olfactory training",
+            "ب) olfactory implants",
+            "ج) التصوير المتكرر",
+            "د) platelet-rich plasma باعتباره علاجًا روتينيًا مثبتًا"
+          ],
+          "options_en": [
+            "A) Olfactory training",
+            "B) Olfactory implants",
+            "C) Repeated imaging",
+            "D) Platelet-rich plasma as an established routine treatment"
+          ],
+          "answer": 0,
+          "explanation_ar": "تصف المراجعة olfactory training بأنه التدخل الأفضل دعمًا عند غياب علاج نوعي مثبت.",
+          "explanation_en": "The review describes olfactory training as the best-supported intervention when no disease-specific treatment is established."
+        },
+        {
+          "q_ar": "ما الأولوية البحثية التي تؤكد عليها المراجعة؟",
+          "q_en": "What research priority does the review emphasize?",
+          "options_ar": [
+            "أ) استبدال جميع الاختبارات الحالية فورًا",
+            "ب) إثبات reproducibility والفائدة للمريض مقارنة بالمعايير الحالية",
+            "ج) اعتماد olfactory implants قبل إجراء دراسات إضافية",
+            "د) التركيز على تطوير التقنيات دون تقييم نتائجها"
+          ],
+          "options_en": [
+            "A) Immediately replacing all current tests",
+            "B) Demonstrating reproducibility and patient benefit compared with current standards",
+            "C) Adopting olfactory implants before further studies",
+            "D) Developing technologies without evaluating outcomes"
+          ],
+          "answer": 1,
+          "explanation_ar": "تدعو المراجعة إلى تقييم reproducibility والنتائج ذات المعنى للمريض، وإثبات فائدة إضافية على المعايير الحالية.",
+          "explanation_en": "The review calls for evidence of reproducibility, meaningful patient outcomes, and added benefit over current standards."
+        }
+      ]
+    },
+    {
+      "pmid": "43106044",
+      "title_ar": "Real-world effectiveness and safety of mepolizumab in chronic rhinosinusitis with nasal polyps: a systematic review and meta-analysis.",
+      "title_en": "Real-world effectiveness and safety of mepolizumab in chronic rhinosinusitis with nasal polyps: a systematic review and meta-analysis.",
+      "journal": "Expert review of clinical immunology",
+      "pub_date": "2026-Nov-28",
+      "doi": "10.1080/1744666X.2026.2772489",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106044/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis of 17 observational studies (n=1474)",
+      "summary_ar": "قيّمت هذه systematic review وmeta-analysis فعالية وسلامة mepolizumab بجرعة 100 mg تحت الجلد كل 4 أسابيع لدى البالغين المصابين بـsevere CRSwNP، استنادًا إلى 17 دراسة رصدية شملت 1474 مريضًا. ارتبط العلاج بانخفاض SNOT-22 بمقدار 29.94 نقطة وانخفاض Nasal Polyp Score بمقدار 1.99 نقطة، مع استمرار التحسن لأكثر من 12 شهرًا. كما تحسنت objective smell وAsthma Control Test، وانخفضت eosinophils وLund-Mackay scores. أظهرت الدراسات أيضًا انخفاض الاعتماد على oral corticosteroid والحاجة إلى revision surgery. سُجلت adverse events لدى 9% من المرضى، وكانت معدلات إيقاف العلاج بسببها منخفضة. تدعم النتائج الفعالية والسلامة في الممارسة الواقعية، لكن طبيعة الأدلة الرصدية تحد من القدرة على إثبات السببية.",
+      "summary_en": "This systematic review and meta-analysis assessed mepolizumab 100 mg subcutaneously every four weeks in adults with severe CRSwNP, pooling 17 observational studies and 1,474 patients.\nSNOT-22 decreased by 29.94 points and Nasal Polyp Score by 1.99 points, with improvements reported beyond 12 months.\nObjective smell and Asthma Control Test scores improved, while eosinophils and Lund-Mackay scores decreased.\nStudies also reported reduced oral corticosteroid reliance and fewer revision surgeries.\nAdverse events occurred in 9% of patients, with low discontinuation rates related to adverse events.\nThese real-world findings support effectiveness and tolerability, but observational evidence cannot establish causation as reliably as controlled trials.",
+      "practice_change_ar": "يمكن استخدام النتائج لدعم مناقشة mepolizumab كخيار علاجي للمرضى المناسبين المصابين بـsevere CRSwNP، مع الاستمرار في اختيار العلاج ومتابعته وفق الإرشادات والخصائص الفردية.",
+      "practice_change_en": "These findings can support discussing mepolizumab as an option for appropriate patients with severe CRSwNP, while treatment selection and monitoring should continue to follow guidelines and individual patient factors.",
+      "future_impact_ar": "قد تساعد هذه النتائج الواقعية في تحديد المرضى الأكثر استفادة من العلاج وتوجيه تقييم استدامة الاستجابة وتقليل استخدام corticosteroid والجراحة.",
+      "future_impact_en": "These real-world findings may help identify patients most likely to benefit and guide evaluation of response durability and reductions in corticosteroid use and surgery.",
+      "why_important_ar": "تجمع الدراسة بيانات الممارسة اليومية حول تحسن الأعراض والـpolyp والـasthma والسلامة لدى عدد كبير نسبيًا من مرضى CRSwNP.",
+      "why_important_en": "The review consolidates routine-practice evidence on symptom, polyp, and asthma outcomes and safety in a substantial CRSwNP population.",
+      "vs_previous_ar": "تضيف الدراسة تقديرات مجمعة من الممارسة الواقعية إلى أدلة mepolizumab المستمدة أساسًا من controlled trials، لكنها لا تستبدل المقارنة العشوائية أو التوصيات الإرشادية.",
+      "vs_previous_en": "The review adds pooled routine-practice estimates to evidence previously dominated by controlled trials, but does not replace randomized comparisons or guideline recommendations.",
+      "stars": 4,
+      "stars_reason_ar": "أربع نجوم: systematic review وmeta-analysis كبيرة نسبيًا تضم 17 دراسة و1474 مريضًا، وتقدم بيانات مفيدة عن الفعالية والاستدامة والسلامة؛ لكن الدراسات رصدية، والمجلة ليست ضمن قائمة المجلات ذات الأولوية المحددة، كما أن النتائج لا تغيّر الممارسة وحدها.",
+      "stars_reason_en": "Four stars: a sizeable systematic review and meta-analysis of 17 studies and 1,474 patients provides useful evidence on effectiveness, durability, and safety. However, the included studies are observational, the journal is not on the specified priority list, and the findings alone do not change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لـjournal club لمناقشة جودة الدراسات الرصدية، وتباين النتائج، ومدى قابلية تعميم تقديرات الفعالية والسلامة على اختيار biologic في CRSwNP.",
+      "jc_reason_en": "Suitable for journal club discussion of observational-study quality, heterogeneity, and how generalizable the pooled effectiveness and safety estimates are when selecting a biologic for CRSwNP.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا mepolizumab كـbiologic يستهدف IL-5، خصوصًا بيانات الاستدامة طويلة الأمد وتأثيره في الحاجة إلى corticosteroid والجراحة لدى مرضى CRSwNP.",
+      "watch_detail_en": "Track mepolizumab, an IL-5-targeting biologic, particularly for longer-term durability and its effects on corticosteroid use and surgery in CRSwNP.",
+      "watch_type": "drug",
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية مضبوطة ومقارنات مباشرة بين biologics، مع متابعة طويلة الأمد وتحديد مؤشرات اختيار المرضى.",
+      "research_gap_en": "Prospective controlled studies and head-to-head biologic comparisons are needed, with longer follow-up and validated markers to guide patient selection.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم systematic review وmeta-analysis حول mepolizumab لدى البالغين المصابين بـchronic rhinosinusitis with nasal polyps، أو CRSwNP. شملت المراجعة 17 دراسة رصدية و1474 مريضًا تلقوا mepolizumab بجرعة 100 mg تحت الجلد كل أربعة أسابيع. هذا النوع من الدراسات يتيح لنا فهمًا أوسع لما يحدث في الممارسة اليومية، لكنه لا يوفر قوة الاستدلال السببي نفسها التي توفرها التجارب العشوائية.\n\nكانت النتائج السريرية لافتة: انخفض SNOT-22 بمعدل يقارب 30 نقطة، وانخفض Nasal Polyp Score بنحو نقطتين. وأفادت الدراسات باستمرار التحسن لأكثر من 12 شهرًا. كذلك تحسن قياس الشم الموضوعي وAsthma Control Test، بينما انخفضت eosinophils وLund-Mackay scores. وذكرت الدراسات انخفاض الاعتماد على oral corticosteroid وتراجع الحاجة إلى revision surgery. سُجلت adverse events لدى 9% من المرضى، مع معدلات منخفضة لإيقاف العلاج بسببها.\n\nما الذي تعنيه هذه النتائج للممارسة؟ إنها تدعم مناقشة mepolizumab كخيار للمرضى المناسبين المصابين بـsevere CRSwNP، وخصوصًا عند وجود asthma أو عبء مرضي مستمر. لكنها لا تعني أن كل مريض سيحقق النتيجة نفسها، ولا تحل محل الإرشادات أو التقييم الفردي. كما أن الدراسات الرصدية قد تتأثر باختلاف اختيار المرضى، ومدة المتابعة، وطرق قياس النتائج؛ لذلك ينبغي الحذر عند تفسير الانخفاض في الجراحة أو استخدام corticosteroid على أنه أثر سببي مؤكد.\n\nتستحق الدراسة أربع نجوم: فهي تجمع عينة كبيرة نسبيًا وتضيف بيانات واقعية عن الفعالية والاستدامة والسلامة، لكنها لا تغيّر الممارسة بمفردها. الثقة متوسطة، والموضوع مناسب لـjournal club لمناقشة جودة الأدلة وتباينها. وما ينبغي متابعته مستقبلًا هو المقارنة المباشرة بين biologics، وتحديد المرضى الأكثر استفادة، وتأكيد النتائج في دراسات مستقبلية مضبوطة ذات متابعة أطول.",
+      "audio_script_en": "Today we review a systematic review and meta-analysis of mepolizumab in adults with chronic rhinosinusitis with nasal polyps, or CRSwNP. The authors included 17 observational studies with 1,474 patients treated with 100 mg of mepolizumab subcutaneously every four weeks. Real-world studies help show how a treatment performs outside controlled trials, but they cannot establish cause and effect as securely as randomized studies.\n\nThe pooled clinical results were substantial. SNOT-22 decreased by approximately 30 points, and Nasal Polyp Score decreased by about two points. Improvements were reported to persist beyond 12 months. Objective smell and Asthma Control Test scores also improved, while eosinophils and Lund-Mackay scores decreased. The included studies reported reduced oral corticosteroid reliance and fewer revision surgeries. Adverse events were reported in 9% of patients, and discontinuation due to adverse events was uncommon.\n\nFor clinical practice, these findings support discussing mepolizumab with appropriate patients who have severe CRSwNP, particularly when asthma or ongoing disease burden is also relevant. They do not mean that every patient will respond, and they do not replace guideline-based care or individualized assessment. Because the evidence is observational, differences in patient selection, follow-up, and outcome measurement may influence the pooled estimates. Reported reductions in corticosteroid use and surgery should therefore not automatically be interpreted as proven causal effects.\n\nThis article earns four stars: it brings together a sizeable real-world evidence base and adds useful information on effectiveness, durability, and safety, but it does not independently change practice. Confidence is moderate, and the study is appropriate for journal club discussion of evidence quality and heterogeneity. Future work should compare biologics directly, identify which patients are most likely to benefit, and confirm long-term outcomes in prospective controlled studies.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد الدراسات والمرضى الذين شملتهم هذه المراجعة؟",
+          "q_en": "How many studies and patients were included in the review?",
+          "options_ar": [
+            "أ) 7 دراسات و147 مريضًا",
+            "ب) 17 دراسة و1474 مريضًا",
+            "ج) 17 دراسة و474 مريضًا",
+            "د) 27 دراسة و1474 مريضًا"
+          ],
+          "options_en": [
+            "A) 7 studies and 147 patients",
+            "B) 17 studies and 1,474 patients",
+            "C) 17 studies and 474 patients",
+            "D) 27 studies and 1,474 patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "شملت المراجعة 17 دراسة رصدية بإجمالي 1474 مريضًا بالغًا.",
+          "explanation_en": "The review included 17 observational studies with 1,474 adult patients."
+        },
+        {
+          "q_ar": "ما مقدار الانخفاض المجمع في SNOT-22؟",
+          "q_en": "What was the pooled reduction in SNOT-22?",
+          "options_ar": [
+            "أ) 5.31 نقطة",
+            "ب) 1.99 نقطة",
+            "ج) 29.94 نقطة",
+            "د) 524.4 نقطة"
+          ],
+          "options_en": [
+            "A) 5.31 points",
+            "B) 1.99 points",
+            "C) 29.94 points",
+            "D) 524.4 points"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان متوسط التغير في SNOT-22 هو انخفاض بمقدار 29.94 نقطة.",
+          "explanation_en": "The pooled mean change in SNOT-22 was a reduction of 29.94 points."
+        },
+        {
+          "q_ar": "ما القيد الأهم عند تفسير النتائج المجمعة؟",
+          "q_en": "What is the main limitation when interpreting the pooled findings?",
+          "options_ar": [
+            "أ) اقتصار المراجعة على دراسات حيوانية",
+            "ب) أن الدراسات المدرجة رصدية ولا تثبت السببية مثل التجارب العشوائية",
+            "ج) عدم قياس أي نتائج سريرية",
+            "د) شمول مرضى أطفال فقط"
+          ],
+          "options_en": [
+            "A) The review included only animal studies",
+            "B) The included studies were observational and cannot establish causality like randomized trials",
+            "C) No clinical outcomes were measured",
+            "D) The review included only pediatric patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "الدراسات الرصدية مفيدة لتقييم الممارسة الواقعية، لكنها عرضة للتحيز ولا تثبت السببية بقوة التجارب العشوائية.",
+          "explanation_en": "Observational studies provide useful real-world evidence but are susceptible to bias and do not establish causality as strongly as randomized trials."
+        }
+      ]
+    },
+    {
+      "pmid": "43108217",
+      "title_ar": "Occult and delayed cervical nodal metastasis in clinically node-negative lip squamous cell carcinoma: a systematic review and meta-analysis.",
+      "title_en": "Occult and delayed cervical nodal metastasis in clinically node-negative lip squamous cell carcinoma: a systematic review and meta-analysis.",
+      "journal": "Oral and maxillofacial surgery",
+      "pub_date": "2026-Nov-30",
+      "doi": "10.1007/s10006-026-01670-1",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108217/",
+      "pdf_url": "https://doi.org/10.1007/s10006-026-01670-1",
+      "study_design": "Systematic review and meta-analysis of 34 studies",
+      "summary_ar": "أجرت هذه الدراسة systematic review وmeta-analysis لتقدير معدلات cervical lymph node metastasis لدى مرضى lip SCC المصنفين cN0. شملت 34 دراسة و3,580 مريضًا؛ خضع 1,571 منهم لـEND، بينما عولج 2,009 دون END. بلغ pooled rate لـoccult metastasis في مجموعة END نحو 10.0%، وبلغ pooled rate لـdelayed metastasis في مجموعة non-END نحو 10.0%. أظهرت الدراسات substantial heterogeneity، لكن التقديرات ظلت متقاربة في sensitivity analyses. لم يظهر Egger's test small-study effects في مجموعة END، لكنه أشار إليها في مجموعة non-END. لا تقارن هذه النتائج مباشرةً بين الاستراتيجيتين، لأن المرضى والنهايات السريرية مختلفون، وتدعم بدلًا من ذلك individualised neck management مع structured surveillance.",
+      "summary_en": "This systematic review and meta-analysis estimated cervical nodal metastasis rates in patients with clinically node-negative (cN0) lip SCC.\nIt included 34 studies and 3,580 patients: 1,571 underwent elective neck dissection (END), and 2,009 were managed without END.\nThe pooled occult metastasis rate in the END subgroup was 10.0% (95% CI 7.0–14.0%).\nThe pooled delayed metastasis rate in the non-END subgroup was also 10.0% (95% CI 6.0–14.0%).\nSubstantial heterogeneity was present, although estimates were robust in sensitivity analyses.\nThese rates come from separate populations and different clinical endpoints, so they do not establish that one management strategy is superior.",
+      "practice_change_ar": "لا تبرر النتائج تغييرًا موحدًا في تدبير الرقبة اليوم، لكنها تدعم اختيار END أو structured surveillance وفق عوامل خطورة الورم وظروف المريض.",
+      "practice_change_en": "The findings do not justify a uniform change in neck management today, but support selecting END or structured surveillance according to tumor risk factors and patient circumstances.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية ذات تعريفات موحدة ومقارنة مباشرة للاستراتيجيات في تحديد المرضى الذين يستفيدون أكثر من END.",
+      "future_impact_en": "Future studies with standardized definitions and direct comparisons may identify which patients benefit most from END.",
+      "why_important_ar": "توضح الدراسة أن خطر nodal metastasis في cN0 lip SCC ليس مهملًا، مع التأكيد أن المعدلين المجمّعين لا يثبتان تفوق استراتيجية علاجية.",
+      "why_important_en": "The review shows that nodal metastasis risk in cN0 lip SCC is not negligible, while emphasizing that pooled rates do not prove one strategy is superior.",
+      "vs_previous_ar": "تجمع الدراسة تقديرات occult وdelayed metastasis، لكنها لا تقدم دليلًا مباشرًا جديدًا يغيّر المقاربة الفردية المعتمدة لتدبير الرقبة.",
+      "vs_previous_en": "The review synthesizes estimates of occult and delayed metastasis but does not provide direct comparative evidence that changes individualized neck management.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review وmeta-analysis كبيرة، ما يمنحها أساسًا قويًا، لكن heterogeneity وغياب مقارنة مباشرة، إلى جانب أن النتائج لا تغيّر الممارسة وحدها، يحدّان من التقييم.",
+      "stars_reason_en": "This large systematic review and meta-analysis has a strong design base, but heterogeneity, lack of direct comparison, and no immediate practice-changing result limit the score.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لنقاش journal club لأنها تبرز الفرق بين occult وdelayed metastasis وتتيح مناقشة حدود الاستدلال من مجموعات غير قابلة للمقارنة مباشرة.",
+      "jc_reason_en": "Suitable for journal club because it distinguishes occult from delayed metastasis and illustrates the limits of inference from non-comparable cohorts.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مقارنة مباشرة مستقبلية أو سجلات موحدة تربط عوامل خطورة الورم بنتائج END وstructured surveillance.",
+      "research_gap_en": "Direct prospective comparisons or standardized registries are needed to link tumor risk factors with outcomes after END and structured surveillance.",
+      "subspecialty": "head_neck",
+      "audio_script_ar": "نراجع اليوم systematic review وmeta-analysis عن cervical nodal metastasis لدى مرضى lip SCC المصنفين cN0. الهدف كان تقدير معدل occult metastasis عند إجراء elective neck dissection، ومعدل delayed metastasis لدى المرضى الذين لم يخضعوا للتدخل الجراحي على الرقبة.\n\nشملت المراجعة 34 دراسة و3,580 مريضًا. خضع 1,571 مريضًا لـEND، بينما اتبع 2,009 استراتيجية non-END. بلغ pooled rate لـoccult metastasis في مجموعة END نحو 10%، مع 95% confidence interval من 7 إلى 14%. وبلغ pooled rate لـdelayed metastasis في مجموعة non-END نحو 10% أيضًا، مع 95% confidence interval من 6 إلى 14%.\n\nكانت هناك substantial heterogeneity بين الدراسات، إلا أن sensitivity analyses أظهرت استقرار التقديرات. لم يكشف Egger's test عن small-study effects في مجموعة END، لكنه أشار إلى احتمال وجودها في مجموعة non-END، ما يستدعي بعض الحذر عند تفسير هذا التقدير.\n\nالنقطة السريرية الأساسية هي أن تساوي النسبتين لا يعني تساوي الاستراتيجيتين أو تفوق إحداهما. فهما مأخوذتان من مجموعتين مختلفتين، وتقيسان نتيجتين سريريتين مختلفتين: occult metastasis المكتشفة بالجراحة مقابل delayed metastasis التي تظهر خلال المتابعة. لذلك لا تقدم الدراسة دليلًا يدعم END روتينيًا أو يفضّل المراقبة وحدها.\n\nبالنسبة للممارسة الحالية، تدعم النتائج individualised neck management يأخذ في الاعتبار عوامل خطورة الورم، وملاءمة المريض، وإمكان توفير structured surveillance. وتُعد الدراسة مفيدة لتقدير حجم الخطر، لكنها لا تغيّر الممارسة منفردة. ومن أهم الفجوات البحثية الحاجة إلى مقارنات مباشرة، مع تعريفات موحدة وبيانات تفصيلية عن عوامل الخطورة والنتائج. الخلاصة: خطر nodal metastasis يقارب 10% في هذه التقديرات، والقرار ينبغي أن يبقى فرديًا مع متابعة منظمة.",
+      "audio_script_en": "Today we review a systematic review and meta-analysis of cervical nodal metastasis in clinically node-negative, or cN0, lip SCC. The authors aimed to estimate occult metastasis detected at elective neck dissection, or END, and delayed metastasis arising during follow-up in patients managed without END.\n\nThe review included 34 studies and 3,580 patients. A total of 1,571 underwent END, while 2,009 were managed without it. The pooled rate of occult metastasis in the END subgroup was 10.0%, with a 95% confidence interval of 7.0 to 14.0%. The pooled rate of delayed metastasis in the non-END group was also 10.0%, with a 95% confidence interval of 6.0 to 14.0%.\n\nThere was substantial heterogeneity across studies, although sensitivity analyses found the pooled estimates to be robust. Egger’s regression test did not suggest small-study effects in the END subgroup, but did suggest them in the non-END subgroup, which warrants caution when interpreting that estimate.\n\nThe key clinical point is that equal pooled percentages do not mean the strategies are equivalent, or that one is superior. They come from separate patient populations and represent different endpoints: occult disease found at surgery versus delayed disease identified during follow-up. Consequently, this review does not establish that routine END is preferable, nor does it prove that surveillance alone is the better approach.\n\nFor current practice, the findings support individualized neck management based on tumor risk factors, patient circumstances, and the feasibility of structured surveillance. The review provides useful context about the scale of the risk, but it does not independently change management. A major research gap is the lack of direct comparisons using standardized definitions and detailed risk-factor data. In summary, the estimated nodal metastasis rate is approximately 10%, and decisions should remain individualized with reliable follow-up.",
+      "mcq": [
+        {
+          "q_ar": "ما معدل pooled occult metastasis في مجموعة المرضى الذين خضعوا لـEND؟",
+          "q_en": "What was the pooled occult metastasis rate in the END subgroup?",
+          "options_ar": [
+            "أ) 2%",
+            "ب) 5%",
+            "ج) 10%",
+            "د) 25%"
+          ],
+          "options_en": [
+            "A) 2%",
+            "B) 5%",
+            "C) 10%",
+            "D) 25%"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغ pooled rate لـoccult metastasis في مجموعة END نحو 10.0%.",
+          "explanation_en": "The pooled occult metastasis rate in the END subgroup was approximately 10.0%."
+        },
+        {
+          "q_ar": "لماذا لا تثبت النتائج تفوق END أو non-END strategy؟",
+          "q_en": "Why do the findings not establish the superiority of END or a non-END strategy?",
+          "options_ar": [
+            "أ) لم تضم المراجعة أي مرضى cN0",
+            "ب) استند التقديران إلى مجموعتين مختلفتين ونهايتين سريريتين مختلفتين",
+            "ج) كانت جميع الدراسات randomized trials",
+            "د) لم تُحسب معدلات metastasis"
+          ],
+          "options_en": [
+            "A) The review included no cN0 patients",
+            "B) The estimates came from separate populations and different clinical endpoints",
+            "C) All included studies were randomized trials",
+            "D) Metastasis rates were not calculated"
+          ],
+          "answer": 1,
+          "explanation_ar": "معدل occult metastasis في مجموعة END ومعدل delayed metastasis في مجموعة non-END يقيسان نتائج مختلفة لدى مجموعتين غير متطابقتين، فلا يمثلان مقارنة مباشرة.",
+          "explanation_en": "Occult metastasis in the END subgroup and delayed metastasis in the non-END subgroup are different endpoints in separate populations, not a direct comparison."
+        },
+        {
+          "q_ar": "ما المقاربة السريرية التي تدعمها خلاصة الدراسة؟",
+          "q_en": "What clinical approach does the study conclusion support?",
+          "options_ar": [
+            "أ) إجراء END لجميع مرضى cN0 lip SCC",
+            "ب) تجنب END في جميع الحالات",
+            "ج) individualised neck management مع مراعاة عوامل الخطورة وstructured surveillance",
+            "د) عدم إجراء متابعة بعد العلاج"
+          ],
+          "options_en": [
+            "A) END for every patient with cN0 lip SCC",
+            "B) Avoid END in all cases",
+            "C) Individualized neck management considering risk factors and structured surveillance",
+            "D) No follow-up after treatment"
+          ],
+          "answer": 2,
+          "explanation_ar": "توصي الخلاصة بمقاربة فردية، إذ لا تقدم معدلات المجموعتين دليلًا يفضّل استراتيجية على الأخرى.",
+          "explanation_en": "The conclusion favors an individualized approach because the subgroup rates do not demonstrate that one strategy is superior."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026113001",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتقديم حلول متكاملة لجراحة الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-11-30",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أفادت «ماس ديفايس» بأن ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. وتشير الأنباء إلى شراكة تجمع بين ما تقدمه الشركتان، لكن التقرير المتاح لا يحدد المنتجات أو موعد طرحها أو الشروط التجارية. ولم يُعلن عن قرار تنظيمي أو استحواذ أو صفقة مالية.",
+      "summary_en": "Medtronic and Karl Storz are collaborating on integrated surgical solutions for ear, nose, and throat care, according to MassDevice. The announcement points to a partnership combining the companies’ offerings, but the available report does not specify the products, launch timing, or commercial terms. No regulatory decision, acquisition, or financial transaction is reported.",
+      "practice_change_ar": "قد يتمكن جراحو الأنف والأذن والحنجرة مستقبلًا من استخدام تقنيات جراحية أكثر تكاملًا، لكن لم يُؤكَّد أي تغيير فوري في الممارسة السريرية.",
+      "practice_change_en": "ENT surgeons may eventually gain access to more closely integrated surgical technologies, but no immediate change to clinical practice is confirmed.",
+      "future_impact_ar": "قد تشير الشراكة إلى توجه أوسع نحو منصات جراحية مترابطة في تخصص الأنف والأذن والحنجرة، رهنًا بتوضيح ما ستقدمه الشركتان.",
+      "future_impact_en": "The partnership could signal a broader industry shift toward connected ENT surgical platforms, pending details on what the companies will deliver.",
+      "why_important_ar": "قد يؤثر دمج الأنظمة الجراحية بصورة أوثق في سير العمل داخل غرف العمليات واختيار التقنيات، لكن الفوائد السريرية لا تزال غير واضحة في غياب تفاصيل المنتجات.",
+      "why_important_en": "Closer integration of surgical systems could affect operating-room workflows and technology choices, although the clinical benefits remain unclear without product details.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "خبر تجاري قد يؤثر مستقبلًا في تقنيات غرف العمليات، لكن لا توجد تفاصيل كافية لتقييم أثره السريري أو العملي حاليًا.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت شركتا ميدترونيك وكارل ستورز عن تعاون لتقديم حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة، وفقًا لتقرير نشرته «ماس ديفايس». وقد يتيح التعاون جمع تقنيات أو منتجات الشركتين ضمن حلول أكثر ترابطًا، وهو ما قد ينعكس مستقبلًا على سير العمل في غرف العمليات واختيار الأجهزة الجراحية. لكن حتى الآن، لا تتوافر تفاصيل محددة عن المنتجات المعنية أو موعد طرحها أو الشروط التجارية للشراكة. كما لم يُعلن عن تغيير فوري في الممارسة السريرية أو عن نتائج سريرية تثبت فائدة هذه الحلول. لذلك، يُعد الخبر تطورًا تجاريًا يستحق المتابعة، لكن تقدير أهميته العملية للأطباء سيعتمد على المعلومات اللاحقة حول ما سيُطرح فعليًا وكيف سيؤثر في كفاءة الإجراءات وسلامة المرضى.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026113002",
+      "title_ar": "الشركات الرائدة في مجال الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-11-30",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider مقالًا عن شركات تصفها بأنها رائدة في ابتكار التكنولوجيا الطبية لرعاية الأنف والأذن والحنجرة. ولا يتضمن الخبر المتاح أسماء الشركات أو التقنيات المحددة أو بيانات مالية أو تفاصيل عن استحواذ أو قرار تنظيمي أو حدث مؤسسي آخر. لذا فهو يتناول توجهًا عامًا في القطاع، وليس صفقة أو تحديثًا تنظيميًا محددًا يمكن التحقق منه. ولا يمكن تقييم ادعاءات بشأن منتجات بعينها أو نتائج سريرية استنادًا إلى المعلومات المتاحة.",
+      "summary_en": "SNS Insider published an article about companies it identifies as leaders in medical technology innovation for ear, nose, and throat care. The supplied news item does not provide the companies’ names, specific technologies, financial data, or details of any acquisition, regulatory decision, or other corporate event. It therefore describes a broad industry theme rather than a verifiable deal or policy update. No specific product claims or clinical outcomes can be assessed from the available information.",
+      "practice_change_ar": "لا ينبغي لجراحي الأنف والأذن والحنجرة تغيير قراراتهم السريرية أو الشرائية استنادًا إلى هذا العنوان وحده، بل عليهم مراجعة تفاصيل المنتجات والأدلة قبل اتخاذ أي إجراء.",
+      "practice_change_en": "ENT surgeons should not change clinical or purchasing decisions based on this headline alone; review specific product and evidence details before acting.",
+      "future_impact_ar": "ستكون هناك حاجة إلى معلومات إضافية عن الشركات والمنتجات المحددة وحالتها التنظيمية والأدلة السريرية لتحديد ما إذا كان هذا التوجه سيؤثر في رعاية الأنف والأذن والحنجرة.",
+      "future_impact_en": "Further reporting on named companies, products, regulatory status, and clinical evidence will be needed to determine whether this trend could affect ENT care.",
+      "why_important_ar": "يشير الخبر إلى استمرار الاهتمام التجاري بتقنيات الأنف والأذن والحنجرة، لكنه لا يقدم دليلًا على تغيير وشيك في الرعاية أو الممارسة.",
+      "why_important_en": "The item signals continuing commercial interest in ENT technology, but provides no evidence of a near-term change in care or practice.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة؛ فالخبر عام ولا يتضمن تفاصيل عن منتج أو قرار تنظيمي أو أثر سريري.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول خبر من منصة SNS Insider الشركات التي تصفها بأنها تقود الابتكار في التكنولوجيا الطبية بمجال الأنف والأذن والحنجرة. لكن المعلومات المتاحة لا تسمي هذه الشركات أو تقنياتها، ولا تذكر صفقة استحواذ أو موافقة من إدارة الغذاء والدواء الأمريكية أو نتائج سريرية محددة. لذلك، من الأفضل التعامل مع الخبر بوصفه لمحة عامة عن نشاط القطاع، لا إعلانًا عن تغيير مباشر في الممارسة. بالنسبة إلى أطباء الأنف والأذن والحنجرة، لا توجد في هذا الخبر وحده توصية بتغيير أساليب العلاج أو شراء أجهزة جديدة. وينبغي انتظار تفاصيل موثوقة عن المنتجات، ووضعها التنظيمي، والأدلة التي تدعم استخدامها قبل تقييم أثرها على رعاية المرضى.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026113003",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحة الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robot Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-11-30",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة للاستخدام في جراحة الأنف والأذن والحنجرة، وفقًا لموقع MassDevice. وتتيح العلامة تسويق المنصة في الأسواق الأوروبية المعنية، مع مراعاة المتطلبات المحلية. ولا يحدد الإعلان الإجراءات أو الاستطبابات المشمولة، كما لا يقدم بيانات عن النتائج السريرية أو الأداء مقارنةً بالبدائل. ويمثل هذا التطور محطة تنظيمية مهمة للتقنيات الروبوتية في اختصاص الأنف والأذن والحنجرة.",
+      "summary_en": "Medtronic has received a CE mark for its Stealth AXiS robot platform for use in ENT surgery, according to MassDevice. The mark allows the platform to be marketed in applicable European markets, subject to local requirements. The announcement does not specify which ENT procedures or indications are included, nor does it provide clinical outcome or comparative-performance data. The development represents a regulatory milestone for robotic technology in ENT.",
+      "practice_change_ar": "ينبغي لجراحي الأنف والأذن والحنجرة اعتبار ذلك خيارًا تقنيًا محتملًا مستقبلًا في أوروبا، لا دليلًا على أن المساعدة الروبوتية تحسن النتائج أو تناسب الحالات التي يعالجونها حاليًا.",
+      "practice_change_en": "ENT surgeons should view this as a potential future technology option in Europe, not as evidence that robotic assistance improves outcomes or is appropriate for their current cases.",
+      "future_impact_ar": "ستحدد التفاصيل اللاحقة بشأن التوافر في أوروبا والاستخدامات المعتمدة والأدلة السريرية ما إذا كانت منصة Stealth AXiS ستكتسب دورًا ملموسًا في الممارسة.",
+      "future_impact_en": "Further details on European availability, approved uses, and clinical evidence will determine whether Stealth AXiS gains a meaningful role in ENT practice.",
+      "why_important_ar": "قد تسهم علامة CE في توسيع إتاحة التقنيات الروبوتية في اختصاص الأنف والأذن والحنجرة، لكن قيمتها السريرية ستعتمد على الاستطبابات المحددة والأدلة ومتطلبات التدريب والتكاليف.",
+      "why_important_en": "The CE mark may expand access to robotic technology in ENT, while clinical value will depend on the platform’s specific indications, evidence, training requirements, and costs.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي مهم قد يفتح المجال لتقنية روبوتية جديدة، لكن الإعلان لا يتضمن تفاصيل سريرية أو استطبابات محددة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم جراحي الأنف والأذن والحنجرة، أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية على علامة CE للاستخدام في جراحة هذا الاختصاص. وتمثل العلامة خطوة تنظيمية تتيح تسويق المنصة في الأسواق الأوروبية المعنية، وفقًا للمتطلبات المحلية. لكن الخبر لا يوضح الإجراءات أو الاستطبابات التي ستغطيها المنصة، ولا يقدم بيانات عن النتائج السريرية أو مقارنة أدائها بالأساليب المتاحة. لذلك، لا ينبغي اعتبار هذا الإعلان دليلًا على أن الجراحة الروبوتية تحسن النتائج، أو أنها مناسبة لكل مريض. بالنسبة إلى الأطباء، تكمن أهمية التطور في احتمال إتاحة خيار تقني جديد مستقبلًا، فيما ستعتمد قيمته العملية على الاستخدامات المعتمدة، والتدريب المطلوب، والتكلفة، والأدلة السريرية. وستكون متابعة تفاصيل التوافر والاستخدامات والبيانات السريرية ضرورية لتحديد ما إذا كانت المنصة ستؤثر فعليًا في الممارسة اليومية.",
+      "mcq": []
+    }
+  ]
+}
