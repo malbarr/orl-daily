@@ -1,0 +1,1275 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T20:58:31Z",
+  "articles": [
+    {
+      "pmid": "42260631",
+      "title_ar": "Validity and Responsiveness of Chronic Rhinosinusitis Control Test Subdomains",
+      "title_en": "Validity and Responsiveness of Chronic Rhinosinusitis Control Test Subdomains",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/lary.70668",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42260631/",
+      "pdf_url": "https://doi.org/10.1002/lary.70668",
+      "study_design": "Psychometric validation cohort; 701 adults, with repeat assessment in 283",
+      "summary_ar": "قيّمت هذه الدراسة الصلاحية السيكومترية لمجالي Chronic Rhinosinusitis Control Test (CRCT): مجال sinonasal ومجال impairment. شملت العينة 701 بالغًا مصابًا بـ chronic rhinosinusitis، وأكملوا CRCT ومقاييس OSS وSNOT-22 وEQ-5D. أكمل 283 مشاركًا الاستبيانات في نقطة زمنية ثانية لتقييم responsiveness للتغير. ارتبط المجالان بالمقاييس الأخرى وكانا responsive لتغيرات symptom severity وQOL. عكس مجال sinonasal عبء الأعراض الأنفية بصورة أوضح، مع MCID للتحسن أو التدهور قدره ≥3 نقاط. أما مجال impairment فعكس general QOL بصورة أوضح، وكان MCID للتحسن أو التدهور ≥1 نقطة.",
+      "summary_en": "This study psychometrically evaluated the sinonasal and impairment subdomains of the Chronic Rhinosinusitis Control Test (CRCT). A total of 701 adults with chronic rhinosinusitis completed the CRCT alongside OSS, SNOT-22, and EQ-5D questionnaires. A subset of 283 participants completed the measures again to assess responsiveness to change. Both subdomains correlated with and were responsive to measures of symptom severity and quality of life. The sinonasal subdomain more closely reflected sinonasal symptom burden, with an MCID of at least 3 points for improvement or worsening. The impairment subdomain more closely reflected general quality of life, with an MCID of at least 1 point.",
+      "practice_change_ar": "يمكن للأطباء استخدام درجات مجالي CRCT إلى جانب الدرجة الإجمالية لتوصيف أعراض المريض وتأثير المرض، لكن النتائج لا تفرض تغييرًا فوريًا في العلاج.",
+      "practice_change_en": "Clinicians can use CRCT subdomain scores alongside the total score to characterize symptoms and disease impact, but these findings do not mandate an immediate treatment change.",
+      "future_impact_ar": "قد تساعد قيم MCID المحددة في توحيد تفسير التغير في مجالي CRCT في الدراسات والمتابعة السريرية.",
+      "future_impact_en": "The defined MCID values may help standardize interpretation of changes in CRCT subdomain scores in research and clinical follow-up.",
+      "why_important_ar": "توضح الدراسة أن مجالَي CRCT يقدمان معلومات متمايزة عن عبء الأعراض الأنفية وتأثير المرض على جودة الحياة.",
+      "why_important_en": "The study shows that the two CRCT subdomains provide distinct information about sinonasal symptom burden and quality-of-life impact.",
+      "vs_previous_ar": "بدل الاعتماد على الدرجة الإجمالية لـ CRCT وحدها، تدعم الدراسة صلاحية المجالين وتحدد عتبات MCID خاصة بكل منهما.",
+      "vs_previous_en": "Rather than relying only on the total CRCT score, this study validates the two subdomains and establishes subdomain-specific MCID thresholds.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة تحقق سيكومتري ضمن cohort كبير وفي مجلة Laryngoscope، وتقدم قيم MCID مفيدة سريريًا؛ لكنها لا تختبر تدخلًا علاجيًا ولا تغير الممارسة مباشرة.",
+      "stars_reason_en": "A psychometric validation study in a large cohort published in The Laryngoscope, providing clinically useful MCID values; however, it does not test a treatment or directly change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تقيّم أداة متابعة شائعة وتوضح كيفية تفسير التغير المهم سريريًا في كل مجال من CRCT.",
+      "jc_reason_en": "It merits discussion because it evaluates a patient-reported monitoring tool and clarifies how to interpret clinically meaningful change in each CRCT subdomain.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم تقييم ما إذا كان استخدام درجات المجالات وقيم MCID يحسن قرارات العلاج والنتائج لدى مرضى CRS في الممارسة الواقعية.",
+      "research_gap_en": "Further work should determine whether using subdomain scores and their MCIDs improves treatment decisions and outcomes for patients with CRS in real-world practice.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن صلاحية واستجابة مجالي Chronic Rhinosinusitis Control Test، أو CRCT، لدى البالغين المصابين بـ chronic rhinosinusitis. أهمية هذا الموضوع أن الدرجة الإجمالية قد لا توضح وحدها ما إذا كان التغير لدى المريض يتعلق بأعراض الأنف والجيوب أم بتأثير المرض على حياته اليومية.\n\nضمّت الدراسة 701 مريضًا أكملوا CRCT، إلى جانب OSS لقياس شدة الأعراض، وSNOT-22 لقياس جودة الحياة الخاصة بالمرض، وEQ-5D لقياس جودة الحياة العامة. وأعاد 283 مشاركًا إكمال المقاييس في نقطة زمنية ثانية، ما أتاح تقييم responsiveness للتغير. قارن الباحثون درجات المجالين بهذه المقاييس، كما حددوا MCID للتحسن أو التدهور.\n\nارتبط مجالا CRCT بمقاييس الأعراض وجودة الحياة، وأظهرا استجابة للتغير. لكن لكل مجال دلالة مختلفة: مجال sinonasal يعكس عبء الأعراض الأنفية بصورة أوضح، وكانت عتبة MCID له ثلاثة نقاط أو أكثر. أما مجال impairment فيعكس general QOL بصورة أوضح، وكانت عتبته نقطة واحدة أو أكثر. ينبغي فهم هذه القيم باعتبارها benchmarks لتفسير تغير الدرجة، لا باعتبارها قواعد مستقلة لاتخاذ قرار علاجي.\n\nسريريًا، يمكن إضافة درجات المجالين إلى الدرجة الإجمالية لتكوين صورة أكثر تفصيلًا عن حالة المريض ومقدار تأثير CRS عليه. لا تثبت الدراسة أن استخدام هذه الدرجات يغير نتائج العلاج، لذلك لا تقدم سببًا لتعديل التدبير اليوم. كما أن النتائج قائمة على صلاحية المقاييس وارتباطها بمقاييس أخرى، وليست تجربة علاجية.\n\nالخلاصة أن هذه الدراسة الكبيرة تدعم استخدام المجالين الفرعيين لـ CRCT وتوفر MCID مختلفة لكل منهما. وهي مفيدة للأطباء والباحثين عند متابعة المرضى وتفسير التغير، بينما يبقى السؤال المستقبلي هو ما إذا كان تطبيق هذه العتبات يحسن القرارات والنتائج في الممارسة الواقعية.",
+      "audio_script_en": "Today we review a study validating the subdomains of the Chronic Rhinosinusitis Control Test, or CRCT, in adults with chronic rhinosinusitis. The question matters because a single total score may not show whether a patient’s change is mainly in sinonasal symptoms or in the broader impact of disease on daily life.\n\nThe cohort included 701 adults who completed the CRCT, overall symptom severity, or OSS, the disease-specific SNOT-22, and the general quality-of-life measure EQ-5D. A subset of 283 participants completed the measures again at a second time point, allowing the investigators to assess responsiveness to change. They evaluated the two subdomain scores against the other measures and estimated minimal clinically important differences, or MCIDs, for improvement and worsening.\n\nBoth CRCT subdomains correlated with the comparison measures and were responsive to change. Their emphasis differed: the sinonasal subdomain more closely reflected sinonasal symptom burden, with an MCID of at least three points. The impairment subdomain more closely reflected general quality of life, with an MCID of at least one point. These thresholds are useful benchmarks for interpreting score changes, but should not be treated as stand-alone treatment rules.\n\nFor practice, clinicians may consider the subdomain scores alongside the total CRCT score to obtain a more nuanced view of disease control and patient impact. This validation study does not show that using the scores changes treatment decisions or patient outcomes, so it does not require an immediate change in management. Its contribution is principally measurement validation, rather than evidence for a particular therapy.\n\nIn summary, this large cohort supports the validity and responsiveness of both CRCT subdomains and provides distinct MCIDs for each. The findings are useful for clinical follow-up and research interpretation. A key next step is to test whether applying these subdomain thresholds in routine care improves decisions or outcomes for people with chronic rhinosinusitis.",
+      "mcq": [
+        {
+          "q_ar": "ما المجال الذي يعكس عبء أعراض sinonasal بصورة أوضح؟",
+          "q_en": "Which subdomain more closely reflects sinonasal symptom burden?",
+          "options_ar": [
+            "أ) مجال impairment",
+            "ب) مجال sinonasal",
+            "ج) EQ-5D",
+            "د) الدرجة الإجمالية لـ SNOT-22"
+          ],
+          "options_en": [
+            "A) The impairment subdomain",
+            "B) The sinonasal subdomain",
+            "C) EQ-5D",
+            "D) The total SNOT-22 score"
+          ],
+          "answer": 1,
+          "explanation_ar": "وجدت الدراسة أن مجال sinonasal يعكس عبء الأعراض الأنفية بصورة أوضح.",
+          "explanation_en": "The study found that the sinonasal subdomain more closely reflected sinonasal symptom burden."
+        },
+        {
+          "q_ar": "ما قيمة MCID للتحسن أو التدهور في مجال impairment؟",
+          "q_en": "What was the MCID for improvement or worsening in the impairment subdomain?",
+          "options_ar": [
+            "أ) ≥1 نقطة",
+            "ب) ≥2 نقطتين",
+            "ج) ≥3 نقاط",
+            "د) ≥5 نقاط"
+          ],
+          "options_en": [
+            "A) At least 1 point",
+            "B) At least 2 points",
+            "C) At least 3 points",
+            "D) At least 5 points"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان MCID لمجال impairment نقطة واحدة أو أكثر، بينما كان لمجال sinonasal ثلاث نقاط أو أكثر.",
+          "explanation_en": "The impairment subdomain had an MCID of at least 1 point, compared with at least 3 points for the sinonasal subdomain."
+        },
+        {
+          "q_ar": "ما الاستنتاج السريري الأنسب من هذه الدراسة؟",
+          "q_en": "What is the most appropriate clinical takeaway from this study?",
+          "options_ar": [
+            "أ) يجب استبدال جميع مقاييس CRS بـ CRCT",
+            "ب) يثبت CRCT أن علاجًا محددًا يحسن النتائج",
+            "ج) يمكن استخدام درجات المجالين لإضافة تفاصيل عن الأعراض وتأثير المرض، دون أن تفرض الدراسة تغييرًا علاجيًا فوريًا",
+            "د) لا يستجيب أي من المجالين للتغير"
+          ],
+          "options_en": [
+            "A) All CRS measures should be replaced by the CRCT",
+            "B) The CRCT proves that a specific treatment improves outcomes",
+            "C) The subdomain scores can add detail about symptoms and disease impact, without mandating an immediate treatment change",
+            "D) Neither subdomain is responsive to change"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة تدعم الصلاحية والاستجابة وتوفر MCID، لكنها لا تختبر علاجًا أو تثبت تحسن النتائج بسبب استخدام الأداة.",
+          "explanation_en": "The study supports validity and responsiveness and provides MCIDs, but it does not test a treatment or show that use of the measure improves outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "42605976",
+      "title_ar": "Frailty Severity and Voice Outcomes After Type 1 Thyroplasty",
+      "title_en": "Frailty Severity and Voice Outcomes After Type 1 Thyroplasty",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/ohn.70395",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42605976/",
+      "pdf_url": "https://doi.org/10.1002/ohn.70395",
+      "study_design": "Retrospective chart review, n=127",
+      "summary_ar": "درست هذه retrospective chart review ارتباط frailty بنتائج الصوت بعد type 1 thyroplasty لدى 127 مريضًا، بينهم مرضى vocal fold motion impairment وvocal fold atrophy. قُيّمت frailty باستخدام Modified Frailty Index-5، وقُيّم الصوت قبل الجراحة وبعدها باستخدام GRBAS وVoice Handicap Index-10 (VHI-10). توزّع المرضى إلى robust بنسبة 30.7%، وpre-frail بنسبة 37.8%، وfrail بنسبة 31.4%. كانت مقاييس الصوت قبل الجراحة متقاربة بين المجموعات، باستثناء breathiness الذي كان أشد لدى مجموعة frail (P=.0245). تحسنت perceptual voice outcomes لدى جميع المجموعات، وكان تحسن breathiness أكبر لدى frail مقارنةً بالمجموعتين الأخريين (P=.0203). ومن بين 48 مريضًا توفرت لهم بيانات VHI-10 قبل الجراحة وبعدها، كان التحسن متقاربًا بحسب مستوى frailty (P=.5954).",
+      "summary_en": "This retrospective chart review examined frailty and voice outcomes after type 1 thyroplasty in 127 patients with vocal fold motion impairment or vocal fold atrophy. Frailty was assessed with the Modified Frailty Index-5, and voice was measured before and after surgery using GRBAS and the Voice Handicap Index-10 (VHI-10). Patients were classified as robust (30.7%), pre-frail (37.8%), or frail (31.4%). Baseline voice measures were similar across groups except for greater breathiness in frail patients (P=.0245). Perceptual voice outcomes improved in all groups, with greater improvement in breathiness among frail patients (P=.0203). Among the 48 patients with paired VHI-10 data, improvement was similar across frailty levels (P=.5954).",
+      "practice_change_ar": "لا تدعم هذه النتائج تغيير اختيار المرضى للجراحة بناءً على frailty وحدها، لكنها تشجع على عدم افتراض أن المرضى frail سيحققون تحسنًا صوتيًا أقل.",
+      "practice_change_en": "These findings do not support changing surgical selection based on frailty alone, but they argue against assuming that frail patients will achieve less voice improvement.",
+      "future_impact_ar": "قد تؤكد دراسات prospective أكبر وببيانات VHI-10 مكتملة ما إذا كانت frailty تؤثر في النتائج التي يبلغ عنها المرضى بعد الجراحة.",
+      "future_impact_en": "Larger prospective studies with more complete VHI-10 data could clarify whether frailty affects patient-reported outcomes after surgery.",
+      "why_important_ar": "تتناول الدراسة سؤالًا مهمًا عمليًا حول ما إذا كانت frailty تحد من الفائدة الصوتية المتوقعة من type 1 thyroplasty.",
+      "why_important_en": "The study addresses a practical question: whether frailty limits the expected voice benefit of type 1 thyroplasty.",
+      "vs_previous_ar": "تضيف الدراسة بيانات سريرية عن frailty ونتائج الصوت بعد type 1 thyroplasty، وهي علاقة لم تُوصف جيدًا، من دون أن تغيّر التوصيات الحالية.",
+      "vs_previous_en": "The study adds clinical data on the undercharacterized relationship between frailty and voice outcomes after type 1 thyroplasty, without changing current recommendations.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective chart review بحجم عينة جيد (n=127) ومن مجلة رفيعة المستوى، لكنها لا تثبت السببية وتوفر معرفة مفيدة أكثر من كونها مغيرة للممارسة.",
+      "stars_reason_en": "A retrospective chart review with a solid sample (n=127) in a high-tier journal; it provides useful knowledge but cannot establish causality or change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of how frailty should inform preoperative counseling, particularly given the limited VHI-10 data and potential selection bias.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة prospective متعددة المراكز مع بيانات patient-reported outcomes مكتملة ومتابعة أطول لتحديد أثر frailty على النتائج الصوتية المستدامة.",
+      "research_gap_en": "A prospective multicenter study with complete patient-reported outcomes and longer follow-up is needed to determine how frailty affects durable voice outcomes.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن frailty ونتائج الصوت بعد type 1 thyroplasty، وهي عملية تُجرى لتحسين إغلاق المزمار لدى مرضى vocal fold motion impairment أو vocal fold atrophy. أُجريت الدراسة في مركز أكاديمي متخصص، وكانت retrospective chart review شملت 127 مريضًا خضعوا للجراحة بين عامي 2017 و2024. قاس الباحثون frailty باستخدام Modified Frailty Index-5، وصنفوا المرضى إلى robust وpre-frail وfrail. قيّموا الصوت قبل الجراحة وبعدها بمقاييس GRBAS، كما استخدموا Voice Handicap Index-10، أو VHI-10، لقياس الأثر الذي يبلّغ عنه المريض.\n\nكان توزيع المجموعات متقاربًا نسبيًا: 30.7% robust، و37.8% pre-frail، و31.4% frail. قبل الجراحة، كانت مقاييس الصوت متشابهة عمومًا، لكن breathiness كان أشد لدى مجموعة frail. بعد الجراحة، تحسنت perceptual voice outcomes لدى جميع مستويات frailty. وكان التحسن في breathiness أكبر لدى frail مقارنةً بغيرهم، مع P=.0203. أما في VHI-10، فلم يظهر اختلاف في مقدار التحسن بحسب frailty، لكن هذه النتيجة تستند إلى 48 مريضًا فقط لديهم قياسات قبل الجراحة وبعدها.\n\nالخلاصة العملية أن frailty وحدها لا ينبغي أن تُستخدم، استنادًا إلى هذه البيانات، لافتراض أن المريض سيحقق فائدة صوتية أقل أو لاستبعاده من type 1 thyroplasty. مع ذلك، لا تثبت الدراسة أن frailty لا تؤثر مطلقًا في النتائج؛ فهي retrospective، كما أن بيانات VHI-10 محدودة، وقد تكون هناك عوامل مربكة لم تُقاس. لذلك تُعد النتائج مفيدة للمشورة قبل الجراحة، لكنها لا تغيّر الممارسة الحالية. الخطوة التالية هي دراسة prospective أكبر ومتعددة المراكز، مع نتائج patient-reported مكتملة ومتابعة أطول، لتقييم مدى استمرار التحسن وما إذا كانت frailty ترتبط بمضاعفات أو نتائج أخرى.",
+      "audio_script_en": "Today’s article examines frailty and voice outcomes after type 1 thyroplasty, a procedure used to improve glottic closure in patients with vocal fold motion impairment or vocal fold atrophy. This was a retrospective chart review at an academic voice center. It included 127 patients who underwent surgery from 2017 through 2024. Frailty was measured using the Modified Frailty Index-5, and voice was assessed before and after surgery with GRBAS perceptual measures and the Voice Handicap Index-10, or VHI-10.\n\nThe cohort included 30.7% robust patients, 37.8% pre-frail patients, and 31.4% frail patients. Preoperative voice measures were generally similar across groups, although breathiness was greater among frail patients. After surgery, perceptual voice outcomes improved across all frailty levels. The improvement in breathiness was greater in the frail group than in the pre-frail and robust groups, with P=.0203. VHI-10 improvement was similar across frailty categories, but paired VHI-10 data were available for only 48 patients.\n\nThe practical takeaway is that frailty alone should not lead clinicians to assume that patients will have less voice benefit or to exclude them from type 1 thyroplasty. However, these findings do not prove that frailty has no effect on outcomes. The study is retrospective, and the patient-reported VHI-10 analysis is limited by the small number of patients with paired data; unmeasured confounding is also possible. The results are useful for preoperative counseling but do not change current practice. Larger prospective, multicenter studies with complete patient-reported outcomes and longer follow-up are needed to assess the durability of improvement and whether frailty is associated with complications or other outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما الأداة المستخدمة لقياس frailty في الدراسة؟",
+          "q_en": "Which instrument was used to measure frailty in the study?",
+          "options_ar": [
+            "أ) GRBAS",
+            "ب) Modified Frailty Index-5",
+            "ج) Voice Handicap Index-10",
+            "د) ASA physical status"
+          ],
+          "options_en": [
+            "A) GRBAS",
+            "B) Modified Frailty Index-5",
+            "C) Voice Handicap Index-10",
+            "D) ASA physical status"
+          ],
+          "answer": 1,
+          "explanation_ar": "قاس الباحثون frailty باستخدام Modified Frailty Index-5؛ أما GRBAS وVHI-10 فاستُخدما لتقييم نتائج الصوت.",
+          "explanation_en": "Frailty was measured with the Modified Frailty Index-5; GRBAS and VHI-10 were used to assess voice outcomes."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بتحسن breathiness بعد type 1 thyroplasty؟",
+          "q_en": "What was the finding regarding breathiness improvement after type 1 thyroplasty?",
+          "options_ar": [
+            "أ) لم يتحسن في أي مجموعة",
+            "ب) تحسن بدرجة أكبر لدى مجموعة frail",
+            "ج) تحسن بدرجة أكبر لدى مجموعة robust",
+            "د) لم يُقَس بعد الجراحة"
+          ],
+          "options_en": [
+            "A) It did not improve in any group",
+            "B) It improved more in the frail group",
+            "C) It improved more in the robust group",
+            "D) It was not measured postoperatively"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان تحسن breathiness أكبر لدى المرضى frail مقارنةً بالمرضى pre-frail وrobust (P=.0203).",
+          "explanation_en": "Breathiness improved more in frail patients than in pre-frail and robust patients (P=.0203)."
+        },
+        {
+          "q_ar": "ما القيد الأبرز عند تفسير نتائج VHI-10؟",
+          "q_en": "What is the main limitation when interpreting the VHI-10 results?",
+          "options_ar": [
+            "أ) لم يُستخدم VHI-10",
+            "ب) توفرت قياسات قبل الجراحة وبعدها لـ48 مريضًا فقط",
+            "ج) لم يخضع المرضى للجراحة",
+            "د) أُجريت الدراسة على الحيوانات"
+          ],
+          "options_en": [
+            "A) VHI-10 was not used",
+            "B) Only 48 patients had both preoperative and postoperative measurements",
+            "C) Patients did not undergo surgery",
+            "D) The study was conducted in animals"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت بيانات VHI-10 قبل الجراحة وبعدها متاحة لـ48 مريضًا فقط، ما يحد من قوة الاستنتاج بشأن النتائج التي يبلغ عنها المرضى.",
+          "explanation_en": "Only 48 patients had paired preoperative and postoperative VHI-10 data, limiting conclusions about patient-reported outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "42473798",
+      "title_ar": "Utility of Intrathecal Fluorescein in Transmastoid Repair of Temporal Encephaloceles.",
+      "title_en": "Utility of Intrathecal Fluorescein in Transmastoid Repair of Temporal Encephaloceles.",
+      "journal": "The Annals of otology, rhinology, and laryngology",
+      "pub_date": "2026-Dec",
+      "doi": "10.1177/00034894261470543",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42473798/",
+      "pdf_url": "https://doi.org/10.1177/00034894261470543",
+      "study_design": "Retrospective case-control study, n=38",
+      "summary_ar": "قيّمت هذه الدراسة retrospective case-control study سلامة وفعالية intrathecal fluorescein خلال transmastoid repair لدى 38 مريضًا بالغًا لديهم temporal lobe encephaloceles. لم تختلف معدلات recurrence بين المرضى الذين تلقوا fluorescein والذين لم يتلقوه (0% مقابل 11.5%، p-value=.54)، كما لم تختلف معدلات symptom resolution (83.3% مقابل 88.5%، p-value=.64). لم تُسجّل أي fluorescein-related complications. جرى تحديد fluorescein أثناء العملية في 6 من 12 حالة، ما يعادل sensitivity قدرها 50%. لم يرتبط التعرف على fluorescein بأي من المتغيرات الديموغرافية أو السريرية التي فُحصت، ومنها BMI ووجود encephalocele سابق وحجم أكبر defect. خلص الباحثون إلى أن intrathecal fluorescein قد يكون adjunct آمنًا لتحديد مصدر التسرب، لكن جدواه السريرية وموازنة فوائده ومخاطره ما زالت غير محسومة.",
+      "summary_en": "This retrospective case-control study assessed the safety and utility of intrathecal fluorescein during transmastoid repair of temporal lobe encephaloceles in 38 adults. Recurrence rates did not differ between patients who received fluorescein and those who did not (0% versus 11.5%, p=.54), nor did symptom resolution rates (83.3% versus 88.5%, p=.64). No fluorescein-related complications were reported. Intraoperative fluorescein was identified in 6 of 12 cases, corresponding to a sensitivity of 50%. No demographic or clinical variables, including BMI, prior encephalocele, or largest defect size, predicted identification. The authors conclude that intrathecal fluorescein may be a safe adjunct for locating the leak source, but its clinical utility and risk-benefit balance remain uncertain.",
+      "practice_change_ar": "لا تدعم النتائج تغيير الممارسة الحالية، ويمكن اعتبار intrathecal fluorescein أداة مساعدة انتقائية لا بديلًا عن التقييم الجراحي المعتاد.",
+      "practice_change_en": "These findings do not support changing current practice; intrathecal fluorescein may be considered a selective adjunct, not a replacement for standard surgical assessment.",
+      "future_impact_ar": "قد تحدد دراسات أكبر مستقبلًا الحالات التي يحسّن فيها intrathecal fluorescein تحديد مصدر التسرب والنتائج الجراحية.",
+      "future_impact_en": "Larger studies may identify which patients benefit from intrathecal fluorescein for leak localization and surgical outcomes.",
+      "why_important_ar": "تقدم الدراسة بيانات سريرية عن أمان intrathecal fluorescein ومحدودية حساسيته في transmastoid repair لحالة نادرة.",
+      "why_important_en": "The study provides clinical data on the safety and limited sensitivity of intrathecal fluorescein in transmastoid repair of a rare condition.",
+      "vs_previous_ar": "تضيف الدراسة تقديرًا سريريًا لمعدل التعرف على fluorescein ومقارنات النتائج، لكنها لا تثبت تفوقه على الممارسة المعتادة.",
+      "vs_previous_en": "The study adds clinical estimates of fluorescein identification and comparative outcomes, but does not establish superiority over usual practice.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective case-control صغيرة نسبيًا (n=38) عن adjunct جراحي جديد، وتدعم الأمان مبدئيًا لكنها أظهرت sensitivity محدودة ولم تثبت فائدة سريرية أو تغييرًا للممارسة.",
+      "stars_reason_en": "This relatively small retrospective case-control study (n=38) evaluates a novel surgical adjunct; it offers preliminary safety data but shows limited sensitivity and no demonstrated clinical benefit or practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it juxtaposes the apparent safety of intrathecal fluorescein with limited sensitivity and raises questions about patient selection and future study design.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا intrathecal fluorescein كعامل مساعد محتمل لتحديد مصدر التسرب أثناء transmastoid repair، مع الحاجة إلى بيانات أقوى عن فعاليته.",
+      "watch_detail_en": "Track intrathecal fluorescein as a potential adjunct for leak localization during transmastoid repair, while awaiting stronger evidence of its effectiveness.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية أكبر لتحديد أثر intrathecal fluorescein على دقة تحديد التسرب والنتائج، وتحديد المرضى الأكثر استفادة.",
+      "research_gap_en": "Larger prospective studies are needed to determine the effect of intrathecal fluorescein on leak localization and outcomes and to identify patients most likely to benefit.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "تتناول هذه الدراسة استخدام intrathecal fluorescein خلال transmastoid repair لدى مرضى لديهم temporal lobe encephaloceles، وهي حالة تتطلب تحديد موضع الخلل وإصلاحه جراحيًا. الدراسة retrospective case-control study من مركز أكاديمي واحد، وشملت 38 مريضًا بالغًا عولجوا بين عامي 2012 و2024. كان السؤال الأساسي هو ما إذا كان fluorescein آمنًا وفعالًا في تحديد مصدر التسرب أثناء العملية، وما العوامل التي تتنبأ بإمكانية رؤيته.\n\nلم تُسجّل الدراسة أي fluorescein-related complications. ولم تظهر فروق ذات دلالة إحصائية في recurrence أو symptom resolution بين من تلقوا intrathecal fluorescein ومن لم يتلقوه. لكن هذه المقارنات لا تثبت تكافؤ العلاجين، خصوصًا مع العدد المحدود. والأهم أن fluorescein ظهر أثناء العملية في 6 فقط من 12 حالة، أي إن sensitivity كانت 50%. كذلك لم يرتبط التعرف عليه بـ BMI أو وجود encephalocele سابق أو حجم أكبر defect، ولم تحدد الدراسة عوامل سريرية تتنبأ بوضوح بفائدته.\n\nعمليًا، لا تقدم هذه النتائج سببًا لتغيير النهج الجراحي المعتاد أو لاستخدام intrathecal fluorescein بصورة روتينية. يمكن النظر إليه كـ adjunct انتقائي لتحديد مصدر التسرب، مع إدراك أن عدم رؤيته لا يستبعد وجود التسرب. درجة المقال ثلاث نجوم، والثقة متوسطة من ناحية جدوى المعرفة، لأن الموضوع مهم لكنه قائم على دراسة retrospective صغيرة ولا يُظهر تحسنًا مثبتًا في النتائج. وتستحق الورقة مناقشة journal club بسبب التباين بين عدم تسجيل مضاعفات وبين الحساسية المحدودة، وكذلك بسبب عدم وضوح من قد يستفيد أكثر.\n\nالفجوة البحثية هي الحاجة إلى دراسات مستقبلية أكبر، مع معايير موحدة لإعطاء fluorescein وتوثيق تحديد التسرب والنتائج والمضاعفات. مثل هذه الدراسات قد توضح ما إذا كان لهذا العامل المساعد دور في حالات مختارة، بدلًا من افتراض فائدته لجميع المرضى.",
+      "audio_script_en": "This study examines intrathecal fluorescein during transmastoid repair of temporal lobe encephaloceles, where surgeons need to locate and repair the defect. It is a single-center retrospective case-control study of 38 adults treated between 2012 and 2024. The investigators asked whether fluorescein was safe and effective for identifying the leak source during surgery and whether patient or disease characteristics predicted its identification.\n\nNo fluorescein-related complications were reported. Recurrence and symptom resolution did not differ significantly between patients who received intrathecal fluorescein and those who did not. These comparisons do not establish that the approaches are equivalent, particularly given the small sample. Most notably, fluorescein was identified intraoperatively in only 6 of 12 cases, giving a sensitivity of 50%. BMI, prior encephalocele, and largest defect size did not predict identification, and the study found no clear clinical factors to guide patient selection.\n\nFor practice, the findings do not justify routine use or a change to standard surgical management. Intrathecal fluorescein could be considered a selective adjunct for leak localization, but failure to visualize it should not be taken to rule out a leak. This article merits three stars: it provides useful, novel clinical information, but the retrospective design, modest sample, and limited sensitivity mean it does not demonstrate improved outcomes. Confidence is moderate for awareness, rather than practice change. It is suitable for journal club because the apparent absence of complications contrasts with the limited identification rate and leaves patient selection unresolved.\n\nThe key research gap is the need for larger prospective studies with standardized administration and systematic reporting of leak localization, outcomes, and adverse events. Such studies could clarify whether intrathecal fluorescein benefits selected cases and identify which patients, if any, are most likely to benefit.",
+      "mcq": [
+        {
+          "q_ar": "كم كانت sensitivity الخاصة بالتعرف على intrathecal fluorescein أثناء العملية؟",
+          "q_en": "What was the sensitivity of intraoperative fluorescein identification?",
+          "options_ar": [
+            "أ) 25%",
+            "ب) 50%",
+            "ج) 75%",
+            "د) 100%"
+          ],
+          "options_en": [
+            "A) 25%",
+            "B) 50%",
+            "C) 75%",
+            "D) 100%"
+          ],
+          "answer": 1,
+          "explanation_ar": "تم التعرف على fluorescein في 6 من 12 حالة، ما يعادل sensitivity قدرها 50%.",
+          "explanation_en": "Fluorescein was identified in 6 of 12 cases, corresponding to a sensitivity of 50%."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بسلامة intrathecal fluorescein في هذه الدراسة؟",
+          "q_en": "What was the safety finding for intrathecal fluorescein in this study?",
+          "options_ar": [
+            "أ) سُجّلت مضاعفات عصبية شائعة",
+            "ب) لم تُسجّل مضاعفات مرتبطة بـ fluorescein",
+            "ج) زاد recurrence بوضوح",
+            "د) لم تُجمع بيانات عن المضاعفات"
+          ],
+          "options_en": [
+            "A) Common neurological complications were reported",
+            "B) No fluorescein-related complications were reported",
+            "C) Recurrence clearly increased",
+            "D) Complications were not assessed"
+          ],
+          "answer": 1,
+          "explanation_ar": "لم يبلّغ الباحثون عن أي fluorescein-related complications ضمن هذه العينة، لكن العدد لا يكفي لاستبعاد المخاطر النادرة.",
+          "explanation_en": "The investigators reported no fluorescein-related complications in this cohort, although the sample is too small to exclude rare risks."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر الدراسة على الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about the study's effect on current practice?",
+          "options_ar": [
+            "أ) يجب استخدام intrathecal fluorescein روتينيًا في جميع الحالات",
+            "ب) يجب إيقاف transmastoid repair",
+            "ج) لا تدعم النتائج تغيير الممارسة، ويمكن اعتبار fluorescein adjunct انتقائيًا",
+            "د) يثبت fluorescein أنه يمنع recurrence"
+          ],
+          "options_en": [
+            "A) Intrathecal fluorescein should be used routinely in every case",
+            "B) Transmastoid repair should be discontinued",
+            "C) The findings do not support a practice change; fluorescein may be a selective adjunct",
+            "D) Fluorescein is proven to prevent recurrence"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة retrospective وصغيرة، ولم تُظهر اختلافًا في النتائج أو فائدة مثبتة، كما كانت sensitivity محدودة.",
+          "explanation_en": "The study was small and retrospective, showed no outcome differences or established benefit, and found limited sensitivity."
+        }
+      ]
+    },
+    {
+      "pmid": "42528018",
+      "title_ar": "Treatment of Locally Advanced Layngohypopharyngeal Cancers: A Network Meta-Analysis.",
+      "title_en": "Treatment of Locally Advanced Layngohypopharyngeal Cancers: A Network Meta-Analysis.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/lary.70780",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42528018/",
+      "pdf_url": null,
+      "study_design": "Bayesian network meta-analysis of 15 RCTs, n=4395",
+      "summary_ar": "قارنت هذه الدراسة استراتيجيات الحفاظ على العضو في locally advanced/resectable laryngeal وhypopharyngeal SCC عبر systematic review وBayesian random-effects network meta-analysis شملت 15 RCTs و4395 مريضًا. حقق cisplatin-based concurrent chemoradiotherapy أعلى ترتيب لاحتمال laryngeal preservation، تلاه induction TPF ثم RT، مع تفوق الاستراتيجيات غير الجراحية على surgery plus postoperative RT في هذا المخرج. أظهر induction PF ثم RT أعلى ترتيب لاحتمال تحسن overall survival، لكن credible intervals تداخلت بين الأنظمة الأعلى ترتيبًا. كان induction TPF ثم RT الأفضل ترتيبًا لتحقيق locoregional control. تدعم النتائج استخدام cisplatin-based chemoradiotherapy كخيار متسق للحفاظ على العضو، لكنها لا تثبت تفوقًا حاسمًا لنظام واحد في overall survival. ينبغي تخصيص العلاج وفق comorbidity والأهداف الوظيفية وخبرة المركز، مع الحاجة إلى head-to-head trials ودراسة immunotherapy وtargeted agents.",
+      "summary_en": "This Bayesian network meta-analysis synthesized 15 RCTs involving 4,395 patients with locally advanced or resectable laryngeal and hypopharyngeal SCC. Cisplatin-based concurrent chemoradiotherapy ranked highest for laryngeal preservation, closely followed by induction TPF then RT. Non-surgical strategies outperformed surgery plus postoperative RT for laryngeal preservation. Induction PF then RT had the highest probability of benefit for overall survival, although credible intervals overlapped across leading regimens. Induction TPF then RT ranked best for locoregional control. The findings support individualized treatment selection; they do not establish a definitive overall-survival winner and highlight the need for head-to-head trials and evaluation of immunotherapy and targeted agents.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة بصورة حاسمة، لكنها تدعم cisplatin-based concurrent chemoradiotherapy كخيار متسق للحفاظ على larynx مع مراعاة حالة المريض ووظيفته.",
+      "practice_change_en": "The findings do not mandate a practice change, but support cisplatin-based concurrent chemoradiotherapy as a consistent larynx-preservation option, individualized to patient fitness and function.",
+      "future_impact_ar": "قد تساعد هذه النتائج في تصميم head-to-head trials واختبار immunotherapy وtargeted agents ضمن استراتيجيات الحفاظ على العضو.",
+      "future_impact_en": "These findings may inform head-to-head trials and evaluation of immunotherapy and targeted agents in organ-preservation strategies.",
+      "why_important_ar": "تجمع الدراسة نتائج RCTs متعددة لمقارنة خيارات علاجية متنافسة في قرار مهم بين الحفاظ على العضو والسيطرة على السرطان.",
+      "why_important_en": "The analysis brings together multiple RCTs to compare competing treatment strategies in the consequential choice between organ preservation and cancer control.",
+      "vs_previous_ar": "بدل الاعتماد على مقارنات ثنائية منفردة، ترتب هذه network meta-analysis استراتيجيات متعددة، مع إبراز اختلاف الأنظمة الأفضل بحسب laryngeal preservation وoverall survival وlocoregional control.",
+      "vs_previous_en": "Rather than relying on isolated pairwise comparisons, this network meta-analysis ranks multiple strategies and shows that the leading option varies by laryngeal preservation, overall survival, and locoregional control.",
+      "stars": 4,
+      "stars_reason_ar": "حصلت الدراسة على 4/5 لأنها Bayesian network meta-analysis قوية مبنية على 15 RCTs ومن مجلة Laryngoscope، وتقدم مقارنة سريرية مفيدة؛ لكن تداخل credible intervals وعدم وجود head-to-head trials حاسمة يحدان من تغيير الممارسة.",
+      "stars_reason_en": "Rated 4/5 because this strong Bayesian network meta-analysis of 15 RCTs in The Laryngoscope provides useful comparative evidence, although overlapping credible intervals and the lack of definitive head-to-head trials limit practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لنادي المجلة لمناقشة ترتيب علاجات الحفاظ على العضو، وتفسير SUCRA وقيود المقارنة غير المباشرة في network meta-analysis.",
+      "jc_reason_en": "Suitable for journal club discussion of organ-preservation rankings, SUCRA interpretation, and the limitations of indirect comparisons in a network meta-analysis.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى head-to-head RCTs تقارن الأنظمة المتقدمة مباشرة، مع قياس survival والوظيفة وجودة الحياة وإدراج immunotherapy وtargeted agents.",
+      "research_gap_en": "Head-to-head RCTs are needed to compare leading regimens directly, measure survival, function, and quality of life, and evaluate immunotherapy and targeted agents.",
+      "subspecialty": "head_neck",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Treatment of Locally Advanced Layngohypopharyngeal Cancers: A Network Meta-Analysis، نُشرت في The Laryngoscope. هذه Bayesian network meta-analysis جمعت 15 RCTs تضم 4395 مريضًا لديهم locally advanced أو resectable laryngeal أو hypopharyngeal SCC، وقارنت استراتيجيات جراحية وغير جراحية للحفاظ على العضو والسيطرة على المرض.\n\nبالنسبة إلى laryngeal preservation، جاء cisplatin-based concurrent chemoradiotherapy في المرتبة الأولى، يليه induction TPF ثم RT. وعمومًا، تفوقت الاستراتيجيات غير الجراحية على surgery مع postoperative RT في الحفاظ على larynx. أما في overall survival، فكان induction PF ثم RT الأعلى احتمالًا لتحقيق فائدة، لكن credible intervals تداخلت بين الأنظمة الأفضل ترتيبًا، لذلك لا يمكن اعتبار هذا دليلًا حاسمًا على تفوقه. وبالنسبة إلى locoregional control، تصدر induction TPF ثم RT.\n\nالخلاصة العملية أن cisplatin-based concurrent chemoradiotherapy يظل خيارًا متسقًا للحفاظ على larynx، لكن الاختيار يجب أن يراعي comorbidity، والأهداف الوظيفية، وخبرة المؤسسة. هذه النتائج لا تفرض تغييرًا فوريًا في الممارسة؛ فقوة المقال تكمن في جمع مقارنات متعددة، بينما تحدّ المقارنات غير المباشرة وتداخل التقديرات من اليقين. تقييم المقال أربع نجوم، والثقة متوسطة، وهو مناسب لنقاش journal club. الفجوة الأهم هي الحاجة إلى head-to-head RCTs تقيس survival والوظيفة وجودة الحياة مباشرة، مع دراسة immunotherapy وtargeted agents. لا يتناول المقال دواءً جديدًا أو جهازًا يستدعي المتابعة التقنية.",
+      "audio_script_en": "Today we review “Treatment of Locally Advanced Layngohypopharyngeal Cancers: A Network Meta-Analysis,” published in The Laryngoscope. This Bayesian network meta-analysis included 15 randomized controlled trials and 4,395 adults with locally advanced or resectable laryngeal or hypopharyngeal SCC. It compared surgical and non-surgical approaches to organ preservation and disease control.\n\nFor laryngeal preservation, cisplatin-based concurrent chemoradiotherapy ranked first, followed closely by induction TPF then RT. Overall, non-surgical strategies outperformed surgery plus postoperative RT for this outcome. For overall survival, induction PF then RT had the highest probability of benefit, but credible intervals overlapped across the leading regimens; this is not definitive evidence that it is superior. Induction TPF then RT ranked best for locoregional control.\n\nThe practical takeaway is that cisplatin-based concurrent chemoradiotherapy remains a consistent organ-preservation option, while treatment should be individualized according to comorbidity, functional goals, and institutional expertise. The findings do not mandate an immediate practice change. The study’s strength is its broad synthesis of randomized evidence, while indirect comparisons and overlapping estimates limit certainty. We rate it four stars with medium confidence, and it is well suited to journal club discussion. The major research need is direct head-to-head RCTs measuring survival, function, and quality of life, alongside trials of immunotherapy and targeted agents. The article does not feature a new drug or device requiring technology tracking.",
+      "mcq": [
+        {
+          "q_ar": "ما الاستراتيجية التي حققت أعلى ترتيب لاحتمال laryngeal preservation؟",
+          "q_en": "Which strategy ranked highest for laryngeal preservation?",
+          "options_ar": [
+            "أ) Surgery plus postoperative RT",
+            "ب) Cisplatin-based concurrent chemoradiotherapy",
+            "ج) RT alone",
+            "د) Altered-fractionation RT"
+          ],
+          "options_en": [
+            "A) Surgery plus postoperative RT",
+            "B) Cisplatin-based concurrent chemoradiotherapy",
+            "C) RT alone",
+            "D) Altered-fractionation RT"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان cisplatin-based concurrent chemoradiotherapy الأعلى ترتيبًا في laryngeal preservation، مع SUCRA قدره 0.73.",
+          "explanation_en": "Cisplatin-based concurrent chemoradiotherapy ranked highest for laryngeal preservation, with a SUCRA of 0.73."
+        },
+        {
+          "q_ar": "أي نظام احتل أعلى ترتيب لاحتمال فائدة في overall survival؟",
+          "q_en": "Which regimen ranked highest for probability of benefit in overall survival?",
+          "options_ar": [
+            "أ) Induction PF ثم RT",
+            "ب) Induction TPF ثم RT",
+            "ج) Cisplatin-based concurrent chemoradiotherapy",
+            "د) RT plus cetuximab"
+          ],
+          "options_en": [
+            "A) Induction PF followed by RT",
+            "B) Induction TPF followed by RT",
+            "C) Cisplatin-based concurrent chemoradiotherapy",
+            "D) RT plus cetuximab"
+          ],
+          "answer": 0,
+          "explanation_ar": "حقق induction PF ثم RT أعلى SUCRA لاحتمال فائدة في overall survival، لكن credible intervals تداخلت مع الأنظمة الرائدة الأخرى.",
+          "explanation_en": "Induction PF followed by RT had the highest SUCRA for overall survival, but credible intervals overlapped with those of other leading regimens."
+        },
+        {
+          "q_ar": "ما القيد الأبرز الذي يمنع اعتبار نتائج overall survival حاسمة؟",
+          "q_en": "What is the main limitation preventing a definitive overall-survival conclusion?",
+          "options_ar": [
+            "أ) اقتصار الدراسة على case reports",
+            "ب) عدم وجود نتائج عن laryngeal preservation",
+            "ج) تداخل credible intervals بين الأنظمة الأعلى ترتيبًا",
+            "د) شمول مرضى أطفال فقط"
+          ],
+          "options_en": [
+            "A) The study included only case reports",
+            "B) No laryngeal-preservation outcomes were reported",
+            "C) Credible intervals overlapped among the leading regimens",
+            "D) The study included only pediatric patients"
+          ],
+          "answer": 2,
+          "explanation_ar": "تداخل credible intervals بين الأنظمة الرائدة يعني أن ترتيب الاحتمالات لا يثبت تفوقًا حاسمًا في overall survival.",
+          "explanation_en": "Overlapping credible intervals among leading regimens mean that their probability rankings do not establish definitive overall-survival superiority."
+        }
+      ]
+    },
+    {
+      "pmid": "42538586",
+      "title_ar": "Depth of Invasion Predicts Vocal Fold Motility and Muscle Invasion in Glottic Carcinoma.",
+      "title_en": "Depth of Invasion Predicts Vocal Fold Motility and Muscle Invasion in Glottic Carcinoma.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/lary.70784",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42538586/",
+      "pdf_url": "https://doi.org/10.1002/lary.70784",
+      "study_design": "Retrospective derivation cohort n=262 with external validation cohort n=38",
+      "summary_ar": "درست هذه الدراسة ما إذا كان Depth of Invasion (DOI) يقيس بصورة موضوعية شدة Glottic SCC، ويرتبط بحركة Vocal fold وغزو Vocal muscle. شملت مجموعة الاشتقاق 262 حالة عولجت جراحيًا، مع تحقق خارجي في 38 حالة. أظهر Radiologic DOI ارتباطًا قويًا مع Pathologic DOI في مجموعة الاشتقاق (ρ=0.75؛ CCC=0.824)، وارتباطًا متوسطًا في مجموعة التحقق (ρ=0.56؛ CCC=0.56). تنبأ Pathologic DOI بتغير حركة Vocal fold عند عتبة 2.1 mm، وبغزو العضلة بدقة عالية عند عتبة 2.2 mm، مع AUC بلغ 0.725 و0.94 على التوالي. كانت عتبات DOI المشتقة قابلة للتكرار في مجموعة التحقق، بحساسية 85%-94% ونوعية 76%-83%. تشير النتائج إلى أن DOI قد يكمّل التقييم الذاتي للحركة، لكنها لا تثبت بعد أنه ينبغي أن يحل محله في staging أو أن يغيّر التدبير الحالي.",
+      "summary_en": "This study evaluated whether depth of invasion (DOI) can objectively reflect disease severity in glottic squamous cell carcinoma (SCC) and predict vocal fold motility and muscle invasion. The derivation cohort included 262 surgically treated cases, with external validation in 38 cases. Radiologic DOI correlated strongly with pathologic DOI in the derivation cohort (ρ=0.75; CCC=0.824), and moderately in the validation cohort (ρ=0.56; CCC=0.56). Pathologic DOI predicted altered vocal fold motility at a 2.1 mm cutoff and muscle invasion at a 2.2 mm cutoff, with AUCs of 0.725 and 0.94, respectively. The derived thresholds were reproducible in the validation cohort, with sensitivity of 85%-94% and specificity of 76%-83%. DOI may complement subjective motility assessment, but the findings do not yet establish that it should replace it in staging or change current management.",
+      "practice_change_ar": "لا تغيّر هذه النتائج التدبير اليوم، لكنها تدعم استخدام DOI كقياس مساعد عند تقييم حركة Vocal fold وغزو العضلة في Glottic SCC.",
+      "practice_change_en": "These findings do not change management today, but support considering DOI as an adjunct when assessing vocal fold motility and muscle invasion in glottic SCC.",
+      "future_impact_ar": "قد تساعد عتبات DOI التي جرى التحقق منها خارجيًا على تطوير staging أكثر موضوعية إذا تأكدت في دراسات أوسع ومتعددة المراكز.",
+      "future_impact_en": "Externally validated DOI thresholds could contribute to more objective staging if confirmed in larger, multicenter studies.",
+      "why_important_ar": "تقدم الدراسة قياسًا موضوعيًا محتملًا يرتبط بكل من قصور حركة Vocal fold وغزو Vocal muscle في Glottic SCC.",
+      "why_important_en": "The study offers a potential objective measure associated with both impaired vocal fold motility and vocal muscle invasion in glottic SCC.",
+      "vs_previous_ar": "على خلاف الاعتماد على تقييم حركة Vocal fold الذاتي وحده، تختبر الدراسة DOI كقياس كمي مع عتبات مشتقة ومتحقق منها خارجيًا.",
+      "vs_previous_en": "Unlike relying solely on subjective vocal fold motility assessment, this study evaluates quantitative DOI with derived and externally validated thresholds.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة استعادية ذات مجموعة اشتقاق كبيرة نسبيًا وتحقق خارجي، منشورة في The Laryngoscope، وتطرح مؤشرًا موضوعيًا جديدًا؛ لكنها لا تثبت بعد تغييرًا في التدبير السريري.",
+      "stars_reason_en": "This retrospective study has a substantial derivation cohort, external validation, and publication in The Laryngoscope; it proposes a novel objective measure but does not yet demonstrate a change in clinical management.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تقارن القياس الإشعاعي والمرضي لـDOI وتختبر عتباته في مجموعة خارجية، مع أهمية مناقشة حجم مجموعة التحقق وقابلية تطبيق العتبات.",
+      "jc_reason_en": "Suitable for discussion because it compares radiologic and pathologic DOI and tests thresholds in an external cohort, while prompting appraisal of validation sample size and clinical generalizability.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا تطوير وقياس Radiologic DOI بالتصوير، إذ قد يوفر بديلًا كميًا قابلًا للتكرار لتقييم امتداد الورم.",
+      "watch_detail_en": "Track imaging-based radiologic DOI assessment, which may offer a reproducible quantitative measure of tumor extent.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم تحقق مستقبلي متعدد المراكز بعينات أكبر لتحديد قابلية تعميم عتبات DOI وتأثير إدخالها في staging على قرارات العلاج والنتائج.",
+      "research_gap_en": "Larger prospective multicenter studies are needed to establish threshold generalizability and determine whether incorporating DOI into staging affects treatment decisions or outcomes.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نناقش اليوم دراسة بعنوان «Depth of Invasion Predicts Vocal Fold Motility and Muscle Invasion in Glottic Carcinoma»، المنشورة في The Laryngoscope. تتناول الدراسة مشكلة أن تقييم حركة Vocal fold في Glottic SCC مهم للتصنيف، لكنه قد يكون ذاتيًا ويختلف بين الفاحصين. لذلك اختبر الباحثون ما إذا كان Depth of Invasion، أو DOI، يقدم قياسًا أكثر موضوعية لامتداد الورم والقصور الوظيفي.\n\nهذه دراسة استعادية من مرحلتين. ضمت مجموعة الاشتقاق 262 مريضًا خضعوا للجراحة في Genoa، ثم جرى التحقق الخارجي في 38 حالة في Milan. ارتبط Radiologic DOI بقوة مع Pathologic DOI في مجموعة الاشتقاق، بمعامل ارتباط 0.75 وCCC بلغ 0.824. كان الارتباط في مجموعة التحقق متوسطًا، إذ بلغ ρ=0.56 وCCC=0.56.\n\nتنبأ Pathologic DOI بتغير حركة Vocal fold، مع AUC قدره 0.725 وعتبة 2.1 mm. وكان التنبؤ بغزو Vocal muscle أقوى، مع AUC قدره 0.94 وعتبة 2.2 mm. كما أعطت العتبات المشتقة حساسية بين 85 و94 بالمئة ونوعية بين 76 و83 بالمئة في مجموعة التحقق. بالمقابل، كان Pathologic depth of muscle invasion أقل قدرة على التنبؤ بالحركة.\n\nنقطة القوة هي وجود تحقق خارجي وقياس موضوعي محتمل لمشكلة سريرية مهمة. لكن مجموعة التحقق صغيرة، والتصميم استعادي، ولا تثبت النتائج أن استبدال تقييم الحركة بـDOI يحسن اختيار العلاج أو نتائج المرضى. لذلك لا تغيّر الدراسة الممارسة اليوم، لكنها تستحق المتابعة والنقاش في journal club. الرسالة العملية هي اعتبار DOI أداة مساعدة واعدة، لا بديلًا معتمدًا حتى الآن. والخطوة التالية هي دراسات مستقبلية متعددة المراكز تختبر العتبات وتأثير استخدامها في staging والتدبير.",
+      "audio_script_en": "Today we are reviewing “Depth of Invasion Predicts Vocal Fold Motility and Muscle Invasion in Glottic Carcinoma,” published in The Laryngoscope. Vocal fold motility helps stage glottic squamous cell carcinoma, but its assessment can be subjective and operator dependent. The investigators tested whether depth of invasion, or DOI, could provide a more objective measure of tumor extent and functional impairment.\n\nThis was a retrospective, two-stage study. The derivation cohort included 262 surgically treated patients in Genoa, followed by external validation in 38 cases in Milan. Radiologic DOI correlated strongly with pathologic DOI in the derivation cohort, with a Spearman correlation of 0.75 and a concordance correlation coefficient of 0.824. Agreement was more moderate in the validation cohort, where the correlation was 0.56 and the concordance coefficient was also 0.56.\n\nPathologic DOI predicted altered vocal fold motility with an AUC of 0.725 at a cutoff of 2.1 millimeters. Prediction of vocal muscle invasion was stronger, with an AUC of 0.94 and a cutoff of 2.2 millimeters. The Genoa-derived thresholds had sensitivity of 85 to 94 percent and specificity of 76 to 83 percent in the validation cohort. Pathologic depth of muscle invasion itself was less predictive of motility.\n\nA key strength is external validation of a potentially objective measure for a clinically important staging question. However, the validation sample was small, the study was retrospective, and it did not show that replacing motility assessment with DOI improves treatment selection or patient outcomes. The findings therefore do not change practice today, but they merit journal club discussion and further study. DOI may be a useful adjunct, not yet an established replacement for clinical assessment. Larger prospective multicenter studies should test the thresholds and determine whether DOI-based staging changes management or outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما حجم مجموعة الاشتقاق في هذه الدراسة؟",
+          "q_en": "How large was the derivation cohort in this study?",
+          "options_ar": [
+            "أ) 38 حالة",
+            "ب) 100 حالة",
+            "ج) 262 حالة",
+            "د) 300 حالة"
+          ],
+          "options_en": [
+            "A) 38 cases",
+            "B) 100 cases",
+            "C) 262 cases",
+            "D) 300 cases"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت مجموعة الاشتقاق 262 حالة من Glottic SCC عولجت جراحيًا، وأجري التحقق الخارجي في 38 حالة.",
+          "explanation_en": "The derivation cohort included 262 surgically treated glottic SCC cases; external validation was performed in 38 cases."
+        },
+        {
+          "q_ar": "ما عتبة Pathologic DOI التي تنبأت بغزو Vocal muscle؟",
+          "q_en": "What pathologic DOI cutoff predicted vocal muscle invasion?",
+          "options_ar": [
+            "أ) 1.0 mm",
+            "ب) 2.1 mm",
+            "ج) 2.2 mm",
+            "د) 3.5 mm"
+          ],
+          "options_en": [
+            "A) 1.0 mm",
+            "B) 2.1 mm",
+            "C) 2.2 mm",
+            "D) 3.5 mm"
+          ],
+          "answer": 2,
+          "explanation_ar": "تنبأ Pathologic DOI بغزو Vocal muscle عند عتبة 2.2 mm، مع AUC قدره 0.94.",
+          "explanation_en": "Pathologic DOI predicted vocal muscle invasion at a 2.2 mm cutoff, with an AUC of 0.94."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر النتائج على الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about the findings’ effect on current practice?",
+          "options_ar": [
+            "أ) ينبغي استبدال تقييم حركة Vocal fold بـDOI فورًا",
+            "ب) يثبت DOI ضرورة تغيير العلاج الجراحي",
+            "ج) يمكن اعتبار DOI أداة مساعدة واعدة، لكن الأدلة لا تبرر استبدال التقييم الحالي",
+            "د) لا توجد علاقة بين DOI وحركة Vocal fold"
+          ],
+          "options_en": [
+            "A) Vocal fold motility assessment should immediately be replaced by DOI",
+            "B) DOI proves that surgical treatment must change",
+            "C) DOI may be a promising adjunct, but the evidence does not justify replacing current assessment",
+            "D) DOI is unrelated to vocal fold motility"
+          ],
+          "answer": 2,
+          "explanation_ar": "تدعم النتائج دور DOI كقياس موضوعي مساعد، لكنها لا تثبت أن استبدال التقييم السريري يحسن التدبير أو النتائج.",
+          "explanation_en": "The findings support DOI as a potential objective adjunct, but do not establish that replacing clinical assessment improves management or outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "42248804",
+      "title_ar": "Clinical Efficacy of Topical Nitroglycerin Ointment for Patients With Empty Nose Syndrome.",
+      "title_en": "Clinical Efficacy of Topical Nitroglycerin Ointment for Patients With Empty Nose Syndrome.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/lary.70661",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42248804/",
+      "pdf_url": null,
+      "study_design": "Prospective single-arm pre-post cohort n=44",
+      "summary_ar": "قيّمت الدراسة فعالية وسلامة topical nitroglycerin ointment لدى 44 مريضًا مصابين بـ empty nose syndrome (ENS)، وشُخّصت الحالة باستخدام التاريخ السريري وnasal endoscopy وcotton test وENS6Q. استُخدم glyceryl trinitrate 0.2% ثلاث مرات يوميًا، وانخفض متوسط ENS6Q من 17.32 إلى 12.52، مع p<0.001. تحسنت جميع عناصر ENS6Q، وكان أكبر تحسن في nasal dryness. أبلغ 61.4% عن تحسن ذاتي، وكان انخفاض ENS6Q لديهم أكبر من المرضى الذين لم يبلغوا عن تحسن. أبلغ 25% عن adverse effects، وكان mild headache الأكثر شيوعًا بين هذه الأعراض. تشير النتائج إلى احتمال فائدة علاجية، لكنها أولية بسبب غياب مجموعة ضابطة ومحدودية التصميم أحادي الذراع.",
+      "summary_en": "This study assessed topical nitroglycerin ointment in 44 patients diagnosed with empty nose syndrome (ENS) using clinical history, nasal endoscopy, a cotton test, and ENS6Q. Patients applied glyceryl trinitrate 0.2% three times daily. Mean ENS6Q scores improved from 17.32 to 12.52 (p<0.001), with significant improvement across all six questionnaire items and the largest change in nasal dryness. Subjective improvement was reported by 61.4% of patients, who had greater ENS6Q improvement than those reporting no benefit. Adverse effects occurred in 25%, most commonly mild headache. The findings are promising but preliminary because the study had no control group.",
+      "practice_change_ar": "لا تبرر هذه النتائج اعتماد topical nitroglycerin روتينيًا الآن، لكنها تدعم مناقشة هذا الخيار مع مرضى ENS ضمن استخدام حذر ومتابعة سريرية.",
+      "practice_change_en": "These findings do not justify routine topical nitroglycerin use, but support discussing it as a cautious, monitored option for selected patients with ENS.",
+      "future_impact_ar": "قد تؤدي دراسات مضبوطة أكبر إلى تحديد فعالية topical nitroglycerin ومأمونيته والمرضى الأكثر استفادة منه.",
+      "future_impact_en": "Larger controlled studies may clarify the efficacy, safety, and patient selection for topical nitroglycerin in ENS.",
+      "why_important_ar": "تقدم الدراسة إشارة سريرية إلى خيار دوائي محافظ لحالة صعبة العلاج بعد turbinate volume reduction surgery.",
+      "why_important_en": "The study provides a clinical signal for a conservative drug option in a difficult condition that can follow turbinate volume reduction surgery.",
+      "vs_previous_ar": "على خلاف التدبير التقليدي الذي يركز على الترطيب والعلاجات الداعمة، تستكشف الدراسة topical nitroglycerin، لكن النتائج لا تكفي لتغيير المعايير العلاجية.",
+      "vs_previous_en": "Unlike conventional supportive approaches focused on moisture and symptom relief, this study explores topical nitroglycerin, although its findings are insufficient to change treatment standards.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort أحادية الذراع قبل-بعد شملت 44 مريضًا، ونُشرت في The Laryngoscope مع تطبيق دوائي جديد نسبيًا؛ لكن غياب مجموعة ضابطة ومحدودية الدليل يجعلانها مفيدة للمعرفة لا لتغيير الممارسة.",
+      "stars_reason_en": "This single-arm pre-post cohort included 44 patients and appeared in The Laryngoscope, while evaluating a novel drug application; however, the lack of a control group limits the evidence, making it useful to know rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it tests an unusual drug treatment for ENS and raises questions about interpreting improvement in an uncontrolled study and designing a suitable future trial.",
+      "watch": true,
+      "watch_detail_ar": "ينبغي متابعة topical nitroglycerin بوصفه تطبيقًا دوائيًا ناشئًا لـ ENS، مع الانتباه إلى الصداع وغيره من adverse effects وإلى نتائج الدراسات المضبوطة.",
+      "watch_detail_en": "Topical nitroglycerin is an emerging drug application for ENS worth tracking, particularly for headache and other adverse effects and for results from controlled studies.",
+      "watch_type": "drug",
+      "research_gap_ar": "تلزم تجربة prospective مضبوطة تقارن topical nitroglycerin بالعلاج الوهمي أو الرعاية المعتادة، مع متابعة أطول وتقييم منهجي للسلامة.",
+      "research_gap_en": "A prospective controlled trial comparing topical nitroglycerin with placebo or usual care is needed, with longer follow-up and systematic safety assessment.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "موضوع هذه الدراسة هو استخدام topical nitroglycerin ointment لعلاج empty nose syndrome، أو ENS، وهي حالة قد تظهر بعد turbinate volume reduction surgery وتسبب أعراضًا أنفية مزعجة. أُجريت الدراسة على 44 مريضًا، وشُخّصت الحالة اعتمادًا على التاريخ السريري وnasal endoscopy وcotton test ودرجة ENS6Q لا تقل عن 11. استخدم المشاركون glyceryl trinitrate بتركيز 0.2% ثلاث مرات يوميًا، وقورنت درجات ENS6Q قبل العلاج وبعده. انخفض المتوسط من 17.32 إلى 12.52، وكان هذا الفرق ذا دلالة إحصائية، مع تحسن في العناصر الستة للاستبيان، وأكبر انخفاض في nasal dryness. أبلغ 27 مريضًا، أي 61.4%، عن تحسن ذاتي، وكان التحسن في ENS6Q لديهم أكبر من المرضى الذين لم يشعروا بتحسن. في المقابل، أبلغ 25% عن adverse effects، وكان mild headache الأكثر شيوعًا. من المهم تفسير هذه النتائج بحذر: الدراسة أحادية الذراع، ولا توجد مجموعة ضابطة، ولذلك لا يمكن استبعاد التحسن الطبيعي أو تأثير التوقعات أو عوامل أخرى. تقييمنا هو ثلاث نجوم وثقة متوسطة؛ المقالة جديرة بالمعرفة والنقاش، لكنها لا تغير الممارسة اليوم. لا ينبغي اعتبار topical nitroglycerin علاجًا روتينيًا بناءً على هذه البيانات وحدها، ويمكن مناقشة استخدامه الحذر مع مرضى مختارين وفق التقييم السريري ومراقبة الأعراض الجانبية. الخطوة التالية هي إجراء prospective controlled trial تقارن العلاج بالدواء الوهمي أو بالرعاية المعتادة، مع متابعة أطول وتوثيق دقيق للسلامة والمرضى الأكثر استفادة. تستحق الدراسة المتابعة لأنها تقدم تطبيقًا دوائيًا جديدًا محتملًا لحالة يصعب علاجها، لكنها تحتاج إلى تأكيد مستقل.",
+      "audio_script_en": "This study examines topical nitroglycerin ointment for empty nose syndrome, or ENS, a troublesome condition that may occur after turbinate volume reduction surgery. It included 44 patients diagnosed using clinical history, nasal endoscopy, a cotton test, and an ENS6Q score of at least 11. Participants applied glyceryl trinitrate 0.2% three times daily, and investigators compared ENS6Q scores before and after treatment. The mean score fell from 17.32 to 12.52, a statistically significant improvement. All six questionnaire items improved, with the largest reduction in nasal dryness. Twenty-seven patients, or 61.4%, reported subjective improvement, and their ENS6Q scores improved more than those of patients who did not report benefit. Adverse effects were reported by 25%; mild headache was the most common. These results require caution: this was a single-arm study without a control group, so natural change, expectations, and other factors cannot be ruled out. We rate the article three stars with moderate confidence: it is worth knowing and discussing, but it does not change practice today. The findings do not support routine topical nitroglycerin use. Clinicians may discuss it cautiously with selected patients, guided by clinical assessment and monitoring for adverse effects. The key next step is a prospective controlled trial comparing the ointment with placebo or usual care, with longer follow-up and careful safety reporting. The study is worth tracking because it proposes a new drug application for a difficult-to-treat condition, but independent confirmation is needed.",
+      "mcq": [
+        {
+          "q_ar": "ما التغير الذي طرأ على متوسط ENS6Q بعد العلاج؟",
+          "q_en": "What change occurred in the mean ENS6Q score after treatment?",
+          "options_ar": [
+            "أ) ارتفع من 12.52 إلى 17.32",
+            "ب) انخفض من 17.32 إلى 12.52",
+            "ج) لم يتغير",
+            "د) انخفض من 17.32 إلى 7.52"
+          ],
+          "options_en": [
+            "A) It increased from 12.52 to 17.32",
+            "B) It decreased from 17.32 to 12.52",
+            "C) It did not change",
+            "D) It decreased from 17.32 to 7.52"
+          ],
+          "answer": 1,
+          "explanation_ar": "انخفض متوسط ENS6Q من 17.32 قبل العلاج إلى 12.52 بعده، مع p<0.001.",
+          "explanation_en": "Mean ENS6Q decreased from 17.32 before treatment to 12.52 afterward (p<0.001)."
+        },
+        {
+          "q_ar": "ما أكثر adverse effect شيوعًا في الدراسة؟",
+          "q_en": "What was the most common adverse effect in the study?",
+          "options_ar": [
+            "أ) نزف أنفي",
+            "ب) mild headache",
+            "ج) فقدان الشم",
+            "د) انسداد أنفي"
+          ],
+          "options_en": [
+            "A) Epistaxis",
+            "B) Mild headache",
+            "C) Loss of smell",
+            "D) Nasal obstruction"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان mild headache أكثر adverse effect شيوعًا، وذُكر لدى ستة مرضى.",
+          "explanation_en": "Mild headache was the most common adverse effect, reported by six patients."
+        },
+        {
+          "q_ar": "ما القيد المنهجي الأهم الذي يحد من الاستنتاجات؟",
+          "q_en": "What is the most important methodological limitation?",
+          "options_ar": [
+            "أ) الدراسة حيوانية",
+            "ب) حجم العينة أقل من 10",
+            "ج) غياب مجموعة ضابطة في تصميم أحادي الذراع",
+            "د) لم تُقَس الأعراض بعد العلاج"
+          ],
+          "options_en": [
+            "A) It was an animal study",
+            "B) The sample size was fewer than 10",
+            "C) It was a single-arm design without a control group",
+            "D) Symptoms were not measured after treatment"
+          ],
+          "answer": 2,
+          "explanation_ar": "غياب مجموعة ضابطة يجعل من الصعب عزل أثر العلاج عن التحسن الطبيعي أو تأثير التوقعات.",
+          "explanation_en": "Without a control group, it is difficult to distinguish treatment effects from natural improvement or expectation effects."
+        }
+      ]
+    },
+    {
+      "pmid": "42677984",
+      "title_ar": "Evaluating Dysphonia Referrals to Otolaryngology Providers: Is There a Need For Improved Referral Guideline Implementation?",
+      "title_en": "Evaluating Dysphonia Referrals to Otolaryngology Providers: Is There a Need For Improved Referral Guideline Implementation?",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/ohn.70383",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42677984/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort study n=528",
+      "summary_ar": "قيّمت هذه الدراسة مدى التزام الأطباء المُحيلين بتوصيات 2018 Hoarseness/Dysphonia Clinical Practice Guideline لدى بالغين أُحيلوا بسبب dysphonia إلى مركز أكاديمي. شملت الدراسة 528 مريضًا، منهم 141 أُحيلوا قبل تحديث guideline و387 بعده. بعد نشر التحديث، انخفض الالتزام إحصائيًا بتوصية timely referral من 80.9% إلى 71.3%، وبـ avoidance of imaging قبل تقييم الحنجرة من 100% إلى 96.6%، وبـ avoidance of antibiotics من 95.7% إلى 89.7%. لم يظهر تغير ذو دلالة في استخدام antireflux therapy أو corticosteroids أو إجراء laryngoscopy قبل وصف voice therapy. لم يتحسن الالتزام بجميع التوصيات مجتمعة تحسنًا ذا دلالة إحصائية، إذ بلغ 61.7% بعد التحديث مقابل 52.5% قبله (p=.059). تشير النتائج إلى أن نشر guideline وحده لم يضمن تحسن ممارسات الإحالة، وتدعم الحاجة إلى تدخلات تنفيذية أكثر استهدافًا.",
+      "summary_en": "This retrospective cohort evaluated referring physicians’ adherence to the 2018 Hoarseness/Dysphonia Clinical Practice Guideline for adults referred with dysphonia to an academic otolaryngology department. The study included 528 patients: 141 referred before the guideline update and 387 afterward. After publication, adherence significantly decreased for timely referral (80.9% to 71.3%), avoidance of imaging before laryngeal evaluation (100% to 96.6%), and avoidance of antibiotics (95.7% to 89.7%). There were no significant changes in use of antireflux therapy or corticosteroids, or in laryngoscopy before prescribing voice therapy. Overall adherence to all assessed recommendations did not significantly improve: 61.7% after versus 52.5% before the update (p=.059). The findings suggest passive guideline dissemination alone may be insufficient and support targeted implementation strategies.",
+      "practice_change_ar": "لا تغيّر هذه النتائج التدبير السريري مباشرة، لكنها تدعم تعزيز التثقيف والتذكير المنهجي للأطباء المُحيلين بشأن تقييم dysphonia والإحالة المناسبة.",
+      "practice_change_en": "These findings do not directly change clinical management, but support strengthening education and systematic reminders for referring clinicians about dysphonia evaluation and appropriate referral.",
+      "future_impact_ar": "قد تساعد تدخلات التنفيذ المستهدفة، مثل مسارات الإحالة والتغذية الراجعة، على تحسين الالتزام بالتوصيات وتقليل التأخير والفحوص أو العلاجات غير الضرورية.",
+      "future_impact_en": "Targeted implementation interventions, such as referral pathways and feedback, may improve adherence and reduce delays and unnecessary testing or treatment.",
+      "why_important_ar": "تُظهر الدراسة أن إصدار guideline لا يكفي وحده لضمان اتباع توصيات مهمة في إحالات dysphonia.",
+      "why_important_en": "The study shows that issuing a guideline alone may not ensure adherence to important recommendations for dysphonia referrals.",
+      "vs_previous_ar": "بدلًا من تقديم توصيات سريرية جديدة، تقارن الدراسة ممارسات الإحالة قبل وبعد تحديث 2018 وتجد أن الالتزام لم يتحسن بوضوح.",
+      "vs_previous_en": "Rather than offering new clinical recommendations, this study compares referral practice before and after the 2018 update and finds no clear improvement in adherence.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort استعادية بحجم جيد (n=528) في مجلة متخصصة رفيعة المستوى، وتتناول فجوة تطبيق مهمة؛ لكن النتائج لا تغيّر التدبير اليومي ولا تثبت فعالية تدخل تنفيذي محدد.",
+      "stars_reason_en": "A sizable retrospective cohort (n=528) in a leading specialty journal addresses an important implementation gap, but does not change day-to-day management or test a specific implementation intervention.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Useful for discussing how guideline adherence is measured, why passive dissemination may fail, and how referral-improvement interventions could be designed.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية تختبر تدخلات تنفيذ محددة، مثل clinical decision support أو مسارات إحالة موحدة، وتقيس أثرها على توقيت التقييم والنتائج السريرية.",
+      "research_gap_en": "Future studies should test specific implementation interventions, such as clinical decision support or standardized referral pathways, and measure their effects on evaluation timing and clinical outcomes.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن إحالات المرضى البالغين المصابين بـ dysphonia إلى قسم otolaryngology في مركز أكاديمي، والسؤال هو: هل أدى تحديث 2018 Hoarseness/Dysphonia Clinical Practice Guideline إلى تحسين التزام الأطباء المُحيلين؟\n\nهذه دراسة cohort استعادية شملت 528 مريضًا أُحيلوا بين عامي 2015 و2022. كان 141 مريضًا في الفترة السابقة للتحديث و387 في الفترة اللاحقة. فحص الباحثون توصيات ذات صلة بالأطباء المُحيلين، منها timely referral، وتجنب imaging قبل تقييم الحنجرة، وتجنب المعالجة التجريبية بـ antireflux therapy أو corticosteroids أو antibiotics، وإجراء laryngoscopy قبل وصف voice therapy.\n\nكانت النتائج لافتة: بعد نشر guideline، انخفض الالتزام بتوصية timely referral من 80.9% إلى 71.3%. كما انخفض تجنب imaging من 100% إلى 96.6%، وتجنب antibiotics من 95.7% إلى 89.7%. لم تتغير الممارسات بصورة ذات دلالة إحصائية فيما يخص antireflux therapy أو corticosteroids أو laryngoscopy قبل voice therapy. وبالنظر إلى جميع التوصيات معًا، لم يكن التحسن دالًا إحصائيًا؛ إذ بلغ الالتزام 61.7% بعد التحديث مقارنة بـ52.5% قبله، مع p-value يساوي .059.\n\nما أهمية ذلك؟ توضح الدراسة أن نشر التوصيات وحده لا يضمن تطبيقها، وأن بعض الممارسات غير المتوافقة قد تستمر رغم وجود guideline. لكنها دراسة رصدية من مركز واحد، ولا تحدد سبب انخفاض الالتزام ولا تختبر وسيلة لتحسينه؛ لذلك لا تثبت أن التحديث نفسه تسبب في التغيرات.\n\nالخلاصة العملية: لا توجد توصية جديدة تغيّر تدبير dysphonia اليوم، لكن النتائج تدعم استخدام وسائل تنفيذ أكثر فاعلية، مثل مسارات الإحالة، والتذكير السريري، والتغذية الراجعة للأطباء. وتبقى الحاجة قائمة إلى دراسات متعددة المراكز تختبر هذه التدخلات وتقيس أثرها على سرعة التقييم والنتائج السريرية.",
+      "audio_script_en": "Today’s article examines whether the 2018 Hoarseness/Dysphonia Clinical Practice Guideline improved referral practices for adults with dysphonia sent to an academic otolaryngology department.\n\nThis retrospective cohort included 528 patients referred between 2015 and 2022: 141 before the guideline update and 387 afterward. The investigators assessed recommendations relevant to referring clinicians, including timely referral, avoiding imaging before laryngeal evaluation, avoiding empiric antireflux therapy, corticosteroids, and antibiotics, and performing laryngoscopy before prescribing voice therapy.\n\nSeveral findings went in the wrong direction after publication. Adherence to timely referral fell from 80.9% to 71.3%. Avoidance of imaging decreased from 100% to 96.6%, and avoidance of antibiotics decreased from 95.7% to 89.7%. There were no significant changes in antireflux therapy, corticosteroid use, or laryngoscopy before voice therapy. Overall adherence across the recommendations did not significantly improve: it was 61.7% after the update versus 52.5% before, with a p-value of .059.\n\nWhy does this matter? The results suggest that publishing a guideline is not sufficient to ensure that clinicians follow it. However, this is a retrospective, single-center study, so it cannot establish why adherence changed or whether the guideline caused the observed differences. It also did not test an implementation strategy.\n\nThe practical takeaway is that the paper does not introduce a new treatment or change dysphonia management today. It does highlight a need for more active implementation, potentially through referral pathways, clinical reminders, and feedback to referring clinicians. Future multicenter research should test these approaches and assess whether they improve timely evaluation and patient outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وعدد المرضى؟",
+          "q_en": "What was the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شملت 120 مريضًا",
+            "ب) cohort استعادية شملت 528 مريضًا",
+            "ج) دراسة مستقبلية شملت 45 مريضًا",
+            "د) مراجعة منهجية لـ12 دراسة"
+          ],
+          "options_en": [
+            "A) An RCT of 120 patients",
+            "B) A retrospective cohort of 528 patients",
+            "C) A prospective study of 45 patients",
+            "D) A systematic review of 12 studies"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة cohort استعادية في مركز أكاديمي، وشملت 528 مريضًا أُحيلوا بسبب dysphonia.",
+          "explanation_en": "This was a retrospective cohort at an academic center, including 528 patients referred for dysphonia."
+        },
+        {
+          "q_ar": "أي توصية شهدت انخفاضًا ذا دلالة إحصائية في الالتزام بعد تحديث 2018؟",
+          "q_en": "Which recommendation showed a statistically significant decline in adherence after the 2018 update?",
+          "options_ar": [
+            "أ) timely referral",
+            "ب) إجراء laryngoscopy قبل voice therapy",
+            "ج) تجنب corticosteroids",
+            "د) تجنب antireflux therapy"
+          ],
+          "options_en": [
+            "A) Timely referral",
+            "B) Laryngoscopy before voice therapy",
+            "C) Avoidance of corticosteroids",
+            "D) Avoidance of antireflux therapy"
+          ],
+          "answer": 0,
+          "explanation_ar": "انخفض الالتزام بـ timely referral من 80.9% قبل التحديث إلى 71.3% بعده (p=.027).",
+          "explanation_en": "Adherence to timely referral decreased from 80.9% before the update to 71.3% afterward (p=.027)."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأبرز بشأن نشر guideline؟",
+          "q_en": "What is the main conclusion about guideline dissemination?",
+          "options_ar": [
+            "أ) النشر وحده حسّن الالتزام بشكل واضح",
+            "ب) النشر السلبي وحده قد لا يكفي لضمان الالتزام",
+            "ج) ينبغي إجراء imaging لكل مريض قبل الإحالة",
+            "د) الدراسة أثبتت أن corticosteroids تسبب dysphonia"
+          ],
+          "options_en": [
+            "A) Dissemination alone clearly improved adherence",
+            "B) Passive dissemination alone may not ensure adherence",
+            "C) Every patient should undergo imaging before referral",
+            "D) The study proved corticosteroids cause dysphonia"
+          ],
+          "answer": 1,
+          "explanation_ar": "لم يتحسن الالتزام الإجمالي تحسنًا ذا دلالة إحصائية بعد تحديث guideline، ما يدعم الحاجة إلى استراتيجيات تنفيذ مستهدفة.",
+          "explanation_en": "Overall adherence did not significantly improve after the guideline update, supporting the need for targeted implementation strategies."
+        }
+      ]
+    },
+    {
+      "pmid": "43113170",
+      "title_ar": "The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery.",
+      "title_en": "The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Nov-30",
+      "doi": "10.1055/a-3012-8993",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43113170/",
+      "pdf_url": null,
+      "study_design": "Narrative review",
+      "summary_ar": "تستعرض هذه narrative review تطور Virtual Surgical Planning (VSP) في facial plastic and reconstructive surgery من التخطيط ثنائي الأبعاد إلى استخدام three-dimensional imaging وCAD/CAM. وتناقش تطبيقاته في orthognathic surgery وmandibular and midfacial reconstruction وmaxillofacial trauma وauricular reconstruction وrhinoplasty وfacial gender-affirming surgery. يرتبط VSP بتقليل operative time في fibula free-flap mandibular reconstruction، وقد يحسن بعض مقاييس الدقة في orthognathic وorbital surgery. لكن التوافق بين الخطة والنتيجة يكون أقل في rhinoplasty، ما يوضح تفاوت الفائدة حسب الإجراء. قد تساعد AI وaugmented and virtual reality وin-house manufacturing في تطوير سير العمل، إلا أن محدودية external validation والمخاوف الأخلاقية والتنظيمية تعيق التوسع. توصي المراجعة بدراسات مقارنة خاصة بكل إجراء، ومخرجات موحدة، وأطر تنظيمية للتصنيع عند نقطة الرعاية.",
+      "summary_en": "This narrative review traces virtual surgical planning (VSP) from two-dimensional cephalometric planning to workflows using three-dimensional imaging and CAD/CAM. It reviews applications in orthognathic surgery, mandibular and midfacial reconstruction, maxillofacial trauma, auricular reconstruction, rhinoplasty, and facial gender-affirming surgery. VSP is associated with reduced operative time in fibula free-flap mandibular reconstruction and improves selected accuracy measures in orthognathic and orbital surgery. Plan-to-result conformity is less reliable in rhinoplasty, highlighting procedure-specific variation in benefit. AI, augmented and virtual reality, and in-house manufacturing may further develop these workflows, but limited external validation and ethical and regulatory concerns remain. The authors call for procedure-specific comparative trials, standardized outcomes, validated AI tools, and frameworks for point-of-care manufacturing.",
+      "practice_change_ar": "لا تدعم هذه المراجعة تغييرًا عامًا في الممارسة اليوم، لكنها تؤيد النظر في VSP بحسب الإجراء والسياق، خصوصًا عند التخطيط لـ fibula free-flap mandibular reconstruction.",
+      "practice_change_en": "This review does not support a general change in practice today, but it supports considering VSP according to procedure and context, particularly for fibula free-flap mandibular reconstruction.",
+      "future_impact_ar": "قد يؤدي التحقق الخارجي من AI وإجراء comparative trials موحدة إلى تحديد المرضى والإجراءات الأكثر استفادة من VSP.",
+      "future_impact_en": "External validation of AI and standardized comparative trials may identify which patients and procedures benefit most from VSP.",
+      "why_important_ar": "توضح المراجعة أن فوائد VSP تختلف بين إجراءات facial plastic and reconstructive surgery، فلا ينبغي افتراض تحسن الدقة أو الكفاءة في جميعها.",
+      "why_important_en": "The review shows that VSP benefits vary across facial plastic and reconstructive procedures, so improvements in accuracy or efficiency should not be assumed for every procedure.",
+      "vs_previous_ar": "بدلًا من التركيز على تطبيق واحد، تجمع المراجعة الأدلة عبر إجراءات متعددة وتضع التطورات الحديثة مثل AI وin-house manufacturing ضمن سياقها.",
+      "vs_previous_en": "Rather than focusing on a single application, the review brings together evidence across procedures and contextualizes newer developments such as AI and in-house manufacturing.",
+      "stars": 3,
+      "stars_reason_ar": "هذه narrative review وليست دراسة مقارنة أولية؛ تقدم نظرة مفيدة على تطبيقات VSP وحدود الأدلة، لكن تفاوت النتائج وعدم وجود نتائج أصلية يمنعان منحها تقييمًا أعلى.",
+      "stars_reason_en": "This is a narrative review rather than a primary comparative study; it provides a useful overview of VSP applications and evidence limitations, but variable findings and the absence of original results limit a higher rating.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for discussion because it compares VSP across facial plastic and reconstructive procedures and highlights evidence gaps involving AI, clinical implementation, economics, and regulation.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا VSP وCAD/CAM وAI والتصنيع عند نقطة الرعاية، إذ قد توسع هذه التقنيات التخطيط المخصص للمريض، مع بقاء الحاجة إلى تحقق مستقل.",
+      "watch_detail_en": "Track VSP, CAD/CAM, AI, and point-of-care manufacturing, which may expand patient-specific planning but still require independent validation.",
+      "watch_type": "technology",
+      "research_gap_ar": "توجد حاجة إلى comparative trials خاصة بكل إجراء، مع مقاييس نتائج موحدة وتحقق خارجي من أدوات AI وتقييم للتكلفة والسلامة التنظيمية.",
+      "research_gap_en": "Procedure-specific comparative trials are needed, with standardized outcomes, external validation of AI tools, and assessment of costs and regulatory safety.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "في هذا العرض، نناقش مراجعة سردية عن تطور Virtual Surgical Planning، أو VSP، في facial plastic and reconstructive surgery. بدأت مسيرة التخطيط من القياسات ثنائية الأبعاد، ثم انتقلت إلى النمذجة الرقمية وتخطيط reconstruction باستخدام CAD/CAM، ووصلت إلى دمج تقنيات مثل AI وaugmented reality وvirtual reality والتصنيع داخل المؤسسة.\n\nتغطي المراجعة طيفًا واسعًا من الإجراءات، منها orthognathic surgery، وmandibular and midfacial reconstruction، وmaxillofacial trauma، وauricular reconstruction، وrhinoplasty، وfacial gender-affirming surgery. الرسالة الأهم هي أن فائدة VSP ليست واحدة في جميع هذه التطبيقات. ففي fibula free-flap mandibular reconstruction، يرتبط استخدامه بانخفاض operative time. كما تتحسن بعض مقاييس الدقة في orthognathic وorbital surgery. في المقابل، يكون التوافق بين الخطة والنتيجة أقل في rhinoplasty.\n\nقد تجعل أدوات AI سير التخطيط أسرع، لكن الأدلة المتاحة لا تبرر اعتمادها الواسع بعد؛ إذ تظل external validation محدودة، كما توجد اعتبارات أخلاقية وتنظيمية. وتزداد أهمية هذه المسائل مع انتشار point-of-care manufacturing، حيث ينبغي ضمان الجودة والسلامة والامتثال التنظيمي.\n\nعمليًا، لا تقدم هذه المراجعة دليلًا كافيًا لتغيير الممارسة في كل الحالات. لكنها تدعم تقييم VSP على أساس الإجراء والموارد المتاحة، مع اهتمام خاص بالحالات التي قد تقلل فيها التقنية وقت العملية أو تحسن دقة التخطيط. ولأن هذه narrative review وليست comparative trial، ينبغي قراءة النتائج باعتبارها خلاصة للأدلة لا إثباتًا حاسمًا للتفوق.\n\nالفجوة البحثية الرئيسية هي الحاجة إلى comparative trials خاصة بكل إجراء، ومقاييس نتائج موحدة، وتحقق خارجي من أدوات AI، إلى جانب تقييم التكلفة والتنظيم. الخلاصة: VSP تقنية واعدة ومتزايدة الإتاحة، لكن قيمتها السريرية تعتمد على التطبيق، وما زال تحديد أفضل استخداماتها يتطلب دراسات أقوى.",
+      "audio_script_en": "This review examines the evolution of virtual surgical planning, or VSP, in facial plastic and reconstructive surgery. Planning has progressed from two-dimensional measurements to digital modeling and CAD/CAM-guided reconstruction, and more recently to workflows incorporating AI, augmented and virtual reality, and in-house manufacturing.\n\nThe review covers a broad range of procedures, including orthognathic surgery, mandibular and midfacial reconstruction, maxillofacial trauma, auricular reconstruction, rhinoplasty, and facial gender-affirming surgery. Its central message is that VSP does not provide the same benefit in every application. In fibula free-flap mandibular reconstruction, its use is associated with reduced operative time. Selected accuracy measures also improve in orthognathic and orbital surgery. By contrast, plan-to-result conformity is less reliable in rhinoplasty.\n\nAI tools may streamline planning, but current evidence does not justify widespread adoption. External validation remains limited, and ethical and regulatory issues are unresolved. These questions are particularly important as point-of-care manufacturing becomes more accessible, since quality, safety, and regulatory compliance must be addressed.\n\nFor clinical practice, the review does not establish a basis for changing every patient’s management. It does support considering VSP according to the procedure and local resources, especially where it may reduce operative time or improve planning accuracy. Because this is a narrative review rather than a comparative trial, its conclusions synthesize available evidence rather than definitively proving superiority.\n\nThe main research priorities are procedure-specific comparative trials, standardized outcome reporting, external validation of AI tools, and evaluation of costs and regulatory frameworks. In short, VSP is an increasingly accessible and promising technology, but its clinical value is application-dependent, and stronger evidence is needed to establish where it is most useful.",
+      "mcq": [
+        {
+          "q_ar": "ما الإجراء الذي ارتبط فيه VSP بانخفاض operative time وفقًا للمراجعة؟",
+          "q_en": "In which procedure was VSP associated with reduced operative time in the review?",
+          "options_ar": [
+            "أ) Rhinoplasty",
+            "ب) Fibula free-flap mandibular reconstruction",
+            "ج) Auricular reconstruction",
+            "د) Facial gender-affirming surgery"
+          ],
+          "options_en": [
+            "A) Rhinoplasty",
+            "B) Fibula free-flap mandibular reconstruction",
+            "C) Auricular reconstruction",
+            "D) Facial gender-affirming surgery"
+          ],
+          "answer": 1,
+          "explanation_ar": "ذكرت المراجعة ارتباط VSP بانخفاض operative time في fibula free-flap mandibular reconstruction.",
+          "explanation_en": "The review reported an association between VSP and reduced operative time in fibula free-flap mandibular reconstruction."
+        },
+        {
+          "q_ar": "ما التحدي الذي أشار إليه الملخص بشأن AI في VSP؟",
+          "q_en": "What challenge did the abstract identify regarding AI in VSP?",
+          "options_ar": [
+            "أ) غياب أي استخدام محتمل في التخطيط",
+            "ب) محدودية external validation ومخاوف أخلاقية",
+            "ج) ثبوت زيادة operative time في جميع الإجراءات",
+            "د) عدم توافق AI مع CAD/CAM"
+          ],
+          "options_en": [
+            "A) No potential use in planning",
+            "B) Limited external validation and ethical concerns",
+            "C) Proven increases in operative time across all procedures",
+            "D) Incompatibility between AI and CAD/CAM"
+          ],
+          "answer": 1,
+          "explanation_ar": "قد تسهل AI التخطيط، لكن محدودية external validation والمخاوف الأخلاقية تعيق اعتمادها الواسع.",
+          "explanation_en": "AI may streamline planning, but limited external validation and ethical concerns hinder widespread adoption."
+        },
+        {
+          "q_ar": "ما الأولوية البحثية التي توصي بها المراجعة؟",
+          "q_en": "Which research priority does the review recommend?",
+          "options_ar": [
+            "أ) استبدال كل التخطيط التقليدي فورًا بـ VSP",
+            "ب) إجراء comparative trials خاصة بكل إجراء مع توحيد النتائج",
+            "ج) إيقاف استخدام CAD/CAM",
+            "د) الاعتماد على أدوات AI دون تحقق إضافي"
+          ],
+          "options_en": [
+            "A) Immediately replace all conventional planning with VSP",
+            "B) Conduct procedure-specific comparative trials with standardized outcomes",
+            "C) Stop using CAD/CAM",
+            "D) Adopt AI tools without further validation"
+          ],
+          "answer": 1,
+          "explanation_ar": "تدعو المراجعة إلى comparative trials خاصة بكل إجراء، مع standardized outcome reporting والتحقق الخارجي من AI.",
+          "explanation_en": "The review calls for procedure-specific comparative trials, standardized outcome reporting, and external validation of AI."
+        }
+      ]
+    },
+    {
+      "pmid": "42443056",
+      "title_ar": "Outcomes of Recurrent Laryngeal Nerve Reinnervation for Pediatric Unilateral Vocal Fold Paralysis.",
+      "title_en": "Outcomes of Recurrent Laryngeal Nerve Reinnervation for Pediatric Unilateral Vocal Fold Paralysis.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/lary.70750",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42443056/",
+      "pdf_url": "https://doi.org/10.1002/lary.70750",
+      "study_design": "Retrospective case series, single-center/single-surgeon, n=102",
+      "summary_ar": "قيّمت هذه الدراسة الاستعادية نتائج recurrent laryngeal nerve reinnervation لدى 102 طفلًا لديهم unilateral vocal fold paralysis، مع توفر نتائج الصوت لـ71 مريضًا. أظهر 64 من 71 مريضًا (90%) تحسنًا صوتيًا تراوح بين متوسط وكبير، بينما حقق 53 تحسنًا كبيرًا. ضمن مجموعة التحسن الكبير، تحسنت درجات pVHI وGRBAS وCepstral values، ووصل 67% من المرضى الذين توفرت لهم بيانات Cepstral إلى قيم طبيعية أو قريبة من الطبيعية. ارتبطت female sex، وانخفاض gestational age، وتاريخ prolonged intubation، ووجود posterior intubation deficiency بنتائج صوتية أقل قوة. كان aspiration موجودًا لدى 25%، وتحسن لدى 12 من 15 مريضًا مع المتابعة، بينما ظهرت dyspnea/stridor بما يوحي بـsynkinesis لدى 5% وتحسنت جميع هذه الحالات. تشير النتائج إلى أن reinnervation خيار مفيد، مع احتمال نتائج صوتية أقل اكتمالًا لدى بعض المرضى ذوي عوامل الخطورة المحددة.",
+      "summary_en": "This retrospective series evaluated recurrent laryngeal nerve reinnervation in 102 children with unilateral vocal fold paralysis; voice outcomes were available for 71. Moderate-to-dramatic voice improvement occurred in 64 of 71 patients (90%), including dramatic improvement in 53. In the dramatic-improvement group, pVHI, GRBAS, and Cepstral measures improved, and 67% of patients with available Cepstral data achieved near-normal or normal values. Female sex, lower gestational age, prolonged intubation history, and posterior intubation deficiency were associated with less robust voice outcomes. Aspiration resolved in 12 of 15 patients with follow-up, while dyspnea/stridor suggestive of synkinesis resolved in all affected patients. The findings support reinnervation as a useful option while identifying factors that may limit the degree of voice improvement.",
+      "practice_change_ar": "تدعم النتائج عرض recurrent laryngeal nerve reinnervation كخيار علاجي للأطفال المختارين المصابين بـunilateral vocal fold paralysis، مع توضيح أن بعض عوامل الخطورة قد تحد من مقدار تحسن الصوت.",
+      "practice_change_en": "The findings support offering recurrent laryngeal nerve reinnervation to selected children with unilateral vocal fold paralysis while counseling that certain risk factors may limit voice improvement.",
+      "future_impact_ar": "قد تساعد دراسة متعددة المراكز مع متابعة موحدة في تحديد توقيت الإجراء والمرضى الأكثر استفادة منه.",
+      "future_impact_en": "A multicenter study with standardized follow-up could clarify optimal timing and identify which patients benefit most.",
+      "why_important_ar": "تقدم هذه السلسلة الكبيرة نسبيًا بيانات سريرية عن الصوت والبلع والتنفس بعد reinnervation لدى الأطفال.",
+      "why_important_en": "This relatively large pediatric series provides clinical outcome data on voice, swallowing, and breathing after reinnervation.",
+      "vs_previous_ar": "توسّع الدراسة الأدلة السابقة المستندة إلى مجموعات صغيرة، وتضيف عوامل سريرية مرتبطة بنتائج صوتية أقل قوة.",
+      "vs_previous_en": "The study extends prior evidence from small cohorts and adds clinical factors associated with less robust voice outcomes.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة استعادية من مركز واحد شملت 102 مريضًا ونُشرت في The Laryngoscope؛ تقدم بيانات مفيدة وتحدد عوامل إنذارية، لكن تصميمها غير العشوائي وغياب مجموعة مقارنة يحدان من قوة الاستنتاجات.",
+      "stars_reason_en": "This retrospective, single-center series included 102 patients and appeared in The Laryngoscope; it provides useful outcomes and prognostic factors, but its nonrandomized design and lack of a comparator limit the strength of its conclusions.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because of the series size and pediatric treatment implications, alongside consideration of patient selection, outcome definitions, and incomplete follow-up data.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة مستقبلية متعددة المراكز بمقاييس موحدة ومجموعة مقارنة لتقييم النتائج طويلة الأمد وتحديد أثر عوامل الخطورة على اختيار المرضى.",
+      "research_gap_en": "A prospective multicenter study with standardized measures and a comparator is needed to assess long-term outcomes and determine how risk factors should inform patient selection.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نتناول اليوم دراسة عن نتائج recurrent laryngeal nerve reinnervation لدى الأطفال المصابين بـunilateral vocal fold paralysis. أُجريت الدراسة في مركز أطفال واحد، وكانت مراجعة استعادية لخبرة جراح واحد بين عامي 2007 و2025، وشملت 102 مريضًا. توفرت بيانات الصوت القابلة للتقييم لدى 71 منهم، لذا ينبغي الانتباه إلى احتمال وجود تحيز ناتج عن عدم اكتمال المتابعة.\n\nكانت النتيجة الأبرز أن 64 من أصل 71 طفلًا، أي 90%، حققوا تحسنًا صوتيًا متوسطًا إلى كبير. وشهد 53 طفلًا تحسنًا كبيرًا. في هذه المجموعة، تحسنت مقاييس pVHI وGRBAS وCepstral values، ووصل 67% ممن توفرت لديهم بيانات Cepstral إلى قيم طبيعية أو قريبة من الطبيعية.\n\nحددت الدراسة عوامل ارتبطت بتحسن صوتي أقل قوة: female sex، وانخفاض gestational age، وتاريخ prolonged intubation، ووجود posterior intubation deficiency. كما كان aspiration موجودًا لدى ربع المرضى تقريبًا، وتحسن لدى 12 من 15 ممن توفرت لهم متابعة. وظهرت dyspnea أو stridor بما يوحي بـsynkinesis لدى 5%، وتحسنت جميع الحالات المسجلة.\n\nعمليًا، تدعم النتائج اعتبار reinnervation خيارًا للأطفال المختارين، وتفيد في مناقشة التوقعات مع الأسر، خصوصًا عند وجود تاريخ intubation أو prematurity أشد. لكنها لا تثبت تفوق الإجراء على بدائل أخرى، لأن الدراسة استعادية ومن دون مجموعة مقارنة، كما أن بيانات الصوت لم تتوفر للجميع. لذلك فدرجة الثقة متوسطة، وتُعد النتائج معرفة مفيدة لا تغييرًا حاسمًا للممارسة. البحث المستقبلي ينبغي أن يكون متعدد المراكز، مع مقاييس موحدة ومتابعة طويلة الأمد، وأن يدرس التوقيت الأمثل للإجراء ودور عوامل الخطورة في اختيار المرضى.",
+      "audio_script_en": "Today’s article examines recurrent laryngeal nerve reinnervation for children with unilateral vocal fold paralysis. This was a retrospective, single-center, single-surgeon series covering 2007 to 2025. It included 102 patients, but evaluable voice outcomes were available for only 71, which makes incomplete follow-up an important consideration.\n\nThe main finding was that 64 of 71 patients, or 90%, had moderate-to-dramatic voice improvement. Dramatic improvement was reported in 53 patients. Within that group, pVHI, GRBAS, and Cepstral measures improved; among patients with available Cepstral data, 67% reached normal or near-normal values.\n\nThe authors identified several factors associated with less robust voice outcomes: female sex, lower gestational age, a history of prolonged intubation, and posterior intubation deficiency. Aspiration was present in about one quarter of patients and resolved in 12 of 15 with follow-up. Dyspnea or stridor suggestive of synkinesis occurred in 5%, and all reported cases resolved.\n\nFor practice, these findings support considering reinnervation for selected children and help clinicians counsel families about likely outcomes, especially when intubation history or more severe prematurity is present. However, this study does not establish that reinnervation is superior to other options: it was retrospective and had no comparison group, and voice outcomes were not available for everyone. The evidence is therefore useful but not practice-changing on its own. Future prospective, multicenter research with standardized outcome measures and longer follow-up should clarify optimal timing, durability, and how risk factors should guide patient selection.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة المرضى الذين حققوا تحسنًا صوتيًا متوسطًا إلى كبير بين من توفرت لهم نتائج صوت؟",
+          "q_en": "What proportion of patients with evaluable voice outcomes had moderate-to-dramatic improvement?",
+          "options_ar": [
+            "أ) 25%",
+            "ب) 53%",
+            "ج) 70%",
+            "د) 90%"
+          ],
+          "options_en": [
+            "A) 25%",
+            "B) 53%",
+            "C) 70%",
+            "D) 90%"
+          ],
+          "answer": 3,
+          "explanation_ar": "تحسن الصوت بدرجة متوسطة إلى كبيرة لدى 64 من 71 مريضًا، أي 90%.",
+          "explanation_en": "Moderate-to-dramatic voice improvement occurred in 64 of 71 patients, or 90%."
+        },
+        {
+          "q_ar": "أي عامل ارتبط بنتائج صوتية أقل قوة بعد reinnervation؟",
+          "q_en": "Which factor was associated with less robust voice outcomes after reinnervation?",
+          "options_ar": [
+            "أ) ارتفاع gestational age",
+            "ب) تاريخ prolonged intubation",
+            "ج) غياب posterior intubation deficiency",
+            "د) عدم وجود aspiration"
+          ],
+          "options_en": [
+            "A) Higher gestational age",
+            "B) History of prolonged intubation",
+            "C) Absence of posterior intubation deficiency",
+            "D) Absence of aspiration"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط تاريخ prolonged intubation بنتائج صوتية أقل قوة، إلى جانب عوامل أخرى مثل انخفاض gestational age وposterior intubation deficiency.",
+          "explanation_en": "A history of prolonged intubation was associated with less robust voice outcomes, along with lower gestational age and posterior intubation deficiency."
+        },
+        {
+          "q_ar": "ما القيد المنهجي الأبرز الذي ينبغي مراعاته عند تفسير النتائج؟",
+          "q_en": "What is a major methodological limitation to consider when interpreting the results?",
+          "options_ar": [
+            "أ) الدراسة شملت أقل من 10 مرضى",
+            "ب) الدراسة حيوانية",
+            "ج) الدراسة استعادية ومن مركز واحد، ولم تتوفر نتائج الصوت لجميع المرضى",
+            "د) لم تتضمن الدراسة نتائج سريرية"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) The study was an animal study",
+            "C) The study was retrospective and single-center, and voice outcomes were unavailable for all patients",
+            "D) The study reported no clinical outcomes"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم الاستعادي أحادي المركز وعدم توفر نتائج الصوت لـ31 من أصل 102 مريض يحدان من قوة الاستدلال.",
+          "explanation_en": "The retrospective, single-center design and unavailable voice outcomes for 31 of 102 patients limit the strength of inference."
+        }
+      ]
+    },
+    {
+      "pmid": "42748478",
+      "title_ar": "Risk Factors and Patterns of Spontaneous New Encephaloceles Following Initial Lateral Skull Base Repair.",
+      "title_en": "Risk Factors and Patterns of Spontaneous New Encephaloceles Following Initial Lateral Skull Base Repair.",
+      "journal": "Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology",
+      "pub_date": "2026-Dec-01",
+      "doi": "10.1097/MAO.0000000000005052",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42748478/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=176",
+      "summary_ar": "راجعت هذه الدراسة retrospective بيانات 176 بالغًا عولجوا من spontaneous encephaloceles في مركز أكاديمي بين 2012 و2024. بلغ متوسط العمر 56.8 عامًا، ومتوسط BMI ‏35.2 kg/m²، وكانت 62.5% من المجموعة من الإناث. ظهر encephalocele جديد بعد الإصلاح الأولي لدى 32 مريضًا (18%)، وكان median time to recurrence هو 1.6 سنة (IQR 0.3–2.9). من الحالات الجديدة، كان 69% ipsilateral، و22% anterior، و9% contralateral إلى موضع الإصلاح السابق. توصي الدراسة بتوسيع التعرض والإصلاح ليشملا skull base بالكامل عند علاج lateral encephalocele، لكن النتائج لا تثبت أن هذا النهج يقلل التكرار. وتشير الحالات البعيدة عن موضع الإصلاح إلى احتمال وجود physiological risk factors إضافية تستلزم مزيدًا من البحث.",
+      "summary_en": "This retrospective study reviewed 176 adults treated for spontaneous encephaloceles at one academic center from 2012 to 2024.\nMean age was 56.8 years, mean BMI was 35.2 kg/m², and 62.5% of patients were female.\nThirty-two patients (18%) developed a new encephalocele after their initial repair.\nMedian time to recurrence was 1.6 years (IQR 0.3–2.9).\nAmong new lesions, 69% were ipsilateral, 22% anterior, and 9% contralateral to the original repair.\nThe authors recommend broad skull base exposure and repair, while noting that distant lesions may reflect additional physiological risk factors.",
+      "practice_change_ar": "لا تبرر النتائج وحدها تغيير الممارسة، لكنها تدعم الانتباه إلى احتمال ظهور encephaloceles جديدة ومتابعة المرضى بعد الإصلاح.",
+      "practice_change_en": "These findings alone do not justify a change in practice, but support awareness of new encephaloceles and follow-up after repair.",
+      "future_impact_ar": "قد تقود هذه النتائج إلى دراسات متعددة المراكز لتحديد physiological risk factors وتقييم ما إذا كان توسيع الإصلاح يقلل حدوث encephaloceles جديدة.",
+      "future_impact_en": "These findings may prompt multicenter studies to identify physiological risk factors and assess whether broader repair reduces new encephaloceles.",
+      "why_important_ar": "توضح الدراسة أن نحو واحد من كل خمسة مرضى في هذه المجموعة أصيب بencephalocele جديد بعد الإصلاح، وقد يظهر في موقع مختلف عن موضع الإصلاح الأصلي.",
+      "why_important_en": "The study shows that about one in five patients in this cohort developed a new encephalocele after repair, sometimes at a site distant from the original repair.",
+      "vs_previous_ar": "بدل التركيز على فشل الإصلاح في الموقع الأصلي فقط، تصف الدراسة نمطًا يشمل encephaloceles جديدة ipsilateral أو بعيدة، لكنها لا تقارن مباشرةً بين تقنيات الإصلاح.",
+      "vs_previous_en": "Rather than focusing only on failure at the original site, this study describes new ipsilateral and distant encephaloceles, although it does not directly compare repair techniques.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective كبيرة نسبيًا (n=176) تقدم بيانات سريرية مفيدة عن تواتر ومواقع encephaloceles الجديدة، لكن تصميمها أحادي المركز ولا يثبت عوامل الخطر أو فاعلية توسيع الإصلاح؛ لذا فهي معرفة مهمة وليست ممارسة متغيرة.",
+      "stars_reason_en": "This relatively large retrospective study (n=176) provides useful clinical data on the frequency and locations of new encephaloceles, but its single-center design does not establish risk factors or the effectiveness of broader repair; it is informative rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion because it raises practical questions about repair extent and follow-up, while requiring cautious interpretation given the retrospective design and lack of a repair-technique comparison.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات متعددة المراكز لتحديد عوامل الخطر المستقلة ومقارنة نتائج الإصلاح المحدود بالإصلاح الأوسع للskull base.",
+      "research_gap_en": "Multicenter studies are needed to identify independent risk factors and compare outcomes of limited versus broader skull base repair.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نناقش اليوم دراسة بعنوان «Risk Factors and Patterns of Spontaneous New Encephaloceles Following Initial Lateral Skull Base Repair»، وهي دراسة retrospective أُجريت في مركز أكاديمي واحد. شملت الدراسة 176 بالغًا عولجوا من spontaneous encephaloceles بين أكتوبر 2012 وأكتوبر 2024. كان متوسط العمر 56.8 عامًا، ومتوسط BMI نحو 35.2 kg/m²، وكانت قرابة 63% من العينة من الإناث.\n\nالنتيجة الأساسية هي أن 32 مريضًا، أي 18%، ظهر لديهم encephalocele جديد بعد الإصلاح الأولي. بلغ median time to recurrence نحو 1.6 سنة، مع IQR من 0.3 إلى 2.9 سنة. من الحالات الجديدة، كانت 69% ipsilateral، و22% anterior، و9% contralateral بالنسبة إلى موضع الإصلاح السابق. وهذا مهم لأن بعض الحالات لا تمثل ببساطة عودة الفتق في الموقع الذي أُصلح، بل قد تظهر في موضع آخر من skull base.\n\nيوصي المؤلفون بتوسيع التعرض والإصلاح ليشملا skull base بالكامل لدى المرضى الذين يخضعون لإصلاح lateral encephalocele. لكن من الضروري التمييز بين توصية المؤلفين وما أثبتته البيانات: الدراسة لم تقارن بصورة مباشرة الإصلاح الواسع بالإصلاح المحدود، ولذلك لا تثبت أن توسيع الإصلاح يمنع encephaloceles جديدة. كما أن التصميم retrospective ومن مركز واحد، ولا يكفي لتحديد عوامل الخطر المستقلة أو إثبات علاقة سببية.\n\nالخلاصة السريرية هي أن الأطباء ينبغي أن يضعوا احتمال ظهور encephaloceles جديدة في الاعتبار عند متابعة المرضى بعد الإصلاح، بما في ذلك ظهورها بعيدًا عن الموقع الأصلي. لا تدعم الدراسة وحدها تغييرًا فوريًا في التقنية الجراحية، لكنها تقدم معرفة مفيدة وقد تشجع على متابعة مناسبة. وتتمثل الفجوة البحثية في الحاجة إلى دراسات متعددة المراكز تحدد physiological risk factors وتقارن نتائج الإصلاح المحدود بالإصلاح الأوسع للskull base. تستحق الدراسة النقاش في journal club لأنها تثير سؤالًا عمليًا مهمًا، مع ضرورة تفسير توصيتها الجراحية بحذر.",
+      "audio_script_en": "Today we are reviewing “Risk Factors and Patterns of Spontaneous New Encephaloceles Following Initial Lateral Skull Base Repair,” a retrospective study from a single academic center. It included 176 adults treated for spontaneous encephaloceles between October 2012 and October 2024. Mean age was 56.8 years, mean BMI was 35.2 kg/m², and about 63% of the cohort were female.\n\nThe key finding was that 32 patients, or 18%, developed a new encephalocele after their initial repair. Median time to recurrence was 1.6 years, with an IQR of 0.3 to 2.9 years. Of these new lesions, 69% were ipsilateral, 22% anterior, and 9% contralateral to the original repair site. This matters because some cases were not simply a recurrence at the repaired location; they developed at another site of the skull base.\n\nThe authors recommend broad exposure and repair of the entire skull base for patients undergoing lateral encephalocele repair. However, it is important to distinguish the authors’ recommendation from what the data establish. The study did not directly compare broad with limited repair, so it cannot show that broader repair prevents new encephaloceles. Its retrospective, single-center design also limits its ability to identify independent risk factors or establish causation.\n\nThe clinical takeaway is to remain alert to new encephaloceles during follow-up after repair, including lesions distant from the original site. This study alone does not support an immediate change in surgical technique, but it provides useful information for clinicians. The major research gap is the need for multicenter studies to identify physiological risk factors and compare outcomes after limited versus broader skull base repair. It is a worthwhile journal club article because it raises a practical question, while its surgical recommendation should be interpreted cautiously.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة المرضى الذين ظهر لديهم encephalocele جديد بعد الإصلاح الأولي؟",
+          "q_en": "What proportion of patients developed a new encephalocele after initial repair?",
+          "options_ar": [
+            "أ) 9%",
+            "ب) 18%",
+            "ج) 22%",
+            "د) 69%"
+          ],
+          "options_en": [
+            "A) 9%",
+            "B) 18%",
+            "C) 22%",
+            "D) 69%"
+          ],
+          "answer": 1,
+          "explanation_ar": "ظهر encephalocele جديد لدى 32 من أصل 176 مريضًا، أي 18%.",
+          "explanation_en": "A new encephalocele developed in 32 of 176 patients, or 18%."
+        },
+        {
+          "q_ar": "ما median time to recurrence المبلغ عنه؟",
+          "q_en": "What was the reported median time to recurrence?",
+          "options_ar": [
+            "أ) 0.3 سنة",
+            "ب) 1.6 سنة",
+            "ج) 2.9 سنة",
+            "د) 5 سنوات"
+          ],
+          "options_en": [
+            "A) 0.3 years",
+            "B) 1.6 years",
+            "C) 2.9 years",
+            "D) 5 years"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان median time to recurrence هو 1.6 سنة، وبلغ IQR ‏0.3–2.9 سنة.",
+          "explanation_en": "Median time to recurrence was 1.6 years, with an IQR of 0.3–2.9 years."
+        },
+        {
+          "q_ar": "أي عبارة تصف القيد الأهم عند تفسير توصية توسيع الإصلاح؟",
+          "q_en": "Which statement best describes the key limitation when interpreting the recommendation for broader repair?",
+          "options_ar": [
+            "أ) لم تشمل الدراسة سوى مرضى أطفال",
+            "ب) لم تقارن الدراسة مباشرةً بين الإصلاح الواسع والمحدود",
+            "ج) لم تسجل الدراسة مواقع encephaloceles الجديدة",
+            "د) كانت الدراسة randomized controlled trial"
+          ],
+          "options_en": [
+            "A) The study included only pediatric patients",
+            "B) The study did not directly compare broad and limited repair",
+            "C) The study did not record locations of new encephaloceles",
+            "D) The study was a randomized controlled trial"
+          ],
+          "answer": 1,
+          "explanation_ar": "تصف الدراسة حدوث encephaloceles جديدة ومواقعها، لكنها لا تقدم مقارنة مباشرة تثبت أن الإصلاح الأوسع يمنعها.",
+          "explanation_en": "The study reports the occurrence and locations of new encephaloceles, but provides no direct comparison showing that broader repair prevents them."
+        }
+      ]
+    },
+    {
+      "pmid": "42605966",
+      "title_ar": "Management Patterns and Outcomes of Vestibular Schwannoma in Older Adults: Assessment of the SEER Database.",
+      "title_en": "Management Patterns and Outcomes of Vestibular Schwannoma in Older Adults: Assessment of the SEER Database.",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "pub_date": "2026-Dec",
+      "doi": "10.1002/ohn.70393",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42605966/",
+      "pdf_url": null,
+      "study_design": "Retrospective SEER cohort n=4156",
+      "summary_ar": "حللت هذه الدراسة بيانات SEER بين عامي 2000 و2022 لتقييم البقاء لدى 4156 مريضًا بعمر 70 إلى 89 عامًا لديهم vestibular schwannoma. شملت المجموعة 950 مريضًا بعمر 80 إلى 89 عامًا و3206 بعمر 70 إلى 79 عامًا. كان median overall survival أقصر لدى الفئة الأكبر سنًا، إذ بلغ 46 شهرًا مقابل 61 شهرًا. لدى المرضى بعمر 80 إلى 89 عامًا، ارتبطت زيادة tumor size بمقدار 10 mm بارتفاع mortality، وكان HR 1.07 مع 95% CI من 1.03 إلى 1.12. وفي تحليل فرعي للمرضى الذين خضعوا للجراحة ضمن هذه الفئة، ارتبطت الأورام التي لا يتجاوز حجمها 32 mm ببقاء أفضل من الأورام الأكبر. لم تُظهر surgical resection status ارتباطًا بـ overall survival لدى الفئة بعمر 80 إلى 89 عامًا، بينما ظهرت ارتباطات بين resection group والبقاء لدى الفئة بعمر 70 إلى 79 عامًا. ينبغي تفسير هذه النتائج بحذر لأن قاعدة البيانات لا توضح عوامل مثل frailty وcomorbidity burden أو symptom severity وtreatment intent.",
+      "summary_en": "This SEER database study examined survival among 4,156 patients aged 70 to 89 years with vestibular schwannoma diagnosed between 2000 and 2022. The cohort included 950 patients aged 80 to 89 and 3,206 aged 70 to 79. Median overall survival was shorter in the older group: 46 versus 61 months. Among patients aged 80 to 89, each 10-mm increase in tumor size was associated with higher mortality (HR 1.07; 95% CI 1.03-1.12). In a surgical subgroup analysis of this age group, tumors 32 mm or smaller were associated with better survival than larger tumors. Resection status was not associated with overall survival in patients aged 80 to 89, while survival associations by resection group were observed among those aged 70 to 79. Interpretation is limited because the database cannot account for factors such as frailty, comorbidity burden, symptom severity, or treatment intent.",
+      "practice_change_ar": "لا تدعم هذه النتائج تغييرًا فوريًا في اختيار العلاج؛ بل تؤكد ضرورة مراعاة tumor size والعمر والسياق السريري عند مناقشة التدبير.",
+      "practice_change_en": "These findings do not support an immediate change in treatment selection; they reinforce considering tumor size, age, and clinical context when discussing management.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية تتضمن frailty وcomorbidities وسبب اختيار العلاج على تحديد المرضى الأكبر سنًا الذين قد يستفيدون من الجراحة.",
+      "future_impact_en": "Future studies incorporating frailty, comorbidities, and treatment-selection rationale may clarify which older patients could benefit from surgery.",
+      "why_important_ar": "تقدم الدراسة بيانات على مستوى السكان عن ارتباط tumor size والعمر والبقاء لدى كبار السن المصابين بـ vestibular schwannoma.",
+      "why_important_en": "The study provides population-level data on age, tumor size, and survival in older adults with vestibular schwannoma.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة بين فئتين عمريتين وتقييمًا لعلاقة حجم الورم والبقاء، لكنها لا تتغلب على قيود الأدلة الرصدية السابقة.",
+      "vs_previous_en": "The study adds an age-stratified assessment of tumor size and survival, but does not overcome the limitations of observational evidence.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort استعادية كبيرة من SEER في مجلة Otolaryngology–Head and Neck Surgery، وتقدم معلومات مفيدة عن البقاء لدى كبار السن، لكن confounding by treatment selection وعدم وجود بيانات عن frailty تحدّان من أثرها على الممارسة.",
+      "stars_reason_en": "This large retrospective SEER cohort was published in Otolaryngology–Head and Neck Surgery and provides useful survival information for older adults, but treatment-selection confounding and missing frailty data limit its practice impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for journal club because it reports age- and tumor-size-related survival findings and invites discussion of confounding and the limitations of registry data for surgical decision-making.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية أو قواعد بيانات سريرية تتضمن frailty وcomorbidities والأعراض وtreatment intent لتقدير أثر الجراحة على نحو أدق.",
+      "research_gap_en": "Prospective studies or clinically enriched registries capturing frailty, comorbidities, symptoms, and treatment intent are needed to better estimate the effect of surgery.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نستعرض اليوم دراسة عن تدبير vestibular schwannoma لدى كبار السن، باستخدام بيانات SEER للفترة من 2000 إلى 2022. شملت الدراسة 4156 مريضًا بعمر 70 إلى 89 عامًا؛ كان 950 منهم بعمر 80 إلى 89 عامًا، و3206 بعمر 70 إلى 79 عامًا.\n\nكان median overall survival أقصر في الفئة الأكبر سنًا: 46 شهرًا مقارنة بـ61 شهرًا لدى الفئة الأصغر. لدى المرضى بعمر 80 إلى 89 عامًا، ارتبط كل ارتفاع قدره 10 mm في tumor size بزيادة mortality، مع HR قدره 1.07 و95% CI من 1.03 إلى 1.12. وفي تحليل فرعي للمرضى الذين خضعوا للجراحة من الفئة الأكبر، ارتبطت الأورام التي لا يزيد حجمها على 32 mm ببقاء أفضل من الأورام الأكبر.\n\nمن المهم عدم المبالغة في تفسير النتائج. لم يرتبط surgical resection status بـ overall survival لدى المرضى بعمر 80 إلى 89 عامًا، بينما ظهرت ارتباطات بين resection group والبقاء لدى من أعمارهم 70 إلى 79 عامًا. لا تثبت هذه الارتباطات أن الجراحة تسببت في تحسن البقاء أو تدهوره؛ فالدراسة استعادية، ولا تتوفر فيها معلومات كافية عن frailty أو comorbidity burden أو symptom severity أو treatment intent، وهي عوامل قد تؤثر في اختيار العلاج والنتائج.\n\nالخلاصة العملية أن هذه الدراسة لا تفرض تغييرًا فوريًا في التدبير، لكنها تقدم بيانات سكانية مفيدة لدعم نقاشات العلاج الفردية، خصوصًا بشأن العمر وحجم الورم. وهي مناسبة لمناقشة journal club حول confounding by indication وحدود استخدام قواعد بيانات السجلات لاتخاذ قرارات جراحية. وتحتاج الأبحاث المقبلة إلى بيانات سريرية أغنى، تشمل الحالة الصحية العامة وأسباب اختيار العلاج، لتحديد أي مرضى كبار السن قد يستفيدون من الجراحة.",
+      "audio_script_en": "Today we review a SEER database study of vestibular schwannoma management and survival in older adults. The investigators identified 4,156 patients aged 70 to 89 years diagnosed between 2000 and 2022. Of these, 950 were aged 80 to 89 and 3,206 were aged 70 to 79.\n\nMedian overall survival was shorter in the older group: 46 months compared with 61 months in the younger group. Among patients aged 80 to 89, each 10-mm increase in tumor size was associated with higher mortality, with an HR of 1.07 and a 95% CI of 1.03 to 1.12. In a surgical subgroup analysis of this older cohort, tumors 32 mm or smaller were associated with better survival than larger tumors.\n\nThese findings should be interpreted cautiously. Surgical resection status was not associated with overall survival among patients aged 80 to 89, whereas survival associations by resection group were observed in patients aged 70 to 79. These observational associations do not establish that surgery caused better or worse survival. The database lacks important treatment-selection information, including frailty, comorbidity burden, symptom severity, and treatment intent. Those factors could influence both who receives surgery and their subsequent outcomes.\n\nThe practical takeaway is that this study does not mandate an immediate change in management. It provides useful population-level information to inform individualized discussions, particularly around age and tumor size. It is a good journal-club paper for examining confounding by indication and the limitations of registry data in surgical decision-making. Future studies with richer clinical data are needed to clarify which older patients may benefit from surgery.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد المرضى المشمولين في الدراسة؟",
+          "q_en": "How many patients were included in the study?",
+          "options_ar": [
+            "أ) 950",
+            "ب) 3206",
+            "ج) 4156",
+            "د) 10,000"
+          ],
+          "options_en": [
+            "A) 950",
+            "B) 3,206",
+            "C) 4,156",
+            "D) 10,000"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت الدراسة 4156 مريضًا بعمر 70 إلى 89 عامًا، ومنهم 950 بعمر 80 إلى 89 عامًا.",
+          "explanation_en": "The study included 4,156 patients aged 70 to 89, including 950 aged 80 to 89."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بـ tumor size لدى المرضى بعمر 80 إلى 89 عامًا؟",
+          "q_en": "What was the finding regarding tumor size in patients aged 80 to 89?",
+          "options_ar": [
+            "أ) لم يرتبط tumor size بـ mortality",
+            "ب) ارتبطت زيادة 10 mm في tumor size بارتفاع mortality",
+            "ج) ارتبطت زيادة 10 mm بانخفاض mortality",
+            "د) ارتبط tumor size بالبقاء فقط لدى المرضى دون 70 عامًا"
+          ],
+          "options_en": [
+            "A) Tumor size was not associated with mortality",
+            "B) A 10-mm increase in tumor size was associated with higher mortality",
+            "C) A 10-mm increase was associated with lower mortality",
+            "D) Tumor size was associated with survival only in patients younger than 70"
+          ],
+          "answer": 1,
+          "explanation_ar": "في هذه الفئة العمرية، كان HR للـ mortality هو 1.07 لكل زيادة قدرها 10 mm في tumor size.",
+          "explanation_en": "In this age group, the mortality HR was 1.07 per 10-mm increase in tumor size."
+        },
+        {
+          "q_ar": "ما أحد القيود الأساسية للدراسة عند تفسير علاقة الجراحة بالبقاء؟",
+          "q_en": "What is a key limitation when interpreting the association between surgery and survival?",
+          "options_ar": [
+            "أ) اقتصرت الدراسة على أقل من 10 مرضى",
+            "ب) كانت الدراسة تجربة عشوائية",
+            "ج) لم تتوفر معلومات كافية عن عوامل اختيار العلاج مثل frailty وcomorbidities",
+            "د) لم تتضمن الدراسة أي نتائج عن البقاء"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) The study was a randomized trial",
+            "C) Key treatment-selection factors such as frailty and comorbidities were unavailable",
+            "D) The study reported no survival outcomes"
+          ],
+          "answer": 2,
+          "explanation_ar": "قد تؤثر عوامل مثل frailty وcomorbidity burden وsymptom severity وtreatment intent في اختيار العلاج والنتائج، لكنها غير متاحة بما يكفي في قاعدة البيانات.",
+          "explanation_en": "Factors such as frailty, comorbidity burden, symptom severity, and treatment intent can affect both treatment selection and outcomes, but were not adequately available in the database."
+        }
+      ]
+    },
+    {
+      "pmid": "42485698",
+      "title_ar": "Sleep architecture impairment and cognitive performance in obstructive sleep apnea phenotypes and the effects of CPAP treatment.",
+      "title_en": "Sleep architecture impairment and cognitive performance in obstructive sleep apnea phenotypes and the effects of CPAP treatment.",
+      "journal": "Sleep medicine reviews",
+      "pub_date": "2026-Dec",
+      "doi": "10.1016/j.smrv.2026.102346",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42485698/",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1087079226001188/pdf",
+      "study_design": "Review synthesizing 56 entries",
+      "summary_ar": "استعرضت هذه المراجعة 56 دراسة حول تأثير obstructive sleep apnea (OSA) في sleep architecture والأداء المعرفي، ضمن خمسة محاور تشمل COMISA وREM-OSA وCPAP. ارتبطت زيادة النوم الخفيف وانخفاض Slow-Wave sleep وREM sleep بضعف attention وmemory وexecutive functions. قد يشكو مرضى OSA الشديد من صعوبات معرفية رغم نتائج طبيعية في الفحوص الموضوعية، ما يدعم الانتباه إلى الشكاوى الذاتية والتقييم المبكر. شملت الفئات الأكثر عرضة COMISA، المرتبط بـ hyperarousal وقصر total sleep time، وREM-OSA، المرتبط بضعف verbal memory وبقابلية معرفية أعلى لدى حاملي APOE ε4. وصفت دراسات neuroimaging اضطراب اتصال hippocampus وتنظيم Default Mode Network، إلى جانب تغيرات white matter مرتبطة بـ hypoxia. ارتبط CPAP بتحسن sleep architecture وبعض المجالات المعرفية، لكن التعافي متفاوت وقد لا يكون كاملاً. تؤكد النتائج أن polysomnography قد تقدم معلومات سريرية تتجاوز apnea-hypopnea index، مع أهمية الالتزام المستمر بالعلاج.",
+      "summary_en": "This review synthesized 56 entries on OSA, sleep architecture, cognition, and CPAP across five topics, including COMISA and REM-OSA.\nLighter sleep and reduced Slow-Wave and REM sleep were associated with deficits in attention, memory, and executive functions.\nPatients with severe OSA may report cognitive difficulties despite normal objective screening results, supporting attention to subjective complaints and early assessment.\nCOMISA was characterized by hyperarousal and shorter total sleep time; REM-OSA was linked to poorer verbal memory and increased vulnerability in APOE ε4 carriers.\nNeuroimaging findings included hippocampal disconnection, Default Mode Network dysregulation, and hypoxia-related white matter abnormalities.\nCPAP was associated with improvements in sleep architecture and selected cognitive domains, but recovery was variable and potentially incomplete.\nPolysomnography may provide clinically useful information beyond the apnea-hypopnea index, while sustained CPAP adherence remains important.",
+      "practice_change_ar": "عملياً، ينبغي تفسير شكاوى cognition ونتائج polysomnography إلى جانب apnea-hypopnea index، مع تشجيع CPAP دون اعتبار التحسن المعرفي مضموناً.",
+      "practice_change_en": "In practice, consider cognitive complaints and polysomnography findings alongside the apnea-hypopnea index, and encourage CPAP without assuming cognitive recovery is assured.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية على تحديد أنماط OSA التي تستفيد معرفياً أكثر من CPAP وتوجيه المتابعة وفق المخاطر الفردية.",
+      "future_impact_en": "Future studies may identify which OSA phenotypes gain the greatest cognitive benefit from CPAP and guide risk-based follow-up.",
+      "why_important_ar": "توضح المراجعة أن عبء OSA المعرفي قد لا يظهر كاملاً في apnea-hypopnea index أو الفحوص المعرفية المختصرة.",
+      "why_important_en": "The review highlights that the cognitive burden of OSA may not be fully captured by the apnea-hypopnea index or brief cognitive screening.",
+      "vs_previous_ar": "توسع المراجعة التركيز من شدة OSA الإجمالية إلى sleep architecture والأنماط الفرعية، لكنها لا تقدم دليلاً جديداً يغيّر العلاج المعياري.",
+      "vs_previous_en": "The review broadens attention from overall OSA severity to sleep architecture and phenotypes, but does not provide new evidence that changes standard treatment.",
+      "stars": 4,
+      "stars_reason_ar": "مراجعة جمعت 56 مدخلاً وتقدم تركيباً سريرياً مفيداً عن الأنماط المعرضة للخطر وتقييم cognition؛ أهميتها جيدة لكنها لا تثبت تدخلاً جديداً يغيّر الممارسة.",
+      "stars_reason_en": "This review synthesizes 56 entries and offers useful clinical context on higher-risk phenotypes and cognitive assessment; it is valuable but does not establish a new practice-changing intervention.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club because it links sleep architecture and OSA phenotypes to cognitive assessment and discusses the limits of evidence for cognitive recovery with CPAP.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية موحدة تحدد ما إذا كانت قياسات sleep architecture والأنماط الفرعية تتنبأ بتحسن cognition بعد CPAP على المدى الطويل.",
+      "research_gap_en": "Standardized prospective studies are needed to determine whether sleep architecture measures and OSA phenotypes predict long-term cognitive improvement with CPAP.",
+      "subspecialty": "sleep",
+      "audio_script_ar": "نستعرض اليوم مراجعة عن تأثير obstructive sleep apnea، أو OSA، في بنية النوم والأداء المعرفي، وعن أثر CPAP. جمعت المراجعة 56 مدخلاً، وناقشت sleep macroarchitecture وmicrostructure، إضافة إلى COMISA وREM-OSA والعلاج بـ CPAP.\n\nالخلاصة الأساسية أن التحول إلى نوم أخف، مع انخفاض Slow-Wave sleep وREM sleep، ارتبط بمشكلات في attention وmemory وexecutive functions. ومن النقاط السريرية المهمة أن بعض مرضى OSA الشديد يصفون صعوبات معرفية، حتى عندما تبدو نتائج الفحوص المعرفية الموضوعية طبيعية. لذلك لا ينبغي تجاهل الشكوى الذاتية، وقد يكون التقييم المبكر مفيداً.\n\nتسلط المراجعة الضوء على نمطين فرعيين. يرتبط COMISA، أي اجتماع insomnia وOSA، بـ hyperarousal وانخفاض total sleep time. أما REM-OSA فيرتبط بضعف verbal memory، وقد تكون القابلية المعرفية أكبر لدى حاملي APOE ε4. وتشير نتائج neuroimaging إلى hippocampal disconnection واضطراب Default Mode Network، إضافة إلى تغيرات white matter مرتبطة بـ hypoxia.\n\nارتبط CPAP بتحسن sleep architecture وبعض جوانب cognition، لكن مقدار التعافي يختلف بين الأشخاص وقد يكون غير كامل. لا تثبت هذه المراجعة أن CPAP يعكس كل التأثيرات المعرفية، لكنها تعزز أهمية الالتزام بالعلاج والمتابعة الواقعية للتوقعات.\n\nعملياً، يضيف polysomnography معلومات تتجاوز apnea-hypopnea index، ويمكن أن يساعد في فهم المخاطر إلى جانب الشكاوى المعرفية والسياق السريري. لا تدعو النتائج إلى تغيير معيار العلاج اليوم، لكنها تقدم إطاراً مفيداً لتحديد المرضى الذين قد يحتاجون إلى اهتمام ومتابعة أكبر. وتبقى الحاجة قائمة إلى دراسات مستقبلية موحدة لتحديد أي الأنماط تتنبأ بأفضل تحسن معرفي مع CPAP على المدى الطويل.",
+      "audio_script_en": "Today we are reviewing an article on how obstructive sleep apnea, or OSA, affects sleep architecture and cognitive performance, and what is known about CPAP treatment. The review synthesized 56 entries and covered sleep macroarchitecture and microstructure, COMISA, REM-OSA, and CPAP.\n\nThe central finding is that a shift toward lighter sleep and reductions in Slow-Wave sleep and REM sleep are associated with difficulties in attention, memory, and executive functions. An important clinical point is that some patients with severe OSA report cognitive problems even when objective cognitive screening appears normal. Subjective complaints therefore should not be dismissed, and early assessment may be useful.\n\nThe review highlights two potentially vulnerable phenotypes. COMISA, the coexistence of insomnia and OSA, is associated with hyperarousal and reduced total sleep time. REM-OSA is linked to poorer verbal memory, with potentially greater cognitive vulnerability in APOE ε4 carriers. Neuroimaging studies describe hippocampal disconnection and Default Mode Network dysregulation, as well as hypoxia-related white matter abnormalities.\n\nCPAP was associated with improvements in sleep architecture and selected cognitive domains. However, the degree of recovery varies, and it may be incomplete. The review does not establish that CPAP reverses all cognitive effects, but it reinforces the value of sustained adherence and realistic follow-up.\n\nFor practice, polysomnography may add clinically relevant information beyond the apnea-hypopnea index, considered alongside cognitive complaints and the broader clinical picture. These findings do not change standard treatment today, but they offer a useful framework for recognizing patients who may warrant closer attention. Further standardized studies are needed to determine which phenotypes predict long-term cognitive benefit from CPAP.",
+      "mcq": [
+        {
+          "q_ar": "ما التغيرات في sleep architecture التي ارتبطت بضعف cognition في المراجعة؟",
+          "q_en": "Which sleep architecture changes were associated with cognitive deficits in the review?",
+          "options_ar": [
+            "أ) زيادة REM sleep وSlow-Wave sleep",
+            "ب) زيادة النوم الخفيف وانخفاض Slow-Wave وREM sleep",
+            "ج) انخفاض النوم الخفيف فقط",
+            "د) زيادة total sleep time دون تغير مراحل النوم"
+          ],
+          "options_en": [
+            "A) Increased REM sleep and Slow-Wave sleep",
+            "B) More light sleep and reduced Slow-Wave and REM sleep",
+            "C) Reduced light sleep only",
+            "D) Increased total sleep time without changes in sleep stages"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط التحول نحو النوم الخفيف وانخفاض Slow-Wave وREM sleep بضعف attention وmemory وexecutive functions.",
+          "explanation_en": "A shift toward lighter sleep and reductions in Slow-Wave and REM sleep were associated with deficits in attention, memory, and executive functions."
+        },
+        {
+          "q_ar": "ما السمة المرتبطة بـ COMISA وفق المراجعة؟",
+          "q_en": "Which feature was associated with COMISA in the review?",
+          "options_ar": [
+            "أ) Hyperarousal وانخفاض total sleep time",
+            "ب) زيادة REM sleep وتحسن verbal memory",
+            "ج) غياب اضطراب النوم",
+            "د) تحسن cognition المؤكد دون علاج"
+          ],
+          "options_en": [
+            "A) Hyperarousal and reduced total sleep time",
+            "B) Increased REM sleep and improved verbal memory",
+            "C) Absence of sleep disturbance",
+            "D) Certain cognitive improvement without treatment"
+          ],
+          "answer": 0,
+          "explanation_ar": "وُصف COMISA بأنه يرتبط بـ hyperarousal وقصر total sleep time.",
+          "explanation_en": "COMISA was described as being associated with hyperarousal and shorter total sleep time."
+        },
+        {
+          "q_ar": "أي عبارة تلخص أثر CPAP على cognition وفق المراجعة؟",
+          "q_en": "Which statement best summarizes the review's findings on CPAP and cognition?",
+          "options_ar": [
+            "أ) لا يرتبط بأي تغير في النوم أو cognition",
+            "ب) يعيد cognition بالكامل لدى جميع المرضى",
+            "ج) يرتبط بتحسن بعض المجالات، مع تعافٍ متفاوت وربما غير كامل",
+            "د) يفيد REM-OSA فقط ولا يؤثر في sleep architecture"
+          ],
+          "options_en": [
+            "A) It is associated with no changes in sleep or cognition",
+            "B) It fully restores cognition in all patients",
+            "C) It is associated with improvement in selected domains, with variable and potentially incomplete recovery",
+            "D) It benefits only REM-OSA and does not affect sleep architecture"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبط CPAP بتحسن sleep architecture وبعض المجالات المعرفية، لكن التحسن يختلف بين الأفراد وقد لا يكتمل.",
+          "explanation_en": "CPAP was associated with improvements in sleep architecture and selected cognitive domains, but recovery varies and may be incomplete."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026120101",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-01",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز عن تعاون يركز على توفير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ويشير الإعلان إلى مسعى لدمج عروض الشركتين، لكن التقرير المتاح لا يحدد المنتجات أو التقنيات التي سيشملها التعاون. كما لا يورد تفاصيل عن موعد الإطلاق أو الشروط التجارية أو النتائج السريرية المتوقعة.",
+      "summary_en": "Medtronic and Karl Storz announced a collaboration focused on integrated surgical solutions for ear, nose and throat care. The announcement signals an effort to bring the companies’ offerings together, but the available report does not specify which products or technologies will be included. It also provides no details on launch timing, commercial terms or expected clinical outcomes.",
+      "practice_change_ar": "في الوقت الراهن، لا يحدد الإعلان منتجات أو مسارات عمل بعينها، لذا لا يُتوقع أن يغيّر الممارسة السريرية فوراً.",
+      "practice_change_en": "For now, the announcement does not identify specific products or workflows, so surgeons should not expect an immediate change to clinical practice.",
+      "future_impact_ar": "قد يشير هذا التعاون إلى توجه نحو حلول أكثر تكاملاً لغرف عمليات الأنف والأذن والحنجرة، على أن يتوقف أثره العملي على المنتجات والأدلة وتوافرها لاحقاً.",
+      "future_impact_en": "The partnership may point toward more integrated ENT operating-room solutions, with its practical impact dependent on the products, evidence and availability that follow.",
+      "why_important_ar": "إذا أفضى التعاون إلى أنظمة متوافقة، فقد يسهّل دمج المعدات في غرف عمليات الأنف والأذن والحنجرة، لكن لم يُعلن حتى الآن عن فائدة سريرية.",
+      "why_important_en": "If the collaboration produces compatible systems, it could simplify equipment integration in ENT operating rooms, although no clinical benefit has yet been reported.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يهم مشتري الأجهزة، لكن تفاصيل المنتجات والأثر السريري غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر تجاري يهم قطاع الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز عن تعاون يهدف إلى تطوير حلول جراحية متكاملة. الإعلان يشير إلى جمع عروض الشركتين ضمن حلول مترابطة، لكن المعلومات المنشورة لا توضح حتى الآن الأجهزة أو التقنيات التي ستدخل في هذا التعاون. كما لا تتوافر تفاصيل عن موعد طرح الحلول أو شروطها التجارية، ولم تُذكر نتائج سريرية أو فوائد محددة للمرضى. بالنسبة إلى الجرّاحين، لا يعني ذلك تغييراً فورياً في الممارسة أو اختيار المعدات؛ لكن نجاح التعاون في توفير أنظمة متوافقة قد يساعد مستقبلاً على تبسيط تجهيز غرف العمليات. وسيعتمد الأثر الفعلي على المنتجات التي ستُطرح، والأدلة التي تدعمها، ومدى توافرها للمؤسسات الصحية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120102",
+      "title_ar": "شركات رائدة في مجال الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-01",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider عرضًا عامًا يسلّط الضوء على شركات تعمل على ابتكار التكنولوجيا الطبية في مجال الأنف والأذن والحنجرة. ولا يحدد العنوان المتاح أسماء شركات أو منتجات أو تطورات بعينها. كما لا يتضمن معلومات عن استحواذ أو دعوى قضائية أو تحرك في الأسهم أو قرار تنظيمي. لذا يشير الخبر إلى نشاط في القطاع من دون إثبات حدوث تغيير محدد في الممارسة السريرية.",
+      "summary_en": "SNS Insider published an overview highlighting companies involved in medical technology innovation for the ENT field. The available headline does not identify specific companies, products, or developments. It also provides no details of an acquisition, lawsuit, stock move, or regulatory decision. The item therefore signals industry activity but does not establish a particular change in clinical practice.",
+      "practice_change_ar": "لا تدعم المعلومات المحدودة في العنوان أي تغيير فوري في الممارسة السريرية.",
+      "practice_change_en": "No immediate change to clinical practice is supported by the limited information in the headline.",
+      "future_impact_ar": "يلزم الاطلاع على منتجات محددة وأدلة من الدراسات السريرية أو إعلانات الجهات التنظيمية لتقييم احتمال تأثير هذه الابتكارات في رعاية الأنف والأذن والحنجرة.",
+      "future_impact_en": "Specific products and evidence from clinical studies or regulatory announcements will be needed to assess whether these innovations could affect ENT care.",
+      "why_important_ar": "قد يشير الخبر إلى استمرار تطوير التقنيات، لكنه لا يقدم أدلة بشأن الفعالية السريرية أو التوافر أو نتائج المرضى.",
+      "why_important_en": "The item may point to ongoing technology development, but it gives no evidence about clinical effectiveness, availability, or patient outcomes.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية السريرية غير واضحة لأن العنوان لا يورد تطورًا محددًا أو بيانات قابلة للتقييم.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول عنوان نشرته SNS Insider شركات رائدة يُقال إنها تقود الابتكار في التكنولوجيا الطبية بمجال الأنف والأذن والحنجرة. لكن المعلومات المتاحة هنا تقتصر على العنوان، ولا تحدد الشركات أو التقنيات المعنية، ولا تعرض بيانات سريرية أو قرارات تنظيمية أو صفقات تجارية. لذلك لا يمكن استنتاج أن جهازًا جديدًا أصبح متاحًا أو أن ممارسات الأطباء ينبغي أن تتغير. بالنسبة لاختصاصيي الأنف والأذن والحنجرة، تظل أهمية الخبر محدودة إلى أن تتوفر تفاصيل عن المنتجات وأدائها وسلامتها، أو أدلة على أثرها في نتائج المرضى. سنحتاج إلى متابعة مصادر أكثر تحديدًا لتقييم أي تطور محتمل.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120103",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Receives CE Mark for Stealth AXiS Robotic Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-01",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصتها الروبوتية Stealth AXiS للاستخدام في جراحات الأنف والأذن والحنجرة، وفقًا لموقع MassDevice. وتتيح العلامة للشركة تسويق المنصة في الأسواق الأوروبية المعنية، مع مراعاة المتطلبات المحلية. ولا يحدد التقرير الإجراءات التخصصية التي تشملها المنصة أو يقدم بيانات عن النتائج السريرية. ويتعلق الإعلان بالترخيص في السوق الأوروبية، وليس بموافقة إدارة الغذاء والدواء الأمريكية.",
+      "summary_en": "Medtronic has received a CE mark for its Stealth AXiS robotic platform for use in ENT surgery, according to MassDevice. The mark allows the company to market the platform in applicable European markets, subject to local requirements. The report does not specify which ENT procedures are covered or provide clinical-outcome data. The announcement concerns European market authorization, not U.S. FDA clearance.",
+      "practice_change_ar": "قد تصبح المنصة متاحة للتقييم أمام جراحي الأنف والأذن والحنجرة في أوروبا، لكن ينبغي التحقق من الإجراءات المقصودة وتوافرها محليًا والأدلة السريرية قبل التفكير في استخدامها.",
+      "practice_change_en": "ENT surgeons in Europe may see the platform become available for evaluation, but they should confirm its intended procedures, local availability, and evidence before considering adoption.",
+      "future_impact_ar": "سيتوقف انتشار المنصة سريريًا على الاستطبابات المحددة والأدلة الداعمة والتوافر ومدى اندماجها في سير العمل الجراحي للتخصص.",
+      "future_impact_en": "The platform’s clinical uptake will depend on its specific indications, supporting evidence, availability, and integration into ENT surgical workflows.",
+      "why_important_ar": "تمثل علامة CE محطة تنظيمية قد توسّع إتاحة التقنية الروبوتية في تخصص الأنف والأذن والحنجرة، لكنها لا تثبت بحد ذاتها تحسن نتائج المرضى.",
+      "why_important_en": "The CE mark is a regulatory milestone that may broaden access to robotic technology in ENT, but it does not by itself establish improved patient outcomes.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي مهم قد يتيح تقنية روبوتية جديدة في أوروبا، لكن تفاصيل الاستخدام والأدلة السريرية غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصتها الروبوتية Stealth AXiS على علامة CE للاستخدام في جراحات الأنف والأذن والحنجرة، بحسب موقع MassDevice. وتُعد هذه العلامة خطوة تنظيمية تتيح للشركة تسويق المنصة في الأسواق الأوروبية المعنية، وفق المتطلبات المحلية.\n\nبالنسبة إلى جراحي التخصص، قد يعني ذلك إتاحة منصة جديدة للتقييم في أوروبا. لكن الخبر لا يوضح الإجراءات التي ستُستخدم فيها المنصة، ولا يقدم بيانات عن نتائج المرضى أو مقارنة بينها وبين الأساليب الحالية. كما أن علامة CE لا تعني حصول الجهاز على موافقة إدارة الغذاء والدواء الأمريكية.\n\nلذلك، ينبغي أن يعتمد أي قرار بشأن استخدام المنصة على معرفة استطباباتها الدقيقة، وتوافرها محليًا، والأدلة السريرية، ومدى ملاءمتها لسير العمل في غرفة العمليات. وستتضح أهمية هذا التطور مع ظهور مزيد من المعلومات حول الاستخدامات والنتائج والخبرة العملية.",
+      "mcq": []
+    }
+  ]
+}
