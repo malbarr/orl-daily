@@ -1,0 +1,883 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T11:50:57Z",
+  "articles": [
+    {
+      "pmid": "43130022",
+      "title_ar": "Intraoperative Facial Nerve EMG Monitoring in Skull Base and Otologic Surgery: A Systematic Review.",
+      "title_en": "Intraoperative Facial Nerve EMG Monitoring in Skull Base and Otologic Surgery: A Systematic Review.",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "pub_date": "2026-Dec-03",
+      "doi": "10.1002/ohn.70527",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43130022/",
+      "pdf_url": null,
+      "study_design": "Systematic review of 40 clinical studies",
+      "summary_ar": "راجعت هذه systematic review عدد 40 دراسة سريرية عن ارتباط معايير intraoperative EMG بنتائج facial nerve بعد otologic وlateral skull base surgery. تناولت 39 دراسة skull base surgery، بينما تناولت دراسة واحدة فقط otologic surgery. كان House-Brackmann scale مقياس النتائج الأكثر استخدامًا، وشملت 29 دراسة تقييمًا مبكرًا ومتأخرًا لوظيفة facial nerve. كان stimulation threshold أكثر المعايير الإبلاغ عنها، وتلاه triggered compound muscle action potential amplitude وfree-run EMG train time وamplitude ratio. ارتبط stimulation threshold وfree-run EMG train time وA-train activity بصورة أكثر اتساقًا بنتائج facial nerve بعد الجراحة. لكن اختلاف تعريف المعايير والحدود الفاصلة، إلى جانب بعض أوجه القصور في blinding ومدة المتابعة، يحد من توحيد التفسير؛ كما أن الأدلة المتعلقة بـ otologic surgery محدودة جدًا.",
+      "summary_en": "This systematic review included 40 clinical studies evaluating intraoperative EMG parameters and postoperative facial nerve outcomes in otologic and lateral skull base surgery. Thirty-nine studies addressed skull base surgery, while only one addressed otologic surgery. The House-Brackmann scale was the most frequently used outcome measure, and 29 studies assessed both early and late facial nerve function. Stimulation threshold was the most commonly reported parameter, followed by triggered compound muscle action potential amplitude, free-run EMG train time, and amplitude ratio. Stimulation threshold, free-run EMG train time, and A-train activity were the parameters most consistently associated with postoperative outcomes. Variation in definitions and cutoffs, along with limitations in blinding and follow-up, restricts standardization; evidence specific to otologic surgery remains particularly sparse.",
+      "practice_change_ar": "لا تفرض النتائج تغييرًا فوريًا في الممارسة، لكنها تدعم استخدام stimulation threshold وfree-run EMG train time وA-train activity كمعايير مفيدة مع تفسيرها ضمن السياق السريري.",
+      "practice_change_en": "The findings do not mandate an immediate practice change, but support considering stimulation threshold, free-run EMG train time, and A-train activity as useful parameters interpreted in clinical context.",
+      "future_impact_ar": "قد يؤدي توحيد تعريفات EMG والحدود الفاصلة، مع دراسات مستقبلية في otologic surgery، إلى تحسين التنبؤ بوظيفة facial nerve بعد الجراحة.",
+      "future_impact_en": "Standardized EMG definitions and cutoffs, alongside more studies in otologic surgery, may improve prediction of postoperative facial nerve function.",
+      "why_important_ar": "تلخص الدراسة الأدلة المتاحة حول معايير intraoperative EMG المرتبطة بنتائج facial nerve، وتوضح أين تظل الأدلة غير كافية.",
+      "why_important_en": "The review consolidates evidence on intraoperative EMG parameters associated with facial nerve outcomes and identifies important evidence gaps.",
+      "vs_previous_ar": "على خلاف المعرفة السابقة المتفرقة، تجمع هذه الدراسة 40 دراسة وتقارن المعايير المستخدمة، لكنها تؤكد أن اختلاف التعريفات يمنع اعتماد cutoff موحد.",
+      "vs_previous_en": "Unlike the previously fragmented evidence, this review brings together 40 studies and compares reported parameters, while showing that inconsistent definitions prevent adoption of a unified cutoff.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review قوية التصميم ونُشرت في Otolaryngology–Head and Neck Surgery، لكنها تعتمد أساسًا على دراسات رصدية وتقدم معرفة مفيدة دون تغيير فوري للممارسة، مع تمثيل محدود جدًا لـ otologic surgery.",
+      "stars_reason_en": "This is a strong-design systematic review published in Otolaryngology–Head and Neck Surgery, but it relies mainly on observational studies and provides useful knowledge rather than an immediate practice-changing result; otologic surgery is poorly represented.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تجمع أدلة كثيرة حول intraoperative EMG، وتكشف تفاوتًا مهمًا في تعريف المعايير والحدود الفاصلة، مع فجوة واضحة في otologic surgery.",
+      "jc_reason_en": "It merits discussion because it synthesizes a substantial body of intraoperative EMG evidence, highlights important variation in parameter definitions and cutoffs, and identifies a clear evidence gap in otologic surgery.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "توجد حاجة إلى دراسات مستقبلية موحدة التعريفات، مع blinding ومتابعة كافية، وبتمثيل أكبر لـ otologic surgery.",
+      "research_gap_en": "Future studies should use standardized parameter definitions, incorporate blinding and adequate follow-up, and include substantially more otologic surgery cases.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نستعرض اليوم systematic review بعنوان Intraoperative Facial Nerve EMG Monitoring in Skull Base and Otologic Surgery. هدفت الدراسة إلى معرفة أي معايير intraoperative EMG ترتبط بنتائج facial nerve بعد الجراحة. شملت المراجعة 40 دراسة سريرية، منها 39 في skull base surgery ودراسة واحدة فقط في otologic surgery، وهو تفاوت مهم عند تفسير النتائج.\n\nكان House-Brackmann scale أكثر مقاييس النتائج شيوعًا. وقيّمت 29 دراسة الوظيفة المبكرة والمتأخرة معًا. أكثر المعايير التي جرى الإبلاغ عنها كان stimulation threshold، يليه triggered compound muscle action potential amplitude، ثم free-run EMG train time وamplitude ratio. وخلص المؤلفون إلى أن stimulation threshold وfree-run EMG train time وA-train activity كانت الأكثر اتساقًا في ارتباطها بنتائج facial nerve بعد الجراحة.\n\nمع ذلك، لا تعني هذه النتائج وجود cutoff موحد يمكن تطبيقه على كل حالة. فقد اختلفت الدراسات في تعريف المعايير وحدودها، كما وُجدت مخاوف تتعلق بغياب blinding أو قصر المتابعة في بعض الدراسات. لذلك، لا تقدم المراجعة سببًا لتغيير الممارسة فورًا، لكنها تساعد الجراحين على فهم المعايير التي قد تكون مفيدة أثناء intraoperative monitoring، مع ضرورة تفسيرها في سياق الحالة والخبرة السريرية.\n\nتُعد هذه المراجعة مهمة لأنها تجمع الأدلة وتوضح أن المجال يحتاج إلى standardization، خصوصًا في كيفية قياس EMG وتحديد cutoffs. ومن أبرز الفجوات أن الأدلة الخاصة بـ otologic surgery تكاد تكون غائبة مقارنةً بـ skull base surgery. الخطوة التالية هي إجراء دراسات مستقبلية تستخدم تعريفات موحدة، وتتضمن blinding ومتابعة كافية، وتوسع التمثيل في otologic surgery. الخلاصة: هذه مراجعة مفيدة للأطباء، لكنها تدعم تحسين البحث والتوحيد أكثر مما تفرض تغييرًا مباشرًا في الممارسة.",
+      "audio_script_en": "Today we are reviewing “Intraoperative Facial Nerve EMG Monitoring in Skull Base and Otologic Surgery.” This systematic review asked which intraoperative EMG parameters are associated with postoperative facial nerve outcomes. It included 40 clinical studies: 39 in skull base surgery and just one in otologic surgery, an important imbalance when considering how broadly the findings apply.\n\nThe House-Brackmann scale was the most frequently used outcome measure. Twenty-nine studies assessed both early and late facial nerve function. Stimulation threshold was the parameter reported most often, followed by triggered compound muscle action potential amplitude, free-run EMG train time, and amplitude ratio. The review found the most consistent associations with postoperative outcomes for stimulation threshold, free-run EMG train time, and A-train activity.\n\nThese findings do not establish a single cutoff that can be applied to every patient. Studies differed in their definitions and thresholds, and some had concerns such as absent blinding or short follow-up. The review therefore does not require an immediate change in practice. It does, however, help clinicians identify parameters that may be informative during intraoperative monitoring, while emphasizing that results need to be interpreted in the context of the case and clinical expertise.\n\nThe review matters because it consolidates the available evidence and shows that standardization is still needed, particularly for EMG measurements and cutoffs. A major evidence gap is the near absence of otologic surgery studies compared with skull base studies. Future research should use consistent definitions, include blinding and adequate follow-up, and enroll more otologic surgery cases. In summary, this is a useful review for clinicians, but its main contribution is to guide research and standardization rather than to mandate an immediate practice change.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد الدراسات التي تناولت otologic surgery في هذه systematic review؟",
+          "q_en": "How many studies in this systematic review addressed otologic surgery?",
+          "options_ar": [
+            "أ) 1",
+            "ب) 13",
+            "ج) 29",
+            "د) 39"
+          ],
+          "options_en": [
+            "A) 1",
+            "B) 13",
+            "C) 29",
+            "D) 39"
+          ],
+          "answer": 0,
+          "explanation_ar": "من أصل 40 دراسة، تناولت 39 دراسة skull base surgery ودراسة واحدة فقط otologic surgery.",
+          "explanation_en": "Of the 40 included studies, 39 addressed skull base surgery and only one addressed otologic surgery."
+        },
+        {
+          "q_ar": "ما أكثر معيار intraoperative EMG ورودًا في الدراسات المشمولة؟",
+          "q_en": "Which intraoperative EMG parameter was reported most often in the included studies?",
+          "options_ar": [
+            "أ) amplitude ratio",
+            "ب) stimulation threshold",
+            "ج) A-train activity",
+            "د) free-run EMG train time"
+          ],
+          "options_en": [
+            "A) Amplitude ratio",
+            "B) Stimulation threshold",
+            "C) A-train activity",
+            "D) Free-run EMG train time"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان stimulation threshold الأكثر ورودًا، إذ أبلغت عنه 31 دراسة.",
+          "explanation_en": "Stimulation threshold was reported most often, in 31 studies."
+        },
+        {
+          "q_ar": "ما القيد الرئيسي الذي يحد من توحيد تفسير نتائج المراجعة؟",
+          "q_en": "What is the main limitation restricting standardized interpretation of the review findings?",
+          "options_ar": [
+            "أ) عدم استخدام أي مقياس لنتائج facial nerve",
+            "ب) اقتصار جميع الدراسات على otologic surgery",
+            "ج) اختلاف تعريفات المعايير والحدود الفاصلة",
+            "د) عدم وجود دراسات سريرية بشرية"
+          ],
+          "options_en": [
+            "A) No studies used a facial nerve outcome measure",
+            "B) All studies were limited to otologic surgery",
+            "C) Parameter definitions and cutoffs varied",
+            "D) No human clinical studies were included"
+          ],
+          "answer": 2,
+          "explanation_ar": "تفاوت تعريفات معايير EMG والحدود الفاصلة يحد من standardization، كما أن بعض الدراسات لديها قيود في blinding أو مدة المتابعة.",
+          "explanation_en": "Variation in EMG parameter definitions and cutoffs limits standardization; some studies also had limitations in blinding or follow-up duration."
+        }
+      ]
+    },
+    {
+      "pmid": "43139352",
+      "title_ar": "Strategies for reducing carbon footprint using a one-stop clinic.",
+      "title_en": "Strategies for reducing carbon footprint using a one-stop clinic.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-04",
+      "doi": "10.1055/a-3018-9484",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43139352/",
+      "pdf_url": null,
+      "study_design": "Pilot prospective cohort n=21",
+      "summary_ar": "قيّمت هذه الدراسة pilot one-stop clinic بقيادة consultant في rhinology وfacial plastic surgery في مركز ENT تخصصي، وشملت 21 مريضًا جديدًا محالًا من GP. تلقى المرضى consultation حضوريًا مع investigations في اليوم نفسه، ثم virtual follow-up خلال 12 أسبوعًا. عولج أو أُخرج أو أُدرج للجراحة أكثر من 90% من المرضى خلال زيارتين. قُدّر توفير 39 موعدًا، مع انخفاض encounters الحضورية بنسبة 65% وانبعاثات السفر المرتبطة بها بنسبة 75% مقارنة بالمسارات المعتادة. أبدى جميع المرضى والموظفين الذين شملهم الاستبيان تفضيلهم لهذا النموذج، لكن الدراسة صغيرة ولم تتضمن مقارنة مضبوطة أو تقييمًا طويل الأمد.",
+      "summary_en": "This pilot evaluated a consultant-led one-stop clinic for new rhinology and facial plastic surgery referrals at a tertiary ENT centre.\nTwenty-one patients received an in-person consultation and same-day investigations, followed by virtual follow-up within 12 weeks.\nMore than 90% were treated, discharged, or listed for surgery within two appointments.\nThe model was estimated to save 39 appointments, reduce in-person encounters by 65%, and cut travel-related emissions by 75% versus standard pathways.\nAll surveyed patients and staff preferred the one-stop format, although the small cohort and absence of a controlled comparison limit certainty.",
+      "practice_change_ar": "يمكن للمراكز التي تعالج مرضى rhinology وfacial plastic surgery تجربة جمع consultation وinvestigations في زيارة واحدة مع virtual follow-up لتقليل الزيارات غير الضرورية.",
+      "practice_change_en": "Clinics managing rhinology and facial plastic surgery referrals can consider combining consultation and investigations in one visit, with virtual follow-up to reduce avoidable attendances.",
+      "future_impact_ar": "قد يدعم تطبيق النموذج على نطاق أوسع خفض انبعاثات السفر واستخدام موارد العيادات، إذا أكدت دراسات أكبر نتائجه وسلامة الرعاية.",
+      "future_impact_en": "Wider implementation could reduce travel emissions and clinic resource use if larger studies confirm the results and demonstrate safe care.",
+      "why_important_ar": "توضح الدراسة أن تنظيم مسار العيادة قد يقلل التنقل والانبعاثات دون التضحية بسهولة وصول المرضى أو رضاهم المبلغ عنه.",
+      "why_important_en": "The study suggests that clinic pathway redesign can reduce travel and emissions while maintaining reported patient and staff satisfaction.",
+      "vs_previous_ar": "بدلًا من التركيز على الانبعاثات الناتجة عن إجراءات منفردة، تقيّم الدراسة أثر تنظيم مسار outpatient care باستخدام one-stop clinic وvirtual follow-up.",
+      "vs_previous_en": "Rather than focusing on emissions from individual procedures, this study examines outpatient pathway redesign through a one-stop clinic and virtual follow-up.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة pilot cohort صغيرة من 21 مريضًا بلا مجموعة مقارنة، تقدم بيانات أولية مفيدة عن تقليل المواعيد والسفر، لكن محدودية التصميم تمنع اعتبارها دليلًا حاسمًا لتغيير الممارسة.",
+      "stars_reason_en": "A small pilot cohort of 21 patients without a comparison group provides useful preliminary data on reducing appointments and travel, but the design is insufficient for a definitive practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Sustainability and outpatient pathway redesign merit discussion, including the generalisability of the findings and the limitations of emissions estimates from a small cohort.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات أكبر ومضبوطة تقيس الانبعاثات والتكاليف والنتائج السريرية ورضا المرضى على مدى أطول، مع توضيح طريقة حساب السفر والانبعاثات.",
+      "research_gap_en": "Larger controlled studies should assess emissions, costs, clinical outcomes, and patient satisfaction over longer follow-up, while transparently reporting how travel and emissions were estimated.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نناقش اليوم دراسة بعنوان «Strategies for reducing carbon footprint using a one-stop clinic»، نُشرت في مجلة Facial Plastic Surgery. تتناول الدراسة مسألة عملية تهم عيادات ENT: كيف يمكن تقليل زيارات المرضى وانبعاثات السفر من دون إضعاف مسار الرعاية؟\n\nهذه دراسة pilot cohort شملت 21 مريضًا جديدًا أحالهم GP إلى عيادة consultant-led تجمع بين rhinology وfacial plastic surgery في مركز تخصصي. أُجري consultation حضوري، مع investigations في اليوم نفسه، ثم virtual follow-up خلال 12 أسبوعًا. أفاد الباحثون أن أكثر من 90% من المرضى عولجوا أو أُخرجوا أو أُدرجوا للجراحة خلال زيارتين. وقُدّر توفير 39 موعدًا، وانخفاض encounters الحضورية بنسبة 65%، وانبعاثات السفر بنسبة 75% مقارنة بالمسارات المعتادة. كما فضّل جميع المرضى والموظفين الذين شملهم الاستبيان هذا النموذج.\n\nما الذي تعنيه النتائج للممارسة؟ يمكن أن يكون جمع consultation وinvestigations في موعد واحد، مع استخدام virtual follow-up عند ملاءمته، خيارًا عمليًا لتقليل الزيارات المتكررة. لكنه لا يثبت وحده أن هذا المسار مناسب لكل مريض أو لكل عيادة، ولا ينبغي أن يحل محل التقييم الحضوري عندما تكون هناك حاجة سريرية إليه.\n\nقوة الدراسة أنها تقدم تطبيقًا واقعيًا لمسألة الاستدامة في outpatient care، وتربط إعادة تنظيم الخدمة بمخرجات ملموسة مثل عدد المواعيد والسفر. أما القيود الرئيسية فهي صغر العينة، وغياب مجموعة مقارنة مضبوطة، والاعتماد على تقديرات الانبعاثات وتفضيلات الاستبيان. لذلك فالثقة متوسطة: النتائج واعدة ومفيدة لتخطيط الخدمات، لكنها ليست دليلًا حاسمًا على أثر مستدام أو على التكلفة والنتائج السريرية طويلة الأمد.\n\nالخلاصة: يستحق نموذج one-stop clinic التجربة والتقييم المحلي في خدمات rhinology وfacial plastic surgery. وستحتاج الخطوة التالية إلى دراسات أكبر، ومقارنة واضحة بالمسار المعتاد، وقياس موحد للانبعاثات والتكاليف وسلامة الرعاية ورضا المرضى على مدى أطول.",
+      "audio_script_en": "Today’s article is titled “Strategies for reducing carbon footprint using a one-stop clinic,” published in Facial Plastic Surgery. It addresses a practical service question for ENT: can we reduce patient visits and travel-related emissions without compromising the pathway of care?\n\nThis pilot cohort included 21 new GP referrals to a consultant-led clinic combining rhinology and facial plastic surgery at a tertiary ENT centre. Patients had an in-person consultation and same-day investigations, followed by virtual follow-up within 12 weeks. The authors report that more than 90% were treated, discharged, or listed for surgery within two appointments. They estimated that the model saved 39 appointments, reduced in-person encounters by 65%, and cut travel-related emissions by 75% compared with standard pathways. All surveyed patients and staff preferred the one-stop format.\n\nFor practice, the findings support considering a combined consultation and investigation visit, with virtual follow-up where clinically appropriate, to reduce repeat attendances. This should not be interpreted as proof that the pathway suits every patient or clinic, and virtual review should not replace in-person assessment when clinical needs require it.\n\nThe study’s strength is its real-world focus on sustainability in outpatient care, linking service redesign to outcomes such as appointment numbers and travel. Its main limitations are the small sample, lack of a controlled comparison, and reliance on estimated emissions and survey preferences. Confidence is therefore moderate: the results are promising and useful for service planning, but they do not establish long-term effects, cost-effectiveness, or clinical outcomes.\n\nIn summary, a one-stop clinic is a reasonable model to pilot and evaluate in rhinology and facial plastic surgery services. Next steps should include larger studies with a clear comparison against standard pathways, consistent emissions measurement, and longer-term assessment of costs, safety, clinical outcomes, and patient experience.",
+      "mcq": [
+        {
+          "q_ar": "ما عدد المرضى الذين شملتهم دراسة pilot one-stop clinic؟",
+          "q_en": "How many patients were included in the pilot one-stop clinic?",
+          "options_ar": [
+            "أ) 10",
+            "ب) 21",
+            "ج) 39",
+            "د) 100"
+          ],
+          "options_en": [
+            "A) 10",
+            "B) 21",
+            "C) 39",
+            "D) 100"
+          ],
+          "answer": 1,
+          "explanation_ar": "شملت الدراسة 21 مريضًا جديدًا محالًا إلى العيادة.",
+          "explanation_en": "The study included 21 new patients referred to the clinic."
+        },
+        {
+          "q_ar": "ما الانخفاض المقدّر في travel-related carbon emissions مقارنة بالمسارات المعتادة؟",
+          "q_en": "What was the estimated reduction in travel-related carbon emissions compared with standard pathways?",
+          "options_ar": [
+            "أ) 25%",
+            "ب) 39%",
+            "ج) 65%",
+            "د) 75%"
+          ],
+          "options_en": [
+            "A) 25%",
+            "B) 39%",
+            "C) 65%",
+            "D) 75%"
+          ],
+          "answer": 3,
+          "explanation_ar": "قدّر الباحثون انخفاض انبعاثات السفر المرتبطة بالرعاية بنسبة 75%.",
+          "explanation_en": "The authors estimated a 75% reduction in travel-related emissions."
+        },
+        {
+          "q_ar": "ما أحد القيود الأساسية لهذه الدراسة؟",
+          "q_en": "What is a key limitation of this study?",
+          "options_ar": [
+            "أ) اقتصرت على animal study",
+            "ب) لم تذكر أي نتائج",
+            "ج) عينة صغيرة من دون مجموعة مقارنة مضبوطة",
+            "د) لم تتضمن مرضى ENT"
+          ],
+          "options_en": [
+            "A) It was an animal study",
+            "B) It reported no results",
+            "C) It had a small cohort without a controlled comparison group",
+            "D) It did not include ENT patients"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت الدراسة pilot cohort من 21 مريضًا ولم تتضمن مجموعة مقارنة مضبوطة، ما يحد من قوة الاستنتاجات.",
+          "explanation_en": "The pilot cohort had 21 patients and no controlled comparison group, limiting the strength of the conclusions."
+        }
+      ]
+    },
+    {
+      "pmid": "43130637",
+      "title_ar": "Arterial vascular injuries during skull base surgery: A systematic review and multicenter case series.",
+      "title_en": "Arterial vascular injuries during skull base surgery: A systematic review and multicenter case series.",
+      "journal": "Neurosurgical review",
+      "pub_date": "2026-Dec-03",
+      "doi": "10.1007/s10143-026-04647-6",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43130637/",
+      "pdf_url": null,
+      "study_design": "Systematic review of 75 studies with individual patient-level data plus multicenter retrospective case series; total n=245",
+      "summary_ar": "جمعت هذه الدراسة systematic review مع cohort متعدد المراكز لتقييم arterial injuries أثناء skull base surgery، وشملت 245 مريضًا من 75 دراسة إضافة إلى حالات من خمسة مراكز. كان internal carotid artery الوعاء الأكثر إصابة، وحدثت معظم الإصابات على شكل active arterial bleeding مع تعرف intraoperative على كثير منها. كان الجمع بين packing وendovascular therapy أكثر استراتيجيات التدبير شيوعًا، وتلقى أكثر من نصف المرضى أي نوع من endovascular therapy. بلغ mortality نحو 12%، وظهرت new neurological deficit لدى 34%، بينما تطور pseudoaneurysm لدى نحو 37% خلال متابعة وسيطها 12 شهرًا. ارتبط endoluminal reconstruction، مقارنةً بـ vessel sacrifice، بانخفاض odds حدوث new neurological deficit، لكن هذا ارتباط من تحليل ثانوي وليس دليلًا سببيًا. تؤكد النتائج أهمية الاستعداد للتعامل الفوري مع arterial injury، مع مراعاة أن اختيار التدبير يعتمد على الحالة وإمكانات المركز.",
+      "summary_en": "This systematic review and multicenter case series evaluated arterial injuries during skull base surgery, including 245 patients drawn from 75 publications and five institutions.\nThe internal carotid artery was the most frequently injured vessel, and active arterial bleeding was the dominant presentation.\nPacking combined with endovascular therapy was the most common management strategy; more than half of patients received some form of endovascular therapy.\nMortality was 12%, new neurological deficits occurred in 34%, and pseudoaneurysms developed in about 37% of patients with reported follow-up.\nEndoluminal reconstruction was associated with lower odds of new neurological deficit than vessel sacrifice in a secondary analysis.\nThese findings reinforce the need for preparedness and multidisciplinary management, but do not establish causation or a universal preferred intervention.",
+      "practice_change_ar": "لا تفرض النتائج تغييرًا فوريًا في الممارسة، لكنها تدعم التخطيط المسبق لبروتوكول طوارئ متعدد التخصصات وتوافر الوصول إلى endovascular therapy عند إجراء skull base surgery.",
+      "practice_change_en": "The findings do not mandate an immediate practice change, but support advance planning for a multidisciplinary emergency pathway and access to endovascular therapy during skull base surgery.",
+      "future_impact_ar": "قد تساعد النتائج مستقبلًا في تطوير بروتوكولات موحدة ودراسات مقارنة لتحديد المرضى الذين يستفيدون من endoluminal reconstruction بدلًا من vessel sacrifice.",
+      "future_impact_en": "The findings may inform standardized protocols and comparative studies to identify patients who benefit from endoluminal reconstruction rather than vessel sacrifice.",
+      "why_important_ar": "توضح الدراسة أن arterial injury النادرة في skull base surgery قد تؤدي إلى مضاعفات عصبية ووفيات مهمة، وتقدم تقديرات مجمعة للمخاطر والتدبير.",
+      "why_important_en": "The study shows that rare arterial injuries during skull base surgery carry substantial neurological morbidity and mortality, and provides pooled estimates of outcomes and management.",
+      "vs_previous_ar": "تضيف الدراسة تجميعًا واسعًا لبيانات المرضى الفردية من الأدبيات وسلسلة متعددة المراكز، مع مقارنة ارتباطية بين endoluminal reconstruction وvessel sacrifice.",
+      "vs_previous_en": "The study adds a large patient-level synthesis of published cases and a multicenter series, including an observational comparison of endoluminal reconstruction and vessel sacrifice.",
+      "stars": 4,
+      "stars_reason_ar": "تستند الدراسة إلى systematic review وبيانات 245 مريضًا، ما يوفر تجميعًا مفيدًا لحالة نادرة وخطيرة؛ لكن الأدلة مستمدة أساسًا من تقارير وسلاسل استعادية ولا تثبت أفضلية سببية لتدبير بعينه.",
+      "stars_reason_en": "This systematic review and 245-patient dataset provide useful evidence on a rare, high-consequence event; however, the evidence is largely retrospective and does not establish causal superiority of a particular treatment.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسب للنقاش لأنه يجمع بيانات نادرة عن مضاعفة كارثية ويقارن نتائج استراتيجيات التدبير، مع ضرورة مناقشة التحيزات والقيود الناتجة عن تقارير الحالات.",
+      "jc_reason_en": "Suitable for journal club because it synthesizes rare data on a catastrophic complication and compares management outcomes, while prompting discussion of case-report bias and other limitations.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تلزم دراسات مستقبلية متعددة المراكز ذات تعريفات موحدة ومتابعة طويلة لتقييم النتائج ومقارنة endoluminal reconstruction وvessel sacrifice مع ضبط شدة الإصابة.",
+      "research_gap_en": "Prospective multicenter studies with standardized definitions and long-term follow-up are needed to compare endoluminal reconstruction with vessel sacrifice while accounting for injury severity.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نستعرض اليوم دراسة عن arterial vascular injuries أثناء skull base surgery، وهي مضاعفة نادرة لكنها قد تكون كارثية. جمعت الدراسة systematic review لبيانات المرضى الفردية مع سلسلة استعادية من خمسة مراكز. شملت النتائج 245 مريضًا، مستخلصين من 75 دراسة منشورة إضافة إلى حالات المراكز المشاركة.\n\nكان internal carotid artery الوعاء المصاب الأكثر شيوعًا، إذ شكّل نحو 86% من الإصابات المسجلة. ظهر معظم المرضى بنزف شرياني نشط، وكان التعرف على الإصابة أثناء العملية شائعًا. من استراتيجيات العلاج، كان الجمع بين packing وendovascular therapy الأكثر استخدامًا، وتلقى قرابة 56% من المرضى نوعًا من endovascular therapy.\n\nمع ذلك، بقي العبء السريري كبيرًا: بلغ mortality نحو 12%، وسُجلت new neurological deficit لدى نحو 34%، كما تطور pseudoaneurysm لدى قرابة 37% من المرضى الذين توفرت لهم بيانات متابعة. كان وسيط المتابعة 12 شهرًا. في تحليل ثانوي، ارتبط endoluminal reconstruction بانخفاض odds حدوث new neurological deficit مقارنةً بـ vessel sacrifice. ينبغي تفسير ذلك كارتباط، لا كإثبات أن reconstruction يسبب نتائج أفضل؛ فقد تؤثر شدة الإصابة واختيار المرضى في المقارنة.\n\nما الذي يعنيه هذا للجراح؟ لا تقدم الدراسة سببًا لتغيير كل إجراء أو اختيار تدخل واحد لكل إصابة. لكنها تدعم الاستعداد المسبق، والتدريب على الاستجابة للنزف، والتنسيق بين فرق skull base surgery وendovascular therapy، ووضع مسار واضح للتعامل مع pseudoaneurysm والمتابعة. تكمن قوة المقال في جمع معلومات عن حدث نادر يصعب دراسته، بينما تحده الطبيعة الاستعادية والاعتماد على تقارير الحالات. الخطوة البحثية التالية هي دراسات متعددة المراكز ببروتوكولات موحدة تقارن خيارات العلاج مع مراعاة شدة الإصابة. الخلاصة: هذه قراءة مهمة لجراحي skull base، ومعلومة مفيدة للتخطيط، لكنها لا تثبت وحدها أفضلية علاجية قاطعة.",
+      "audio_script_en": "Today we are reviewing arterial vascular injuries during skull base surgery, a rare complication with potentially catastrophic consequences. The authors combined a systematic review of published patient-level data with a retrospective multicenter case series from five institutions. The analysis included 245 patients, drawn from 75 studies as well as the participating centers.\n\nThe internal carotid artery was the most frequently injured vessel, accounting for about 86% of reported injuries. Active arterial bleeding was the leading presentation, and intraoperative recognition was common. The most frequent composite management approach combined packing with endovascular therapy. Overall, approximately 56% of patients received some form of endovascular treatment.\n\nDespite treatment, outcomes remained serious. Mortality was about 12%, new neurological deficits occurred in roughly 34%, and pseudoaneurysm developed in about 37% of patients with available follow-up. Median follow-up was 12 months. In a secondary analysis, endoluminal reconstruction was associated with lower odds of new neurological deficit than vessel sacrifice. This is an association, not proof that reconstruction causes better outcomes; injury severity and treatment selection may influence the comparison.\n\nFor clinicians, the study does not require a universal change in operative management or identify one best intervention for every injury. It does reinforce the importance of preparation: teams should have a clear response to arterial bleeding, coordination between skull base and endovascular specialists, and a plan for detecting and following pseudoaneurysms. A major strength is the synthesis of data on an uncommon event that is difficult to study prospectively. Important limitations include retrospective evidence and reliance on case reports and case series. Future multicenter studies using consistent definitions and longer follow-up should compare treatment strategies while accounting for injury severity. In short, this is worthwhile reading for skull base teams and supports preparedness, but it does not establish definitive treatment superiority.",
+      "mcq": [
+        {
+          "q_ar": "ما الوعاء الذي تعرض للإصابة في أغلب الحالات؟",
+          "q_en": "Which vessel was injured most often?",
+          "options_ar": [
+            "أ) vertebral artery",
+            "ب) internal carotid artery",
+            "ج) basilar artery",
+            "د) external carotid artery"
+          ],
+          "options_en": [
+            "A) Vertebral artery",
+            "B) Internal carotid artery",
+            "C) Basilar artery",
+            "D) External carotid artery"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان internal carotid artery الوعاء الأكثر إصابة، وشكّل نحو 86% من الإصابات المسجلة.",
+          "explanation_en": "The internal carotid artery was the most frequently injured vessel, accounting for about 86% of reported injuries."
+        },
+        {
+          "q_ar": "أي نتيجة ارتبطت بـ endoluminal reconstruction مقارنةً بـ vessel sacrifice في التحليل الثانوي؟",
+          "q_en": "What outcome was associated with endoluminal reconstruction compared with vessel sacrifice in the secondary analysis?",
+          "options_ar": [
+            "أ) انخفاض odds حدوث new neurological deficit",
+            "ب) ارتفاع mortality",
+            "ج) انخفاض حدوث pseudoaneurysm إلى الصفر",
+            "د) عدم الحاجة إلى متابعة"
+          ],
+          "options_en": [
+            "A) Lower odds of new neurological deficit",
+            "B) Higher mortality",
+            "C) Elimination of pseudoaneurysm",
+            "D) No need for follow-up"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط endoluminal reconstruction بانخفاض odds حدوث new neurological deficit، لكن النتيجة ارتباطية ولا تثبت السببية.",
+          "explanation_en": "Endoluminal reconstruction was associated with lower odds of new neurological deficit, but the observational finding does not establish causation."
+        },
+        {
+          "q_ar": "ما القيد الأساسي عند تفسير مقارنة خيارات التدبير؟",
+          "q_en": "What is a key limitation when interpreting comparisons between management strategies?",
+          "options_ar": [
+            "أ) الدراسة اقتصرت على animal models",
+            "ب) لا تتضمن أي بيانات عن النتائج",
+            "ج) الأدلة استعادية ومعرضة لتحيز اختيار المرضى وشدة الإصابة",
+            "د) حجم العينة أقل من عشرة مرضى"
+          ],
+          "options_en": [
+            "A) The study included only animal models",
+            "B) It reported no outcome data",
+            "C) The evidence is retrospective and susceptible to treatment-selection and injury-severity bias",
+            "D) The sample included fewer than ten patients"
+          ],
+          "answer": 2,
+          "explanation_ar": "تعتمد الدراسة إلى حد كبير على تقارير وسلاسل استعادية، لذلك قد تؤثر شدة الإصابة واختيار العلاج في المقارنات المرصودة.",
+          "explanation_en": "The evidence relies largely on retrospective reports and series, so injury severity and treatment selection may confound observed comparisons."
+        }
+      ]
+    },
+    {
+      "pmid": "43139516",
+      "title_ar": "[Clinical efficacy analysis of endoscopic management for craniovertebral junction chordomas]",
+      "title_en": "[Clinical efficacy analysis of endoscopic management for craniovertebral junction chordomas]",
+      "journal": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
+      "pub_date": "2026-Dec-04",
+      "doi": "10.3760/cma.j.cn115330-20260527-00297",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43139516/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=35",
+      "summary_ar": "حللت هذه الدراسة بأثر رجعي نتائج 35 مريضًا لديهم ventral craniovertebral junction (CVJ) chordoma خضعوا لجراحة endoscopic transnasal أو transoral بين 2020 و2025. اختير النهج وفق علاقة الورم بـ hard palate line، وشملت الإجراءات 17 عملية transnasal و10 transoral و8 عمليات combined transnasal-transoral. تحقق subtotal أو near-total resection لدى 31 مريضًا (88.57%)، بينما اقتصر الاستئصال على partial resection لدى 4 بسبب قرب الورم من vertebrobasilar artery أو مخاطر وظيفية أشار إليها intraoperative neurophysiological monitoring (IONM). احتاج 13 مريضًا إلى prophylactic tracheostomy، بينما تطلب occipitocervical fixation مريضان فقط. شملت المضاعفات حالة واحدة من cerebrospinal fluid leak مع intracranial infection وحالتين من cranial nerve deficits جديدة. خلال متابعة وسيطها 38 شهرًا، لم يحدث tumor progression لدى 30 مريضًا، بينما احتاج 5 إلى reoperation، وكانت نتائج Glasgow Outcome Scale لدى الجميع IV–V.",
+      "summary_en": "This retrospective case series evaluated 35 patients with ventral craniovertebral junction (CVJ) chordomas treated using endoscopic transnasal or transoral surgery between 2020 and 2025. Approach selection was based on the tumor’s relationship to the hard palate line: 17 patients had a transnasal approach, 10 a transoral approach, and 8 a combined approach. Subtotal or near-total resection was achieved in 31 patients (88.57%); four underwent partial resection because of vertebrobasilar artery proximity or functional risk identified with intraoperative neurophysiological monitoring (IONM). Prophylactic tracheostomy was used in 13 patients, and two required occipitocervical fixation. Complications included one cerebrospinal fluid leak with intracranial infection and two new cranial nerve deficits. At a median follow-up of 38 months, 30 patients had no tumor progression, five required reoperation, and all had a Glasgow Outcome Scale score of IV–V.",
+      "practice_change_ar": "تدعم النتائج استخدام التخطيط التشريحي الدقيق وتقييم airway وspinal stability وIONM عند اختيار نهج endoscopic، لكنها لا تبرر تغييرًا عامًا في الممارسة بسبب تصميم الدراسة المحدود.",
+      "practice_change_en": "The findings support careful anatomic planning, airway and spinal-stability assessment, and IONM when selecting an endoscopic approach, but do not justify a broad practice change given the limited study design.",
+      "future_impact_ar": "قد تساعد دراسات متعددة المراكز ذات مقارنة مباشرة ومتابعة أطول في تحديد أفضل اختيار للنهج ومخاطر recurrence والحاجة إلى fixation.",
+      "future_impact_en": "Multicenter comparative studies with longer follow-up could clarify optimal approach selection, recurrence risk, and the need for fixation.",
+      "why_important_ar": "تقدم السلسلة نتائج سريرية وتفاصيل عملية عن إدارة airway والمحافظة على الاستقرار لدى مرضى chordoma نادر ومعقد في CVJ.",
+      "why_important_en": "This series provides clinical outcomes and practical details on airway management and stability preservation for a rare, complex CVJ chordoma population.",
+      "vs_previous_ar": "تضيف هذه الدراسة خبرة سريرية حديثة عن توزيع النهج عبر transnasal وtransoral، لكنها لا تقارنها مباشرةً بالجراحة المفتوحة أو تثبت تفوق نهج بعينه.",
+      "vs_previous_en": "The study adds recent clinical experience across transnasal and transoral approaches but does not directly compare them with open surgery or establish superiority of one approach.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective case series متوسطة الحجم (n=35) في مجال skull base تقدم نتائج مفيدة وبيانات عن airway وstability، لكن غياب مجموعة مقارنة ومحدودية عدد المرضى يمنعان استنتاجًا قويًا يغيّر الممارسة.",
+      "stars_reason_en": "This moderate-sized retrospective case series (n=35) in skull-base surgery offers useful outcome and airway/stability data, but the lack of a comparator and limited sample size prevent strong practice-changing conclusions.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because of the challenging approach selection, airway management, and balance between extent of resection and functional risk in CVJ chordoma.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تلزم دراسات مقارنة متعددة المراكز لتقييم النتائج طويلة الأمد وrecurrence والمضاعفات بحسب النهج الجراحي، مع توضيح معايير tracheostomy وoccipitocervical fixation.",
+      "research_gap_en": "Multicenter comparative studies are needed to assess long-term outcomes, recurrence, and complications by surgical approach and to define criteria for tracheostomy and occipitocervical fixation.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نراجع اليوم دراسة سريرية عن الجراحة endoscopic لمرضى ventral craniovertebral junction chordoma، وهي أورام نادرة ومعقدة تتطلب موازنة دقيقة بين إزالة الورم والحفاظ على الوظيفة والاستقرار. الدراسة retrospective، وشملت 35 مريضًا عولجوا في مركز واحد بين عامي 2020 و2025. اختير النهج بحسب علاقة الورم بـ hard palate line: استخدم الفريق transnasal لدى 17 مريضًا، وtransoral لدى 10، ونهجًا مشتركًا لدى 8.\n\nكان subtotal أو near-total resection ممكنًا لدى 31 مريضًا، أي نحو 89%. أما أربعة مرضى فخضعوا لـ partial resection بسبب قرب الورم من vertebrobasilar artery أو مخاطر وظيفية رصدها intraoperative neurophysiological monitoring. هذه نقطة مهمة: السعي إلى الاستئصال الأوسع لا ينبغي أن يتغلب على حماية الأوعية والوظيفة العصبية. كما أجرى الفريق prophylactic tracheostomy لدى 13 مريضًا بسبب توقع صعوبات airway، ولم يحتج إلى occipitocervical fixation سوى مريضين.\n\nشملت المضاعفات cerebrospinal fluid leak واحدة مع intracranial infection، وحالتين من cranial nerve deficits جديدة. خلال متابعة وسيطها 38 شهرًا، لم يظهر progression لدى 30 مريضًا، بينما احتاج خمسة إلى reoperation. حقق جميع المرضى Glasgow Outcome Scale من IV إلى V.\n\nما الذي تعنيه النتائج للممارسة؟ إنها تدعم التخطيط التشريحي الدقيق، ووضع خطة airway قبل العملية، وتقييم spinal stability، واستخدام IONM عند توفره. لكنها لا تثبت أن نهجًا بعينه أفضل، لأن الدراسة بلا مجموعة مقارنة ومن مركز واحد، كما أن حجمها محدود. لذلك فإن الثقة متوسطة، ولا نعدها دليلًا يغيّر الممارسة وحده. تستحق الدراسة نقاش journal club بسبب صعوبة هذه الجراحات والقرارات المتعلقة بمدى الاستئصال والتهوية والتثبيت. وتبقى الحاجة قائمة إلى دراسات متعددة المراكز ومتابعة أطول لتحديد recurrence والنتائج بحسب النهج الجراحي.",
+      "audio_script_en": "Today we review a clinical series on endoscopic surgery for ventral craniovertebral junction chordoma, a rare and technically demanding disease where tumor removal must be balanced against neurologic function and spinal stability. This was a retrospective, single-center study of 35 patients treated from 2020 through 2025. The team selected the approach according to the tumor’s relationship to the hard palate line: 17 patients underwent transnasal surgery, 10 transoral surgery, and 8 a combined approach.\n\nSubtotal or near-total resection was achieved in 31 patients, approximately 89%. Four had partial resection because the tumor was closely related to the vertebrobasilar artery or because intraoperative neurophysiological monitoring indicated functional risk. This illustrates an important surgical principle: pursuing a more extensive resection should not override protection of major vessels and neurologic function. Prophylactic tracheostomy was performed in 13 patients because of anticipated airway compromise, while only two required occipitocervical fixation.\n\nComplications included one cerebrospinal fluid leak complicated by intracranial infection and two new cranial nerve deficits. At a median follow-up of 38 months, 30 patients had no tumor progression and five underwent reoperation. All patients had a Glasgow Outcome Scale score of IV or V.\n\nFor clinical practice, the findings support detailed anatomic planning, a deliberate perioperative airway strategy, assessment of spinal stability, and use of IONM when available. However, they do not establish that one approach is superior. The study is small, retrospective, and lacks a comparison group, so confidence is moderate and it should not independently change standard practice. It is suitable for journal-club discussion because it highlights difficult decisions about approach, extent of resection, airway management, and fixation. Larger multicenter studies with longer follow-up are needed to compare recurrence and functional outcomes across approaches and to clarify indications for tracheostomy and fixation.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد المرضى الذين حققوا subtotal أو near-total resection؟",
+          "q_en": "How many patients achieved subtotal or near-total resection?",
+          "options_ar": [
+            "أ) 17",
+            "ب) 22",
+            "ج) 31",
+            "د) 35"
+          ],
+          "options_en": [
+            "A) 17",
+            "B) 22",
+            "C) 31",
+            "D) 35"
+          ],
+          "answer": 2,
+          "explanation_ar": "حقق 31 من أصل 35 مريضًا subtotal أو near-total resection، بنسبة 88.57%.",
+          "explanation_en": "Thirty-one of the 35 patients achieved subtotal or near-total resection, corresponding to 88.57%."
+        },
+        {
+          "q_ar": "ما العامل الذي استُخدم أساسًا لاختيار النهج الجراحي؟",
+          "q_en": "What was the principal factor used to select the surgical approach?",
+          "options_ar": [
+            "أ) عمر المريض",
+            "ب) علاقة الآفة بـ hard palate line",
+            "ج) حجم الورم وحده",
+            "د) وجود cranial nerve deficit قبل العملية"
+          ],
+          "options_en": [
+            "A) Patient age",
+            "B) The lesion’s relationship to the hard palate line",
+            "C) Tumor size alone",
+            "D) Presence of a preoperative cranial nerve deficit"
+          ],
+          "answer": 1,
+          "explanation_ar": "اختير النهج وفق العلاقة التشريحية بين الآفة وhard palate line.",
+          "explanation_en": "The approach was selected according to the anatomic relationship between the lesion and the hard palate line."
+        },
+        {
+          "q_ar": "أي عبارة تصف على نحو أدق تفسير نتائج هذه الدراسة؟",
+          "q_en": "Which statement best describes how these findings should be interpreted?",
+          "options_ar": [
+            "أ) تثبت أن transnasal أفضل من transoral",
+            "ب) تدعم جدوى النهج لدى مرضى مختارين، لكنها لا تثبت تفوق نهج بسبب غياب المقارنة",
+            "ج) تثبت عدم الحاجة إلى تقييم airway",
+            "د) تثبت أن occipitocervical fixation ضروري لجميع المرضى"
+          ],
+          "options_en": [
+            "A) They prove that transnasal surgery is superior to transoral surgery",
+            "B) They support feasibility in selected patients but do not establish approach superiority because there was no comparator",
+            "C) They establish that airway assessment is unnecessary",
+            "D) They prove that all patients require occipitocervical fixation"
+          ],
+          "answer": 1,
+          "explanation_ar": "الدراسة retrospective ومن مركز واحد ولا تتضمن مجموعة مقارنة، لذلك تقدم خبرة مفيدة لكنها لا تثبت تفوق نهج أو تغييرًا عامًا للممارسة.",
+          "explanation_en": "The single-center retrospective study had no comparison group; it offers useful experience but cannot establish approach superiority or a broad practice change."
+        }
+      ]
+    },
+    {
+      "pmid": "43131053",
+      "title_ar": "Safety and Complications After Hyaluronic Acid Laryngeal Injection Augmentation.",
+      "title_en": "Safety and Complications After Hyaluronic Acid Laryngeal Injection Augmentation.",
+      "journal": "JAMA otolaryngology-- head & neck surgery",
+      "pub_date": "2026-Dec-03",
+      "doi": "10.1001/jamaoto.2026.3869",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43131053/",
+      "pdf_url": null,
+      "study_design": "Retrospective cross-sectional medical record review; 874 patients, 1193 injections",
+      "summary_ar": "راجعت هذه الدراسة السجلات الطبية لـ874 مريضًا تلقوا hyaluronic acid (HA) injection augmentation للأحبال الصوتية في مركز tertiary care بين 2016 و2024، وشملت 1193 محاولة حقن. أُنجزت 1146 عملية حقن بنجاح، وكان unilateral vocal fold paresis أو paralysis هو الاستطباب الأكثر شيوعًا. سُجلت أعراض بعد الإجراء لدى 6.8% من عمليات الحقن المكتملة، وكان dysphonia وdyspnea الأكثر شيوعًا. وقعت 29 major events (2.5%)، شملت ED visits بنسبة 1.0%، وhospitalizations بنسبة 0.7%، وintubations بنسبة 0.3%، وOR interventions بنسبة 0.6%. كانت نسبة major events متقاربة سريريًا بين الحقن في office وOR (2.4% مقابل 3.0%)، ما يدعم استخدام HA injection عبر إعدادات وطرق مختلفة مع ضرورة إرشاد المرضى إلى المخاطر المحتملة.",
+      "summary_en": "This retrospective cross-sectional review included 874 patients and 1193 attempted hyaluronic acid (HA) vocal fold augmentation injections performed from 2016 to 2024 at a single tertiary care hospital.\nA total of 1146 injections were successfully completed; unilateral vocal fold paresis or paralysis was the most common indication.\nPostprocedural symptoms occurred after 6.8% of completed injections, most commonly dysphonia and dyspnea.\nThere were 29 major events (2.5%), including ED visits (1.0%), hospitalizations (0.7%), intubations (0.3%), and OR interventions (0.6%).\nMajor-event rates were clinically similar for office and OR injections (2.4% vs 3.0%), supporting use across settings while informing patient counseling.",
+      "practice_change_ar": "لا تستدعي النتائج تغيير الممارسة، لكنها توفر أرقامًا عملية لمناقشة مخاطر HA injection augmentation وتدعم استمرار إجرائه في office أو OR وفقًا للسياق السريري.",
+      "practice_change_en": "These findings do not require a change in practice, but provide practical risk estimates for counseling and support continued HA injection augmentation in office or OR settings as clinically appropriate.",
+      "future_impact_ar": "قد تساعد دراسات متعددة المراكز مع متابعة معيارية وتحليل عوامل الخطر على تحديد المرضى الأكثر عرضة للمضاعفات وتحسين اختيار مكان الإجراء.",
+      "future_impact_en": "Multicenter studies with standardized follow-up and risk-factor analyses may identify patients at greater risk and improve selection of the procedural setting.",
+      "why_important_ar": "تقدم الدراسة تقديرات واسعة النطاق لمضاعفات HA injection في الممارسة الروتينية، بما فيها الأحداث الكبرى التي لم تُقيّم جيدًا في الدراسات الأصغر السابقة.",
+      "why_important_en": "The study provides large-scale routine-practice estimates of HA injection complications, including major events that were not well characterized in smaller prior cohorts.",
+      "vs_previous_ar": "على خلاف الدراسات السابقة التي ركزت غالبًا على التفاعلات الالتهابية في مجموعات أصغر، تقيس هذه الدراسة الأحداث الكبرى وتصف النتائج عبر إعدادات وطرق حقن متنوعة.",
+      "vs_previous_en": "Unlike prior smaller studies that largely focused on inflammatory reactions, this study quantifies major events and reports outcomes across multiple injection settings and routes.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة مراجعة سجلات استعادية كبيرة (874 مريضًا و1193 محاولة حقن) منشورة في JAMA Otolaryngology، وتضيف تقديرات مفيدة للسلامة في الممارسة الروتينية، لكنها أحادية المركز ولا تغيّر التدبير الحالي.",
+      "stars_reason_en": "This large retrospective record review (874 patients; 1193 attempted injections) in JAMA Otolaryngology adds useful real-world safety estimates, but is single-center and does not change current management.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش حول تعريف الأحداث الكبرى، وتفسير المقارنة غير المعدلة بين office وOR، وكيفية توظيف معدلات المضاعفات في الموافقة المستنيرة.",
+      "jc_reason_en": "Useful for discussing the definition of major events, interpretation of the unadjusted office-versus-OR comparison, and application of complication rates to informed consent.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تظل الحاجة قائمة إلى دراسات متعددة المراكز ومضبوطة لتقييم عوامل الخطر الفردية ومقارنة النتائج حسب route وsetting مع متابعة موحدة.",
+      "research_gap_en": "Multicenter controlled studies are needed to assess patient-level risk factors and compare outcomes by injection route and setting using standardized follow-up.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن سلامة hyaluronic acid، أو HA، المستخدم في injection augmentation للأحبال الصوتية عند وجود glottic insufficiency. تأتي أهمية الدراسة من أن الأدلة السابقة اعتمدت غالبًا على مجموعات أصغر وركزت على التفاعلات الالتهابية، بينما بقيت الأحداث الكبرى في الممارسة الروتينية أقل وضوحًا.\n\nراجع الباحثون سجلات مركز tertiary care واحد بين عامي 2016 و2024. شملت الدراسة 874 مريضًا و1193 محاولة حقن، وأُنجزت 1146 عملية بنجاح. كان unilateral vocal fold paresis أو paralysis الاستطباب الأكثر شيوعًا. أُجري نحو 68% من عمليات الحقن المكتملة في office.\n\nبعد الإجراء، سُجلت أعراض في 6.8% من عمليات الحقن المكتملة؛ وكان dysphonia وdyspnea الأكثر شيوعًا. أما major events، التي عُرّفت بأنها أحداث تتطلب ED visit أو hospital admission أو OR intervention أو intubation، فبلغت 29 حالة، أي 2.5%. شملت النتائج 11 ED visits، وثماني hospitalizations، وثلاث intubations، وسبع OR interventions. كما أُجريت ثماني حقنات hyaluronidase في office. وكانت نسبة major events متقاربة سريريًا بين office وOR، 2.4% و3.0% على التوالي، لكن المقارنة غير معدلة وفاصل الثقة واسع؛ لذلك لا تثبت تكافؤ الإعدادين.\n\nالرسالة العملية ليست تغيير الممارسة، بل توفير أرقام أكثر فائدة للموافقة المستنيرة ودعم استمرار استخدام HA injection augmentation في الإعداد المناسب لكل مريض. قوة الدراسة هي حجمها الكبير نسبيًا وارتباطها بالممارسة الواقعية، وحدودها تشمل التصميم الاستعادي وكونها من مؤسسة واحدة. من المهم إجراء دراسات متعددة المراكز لتحديد عوامل الخطر ومقارنة طرق الحقن والإعدادات بمتابعة موحدة. الخلاصة: المضاعفات الكبرى غير شائعة لكنها ليست معدومة، وينبغي شرحها بوضوح للمرضى.",
+      "audio_script_en": "Today’s article examines the safety of hyaluronic acid, or HA, injection augmentation for vocal fold glottic insufficiency. Earlier studies were generally smaller and often emphasized inflammatory reactions, leaving less certainty about major events in routine clinical practice.\n\nThe investigators reviewed records from a single tertiary care hospital between 2016 and 2024. The cohort included 874 patients and 1193 attempted injections; 1146 injections were successfully completed. Unilateral vocal fold paresis or paralysis was the most common indication, and about 68% of completed injections were performed in an office setting.\n\nPostprocedural symptoms were recorded after 6.8% of completed injections, most commonly dysphonia and dyspnea. The authors defined major events as those requiring an ED visit, hospital admission, OR intervention, or intubation. There were 29 major events, or 2.5%: 11 ED visits, eight hospitalizations, three intubations, and seven OR interventions. Eight in-office hyaluronidase injections were also performed. Major-event rates were clinically similar in office and OR settings, at 2.4% and 3.0%, respectively. However, this was an unadjusted comparison with a wide confidence interval, so it does not establish that the settings are equivalent.\n\nThe practical takeaway is not a change in management, but better numbers to support informed consent and continued use of HA injection augmentation in an appropriate setting. Strengths include the relatively large cohort and real-world clinical context. Limitations include the retrospective design and single-institution setting. Multicenter research with standardized follow-up could clarify patient-level risk factors and compare routes and settings more reliably. In short, major complications are uncommon, but not absent, and should be discussed with patients.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة major events بعد عمليات HA injection augmentation المكتملة في هذه الدراسة؟",
+          "q_en": "What proportion of completed HA injection augmentation procedures resulted in major events?",
+          "options_ar": [
+            "أ) 0.7%",
+            "ب) 2.5%",
+            "ج) 6.8%",
+            "د) 11.0%"
+          ],
+          "options_en": [
+            "A) 0.7%",
+            "B) 2.5%",
+            "C) 6.8%",
+            "D) 11.0%"
+          ],
+          "answer": 1,
+          "explanation_ar": "سُجلت 29 major events من أصل 1146 عملية حقن مكتملة، أي 2.5%.",
+          "explanation_en": "There were 29 major events among 1146 successfully completed injections, corresponding to 2.5%."
+        },
+        {
+          "q_ar": "أي الاستطبابات كان الأكثر شيوعًا لحقن HA في هذه المجموعة؟",
+          "q_en": "What was the most common indication for HA injection in this cohort?",
+          "options_ar": [
+            "أ) Bilateral vocal fold paralysis",
+            "ب) Unilateral vocal fold paresis أو paralysis",
+            "ج) Vocal fold cyst",
+            "د) Laryngeal papillomatosis"
+          ],
+          "options_en": [
+            "A) Bilateral vocal fold paralysis",
+            "B) Unilateral vocal fold paresis or paralysis",
+            "C) Vocal fold cyst",
+            "D) Laryngeal papillomatosis"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان unilateral vocal fold paresis أو paralysis الاستطباب الأكثر شيوعًا، وشكل 79.9% من المرضى.",
+          "explanation_en": "Unilateral vocal fold paresis or paralysis was the most common indication, accounting for 79.9% of patients."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأدق من مقارنة major events بين office وOR؟",
+          "q_en": "What is the most accurate interpretation of the comparison of major events between office and OR settings?",
+          "options_ar": [
+            "أ) أثبتت الدراسة أن office أكثر أمانًا بصورة قاطعة",
+            "ب) أثبتت الدراسة أن OR أكثر أمانًا بصورة قاطعة",
+            "ج) كانت النسب متقاربة سريريًا، لكن المقارنة غير المعدلة لا تثبت التكافؤ",
+            "د) لم تقع أي major events في office"
+          ],
+          "options_en": [
+            "A) The study conclusively showed that office procedures are safer",
+            "B) The study conclusively showed that OR procedures are safer",
+            "C) Rates were clinically similar, but the unadjusted comparison does not establish equivalence",
+            "D) No major events occurred in the office"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت النسب 2.4% في office و3.0% في OR، لكن التصميم الاستعادي والمقارنة غير المعدلة وفاصل الثقة الواسع لا تسمح بإثبات التكافؤ أو الأفضلية.",
+          "explanation_en": "Rates were 2.4% in the office and 3.0% in the OR, but the retrospective, unadjusted comparison and wide confidence interval cannot establish equivalence or superiority."
+        }
+      ]
+    },
+    {
+      "pmid": "43044676",
+      "title_ar": "Revision Septorhinoplasty: An Updated Narrative Review of Current Concepts in Evaluation and Surgical Management.",
+      "title_en": "Revision Septorhinoplasty: An Updated Narrative Review of Current Concepts in Evaluation and Surgical Management.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-04",
+      "doi": "10.1055/a-2979-5431",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43044676/",
+      "pdf_url": "https://doi.org/10.1055/a-2979-5431",
+      "study_design": "Narrative review",
+      "summary_ar": "تتناول هذه narrative review تقييم المرضى واختيارهم قبل revision septorhinoplasty، بما في ذلك screening النفسي وإدارة التوقعات. تؤكد أهمية تقييم الانسداد الوظيفي والتشوه البنيوي والجمالي بعد الجراحة السابقة. تعرض استراتيجيات جراحية مرتبطة بآليات تشوهات مثل pollybeak deformity وsaddle nose وresidual bony deviation وdorsal irregularities. توصي بإعادة البناء البنيوي المستقر قبل contour refinement، مع تخصيص التقنية بحسب آلية التشوه ووجود نقص في الأنسجة. لا تقدم الدراسة بيانات نتائج أصلية أو مقارنة كمية بين التقنيات، لذا لا تثبت تفوق استراتيجية بعينها. وتخلص إلى الحاجة إلى دراسات أعلى جودة ومعايير موحدة للإبلاغ عن النتائج في revision septorhinoplasty.",
+      "summary_en": "This narrative review summarizes patient evaluation and selection for revision septorhinoplasty, including psychological screening and expectation management.\nIt emphasizes assessing both functional obstruction and structural or aesthetic deformity after prior surgery.\nIt outlines deformity-specific approaches for problems such as pollybeak deformity, saddle nose, residual bony deviation, and dorsal irregularities.\nThe authors recommend stable structural reconstruction before contour refinement, tailoring techniques to the deformity mechanism and tissue deficit.\nThe review provides no original outcome data or quantitative comparison establishing the superiority of a particular technique.\nIt identifies the need for higher-quality revision-specific studies and standardized outcome reporting.",
+      "practice_change_ar": "يمكن للأطباء استخدام هذا الإطار لتنظيم تقييم revision septorhinoplasty وتخطيط إعادة البناء البنيوي قبل تحسين contour، دون اعتباره دليلاً على تفوق تقنية محددة.",
+      "practice_change_en": "Clinicians can use this framework to structure revision septorhinoplasty assessment and prioritize structural reconstruction before contour refinement, without treating it as evidence that one technique is superior.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية revision-specific ذات مقاييس نتائج موحدة على تحديد أفضل الاستراتيجيات لكل نمط من التشوهات.",
+      "future_impact_en": "Future revision-specific studies with standardized outcome measures may help identify the best strategies for each deformity pattern.",
+      "why_important_ar": "توضح المقالة أن نجاح revision septorhinoplasty يعتمد على اختيار المريض وفهم سبب التشوه واستعادة الوظيفة والبنية قبل التركيز على التفاصيل الجمالية.",
+      "why_important_en": "The review highlights that successful revision septorhinoplasty depends on patient selection, understanding the cause of deformity, and restoring function and structure before aesthetic refinement.",
+      "vs_previous_ar": "بدلاً من تقديم تقنية جراحية جديدة، تجمع المقالة المفاهيم الحالية في إطار عملي يربط تقييم المريض وتحديد التشوه بالتخطيط الجراحي والمتابعة.",
+      "vs_previous_en": "Rather than presenting a new surgical technique, the review organizes current concepts into a practical framework linking patient assessment and deformity analysis with surgical planning and postoperative care.",
+      "stars": 3,
+      "stars_reason_ar": "هذه narrative review تقدم إطاراً سريرياً مفيداً واستراتيجيات مرتبطة بالتشوهات، لكن غياب البيانات الأصلية والمقارنات يحد من قوة الدليل ولا يدعم تغييراً واسعاً للممارسة.",
+      "stars_reason_en": "This narrative review offers a useful clinical framework and deformity-specific strategies, but the absence of original data and comparative evidence limits its strength and does not support broad practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for discussion of patient selection and deformity assessment, while highlighting the limitations of available evidence and the need for standardized outcomes.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات prospective وrevision-specific تستخدم مقاييس نتائج وظيفية وجمالية موحدة وتقارن الاستراتيجيات الجراحية بحسب نوع التشوه.",
+      "research_gap_en": "Prospective, revision-specific studies using standardized functional and aesthetic outcome measures are needed to compare surgical strategies by deformity type.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "تستعرض هذه المقالة مفاهيم تقييم وعلاج revision septorhinoplasty، وهي جراحة معقدة لمعالجة انسداد مستمر أو تشوه جمالي أو كليهما بعد rhinoplasty سابقة. نوع المقالة هو narrative review؛ لذلك فهي تجمع الأدبيات والتوجيهات المنشورة، ولا تعرض تجربة سريرية أصلية أو مقارنة مباشرة بين التقنيات.\n\nتؤكد المراجعة أن التخطيط يبدأ باختيار المريض المناسب، وإجراء psychological screening، ومناقشة التوقعات الواقعية. كما ينبغي تقييم الوظيفة الأنفية إلى جانب البنية والتشوه الجمالي، وتحديد الآلية التي أدت إلى المشكلة والأنسجة المتاحة لإصلاحها. وتشمل الحالات التي تناقشها pollybeak deformity وsaddle nose وresidual bony deviation وdorsal irregularities، إضافة إلى مشكلات أخرى مثل columellar deformity وresidual dorsal hump.\n\nالمبدأ الجراحي المحوري هو تحقيق stable structural reconstruction قبل إجراء contour refinement. وينبغي اختيار التقنية بحسب سبب التشوه ودرجة النقص البنيوي، بدلاً من تطبيق نهج واحد على جميع المرضى. عملياً، يمكن أن يساعد هذا الإطار الجراحين على تنظيم التقييم وتحديد الأولويات، لكنه لا يثبت أن تقنية بعينها أفضل من غيرها.\n\nتُقيّم المقالة بثلاث نجوم وثقة متوسطة؛ فهي مفيدة سريرياً، لكن قوة استنتاجاتها محدودة بطبيعتها السردية وعدم وجود بيانات نتائج أصلية أو مقارنات كمية. وتستحق النقاش في journal club بسبب أهمية اختيار المرضى والتوقعات، وبسبب الفجوة البحثية الواضحة. هناك حاجة إلى دراسات prospective خاصة بrevision septorhinoplasty، مع مقاييس وظيفية وجمالية موحدة ومقارنة النتائج بحسب نمط التشوه. ولا تبرز المقالة تقنية أو جهازاً محدداً يستدعي المتابعة.",
+      "audio_script_en": "This article reviews current concepts in evaluating and managing revision septorhinoplasty, a technically demanding operation for persistent obstruction, aesthetic deformity, or both after prior rhinoplasty. It is a narrative review that synthesizes published literature and guidance; it does not report an original clinical cohort or directly compare surgical techniques.\n\nThe review emphasizes appropriate patient selection, psychological screening, and realistic expectation management. Assessment should address nasal function as well as structural and aesthetic deformity, and should identify the mechanism of the problem and the available tissue for reconstruction. Discussed deformities include pollybeak deformity, saddle nose, residual bony deviation, and dorsal irregularities, along with columellar deformity and residual dorsal hump.\n\nA central operative principle is to establish stable structural reconstruction before contour refinement. Technique selection should be individualized to the cause of the deformity and the degree of tissue deficit rather than applied uniformly. In practice, the framework can help surgeons organize assessment and prioritize reconstruction, but it does not establish that any one technique is superior.\n\nThe article receives three stars with moderate confidence: it is clinically useful, but its narrative design and lack of original outcome data or quantitative comparisons limit the strength of its conclusions. It is appropriate for journal club discussion because patient selection and expectations are central challenges, and the research gap is clear. Prospective revision-specific studies using standardized functional and aesthetic outcome measures are needed, with results compared across deformity patterns. The review does not identify a specific device or technology that warrants tracking.",
+      "mcq": [
+        {
+          "q_ar": "ما المبدأ الجراحي الذي تؤكد عليه المراجعة؟",
+          "q_en": "Which operative principle does the review emphasize?",
+          "options_ar": [
+            "أ) إجراء contour refinement قبل إعادة البناء البنيوي",
+            "ب) تحقيق stable structural reconstruction قبل contour refinement",
+            "ج) استخدام تقنية واحدة لكل التشوهات",
+            "د) تجاهل تقييم الوظيفة والتركيز على المظهر"
+          ],
+          "options_en": [
+            "A) Perform contour refinement before structural reconstruction",
+            "B) Achieve stable structural reconstruction before contour refinement",
+            "C) Use one technique for all deformities",
+            "D) Ignore functional assessment and focus on appearance"
+          ],
+          "answer": 1,
+          "explanation_ar": "توصي المراجعة بإعادة البناء البنيوي المستقر أولاً، ثم إجراء contour refinement بحسب الحالة.",
+          "explanation_en": "The review recommends stable structural reconstruction first, followed by contour refinement tailored to the case."
+        },
+        {
+          "q_ar": "أي مجموعة من العناصر تعد جزءاً مهماً من تقييم المريض قبل revision septorhinoplasty؟",
+          "q_en": "Which set of factors is important in preoperative assessment for revision septorhinoplasty?",
+          "options_ar": [
+            "أ) الفحص الجسدي فقط",
+            "ب) psychological screening وإدارة التوقعات وتقييم الوظيفة والتشوه البنيوي",
+            "ج) اختيار التقنية قبل معرفة سبب التشوه",
+            "د) تقييم الشكل الخارجي دون الانسداد الوظيفي"
+          ],
+          "options_en": [
+            "A) Physical examination alone",
+            "B) Psychological screening, expectation management, and assessment of function and structural deformity",
+            "C) Selecting a technique before identifying the deformity mechanism",
+            "D) Assessing appearance without functional obstruction"
+          ],
+          "answer": 1,
+          "explanation_ar": "تؤكد المراجعة أهمية patient selection وpsychological screening وإدارة التوقعات، مع تقييم الوظيفة والتشوه.",
+          "explanation_en": "The review stresses patient selection, psychological screening, expectation management, and assessment of both function and deformity."
+        },
+        {
+          "q_ar": "ما القيد الأساسي للأدلة التي تقدمها هذه المقالة؟",
+          "q_en": "What is the main limitation of the evidence presented in this article?",
+          "options_ar": [
+            "أ) إنها دراسة RCT صغيرة",
+            "ب) إنها لا تتناول جراحة revision",
+            "ج) إنها narrative review بلا بيانات نتائج أصلية أو مقارنات كمية",
+            "د) إنها دراسة حيوانية"
+          ],
+          "options_en": [
+            "A) It is a small RCT",
+            "B) It does not address revision surgery",
+            "C) It is a narrative review without original outcome data or quantitative comparisons",
+            "D) It is an animal study"
+          ],
+          "answer": 2,
+          "explanation_ar": "المقالة narrative review، ولذلك تقدم توليفاً للمفاهيم لكنها لا تعرض نتائج أصلية أو مقارنة كمية تثبت تفوق استراتيجية.",
+          "explanation_en": "As a narrative review, it synthesizes concepts but provides no original outcome data or quantitative comparison establishing superiority."
+        }
+      ]
+    },
+    {
+      "pmid": "43136073",
+      "title_ar": "Lower prostaglandin E major urinary metabolite:A potential marker of tissue eosinophilia in eosinophilic chronic rhinosinusitis.",
+      "title_en": "Lower prostaglandin E major urinary metabolite:A potential marker of tissue eosinophilia in eosinophilic chronic rhinosinusitis.",
+      "journal": "Acta oto-laryngologica",
+      "pub_date": "2026-Dec-04",
+      "doi": "10.1080/00016489.2026.2769652",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43136073/",
+      "pdf_url": null,
+      "study_design": "Observational surgical cohort, n=44",
+      "summary_ar": "بحثت الدراسة ما إذا كان urinary prostaglandin E-major metabolite (PGE-MUM) يمكن أن يكون biomarker غير جراحي لـ eosinophilic chronic rhinosinusitis (ECRS). شملت الدراسة 44 مريضًا خضعوا لـ nasal surgery، مع قياس tissue eosinophil count في عينات nasal polyp وقياس PGE-MUM في urine قبل الجراحة. لم تختلف مستويات PGE-MUM أو الخصائص الأساسية بوضوح بين مرضى ECRS الذين تلقوا preoperative steroid treatment والذين لم يتلقوه؛ لكن مجموعة ECRS غير المعالجة أظهرت مستويات أقل. أظهر exploratory ROC analysis قدرة تمييزية أولية بين ECRS وnon-ECRS، مع AUC قدره 0.874 وcutoff مبدئي قدره 11.9 μg/g creatinine. في تحليل مرضى chronic rhinosinusitis with nasal polyps، ارتبط tissue eosinophil count بمستويات PGE-MUM في التحليل متعدد المتغيرات، بينما لم يبقَ ارتباط العمر دالًا. تشير النتائج إلى احتمال استخدام PGE-MUM لتقدير tissue eosinophilia، لكنها لا تثبت دقته أو فائدته السريرية بما يكفي لتغيير التشخيص أو العلاج.",
+      "summary_en": "This study assessed urinary prostaglandin E-major metabolite (PGE-MUM) as a potential noninvasive biomarker for eosinophilic chronic rhinosinusitis (ECRS). It included 44 patients undergoing nasal surgery, with tissue eosinophil counts measured in nasal polyp specimens and preoperative urine PGE-MUM levels assessed. PGE-MUM levels did not differ significantly according to preoperative steroid treatment status, although lower levels were reported in the untreated ECRS group. Exploratory ROC analysis distinguished ECRS from non-ECRS with an AUC of 0.874 and a preliminary cutoff of 11.9 μg/g creatinine. Among patients with chronic rhinosinusitis with nasal polyps, tissue eosinophil count remained associated with PGE-MUM in multivariate analysis, whereas age did not. These findings are promising but require validation before clinical use.",
+      "practice_change_ar": "لا يغيّر هذا البحث الممارسة اليوم؛ فلا ينبغي استخدام PGE-MUM بدل التقييم السريري أو histopathology قبل التحقق منه في دراسات أكبر.",
+      "practice_change_en": "This study does not change practice today; PGE-MUM should not replace clinical assessment or histopathology until validated in larger studies.",
+      "future_impact_ar": "إذا تأكدت النتائج في cohorts مستقلة، فقد يساعد urine PGE-MUM على تقدير tissue eosinophilia وتحديد المرضى المرجح إصابتهم بـ ECRS دون إجراء tissue sampling.",
+      "future_impact_en": "If validated in independent cohorts, urinary PGE-MUM could help estimate tissue eosinophilia and identify patients likely to have ECRS without tissue sampling.",
+      "why_important_ar": "تطرح الدراسة biomarker بوليًا غير جراحيًا محتملًا لمشكلة سريرية لا يتوافر لها biomarker تشخيصي حاسم.",
+      "why_important_en": "The study proposes a potential noninvasive urinary biomarker for a condition that lacks a definitive diagnostic biomarker.",
+      "vs_previous_ar": "على خلاف الاعتماد على tissue eosinophil counts لتوصيف ECRS، تستكشف الدراسة ارتباط urine PGE-MUM بدرجة tissue eosinophilia، لكنها لا تثبت بعد تفوقه أو صلاحيته للاستخدام الروتيني.",
+      "vs_previous_en": "Unlike approaches relying on tissue eosinophil counts to characterize ECRS, this study explores urinary PGE-MUM as a correlate of tissue eosinophilia, but does not establish routine clinical validity.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة رصدية صغيرة شملت 44 مريضًا في journal متخصص، وتقدم نتيجة biomarker جديدة واعدة، لكن exploratory ROC analysis وعدم وجود تحقق خارجي يحدان من قوة الدليل والتأثير السريري الحالي.",
+      "stars_reason_en": "This small observational study of 44 patients in a specialty journal reports a promising biomarker finding, but exploratory ROC analysis and lack of external validation limit the evidence and current clinical impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Worth discussing because of the promising PGE-MUM AUC, while critically assessing patient selection, preoperative steroid treatment, and the absence of cutoff validation in an independent cohort.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا urinary PGE-MUM بوصفه biomarker ناشئًا محتملًا لـ tissue eosinophilia، مع انتظار التحقق المستقل من أدائه التشخيصي.",
+      "watch_detail_en": "Track urinary PGE-MUM as an emerging potential biomarker of tissue eosinophilia, pending independent validation of its diagnostic performance.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء prospective multicenter studies أكبر للتحقق من cutoff، وقياس تأثير steroid treatment والعوامل المربكة، وتحديد ما إذا كان PGE-MUM يحسن قرارات التشخيص أو العلاج.",
+      "research_gap_en": "Larger prospective multicenter studies are needed to validate the cutoff, assess steroid treatment and confounding factors, and determine whether PGE-MUM improves diagnostic or treatment decisions.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "في مراجعة اليوم من مجال rhinology، نناقش دراسة عن urinary prostaglandin E-major metabolite، أو PGE-MUM، بوصفه biomarker محتملًا لـ eosinophilic chronic rhinosinusitis، المعروفة اختصارًا بـ ECRS. شملت الدراسة 44 مريضًا خضعوا لـ nasal surgery. قاس الباحثون tissue eosinophil counts في عينات nasal polyp، كما قاسوا PGE-MUM في urine قبل الجراحة.\n\nلم تظهر فروق واضحة في مستويات PGE-MUM بين مرضى ECRS بحسب تلقيهم preoperative steroid treatment، رغم أن مجموعة ECRS غير المعالجة أظهرت مستويات أقل. وفي exploratory ROC analysis، بلغ AUC نحو 0.874 للتمييز بين ECRS وnon-ECRS، مع cutoff مبدئي مقداره 11.9 μg/g creatinine. كما ظل tissue eosinophil count مرتبطًا بمستويات PGE-MUM في multivariate analysis لدى مرضى chronic rhinosinusitis with nasal polyps.\n\nالنتائج مثيرة للاهتمام لأنها تقترح اختبارًا بوليًا غير جراحي قد يعكس eosinophilia في النسيج. لكن هذه دراسة صغيرة، والنتائج استكشافية، ولم يُتحقق من cutoff في cohort مستقلة. لذلك لا ينبغي أن يحل PGE-MUM حاليًا محل التقييم السريري أو histopathology، ولا أن يغيّر قرارات العلاج.\n\nالخلاصة: يستحق PGE-MUM المتابعة والنقاش في journal club، لكننا نحتاج إلى prospective multicenter studies لتأكيد دقته، وفهم أثر steroid treatment والعوامل المربكة، ومعرفة ما إذا كان سيضيف قيمة عملية إلى التشخيص. التقييم العام ثلاث نجوم، والثقة متوسطة؛ فهذا بحث واعد يستحق المعرفة، وليس دليلًا يغيّر الممارسة اليوم.",
+      "audio_script_en": "Today’s rhinology review looks at urinary prostaglandin E-major metabolite, or PGE-MUM, as a potential biomarker for eosinophilic chronic rhinosinusitis, also known as ECRS. The study included 44 patients who underwent nasal surgery. The investigators measured tissue eosinophil counts in nasal polyp specimens and measured PGE-MUM in urine collected before surgery.\n\nPGE-MUM levels did not differ significantly according to whether patients had received preoperative steroid treatment, although the untreated ECRS group had lower levels. In an exploratory ROC analysis, PGE-MUM distinguished ECRS from non-ECRS with an AUC of 0.874. The proposed preliminary cutoff was 11.9 micrograms per gram of creatinine. In patients with chronic rhinosinusitis with nasal polyps, tissue eosinophil count remained associated with PGE-MUM in multivariate analysis.\n\nThe potential appeal is a noninvasive urinary test that might reflect tissue eosinophilia. However, this was a small study, the analysis was exploratory, and the proposed cutoff has not been validated in an independent cohort. PGE-MUM should therefore not replace clinical assessment or histopathology, and these findings should not change treatment decisions today.\n\nThe key next step is larger prospective multicenter validation, including assessment of steroid treatment and other confounding factors. Researchers also need to show whether the test improves diagnostic or therapeutic decisions beyond current approaches. Overall, this is a promising finding worth tracking and discussing at journal club, but not yet practice-changing evidence. We rate it three stars, with moderate confidence: useful to know, but not ready to guide routine care.",
+      "mcq": [
+        {
+          "q_ar": "ما biomarker الذي قيّمته الدراسة بوصفه مؤشرًا محتملًا لـ ECRS؟",
+          "q_en": "Which biomarker did the study assess as a potential indicator of ECRS?",
+          "options_ar": [
+            "أ) Urinary PGE-MUM",
+            "ب) Serum IgE فقط",
+            "ج) Nasal nitric oxide",
+            "د) Blood eosinophil count فقط"
+          ],
+          "options_en": [
+            "A) Urinary PGE-MUM",
+            "B) Serum IgE only",
+            "C) Nasal nitric oxide",
+            "D) Blood eosinophil count only"
+          ],
+          "answer": 0,
+          "explanation_ar": "قاس الباحثون urinary PGE-MUM قبل الجراحة ودرسوا علاقته بـ tissue eosinophil count.",
+          "explanation_en": "The investigators measured preoperative urinary PGE-MUM and examined its association with tissue eosinophil count."
+        },
+        {
+          "q_ar": "ما AUC الذي أظهره exploratory ROC analysis للتمييز بين ECRS وnon-ECRS؟",
+          "q_en": "What AUC did the exploratory ROC analysis report for distinguishing ECRS from non-ECRS?",
+          "options_ar": [
+            "أ) 0.574",
+            "ب) 0.674",
+            "ج) 0.874",
+            "د) 0.974"
+          ],
+          "options_en": [
+            "A) 0.574",
+            "B) 0.674",
+            "C) 0.874",
+            "D) 0.974"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغ AUC المبلغ عنه 0.874، مع cutoff مبدئي قدره 11.9 μg/g creatinine.",
+          "explanation_en": "The reported AUC was 0.874, with a preliminary cutoff of 11.9 μg/g creatinine."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب للنتائج في الممارسة الحالية؟",
+          "q_en": "What is the most appropriate interpretation of these findings for current practice?",
+          "options_ar": [
+            "أ) اعتماد PGE-MUM بدل histopathology فورًا",
+            "ب) استخدامه biomarker واعدًا يحتاج إلى تحقق إضافي",
+            "ج) اعتباره علاجًا لـ ECRS",
+            "د) استبعاد ECRS عند انخفاض tissue eosinophil count"
+          ],
+          "options_en": [
+            "A) Replace histopathology with PGE-MUM immediately",
+            "B) Regard it as a promising biomarker requiring further validation",
+            "C) Consider it a treatment for ECRS",
+            "D) Exclude ECRS when tissue eosinophil count is low"
+          ],
+          "answer": 1,
+          "explanation_ar": "حجم العينة الصغير والطبيعة الاستكشافية وغياب التحقق الخارجي تعني أن PGE-MUM لا يغير الممارسة حاليًا.",
+          "explanation_en": "The small sample, exploratory analysis, and lack of external validation mean PGE-MUM should not change practice yet."
+        }
+      ]
+    },
+    {
+      "pmid": "43085748",
+      "title_ar": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty.",
+      "title_en": "From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-04",
+      "doi": "10.1055/a-3012-8897",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43085748/",
+      "pdf_url": null,
+      "study_design": "Prospective cohort, n=19",
+      "summary_ar": "هدفت هذه prospective cohort إلى اختبار إمكانية استخدام photogrammetry عبر smartphone لاستخراج point clouds ثلاثية الأبعاد لكل من المظهر الخارجي للأنف والـ cartilaginous framework أثناء open rhinoplasty. شملت الدراسة 19 مريضًا بمتوسط عمر 38.84 سنة، واستخدم الباحثون تطبيق Polycam لإنشاء three-dimensional renderings وmesh representations. جرى تحليل point clouds باستخدام machine learning model، واختُبر XGBoost للتنبؤ باتجاه lower lateral cartilage (LLC). حقق النموذج accuracy قدرها 0.895، مع 95% confidence interval من 0.669 إلى 0.987، وROC AUC قدره 0.911، مع 95% confidence interval من 0.744 إلى 1.000. تشير النتائج إلى إمكانية ربط السطح الخارجي للأنف بالـ cartilaginous framework، لكنها proof-of-concept بعينة صغيرة ولا تثبت جاهزية الأداة للاستخدام السريري. قد تهيئ هذه الطريقة قاعدة بيانات موضوعية لدعم التخطيط الجراحي وتقييم النتائج مستقبلًا.",
+      "summary_en": "This prospective cohort examined whether smartphone photogrammetry can capture paired three-dimensional records of external nasal anatomy and the underlying cartilaginous framework during open rhinoplasty.\nNineteen patients were enrolled, and the Polycam application was used to generate renderings, meshes, and point clouds.\nAn XGBoost model was tested as a proof-of-concept for predicting lower lateral cartilage (LLC) cephalic orientation.\nThe model achieved 0.895 accuracy (95% CI, 0.669–0.987) and an ROC AUC of 0.911 (95% CI, 0.744–1.000).\nThese findings support technical feasibility but do not establish clinical readiness, given the small cohort and limited proof-of-concept task.\nPaired three-dimensional datasets could eventually support more objective surgical planning and outcome assessment.",
+      "practice_change_ar": "لا يغيّر هذا proof-of-concept الدراسة الممارسة السريرية اليوم، ولا ينبغي استخدام النموذج لتوجيه القرارات الجراحية خارج إطار البحث.",
+      "practice_change_en": "This proof-of-concept study does not change clinical practice today, and the model should not guide surgical decisions outside research settings.",
+      "future_impact_ar": "إذا جرى التحقق من النموذج في cohorts أكبر ومستقلة، فقد تساعد paired three-dimensional records على تحسين التخطيط الشخصي وتقييم نتائج rhinoplasty.",
+      "future_impact_en": "If validated in larger, independent cohorts, paired three-dimensional records may improve personalized planning and outcome assessment in rhinoplasty.",
+      "why_important_ar": "توضح الدراسة مسارًا محتملًا لتحويل الملاحظات الجراحية العابرة إلى بيانات رقمية قابلة للتحليل تربط nasal surface بالـ cartilaginous framework.",
+      "why_important_en": "The study outlines a potential way to convert transient surgical observations into analyzable digital data linking the nasal surface with the cartilaginous framework.",
+      "vs_previous_ar": "على خلاف التقييم المعتاد الذي يعتمد على الفحص والخبرة الجراحية، تستكشف الدراسة ربط external nasal morphology بقياسات ثلاثية الأبعاد للـ underlying cartilage باستخدام machine learning.",
+      "vs_previous_en": "Unlike conventional assessment based on examination and surgical experience, this study explores linking external nasal morphology to three-dimensional measurements of underlying cartilage using machine learning.",
+      "stars": 3,
+      "stars_reason_ar": "هذه prospective cohort صغيرة من 19 مريضًا وتقدم تقنية مبتكرة مع نتائج أولية واعدة، لكنها proof-of-concept دون تحقق خارجي أو أثر مثبت على القرارات والنتائج السريرية؛ لذا تستحق المتابعة ولا تغيّر الممارسة حاليًا.",
+      "stars_reason_en": "This small prospective cohort of 19 patients presents a novel technology with promising preliminary results, but it is a proof of concept without external validation or demonstrated clinical benefit; it merits attention but does not change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club because it presents an innovative application of machine learning and photogrammetry in facial plastics and invites discussion of cohort size and model validation.",
+      "watch": true,
+      "watch_detail_ar": "يستحق smartphone photogrammetry مع point-cloud analysis وXGBoost المتابعة لاحتمال تطوير أدوات موضوعية للتخطيط في rhinoplasty بعد التحقق السريري.",
+      "watch_detail_en": "Smartphone photogrammetry combined with point-cloud analysis and XGBoost is worth tracking as a potential source of objective rhinoplasty planning tools, pending clinical validation.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج الطريقة إلى دراسات أكبر متعددة المراكز مع validation مستقل وقياس reproducibility وارتباط التنبؤات بالقرارات الجراحية والنتائج التي تهم المرضى.",
+      "research_gap_en": "The method needs larger multicenter studies with independent validation, reproducibility testing, and assessment of whether its predictions affect surgical decisions and patient-relevant outcomes.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نراجع اليوم دراسة بعنوان From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty، منشورة في Facial Plastic Surgery. وهي prospective cohort شملت 19 مريضًا خضعوا لـ open rhinoplasty، وهدفت إلى معرفة ما إذا كان بالإمكان استخدام smartphone photogrammetry لالتقاط المظهر الخارجي للأنف والـ cartilaginous framework في سجلات ثلاثية الأبعاد مترابطة.\n\nاستخدم الباحثون تطبيق Polycam لإنشاء three-dimensional renderings، ثم استخرجوا point clouds وmesh representations للتحليل. وبعد ذلك اختبروا نموذج XGBoost بوصفه proof-of-concept للتنبؤ باتجاه lower lateral cartilage، أو LLC. بلغت accuracy 0.895، وكان ROC AUC يساوي 0.911. لكن فترات الثقة كانت واسعة، وهو أمر متوقع مع عينة صغيرة.\n\nما أهمية ذلك؟ تقييم الـ osseocartilaginous framework قبل رؤيته مباشرة صعب، وربط شكل الأنف الخارجي ببنيته الداخلية قد يفتح المجال لتوثيق أكثر موضوعية، وتحسين التخطيط الجراحي، وبناء أدوات دعم قرار مخصصة للمريض. كما أن التقنية تحاول تحويل الملاحظات السريرية والجراحية التي تكون عادة عابرة إلى بيانات رقمية قابلة للمقارنة والتحليل.\n\nمع ذلك، هذه النتائج لا تعني أن النموذج جاهز للاستخدام في اتخاذ القرار السريري. الدراسة صغيرة، والاختبار يركز على خاصية محددة هي اتجاه LLC، ولا يثبت أن التنبؤات تحسن اختيار التقنية الجراحية أو النتائج التي تهم المرضى. نحتاج إلى cohorts أكبر، وvalidation مستقل ومتعدد المراكز، وإلى تقييم reproducibility ودقة القياسات، فضلًا عن دراسة أثر الأداة على القرارات والنتائج.\n\nالخلاصة العملية: لا يتغير تدبير المرضى اليوم، ولا ينبغي استخدام النموذج خارج البحث. لكن smartphone photogrammetry وpoint-cloud analysis مع machine learning تمثل تقنية تستحق المتابعة، وقد تصبح مفيدة مستقبلًا في التخطيط الشخصي وتقييم نتائج rhinoplasty. ثقتنا متوسطة: دراسة مبتكرة ومفيدة لاستشراف المستقبل، لكنها دليل مبكر فقط.",
+      "audio_script_en": "Today we review “From Surface to Framework: Feasibility of Paired Three-Dimensional Nasal Morphometry in Open Rhinoplasty,” published in Facial Plastic Surgery. This prospective cohort enrolled 19 patients undergoing open rhinoplasty. The investigators asked whether smartphone photogrammetry could produce paired three-dimensional records of the external nose and the underlying cartilaginous framework.\n\nUsing the Polycam application, they generated three-dimensional renderings and extracted point clouds and mesh representations for analysis. They then tested an XGBoost model as a proof of concept for predicting the cephalic orientation of the lower lateral cartilage, or LLC. The reported accuracy was 0.895, and the ROC AUC was 0.911. However, the confidence intervals were wide, consistent with the small sample.\n\nThe concept matters because assessing the osseocartilaginous framework before direct visualization is difficult. Linking external nasal morphology with the underlying structure could eventually enable more objective documentation, surgical planning, and patient-specific decision-support tools. The approach also offers a way to turn transient clinical and intraoperative observations into digital data that can be analyzed and compared.\n\nThese results do not establish that the model is ready to guide clinical decisions. The cohort was small, the model addressed a specific feature—LLC orientation—and the study did not show that its predictions improve surgical choices or patient outcomes. Larger studies are needed, including independent multicenter validation, reproducibility testing, and assessment of whether the technology changes decisions or outcomes that matter to patients.\n\nThe practical takeaway is that care does not change today, and the model should remain a research tool. Still, smartphone photogrammetry, point-cloud analysis, and machine learning are worth tracking as emerging technologies for rhinoplasty planning and outcome assessment. Overall, this is a useful and innovative early feasibility study, but the evidence remains preliminary.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وعدد المشاركين؟",
+          "q_en": "What was the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شملت 120 مريضًا",
+            "ب) Prospective cohort شملت 19 مريضًا",
+            "ج) Retrospective case series شملت 150 مريضًا",
+            "د) دراسة حيوانية"
+          ],
+          "options_en": [
+            "A) An RCT with 120 patients",
+            "B) A prospective cohort with 19 patients",
+            "C) A retrospective case series with 150 patients",
+            "D) An animal study"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة prospective cohort، وشملت 19 مريضًا خضعوا لـ open rhinoplasty.",
+          "explanation_en": "The study was a prospective cohort and enrolled 19 patients undergoing open rhinoplasty."
+        },
+        {
+          "q_ar": "ما المهمة التي اختُبر لها نموذج XGBoost؟",
+          "q_en": "What task was the XGBoost model tested to perform?",
+          "options_ar": [
+            "أ) تشخيص nasal fracture",
+            "ب) التنبؤ باتجاه lower lateral cartilage",
+            "ج) قياس nasal airflow",
+            "د) تحديد الحاجة إلى septoplasty"
+          ],
+          "options_en": [
+            "A) Diagnosing nasal fracture",
+            "B) Predicting lower lateral cartilage orientation",
+            "C) Measuring nasal airflow",
+            "D) Determining the need for septoplasty"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدم الباحثون النموذج كـ proof-of-concept لتحديد cephalic orientation للـ lower lateral cartilage.",
+          "explanation_en": "The model was used as a proof of concept to determine the cephalic orientation of the lower lateral cartilage."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق النتائج سريريًا اليوم؟",
+          "q_en": "What is the most appropriate conclusion about clinical use today?",
+          "options_ar": [
+            "أ) يمكن اعتماد النموذج لتوجيه جميع عمليات rhinoplasty",
+            "ب) تلغي التقنية الحاجة إلى الفحص الجراحي",
+            "ج) النتائج أولية ولا تثبت الجاهزية للاستخدام السريري",
+            "د) ثبت أن التقنية تحسن النتائج التي تهم المرضى"
+          ],
+          "options_en": [
+            "A) The model can guide all rhinoplasty procedures",
+            "B) The technology eliminates the need for surgical examination",
+            "C) The findings are preliminary and do not establish clinical readiness",
+            "D) The technology has been shown to improve patient-relevant outcomes"
+          ],
+          "answer": 2,
+          "explanation_ar": "العينة صغيرة والنتائج proof-of-concept؛ يلزم validation ودراسات أثر سريري قبل استخدام النموذج لتوجيه القرارات.",
+          "explanation_en": "The cohort is small and the findings are proof of concept; validation and clinical impact studies are needed before the model guides decisions."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026120501",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and KARL STORZ Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-05",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز عن تعاون يركز على حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ويشير الإعلان إلى سعي الشركتين إلى الجمع بين تقنياتهما لخدمة إجراءات هذا التخصص. ولا يحدد التقرير المتاح المنتجات المعنية أو الشروط التجارية للتعاون أو موعد إتاحة أي حلول. ولم يُعلن عن قرار تنظيمي أو نتائج سريرية.",
+      "summary_en": "Medtronic and KARL STORZ announced a collaboration focused on integrated surgical solutions for ear, nose and throat care. The announcement signals an effort to bring the companies’ technologies together for ENT procedures. The available report does not specify the products involved, the collaboration’s commercial terms, or when any solutions will become available. No regulatory decision or clinical outcome was reported.",
+      "practice_change_ar": "في الوقت الحالي، لا يُتوقع أن يطرأ تغيير فوري على الممارسة؛ وستعتمد الفائدة المحتملة على التقنيات التي سيجري دمجها وأدائها.",
+      "practice_change_en": "For now, surgeons should not expect an immediate change in practice; the potential relevance will depend on which technologies are integrated and how they perform.",
+      "future_impact_ar": "إذا أسفر التعاون عن منتجات متاحة تجارياً ومدعومة بالتحقق المناسب، فقد يوسع خيارات التقنيات المتكاملة في غرف عمليات الأنف والأذن والحنجرة.",
+      "future_impact_en": "If the collaboration leads to commercially available, well-validated products, it could expand integrated technology options for ENT operating rooms.",
+      "why_important_ar": "قد تسهم التقنيات الجراحية الأكثر تكاملاً في تبسيط سير العمل في تخصص الأنف والأذن والحنجرة، لكن الإعلان لا يقدم حتى الآن دليلاً على فوائد سريرية أو تشغيلية.",
+      "why_important_en": "Better-integrated surgical technologies could streamline ENT workflows, but the announcement provides no evidence yet of clinical or operational benefits.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يهم تجهيزات غرف العمليات، لكن تفاصيل المنتجات والأثر السريري غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يخص تقنيات جراحة الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز عن تعاون لتطوير حلول جراحية متكاملة. وقد يتيح هذا التعاون الجمع بين تقنيات الشركتين ضمن بيئة العمل الجراحي، لكن الإعلان المتاح لا يوضح بعد ماهية المنتجات أو الأجهزة التي ستُدمج. كذلك لم تُذكر تفاصيل عن موعد الإطلاق أو الشروط التجارية، ولم تُعرض بيانات عن نتائج سريرية أو تحسن في كفاءة الإجراءات. لذلك، لا يعني الخبر في الوقت الحالي تغييراً مباشراً في اختيار الأدوات أو أسلوب العمل لدى الجراحين. وتكمن أهميته في احتمال توسيع الخيارات المتكاملة داخل غرف العمليات مستقبلاً، إذا تحولت الشراكة إلى منتجات عملية وأثبتت فائدتها. وسيكون من المهم متابعة الإعلانات اللاحقة لمعرفة التقنيات المشمولة، ومدى توافقها مع التجهيزات الحالية، وما إذا كانت هناك أدلة تدعم أثرها على سير العمل أو نتائج المرضى.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120502",
+      "title_ar": "شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-05",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider استعراضًا يسلّط الضوء على شركات رائدة في قطاع التكنولوجيا الطبية للأنف والأذن والحنجرة ودورها في الابتكار. ولا يحدد الخبر المتاح أسماء الشركات أو المنتجات أو التطورات المحددة التي يتناولها التقرير. كما لا يورد تفاصيل عن استحواذ أو دعوى قضائية أو تحرك في الأسهم أو قرار تنظيمي أو نتائج سريرية. ويتطلب تقييم ما يورده التقرير الاطلاع على تفاصيل إضافية من النسخة الكاملة.",
+      "summary_en": "SNS Insider published an overview highlighting leading companies in the ENT medical-technology sector and their role in innovation. The supplied news item does not identify the companies, products, or specific developments discussed. It also provides no details of an acquisition, lawsuit, stock move, regulatory decision, or clinical outcome. Further information from the full report would be needed to assess its claims.",
+      "practice_change_ar": "لا يتضمن الخبر معلومات محددة عن منتج أو أدلة سريرية تستدعي تغيير الممارسة الحالية في طب الأنف والأذن والحنجرة.",
+      "practice_change_en": "The item provides no specific product or clinical evidence that would warrant a change in current ENT practice.",
+      "future_impact_ar": "قد يقدم التقرير نظرة عامة على سوق تقنيات الأنف والأذن والحنجرة، لكن لا يمكن تحديد دلالاته المستقبلية دون معرفة الشركات والابتكارات التي يتناولها.",
+      "future_impact_en": "The report may offer a broad view of the ENT technology market, but its implications cannot be determined without the companies and innovations it covers.",
+      "why_important_ar": "قد يؤثر الابتكار في التكنولوجيا الطبية مستقبلًا في أدوات الرعاية وممارسات اختصاصيي الأنف والأذن والحنجرة، لكن هذا الخبر الموجز لا يقدم تفاصيل سريرية قابلة للتطبيق.",
+      "why_important_en": "Medical-technology innovation may eventually affect ENT tools and care, but this brief item offers no actionable clinical details.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية السريرية محدودة؛ فالخبر لا يذكر تطورًا محددًا أو أثرًا على الممارسة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزًا عن خبر في قطاع الأنف والأذن والحنجرة. نشرت منصة SNS Insider مادة بعنوان يشير إلى شركات رائدة تقود الابتكار في التكنولوجيا الطبية لهذا التخصص. لكن المعلومات المتاحة هنا لا تذكر أسماء الشركات أو الأجهزة أو الابتكارات التي يناقشها التقرير، ولا تعرض نتائج سريرية أو قرارات تنظيمية أو صفقات تجارية محددة. لذلك لا يمكن استنتاج تغيير في الممارسة الطبية أو تحديد أثر مباشر على رعاية المرضى استنادًا إلى هذا الخبر وحده. قد يكون التقرير مفيدًا كلمحة عامة عن القطاع، لكن تقييم أهميته للأطباء يتطلب الاطلاع على تفاصيله والتحقق من الأدلة المتعلقة بأي تقنية أو منتج يذكره. في الوقت الحالي، لا توجد معلومات كافية لتوصية أطباء الأنف والأذن والحنجرة بتغيير أدواتهم أو إجراءاتهم.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120503",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحة الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robotic Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-05",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت شركة ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة للاستخدام في جراحة الأنف والأذن والحنجرة، بحسب موقع MassDevice. وتشير علامة CE إلى استيفاء المنصة المتطلبات الأوروبية ذات الصلة لإتاحة طرحها في السوق. ولم يوضح التقرير المتاح أنواع الإجراءات المشمولة أو موعد الإطلاق أو النتائج السريرية. كما لم يذكر تفاصيل عن التصريح التنظيمي أو التوافر في الولايات المتحدة.",
+      "summary_en": "Medtronic has received CE marking for its Stealth AXiS robotic platform for use in ENT surgery, according to MassDevice. The CE mark indicates that the platform has met applicable European requirements for market access. The report provided here does not specify the procedures covered, launch timing, or clinical outcomes. No U.S. regulatory clearance or availability details were provided.",
+      "practice_change_ar": "قد تتيح علامة CE مستقبلاً لجراحي الأنف والأذن والحنجرة في أوروبا منصة روبوتية إضافية للنظر فيها، لكن التقرير المتاح لا يحدد استطباباتها أو مدى توافرها محلياً.",
+      "practice_change_en": "The CE mark may eventually give ENT surgeons in Europe another robotic platform to consider, but the available report does not establish its specific indications or local availability.",
+      "future_impact_ar": "قد توسع المنصة خيارات الجراحة الروبوتية في تخصص الأنف والأذن والحنجرة إذا أُتيحت لإجراءات مناسبة وأظهرت فوائد سريرية عملية.",
+      "future_impact_en": "The platform could broaden robotic options in ENT if it becomes available for relevant procedures and demonstrates practical clinical benefits.",
+      "why_important_ar": "يمثل دخول السوق الأوروبية خطوة مهمة لتقنية جراحية جديدة، لكن قيمتها السريرية ستعتمد على الأدلة والاستعمالات المعتمدة وإمكانية تطبيقها في الممارسة.",
+      "why_important_en": "European market access is an important step for a new surgical technology, but its clinical value will depend on evidence, approved uses, and implementation in practice.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي مهم عن منصة روبوتية جديدة، لكن تفاصيل الاستطبابات والأدلة والتوافر غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم جراحي الأنف والأذن والحنجرة، حصلت شركة ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة للاستخدام في جراحة هذا التخصص، وفقاً لموقع MassDevice. وتمثل علامة CE خطوة تتيح طرح الجهاز في الأسواق الأوروبية بعد استيفاء المتطلبات التنظيمية ذات الصلة.\n\nلكن الخبر المتاح لا يوضح أنواع العمليات التي ستُستخدم فيها المنصة، ولا موعد توافرها، ولا يقدم بيانات عن نتائجها السريرية أو مقارنتها بالأساليب القائمة. كذلك لا يتضمن معلومات عن حصولها على تصريح في الولايات المتحدة.\n\nبالنسبة للأطباء، قد تضيف هذه المنصة خياراً روبوتياً جديداً في أوروبا، إلا أن أهميتها العملية ستتوقف على الاستطبابات المعتمدة، وسهولة دمجها في سير العمل، والأدلة التي تثبت فائدتها للمرضى. لذلك، تُعد هذه الخطوة تطوراً تنظيمياً وتجاريّاً جديراً بالمتابعة، لكنها لا تكفي وحدها لتحديد أثر المنصة على اختيار العلاج أو نتائج الجراحة.",
+      "mcq": []
+    }
+  ]
+}
