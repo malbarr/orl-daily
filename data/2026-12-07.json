@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:02:30Z",
+  "articles": [
+    {
+      "pmid": "43143435",
+      "title_ar": "VFrate - Vocal Fold Rating by Visual Assessment of High-Speed Video Endoscopic Recordings.",
+      "title_en": "VFrate - Vocal Fold Rating by Visual Assessment of High-Speed Video Endoscopic Recordings.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-05",
+      "doi": "10.1016/j.jvoice.2026.10.087",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143435/",
+      "pdf_url": "https://www.jvoice.org/article/S0892-1997(26)00653-3/pdf",
+      "study_design": "Observational clinician-rating study; 275 HSV recordings rated by 5 clinicians",
+      "summary_ar": "طوّر الباحثون برنامج VFrate لتقييم 11 سمة بصرية في تسجيلات high-speed video endoscopy (HSV)، مع إضافة انطباع عام عن صحة vocal folds يُسمى HI. قيّم خمسة clinicians ما مجموعه 275 تسجيلًا شملت حالات قبل العلاج وبعده، بما في ذلك medialization وإزالة polyp، إضافة إلى controls. تفاوت inter-rater reliability باختلاف السمة، من poor-to-good للاتفاق المطلق، ومن moderate-to-good للاتساق، بينما كانت intra-rater reliability غالبًا moderate. ارتبط HI بسمات الحركة، ومنها periodicity وsymmetry وphase closure ratio، كما ارتبط بـ acoustic hoarseness وGlottal Gap Index. وُجدت ارتباطات متفاوتة بين بعض السمات البصرية وقياسات glottal area waveform (GAW). رُصدت آثار علاجية استكشافية، منها انخفاض glottal closure ratio بعد medialization وارتفاع periodic regularity بعد إزالة polyp. تشير النتائج إلى أن البرنامج قد يسهّل التقييم البصري، لكن تحسين تدريب المقيمين والتحقق من الأداة في دراسات أوسع ما زالا ضروريين.",
+      "summary_en": "The authors developed VFrate, software for rating 11 visual features in high-speed video endoscopy (HSV), with an overall vocal-fold health impression (HI). Five clinicians rated 275 recordings spanning pretreatment and posttreatment cases, including medialization and polyp removal, as well as controls. Inter-rater reliability varied by feature, ranging from poor-to-good for absolute agreement and moderate-to-good for consistency; intra-rater reliability was mostly moderate. HI correlated with motion-related features, including periodicity, symmetry, and phase closure ratio, and with acoustic hoarseness and the Glottal Gap Index. Some visual features also showed variable correlations with glottal area waveform (GAW) parameters. Exploratory treatment analyses found reduced glottal closure ratio after medialization and increased periodic regularity after polyp removal. The software may facilitate HSV assessment, although further rater training and broader validation are needed.",
+      "practice_change_ar": "لا يغيّر هذا العمل الممارسة السريرية حاليًا، لكنه يقدم أداة بحثية منظمة لتقييم HSV قد تساعد على توحيد وصف حركة vocal folds.",
+      "practice_change_en": "This study does not change clinical practice today, but it introduces a structured research tool that may help standardize descriptions of vocal-fold motion on HSV.",
+      "future_impact_ar": "قد يتيح التحقق المستقبلي من VFrate وتوحيد تدريب المقيمين استخدامًا أكثر اتساقًا لقياسات HSV في تقييم اضطرابات الصوت والاستجابة للعلاج.",
+      "future_impact_en": "Future validation of VFrate and standardized rater training could support more consistent use of HSV measures to assess voice disorders and treatment response.",
+      "why_important_ar": "يوفر VFrate طريقة تفاعلية لتوسيع نطاق التقييم البصري لـ HSV، ويختبر مدى ارتباط الانطباع البصري بمقاييس صوتية وموضوعية.",
+      "why_important_en": "VFrate offers an interactive approach to scaling visual HSV assessment and examines how perceptual impressions relate to acoustic and objective measures.",
+      "vs_previous_ar": "استنادًا إلى VALI، يحول هذا العمل تقييم السمات البصرية في HSV إلى برنامج تفاعلي ويضيف HI، لكنه لا يثبت تفوقه على الأدوات القائمة أو صلاحيته السريرية.",
+      "vs_previous_en": "Building on VALI, this work turns visual HSV feature rating into an interactive software tool and adds HI, but does not establish superiority over existing tools or clinical validity.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة تقييمية رصدية لـ275 تسجيلًا، وليست تجربة علاجية؛ تقدم أداة جديدة ونتائج موثوقية وارتباطات مفيدة، لكن طبيعتها الاستكشافية وعدم ثبوت أثرها على القرارات السريرية يبرران تقييمًا متوسطًا.",
+      "stars_reason_en": "This observational rating study of 275 recordings introduces a new tool and useful reliability and association data, but its exploratory nature and lack of demonstrated impact on clinical decisions warrant a moderate score.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسب للنقاش حول موثوقية التقييم البصري لـ HSV، وتصميم أدوات التقييم، وكيفية التحقق من ارتباطها بمقاييس صوتية وموضوعية.",
+      "jc_reason_en": "Suitable for discussion of HSV rating reliability, assessment-tool design, and validation against acoustic and objective measures.",
+      "watch": true,
+      "watch_detail_ar": "يستحق برنامج VFrate المتابعة بوصفه تقنية تفاعلية ناشئة قد تدعم توحيد تقييم تسجيلات HSV وتوسيع نطاق جمع البيانات.",
+      "watch_detail_en": "VFrate is worth tracking as an emerging interactive technology that may standardize HSV rating and enable larger-scale data collection.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم التحقق من الصلاحية والتكرارية عبر مقيمين أكثر ومراكز متعددة، وربط درجات VFrate بنتائج المرضى والقرارات العلاجية.",
+      "research_gap_en": "Validation across more raters and multiple centers is needed, alongside links between VFrate scores, patient outcomes, and treatment decisions.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة أداة جديدة لتقييم تسجيلات high-speed video endoscopy للأحبال الصوتية، اسمها VFrate. تهدف الأداة إلى جعل تقييم السمات البصرية أكثر تنظيمًا وقابلية للتوسع في أبحاث الصوت. استلهم الباحثون تصميمها من VALI، وأضافوا انطباعًا عامًا عن صحة vocal folds، يُشار إليه بـ HI.\n\nاستخدم خمسة clinicians البرنامج لتقييم 275 تسجيلًا، شملت controls وحالات قبل العلاج وبعده، بما في ذلك medialization وإزالة polyp. اختلفت موثوقية التقييم بين السمات: كان الاتفاق المطلق من poor-to-good، والاتساق من moderate-to-good، بينما كانت قابلية التكرار لدى المقيم نفسه غالبًا moderate. ارتبط HI بسمات مثل periodicity وsymmetry وphase closure ratio، وبـ acoustic hoarseness وGlottal Gap Index. كما ظهرت ارتباطات متفاوتة بين السمات البصرية وقياسات glottal area waveform.\n\nفي التحليلات الاستكشافية للعلاج، انخفض glottal closure ratio بعد medialization، وازدادت periodic regularity بعد إزالة polyp. هذه النتائج تدعم إمكان استخدام الأداة في البحث، لكنها لا تثبت أنها تحسن اختيار العلاج أو نتائج المرضى. لذلك لا يوجد تغيير فوري في الممارسة اليومية. القيمة الحالية هي توفير طريقة تفاعلية لتقييم HSV، مع إظهار أن تدريب المقيمين ضروري لتحسين الموثوقية.\n\nتستحق VFrate المتابعة كتقنية بحثية واعدة، ويستحق المقال النقاش في journal club بسبب موضوع الموثوقية والتحقق من أدوات التقييم. الخطوة التالية هي دراسات متعددة المراكز، مع عدد أكبر من المقيمين، واختبار الصلاحية وربط الدرجات بنتائج المرضى والقرارات العلاجية.",
+      "audio_script_en": "This study introduces VFrate, a new tool for rating vocal-fold features in high-speed video endoscopy, or HSV. Its goal is to make visual assessment more structured and scalable for voice research. The software was inspired by VALI and adds an overall health impression, called HI.\n\nFive clinicians used the tool to rate 275 recordings, including controls and pretreatment and posttreatment cases involving medialization and polyp removal. Reliability varied across features: absolute agreement ranged from poor to good, consistency from moderate to good, and within-rater reproducibility was mostly moderate. HI correlated with features such as periodicity, symmetry, and phase closure ratio, and also with acoustic hoarseness and the Glottal Gap Index. Some visual features were also associated with glottal area waveform measures.\n\nExploratory treatment analyses found a decrease in glottal closure ratio after medialization and an increase in periodic regularity after polyp removal. These findings support the potential value of VFrate for research, but they do not show that using the tool improves treatment selection or patient outcomes. There is no immediate change to routine clinical practice. For now, the main contribution is an interactive way to assess HSV, alongside evidence that rater training may be important for better reproducibility.\n\nVFrate is worth tracking as an emerging research technology, and the paper is a good journal-club choice for discussing reliability and assessment-tool validation. The next steps include multicenter studies with more raters, further validation, and evaluation of how scores relate to patient outcomes and clinical decisions.",
+      "mcq": [
+        {
+          "q_ar": "ما الإضافة التي أدخلها VFrate إلى تقييم تسجيلات HSV؟",
+          "q_en": "What feature did VFrate add to assessment of HSV recordings?",
+          "options_ar": [
+            "أ) قياسًا آليًا كاملًا من دون مقيمين",
+            "ب) انطباعًا عامًا عن صحة vocal folds يُسمى HI",
+            "ج) اختبارًا سمعيًا لتحديد طبقة الصوت",
+            "د) بروتوكولًا جراحيًا جديدًا لـ medialization"
+          ],
+          "options_en": [
+            "A) Fully automated measurement without raters",
+            "B) An overall vocal-fold health impression called HI",
+            "C) An auditory test to determine pitch",
+            "D) A new surgical protocol for medialization"
+          ],
+          "answer": 1,
+          "explanation_ar": "أضافت الأداة HI، وهو انطباع ذاتي عام عن صحة vocal folds إلى جانب تقييم السمات البصرية.",
+          "explanation_en": "The tool added HI, a subjective overall impression of vocal-fold health alongside ratings of visual features."
+        },
+        {
+          "q_ar": "كم عدد تسجيلات HSV التي قيّمها المقيمون في الدراسة؟",
+          "q_en": "How many HSV recordings were rated in the study?",
+          "options_ar": [
+            "أ) 25",
+            "ب) 75",
+            "ج) 275",
+            "د) 2,750"
+          ],
+          "options_en": [
+            "A) 25",
+            "B) 75",
+            "C) 275",
+            "D) 2,750"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت الدراسة 275 تسجيلًا قيّمها خمسة clinicians.",
+          "explanation_en": "The study included 275 recordings rated by five clinicians."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق VFrate سريريًا اليوم؟",
+          "q_en": "What is the most appropriate conclusion about using VFrate clinically today?",
+          "options_ar": [
+            "أ) يثبت أنه يحسن نتائج المرضى ويجب اعتماده روتينيًا",
+            "ب) يستبدل التقييم السريري والصوتي بالكامل",
+            "ج) لا يغير الممارسة حاليًا، لكنه قد يفيد في توحيد التقييم البحثي لـ HSV",
+            "د) يثبت أن جميع السمات البصرية موثوقة بدرجة عالية"
+          ],
+          "options_en": [
+            "A) It proves improved patient outcomes and should be adopted routinely",
+            "B) It fully replaces clinical and acoustic assessment",
+            "C) It does not change practice today but may help standardize HSV research assessment",
+            "D) It proves that all visual features are highly reliable"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة استكشافية، وتُظهر تفاوتًا في الموثوقية، ولا تقدم دليلًا على تحسن نتائج المرضى أو تغيير القرارات السريرية.",
+          "explanation_en": "The study is exploratory, shows variable reliability, and does not demonstrate improved patient outcomes or changed clinical decisions."
+        }
+      ]
+    },
+    {
+      "pmid": "43145130",
+      "title_ar": "Disease control for chronic rhinosinusitis: terminology and definitions.",
+      "title_en": "Disease control for chronic rhinosinusitis: terminology and definitions.",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "pub_date": "2026-Dec-06",
+      "doi": "10.1007/s00405-026-10858-w",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145130/",
+      "pdf_url": "https://doi.org/10.1007/s00405-026-10858-w",
+      "study_design": "Literature review",
+      "summary_ar": "تراجع هذه المقالة مفهوم disease control بوصفه هدفًا مهمًا في علاج chronic rhinosinusitis (CRS). ويعرّف disease control بأنه مدى بقاء مظاهر المرض، ولا سيما impairment أو risk to the patient، ضمن حدود مقبولة. يُصنّف مستوى السيطرة عادةً إلى controlled وpartly controlled وuncontrolled، بينما تعني total أو complete control غياب مظاهر مرضية قابلة للقياس. وتوضح المقالة الفرق بين symptom control وendoscopic control، وهما مقياسان أحاديا البعد، وبين clinical control الذي يجمع عدة مظاهر سريرية. قد يشمل clinical control شدة الأعراض، وتأثير المرض على الوظيفة أو quality of life، واستخدام rescue medications، وعبء المرض الظاهر بالمنظار. لهذه المستويات آثار مباشرة على قرارات تصعيد العلاج أو تخفيفه أو الاستمرار عليه، وتعرض المقالة معايير قائمة على الأدلة وتعريفات توافقية لتوحيد استخدامها سريريًا وبحثيًا.",
+      "summary_en": "This literature review examines disease control as an important treatment goal in chronic rhinosinusitis (CRS).\nDisease control describes whether disease manifestations, particularly impairment or risk to the patient, remain within acceptable limits.\nCRS control is commonly classified as controlled, partly controlled, or uncontrolled; complete control means no measurable disease manifestations.\nThe review distinguishes single-domain symptom control and endoscopic control from multidimensional clinical control.\nClinical control may include symptom severity, functional or quality-of-life impact, rescue medication use, and endoscopic disease burden.\nThese control levels can inform treatment escalation, de-escalation, or maintenance, using evidence-based criteria and consensus definitions.",
+      "practice_change_ar": "يمكن للأطباء استخدام مصطلحات ومعايير أكثر اتساقًا لتقييم CRS وربط مستوى السيطرة بقرار تصعيد العلاج أو تخفيفه أو استمراره.",
+      "practice_change_en": "Clinicians can use more consistent CRS control terminology and criteria to inform treatment escalation, de-escalation, or maintenance.",
+      "future_impact_ar": "قد يحسّن اعتماد تعريفات موحدة مقارنة نتائج الدراسات وتقييم الاستجابة للعلاج في CRS.",
+      "future_impact_en": "Adoption of standardized definitions may improve comparison of research findings and assessment of treatment response in CRS.",
+      "why_important_ar": "توضح المقالة مفاهيم كانت تُستخدم بصورة غير متسقة، وتبيّن أهمية تقييم السيطرة على المرض بما يتجاوز الأعراض وحدها.",
+      "why_important_en": "The review clarifies previously inconsistent terminology and explains why CRS control assessment should extend beyond symptoms alone.",
+      "vs_previous_ar": "على خلاف الاستخدام السابق غير المتسق لمصطلح disease control، تلخص المقالة تعريفات توافقية ومعايير قائمة على الأدلة لمفاهيم محددة للسيطرة.",
+      "vs_previous_en": "In contrast to historically inconsistent use of disease control, the review summarizes consensus definitions and evidence-based criteria for specific control constructs.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة أدبيات تلخص تعريفات ومعايير توافقية مفيدة سريريًا، لكنها لا تقدم تجربة علاجية جديدة أو دليلًا يغيّر الممارسة مباشرة؛ لذا تستحق 3 من 5 نجوم.",
+      "stars_reason_en": "This literature review summarizes clinically useful consensus definitions and criteria, but presents no new treatment trial or evidence that directly changes practice; therefore, it merits 3 out of 5 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لنادي المجلات لمناقشة كيفية قياس disease control في CRS وتوحيد المصطلحات المستخدمة في الرعاية والبحث.",
+      "jc_reason_en": "Suitable for journal club discussion of how CRS disease control is measured and how terminology can be standardized in clinical care and research.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج معايير السيطرة المقترحة إلى مزيد من التحقق من أثرها على قرارات العلاج والنتائج السريرية في دراسات مستقبلية.",
+      "research_gap_en": "The proposed control criteria need further validation regarding their effects on treatment decisions and clinical outcomes in future studies.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه المقالة مراجعة المصطلحات والتعريفات المرتبطة بالسيطرة على chronic rhinosinusitis، أو CRS. أهمية الموضوع أن السيطرة على المرض تمثل هدفًا علاجيًا مهمًا، لكن استخدامها كمقياس للنتائج كان تاريخيًا غير متسق. تعرّف المقالة disease control بأنها مدى بقاء مظاهر المرض، خصوصًا impairment أو risk to the patient، ضمن حدود مقبولة.\n\nتقسم مستويات السيطرة عادةً إلى controlled وpartly controlled وuncontrolled. أما total أو complete control فيشير إلى غياب مظاهر مرضية قابلة للقياس. وتفرّق المقالة بين symptom control وendoscopic control، وهما مقياسان يركز كل منهما على بُعد واحد، وبين clinical control، وهو تقييم متعدد الأبعاد. قد يشمل هذا التقييم شدة الأعراض، وتأثيرها على الوظيفة أو quality of life، واستخدام rescue medications، وعبء المرض الذي يظهر بالمنظار.\n\nللتصنيف أهمية عملية؛ إذ يمكن أن يساعد على التفكير في تصعيد العلاج أو تخفيفه أو الاستمرار عليه. وتعرض المراجعة معايير قائمة على الأدلة وتعريفات توافقية يمكن استخدامها في العيادة وفي الأبحاث. لذلك، تتمثل الإضافة الأساسية في تحسين وضوح المصطلحات وتوحيد طريقة تقييم السيطرة، لا في تقديم علاج جديد أو تغيير فوري في الممارسة.\n\nتستحق المقالة اهتمامًا في journal club لأنها تتيح مناقشة كيفية قياس disease control في CRS، وما إذا كانت المعايير متعددة الأبعاد تُطبّق في الممارسة المحلية. كما توجد حاجة إلى دراسات مستقبلية تتحقق من ارتباط هذه المعايير بقرارات العلاج والنتائج السريرية. الخلاصة: استخدم مصطلحات محددة، وقيّم السيطرة بأكثر من الأعراض وحدها، مع إدراك أن هذه المراجعة تدعم توحيد التقييم لكنها لا تثبت أثرًا علاجيًا جديدًا.",
+      "audio_script_en": "This review examines terminology and definitions for disease control in chronic rhinosinusitis, or CRS. Control is an important treatment goal, but historically it has been used inconsistently as an outcome measure. The review describes disease control as the extent to which manifestations of disease, particularly impairment or risk to the patient, remain within acceptable limits.\n\nCRS control is conventionally classified as controlled, partly controlled, or uncontrolled. Total or complete control means there are no measurable disease manifestations. The article distinguishes symptom control and endoscopic control, each of which focuses on a single domain, from clinical control, a multidimensional assessment. Clinical control may incorporate symptom severity, functional or quality-of-life impact, rescue medication use, and endoscopic disease burden.\n\nThese categories matter because control status can inform whether treatment should be escalated, de-escalated, or maintained. The review summarizes evidence-based criteria and consensus definitions intended for use in both clinical practice and research. Its main contribution is greater clarity and consistency in assessment, rather than a new therapy or an immediate change in clinical management.\n\nThis is a useful journal club paper for discussing how CRS control is measured and whether multidimensional criteria are used locally. A remaining research need is to establish how these criteria affect treatment decisions and patient outcomes. The practical takeaway is to use specific control terminology and assess more than symptoms alone, while recognizing that this review supports standardized assessment but does not demonstrate a new treatment effect.",
+      "mcq": [
+        {
+          "q_ar": "ما التعريف العام لـ disease control في CRS بحسب المقالة؟",
+          "q_en": "How does the review generally define disease control in CRS?",
+          "options_ar": [
+            "أ) غياب الأعراض وحده",
+            "ب) بقاء مظاهر المرض ضمن حدود مقبولة من حيث impairment أو risk to the patient",
+            "ج) الحاجة إلى إجراء جراحة",
+            "د) وجود نتائج طبيعية بالتصوير فقط"
+          ],
+          "options_en": [
+            "A) Absence of symptoms alone",
+            "B) Disease manifestations remaining within acceptable limits regarding impairment or risk to the patient",
+            "C) The need for surgery",
+            "D) Normal imaging findings alone"
+          ],
+          "answer": 1,
+          "explanation_ar": "تعرّف المقالة disease control بمدى بقاء مظاهر المرض، تقليديًا في مجالات impairment أو risk to the patient، ضمن حدود مقبولة.",
+          "explanation_en": "The review defines disease control as the degree to which manifestations, conventionally in the domains of impairment or risk to the patient, remain within acceptable limits."
+        },
+        {
+          "q_ar": "أي وصف يميّز clinical control عن symptom control؟",
+          "q_en": "What distinguishes clinical control from symptom control?",
+          "options_ar": [
+            "أ) clinical control يقيس الأعراض فقط",
+            "ب) clinical control مقياس متعدد الأبعاد قد يشمل الأعراض وquality of life واستخدام rescue medications ونتائج المنظار",
+            "ج) clinical control لا يتضمن أي مظهر قابل للقياس",
+            "د) clinical control يعني دائمًا complete control"
+          ],
+          "options_en": [
+            "A) Clinical control measures symptoms only",
+            "B) Clinical control is multidimensional and may include symptoms, quality of life, rescue medication use, and endoscopic findings",
+            "C) Clinical control includes no measurable manifestations",
+            "D) Clinical control always means complete control"
+          ],
+          "answer": 1,
+          "explanation_ar": "clinical control تقييم متعدد الأبعاد، بينما symptom control يركز على شدة الأعراض فقط.",
+          "explanation_en": "Clinical control is multidimensional, whereas symptom control focuses on symptoms alone."
+        },
+        {
+          "q_ar": "ما إحدى النتائج العملية لتحديد مستوى السيطرة على CRS؟",
+          "q_en": "What is one practical implication of determining CRS control level?",
+          "options_ar": [
+            "أ) تحديد الحاجة إلى تصعيد العلاج أو تخفيفه أو الاستمرار عليه",
+            "ب) الاستغناء عن التقييم السريري",
+            "ج) استبدال جميع الفحوص بالتصوير",
+            "د) إثبات فعالية دواء جديد"
+          ],
+          "options_en": [
+            "A) Informing treatment escalation, de-escalation, or maintenance",
+            "B) Eliminating the need for clinical assessment",
+            "C) Replacing all examinations with imaging",
+            "D) Proving the efficacy of a new drug"
+          ],
+          "answer": 0,
+          "explanation_ar": "تذكر المقالة أن مستويات السيطرة لها آثار مباشرة على النظر في تصعيد العلاج أو تخفيفه أو الاستمرار عليه.",
+          "explanation_en": "The review states that control levels have direct implications for considering treatment escalation, de-escalation, or maintenance."
+        }
+      ]
+    },
+    {
+      "pmid": "43143434",
+      "title_ar": "Laryngologist's Practice Patterns in the Treatment Of Laryngeal Dystonia and Vocal Tremor: The Role of the Speech-Language Pathologist.",
+      "title_en": "Laryngologist's Practice Patterns in the Treatment Of Laryngeal Dystonia and Vocal Tremor: The Role of the Speech-Language Pathologist.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-05",
+      "doi": "10.1016/j.jvoice.2026.10.018",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143434/",
+      "pdf_url": null,
+      "study_design": "Cross-sectional anonymous survey; 115 respondents, 28% response rate",
+      "summary_ar": "استطلعت هذه الدراسة ممارسات وآراء laryngologists في الولايات المتحدة حول التعاون مع SLPs عند علاج LD وVT باستخدام BoNT. استجاب 28% من أصل 409 أطباء دُعوا للمشاركة، وكان 78.1% من المشاركين يعملون في مؤسسات أكاديمية و86.4% يستخدمون EMG-guided injections. أفاد 15.5% فقط بأن SLP يشارك مباشرة وقت حقن BoNT. في المقابل، يتعاون 75.4% مع SLPs لتأكيد التشخيص، ويحيل 76.4% المرضى عند صعوبة الوصول إلى نتائج مثلى بعد الحقن. رأى جميع المشاركين تقريبًا أن الرعاية التعاونية مع SLP تحسن النتائج. تشير النتائج إلى تقدير واسع للتعاون، مع محدودية دمج SLPs في العيادات الإجرائية، ربما بسبب قيود سير العمل والتمويل والموظفين أو تقدير الحاجة.",
+      "summary_en": "This survey examined US laryngologists’ practices and views on SLP collaboration when treating LD and VT with BoNT.\nThe response rate was 28% of 409 invitees; 78.1% of respondents worked in academic settings and 86.4% used EMG-guided injections.\nOnly 15.5% reported having an SLP directly involved at the time of BoNT injection.\nBy contrast, 75.4% collaborated with SLPs to confirm diagnoses, and 76.4% referred patients when injection outcomes were suboptimal.\nNearly all respondents endorsed the value of SLP collaboration for improving outcomes.\nThe findings show that collaboration is valued but procedural-clinic integration remains uncommon, potentially reflecting workflow, staffing, financial, or perceived-need constraints.",
+      "practice_change_ar": "لا تفرض هذه النتائج تغييرًا فوريًا في بروتوكولات BoNT، لكنها تدعم الاستفادة من SLP في تأكيد التشخيص وتدبير النتائج غير المثلى.",
+      "practice_change_en": "These findings do not mandate an immediate change to BoNT protocols, but support involving SLPs in diagnostic confirmation and management of suboptimal outcomes.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية متعددة المراكز في تحديد ما إذا كان دمج SLPs داخل عيادات الحقن يحسن نتائج المرضى وكفاءة سير العمل.",
+      "future_impact_en": "Future multicenter studies could determine whether integrating SLPs into injection clinics improves patient outcomes and workflow efficiency.",
+      "why_important_ar": "توضح الدراسة الفجوة بين تقدير laryngologists لدور SLP وبين محدودية مشاركته المباشرة أثناء حقن BoNT.",
+      "why_important_en": "The study highlights a gap between laryngologists’ appreciation of the SLP role and the limited direct SLP involvement during BoNT injections.",
+      "vs_previous_ar": "تضيف الدراسة وصفًا لممارسات التعاون الحالية، لكنها لا تختبر فعالية نموذج رعاية تعاوني محدد مقارنة بالرعاية المعتادة.",
+      "vs_previous_en": "The study characterizes current collaboration patterns but does not test a specific collaborative-care model against usual care.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مسحية مقطعية مفيدة لفهم الممارسة، لكنها لا تقيس نتائج المرضى مباشرة، كما أن معدل الاستجابة 28% واحتمال تحيز الاختيار يحدان من قوة الاستنتاج؛ لذا تستحق المعرفة دون أن تغيّر الممارسة وحدها.",
+      "stars_reason_en": "This cross-sectional survey offers useful insight into practice but does not directly measure patient outcomes; the 28% response rate and potential selection bias limit inference, making it informative rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تصلح للمناقشة لأنها تكشف تفاوتًا بين الاعتقاد بفائدة التعاون وبين دمج SLP فعليًا في عيادات BoNT، وتثير أسئلة عن عوائق التطبيق.",
+      "jc_reason_en": "It is suitable for journal club because it reveals a gap between perceived value of collaboration and actual SLP integration in BoNT clinics, prompting discussion of implementation barriers.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية تقارن نتائج المرضى وتكاليف الرعاية وسير العمل بين عيادات BoNT التي تدمج SLPs وتلك التي لا تدمجهم.",
+      "research_gap_en": "Future studies should compare patient outcomes, care costs, and workflow between BoNT clinics that do and do not integrate SLPs.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة دور Speech-Language Pathologist، أو SLP، في الرعاية التعاونية لمرضى Laryngeal Dystonia، واختصارها LD، وVocal Tremor، أو VT، ممن يتلقون Botulinum Toxin، أو BoNT. أجرى الباحثون استبيانًا مجهولًا من 17 سؤالًا موجّهًا إلى laryngologists وأطباء آخرين يعرّفون أنفسهم بأنهم يعالجون هذه الحالات في الولايات المتحدة. من أصل 409 مدعوين، بلغت نسبة الاستجابة 28%، وكان معظم المشاركين من المؤسسات الأكاديمية. أفاد 86.4% باستخدام EMG-guided injections، بينما ذكر 15.5% فقط أن SLP يشارك مباشرة وقت الحقن. لكن التعاون خارج الإجراء كان شائعًا: 75.4% يتعاونون مع SLP لتأكيد التشخيص، و76.4% يحيلون المرضى إذا واجهوا صعوبة في تحقيق نتيجة مثلى بعد الحقن. كما أيد جميع المشاركين تقريبًا أن التعاون مع SLP يعزز النتائج. الرسالة السريرية هي أن قيمة هذا التعاون معترف بها، لكن وجود SLP داخل عيادة الحقن لا يزال غير شائع. قد ترتبط هذه الفجوة بسير العمل أو نقص الموظفين والتمويل، أو باعتقاد بعض الممارسين أن المشاركة المباشرة ليست ضرورية. لا تثبت الدراسة أن دمج SLP أثناء الحقن يحسن النتائج، لأنها استبيان وصفي ولا تقيس نتائج المرضى، كما أن معدل الاستجابة المنخفض نسبيًا قد يحد من تمثيل الآراء. لذلك لا تستدعي تغييرًا فوريًا في بروتوكولات BoNT، لكنها تدعم دور SLP في تأكيد التشخيص والتعامل مع النتائج غير المثلى. وتبقى الحاجة قائمة إلى دراسات متعددة المراكز تقارن نتائج المرضى والتكاليف وسير العمل في العيادات التي تدمج SLPs بتلك التي لا تفعل ذلك.",
+      "audio_script_en": "This study examines the role of the speech-language pathologist, or SLP, in collaborative care for patients with laryngeal dystonia, or LD, and vocal tremor, or VT, treated with botulinum toxin, or BoNT. The authors used an anonymous 17-item survey for US laryngologists and other clinicians who reported treating these conditions. Of 409 clinicians invited, 28% responded, and most respondents worked in academic institutions. EMG-guided injections were reported by 86.4%, but only 15.5% said an SLP was directly involved at the time of injection. Collaboration outside the procedure was more common: 75.4% worked with SLPs to confirm diagnoses, and 76.4% referred patients when they had difficulty achieving optimal injection outcomes. Nearly all respondents believed that SLP collaboration enhances outcomes. The clinical message is that laryngologists value this partnership, yet direct integration into injection clinics remains uncommon. Possible explanations include workflow, staffing, financial constraints, or perceptions that direct involvement is unnecessary. This survey does not establish that having an SLP present during injection improves patient outcomes; it describes reported practice rather than testing a care model. Its modest response rate also raises the possibility of selection bias. The findings therefore do not require an immediate change to BoNT protocols, but they support SLP involvement in diagnostic confirmation and management of suboptimal outcomes. Multicenter studies comparing patient outcomes, costs, and workflow in clinics with and without integrated SLP care would help guide future practice.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة المشاركين الذين أفادوا بوجود SLP مباشرة وقت حقن BoNT؟",
+          "q_en": "What proportion of respondents reported direct SLP involvement at the time of BoNT injection?",
+          "options_ar": [
+            "أ) 15.5%",
+            "ب) 28%",
+            "ج) 75.4%",
+            "د) 86.4%"
+          ],
+          "options_en": [
+            "A) 15.5%",
+            "B) 28%",
+            "C) 75.4%",
+            "D) 86.4%"
+          ],
+          "answer": 0,
+          "explanation_ar": "ذكر 15.5% فقط من المشاركين أن SLP يشارك مباشرة أثناء حقن BoNT.",
+          "explanation_en": "Only 15.5% of respondents reported direct SLP involvement during BoNT injection."
+        },
+        {
+          "q_ar": "ما الاستخدام الأكثر شيوعًا للتعاون مع SLPs بحسب الاستبيان؟",
+          "q_en": "Which reported use of SLP collaboration was most common in the survey?",
+          "options_ar": [
+            "أ) الحضور المباشر أثناء الحقن",
+            "ب) تأكيد التشخيص",
+            "ج) إجراء EMG-guided injections",
+            "د) وصف BoNT"
+          ],
+          "options_en": [
+            "A) Direct attendance during injection",
+            "B) Diagnostic confirmation",
+            "C) Performing EMG-guided injections",
+            "D) Prescribing BoNT"
+          ],
+          "answer": 1,
+          "explanation_ar": "أفاد 75.4% بالتعاون مع SLPs لتأكيد التشخيص، مقارنة بـ15.5% للمشاركة المباشرة أثناء الحقن.",
+          "explanation_en": "A total of 75.4% reported collaborating with SLPs for diagnostic confirmation, compared with 15.5% for direct injection involvement."
+        },
+        {
+          "q_ar": "ما القيد المنهجي الأبرز الذي ينبغي مراعاته عند تفسير النتائج؟",
+          "q_en": "What is a key methodological limitation to consider when interpreting these findings?",
+          "options_ar": [
+            "أ) الدراسة حيوانية",
+            "ب) لم تتضمن أي نتائج أو استنتاجات",
+            "ج) معدل الاستجابة كان 28% مع احتمال تحيز الاختيار",
+            "د) شملت أقل من 10 مرضى"
+          ],
+          "options_en": [
+            "A) It was an animal study",
+            "B) It included no results or conclusions",
+            "C) The response rate was 28%, with possible selection bias",
+            "D) It included fewer than 10 patients"
+          ],
+          "answer": 2,
+          "explanation_ar": "معدل الاستجابة 28% قد يحد من تمثيل العينة ويؤدي إلى تحيز الاختيار؛ كما أن الدراسة مسحية وصفية.",
+          "explanation_en": "The 28% response rate may limit representativeness and introduce selection bias; the study is also descriptive and survey-based."
+        }
+      ]
+    },
+    {
+      "pmid": "43145127",
+      "title_ar": "Hierarchical prioritisation of laryngostroboscopic and clinical features for distinguishing malignant from benign vocal fold disease: a retrospective study of 305 patients.",
+      "title_en": "Hierarchical prioritisation of laryngostroboscopic and clinical features for distinguishing malignant from benign vocal fold disease: a retrospective study of 305 patients.",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "pub_date": "2026-Dec-06",
+      "doi": "10.1007/s00405-026-10860-2",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145127/",
+      "pdf_url": null,
+      "study_design": "Single-centre retrospective study n=305",
+      "summary_ar": "قيّمت هذه الدراسة الاستعادية 305 مرضى خضعوا لـ laryngostroboscopy، منهم 30 لديهم malignancy مؤكدة نسيجياً، لتحديد أفضل السمات في التفريق بين malignant وbenign vocal fold disease. كانت vibratory regularity وnon-vibrating portion أقوى مؤشرات التفريق، تلاهما vibratory arrest ونمط glottic closure والعمر الأكبر. ارتبط vibratory arrest بزيادة احتمال malignancy، بينما لم تُسجّل أي malignancy لدى المرضى ذوي complete glottic closure في هذه العينة. حقق Random Forest متوسط AUROC قدره 0.923، لكن Reflux Finding Score لم يميز malignancy عن benign disease رغم قدرته على كشف وجود مرض مقارنةً بالأصحاء. يقترح الباحثون أن non-vibrating portion أكبر من 30% أو regularity أقل من 40%، خصوصاً مع irregular glottic closure والعمر المتقدم، تستدعي تقييماً نسيجياً عاجلاً. تظل النتائج بحاجة إلى تحقق مستقبلي ومتعدد المراكز قبل اعتمادها كقاعدة قرار سريرية.",
+      "summary_en": "This single-centre retrospective study assessed 305 patients undergoing laryngostroboscopy, including 30 with histologically confirmed malignancy, to rank features distinguishing malignant from benign vocal fold disease. Vibratory regularity and non-vibrating portion were the strongest discriminators, followed by vibratory arrest, glottic closure pattern, and older age. No malignancies were observed among patients with complete glottic closure in this cohort. A Random Forest achieved a mean AUROC of 0.923, while the Reflux Finding Score identified disease but did not distinguish malignant from benign disease. The authors suggest that a non-vibrating portion greater than 30% or regularity below 40%, particularly with irregular glottic closure and advanced age, should prompt urgent histopathological evaluation. Prospective, multicentre validation is needed before these findings become a formal clinical decision rule.",
+      "practice_change_ar": "اليوم، أعطِ أولوية لتقييم vibratory regularity وnon-vibrating portion وglottic closure عند الاشتباه بـ vocal fold malignancy، مع استخدام النتائج لدعم قرار biopsy لا لاستبداله.",
+      "practice_change_en": "Today, prioritize vibratory regularity, non-vibrating portion, and glottic closure when vocal fold malignancy is suspected, using these findings to support—not replace—the decision for biopsy.",
+      "future_impact_ar": "قد تساعد دراسة تحقق مستقبلية متعددة المراكز في تحويل هذه السمات والعتبات إلى أداة فرز موثوقة لتحديد المرضى الذين يحتاجون إلى histopathological evaluation عاجل.",
+      "future_impact_en": "Prospective multicentre validation may turn these features and thresholds into a reliable triage tool for identifying patients who need urgent histopathological evaluation.",
+      "why_important_ar": "توضح الدراسة ترتيباً عملياً للسمات التي تميز malignancy عن benign vocal fold disease، وتبين أن Reflux Finding Score لا يكفي لتقدير خطر malignancy.",
+      "why_important_en": "The study offers a practical ranking of features that distinguish malignant from benign vocal fold disease and shows that the Reflux Finding Score alone does not assess malignancy risk.",
+      "vs_previous_ar": "بدلاً من التعامل مع معايير laryngostroboscopy كقائمة متساوية الأهمية، ترتب هذه الدراسة قيمتها التمييزية وتقدم عتبات مقترحة، لكنها لا تثبت بعد صلاحيتها خارج مركز الدراسة.",
+      "vs_previous_en": "Rather than treating laryngostroboscopic features as equally informative, this study ranks their discriminatory value and proposes thresholds, although their validity beyond this centre remains unproven.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة استعادية أحادية المركز بحجم جيد (n=305) تقدم ترتيباً مفيداً للسمات السريرية، لكن محدودية عدد حالات malignancy وغياب التحقق الخارجي يمنعان تغيير الممارسة أو رفع التقييم.",
+      "stars_reason_en": "This sizeable single-centre retrospective study (n=305) provides a useful hierarchy of clinical features, but the limited number of malignancies and lack of external validation preclude a practice-changing rating.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion because it proposes testable thresholds and reports strong classifier performance, while raising important questions about retrospective bias, external validation, and how findings should inform biopsy decisions.",
+      "watch": true,
+      "watch_detail_ar": "تستحق متابعة استخدام Random Forest في تحليل ميزات laryngostroboscopy، مع ضرورة التحقق الخارجي قبل اعتباره أداة سريرية.",
+      "watch_detail_en": "Track the use of Random Forest to analyse laryngostroboscopic features, while requiring external validation before considering it a clinical tool.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسة مستقبلية متعددة المراكز للتحقق من العتبات المقترحة وأداء Random Forest، وتقييم قابليتها للتعميم على مجموعات مرضى متنوعة.",
+      "research_gap_en": "A prospective multicentre study is needed to validate the proposed thresholds and Random Forest performance and assess generalizability across diverse patient populations.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "في مراجعة اليوم، نتناول دراسة استعادية من مركز واحد شملت 305 مرضى خضعوا لـ laryngostroboscopy، بينهم 30 مريضاً لديهم malignancy مؤكدة نسيجياً. كان الهدف معرفة أي السمات الاهتزازية والسريرية أكثر فائدة في التفريق بين malignant وbenign vocal fold disease.\n\nأبرز النتائج أن vibratory regularity وnon-vibrating portion كانتا أقوى مؤشرين للتفريق، تلاهما vibratory arrest، ثم نمط glottic closure والعمر الأكبر. أشار الباحثون إلى أن non-vibrating portion أكبر من 30% أو vibratory regularity أقل من 40%، خصوصاً مع irregular glottic closure والعمر المتقدم، ينبغي أن يدفع إلى histopathological evaluation عاجل. ولم تُشاهد malignancy بين المرضى الذين لديهم complete glottic closure في هذه العينة، لكن ذلك لا يثبت أن هذه النتيجة تستبعد السرطان في مجموعات أخرى.\n\nحقق نموذج Random Forest متوسط AUROC بلغ 0.923، وهي نتيجة واعدة، لكنها ناتجة عن دراسة استعادية أحادية المركز ولا تعني أن النموذج جاهز للاستخدام السريري. ومن النقاط المهمة أن Reflux Finding Score ساعد على التفريق بين الأصحاء والمرضى، لكنه لم يميز malignancy من benign disease؛ لذلك لا ينبغي الاعتماد عليه لتقدير خطر السرطان.\n\nعملياً، تساعد الدراسة في ترتيب ما نبحث عنه أثناء laryngostroboscopy، لكنها لا تستبدل التقييم السريري أو قرار biopsy. لا تغير هذه النتائج الممارسة اليوم، لكنها قد تدعم فرز المرضى عند دمجها مع بقية المعطيات. الخطوة التالية هي تحقق مستقبلي متعدد المراكز من العتبات وأداء النموذج، مع تقييم مدى تعميم النتائج. الخلاصة: انتبه إلى انتظام الاهتزاز، ومدى الجزء غير المهتز، ونمط الإغلاق، واستخدمها لتوجيه التقييم النسيجي لا لاستبعاده.",
+      "audio_script_en": "Today’s review covers a single-centre retrospective study of 305 patients who underwent laryngostroboscopy, including 30 with histologically confirmed malignancy. The investigators sought to determine which vibratory and clinical features best distinguish malignant from benign vocal fold disease.\n\nThe strongest discriminators were vibratory regularity and non-vibrating portion, followed by vibratory arrest, glottic closure pattern, and older age. The authors suggest that a non-vibrating portion greater than 30% or vibratory regularity below 40%, particularly alongside irregular glottic closure and advanced age, should prompt urgent histopathological evaluation. No malignancies were observed in patients with complete glottic closure in this cohort, but that finding does not establish that complete closure rules out cancer in other populations.\n\nThe Random Forest classifier achieved a mean AUROC of 0.923, which is promising. However, this was a retrospective, single-centre analysis, and the classifier is not ready for routine clinical use without external validation. Another important finding is that the Reflux Finding Score helped distinguish diseased from healthy larynges but did not separate malignant from benign disease. It should therefore not be used as a malignancy risk discriminator.\n\nIn practice, the study helps clinicians prioritize what to assess during laryngostroboscopy, but it does not replace clinical judgment or the decision to biopsy. These findings do not change practice today, though they may support triage when considered alongside the full clinical picture. The next step is prospective multicentre validation of the proposed thresholds and classifier performance. The take-home message: pay particular attention to vibratory regularity, the extent of the non-vibrating portion, and closure pattern, and use these findings to guide—not rule out—histopathological assessment.",
+      "mcq": [
+        {
+          "q_ar": "ما أقوى ميزتين في التفريق بين malignant وbenign vocal fold disease في هذه الدراسة؟",
+          "q_en": "Which two features were the strongest discriminators between malignant and benign vocal fold disease?",
+          "options_ar": [
+            "أ) Reflux Finding Score وfundamental frequency",
+            "ب) Vibratory regularity وnon-vibrating portion",
+            "ج) Intensity وGRBASI grade",
+            "د) Supraglottic hyperfunction وglottic closure الكامل"
+          ],
+          "options_en": [
+            "A) Reflux Finding Score and fundamental frequency",
+            "B) Vibratory regularity and non-vibrating portion",
+            "C) Intensity and GRBASI grade",
+            "D) Supraglottic hyperfunction and complete glottic closure"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت vibratory regularity وnon-vibrating portion أعلى السمات تمييزاً بين malignancy وbenign disease.",
+          "explanation_en": "Vibratory regularity and non-vibrating portion had the greatest discriminatory value for malignancy versus benign disease."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بـ Reflux Finding Score؟",
+          "q_en": "What did the study find about the Reflux Finding Score?",
+          "options_ar": [
+            "أ) ميّز malignancy عن benign disease بوضوح",
+            "ب) كان أقوى مؤشر منفرد على malignancy",
+            "ج) ساعد على كشف وجود disease، لكنه لم يميز malignancy عن benign disease",
+            "د) استبعد malignancy عند ارتفاعه"
+          ],
+          "options_en": [
+            "A) It clearly distinguished malignancy from benign disease",
+            "B) It was the strongest individual predictor of malignancy",
+            "C) It helped detect disease but did not distinguish malignant from benign disease",
+            "D) A high score ruled out malignancy"
+          ],
+          "answer": 2,
+          "explanation_ar": "فرّق Reflux Finding Score بين larynges السليمة والمريضة، لكنه لم يميز malignancy من benign disease.",
+          "explanation_en": "The Reflux Finding Score separated healthy from diseased larynges but did not distinguish malignant from benign disease."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب لنتيجة Random Forest ذات mean AUROC قدره 0.923؟",
+          "q_en": "What is the most appropriate interpretation of the Random Forest mean AUROC of 0.923?",
+          "options_ar": [
+            "أ) تثبت أن النموذج جاهز للاستخدام السريري دون تحقق إضافي",
+            "ب) نتيجة واعدة تحتاج إلى تحقق خارجي قبل اعتماد النموذج سريرياً",
+            "ج) تعني أن جميع المرضى المصابين يمكن تشخيصهم دون biopsy",
+            "د) تثبت أن Reflux Finding Score يتنبأ بـ malignancy"
+          ],
+          "options_en": [
+            "A) It proves the model is ready for clinical use without further validation",
+            "B) It is promising but requires external validation before clinical adoption",
+            "C) It means every affected patient can be diagnosed without biopsy",
+            "D) It proves that the Reflux Finding Score predicts malignancy"
+          ],
+          "answer": 1,
+          "explanation_ar": "الأداء واعد، لكن الدراسة استعادية وأحادية المركز؛ لذلك يلزم تحقق خارجي قبل استخدام النموذج كأداة سريرية.",
+          "explanation_en": "Performance is promising, but the study was retrospective and single-centre, so external validation is needed before clinical use."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026120701",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول متكاملة لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-07",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز تعاوناً يركز على تطوير حلول جراحية متكاملة لتخصص الأنف والأذن والحنجرة. ويشير الإعلان إلى سعي الشركتين إلى الجمع بين عناصر من تقنياتهما لخدمة إجراءات التخصص. ولا يوضح التقرير المتاح المنتجات أو الإجراءات المشمولة، أو موعد إتاحة الحلول، أو ما إذا كان التعاون يتضمن اتفاقاً تجارياً يتجاوز التكامل التقني.",
+      "summary_en": "Medtronic and Karl Storz have announced a collaboration focused on integrated surgical solutions for ENT. The announcement signals an effort to bring elements of the companies’ technologies together for ENT procedures. The available report does not specify which products or procedures are included, when the solutions may become available, or whether the collaboration involves a commercial agreement beyond integration.",
+      "practice_change_ar": "يمكن للجراحين اعتبار هذا التعاون خياراً محتملاً مستقبلاً لتحسين تكامل سير العمل في غرفة العمليات، وليس تغييراً مؤكداً في الممارسة الحالية.",
+      "practice_change_en": "ENT surgeons should view this as a potential future option for more integrated operating-room workflows, not as a confirmed change to current practice.",
+      "future_impact_ar": "قد يشجع هذا التعاون مزيداً من التكامل بين مزودي التقنيات الجراحية، لكن أثره العملي سيتوقف على المنتجات المطروحة وتوافرها والأداء السريري الذي ستثبته.",
+      "future_impact_en": "The collaboration could encourage further integration among surgical technology providers, but its practical impact will depend on the products, availability, and clinical performance ultimately demonstrated.",
+      "why_important_ar": "إذا وفرت الشركتان أنظمة متوافقة، فقد يسهم التكامل في تسهيل استخدام المعدات والتنسيق أثناء جراحات الأنف والأذن والحنجرة.",
+      "why_important_en": "If the companies deliver compatible systems, integration could simplify equipment use and coordination during ENT surgery.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يؤثر في تكامل التقنيات، لكن تفاصيل المنتجات والتوافر والأثر السريري غير معلنة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر تجاري يخص تخصص الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز عن تعاون يركز على حلول جراحية متكاملة. وقد يهدف هذا التعاون إلى الجمع بين تقنيات الشركتين بما يدعم سير العمل في غرف العمليات. لكن التفاصيل المنشورة حتى الآن محدودة؛ فلا يوضح التقرير المنتجات المعنية أو أنواع الإجراءات التي ستستهدفها الحلول، كما لا يحدد موعداً لطرحها. لذلك، لا يمثل الإعلان تغييراً مباشراً في الممارسة السريرية حالياً. بالنسبة إلى الجراحين، تكمن أهمية الخبر في احتمال ظهور أنظمة أكثر تكاملاً قد تسهل استخدام المعدات والتنسيق أثناء الجراحة. وسيعتمد الأثر الفعلي على ما ستطرحه الشركتان، ومدى توافره، والأداء الذي يثبته في الاستخدام السريري.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120702",
+      "title_ar": "شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-07",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider مقالًا بعنوان «شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية». ولا تتضمن المادة المتاحة تفاصيل عن شركات أو منتجات محددة، أو عمليات استحواذ، أو نتائج مالية، أو قرارات تنظيمية. وبناءً على المعلومات المقدمة، يبدو المقال عرضًا عامًا للقطاع وليس تقريرًا عن تطور تجاري أو سريري مؤكد.",
+      "summary_en": "SNS Insider published an article titled “Leading ENT Companies Driving Medical Technology Innovation.” The available item provides no details about specific companies, products, acquisitions, financial results, or regulatory decisions. Based on the information provided, it is a general industry feature rather than a report of a confirmed business or clinical development.",
+      "practice_change_ar": "لا يمكن استنتاج أي تغيير فوري في الممارسة السريرية، إذ لا تحدد المادة تقنيات بعينها أو أدلة تدعمها.",
+      "practice_change_en": "No immediate change to clinical practice can be inferred because the item does not identify specific technologies or evidence.",
+      "future_impact_ar": "تعتمد التداعيات المستقبلية على الشركات والابتكارات التي يناقشها المقال الكامل، وعلى حصولها على التحقق السريري أو الموافقات التنظيمية.",
+      "future_impact_en": "Any future implications depend on which companies and innovations the full article discusses and whether they gain clinical validation or regulatory clearance.",
+      "why_important_ar": "يشير العنوان إلى الاهتمام المستمر بتقنيات الأنف والأذن والحنجرة، لكن المعلومات المتاحة لا تكفي لتقييم الأثر السريري.",
+      "why_important_en": "The headline points to ongoing interest in ENT technology, but the available information is insufficient to assess clinical impact.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة لأن المادة المتاحة لا تذكر تطورًا محددًا أو معلومات قابلة للتطبيق سريريًا.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول عنوان مقال نشرته SNS Insider شركات رائدة تقود الابتكار في التكنولوجيا الطبية بمجال الأنف والأذن والحنجرة. لكن المادة المتاحة لا تعرض أسماء الشركات أو التقنيات، ولا تذكر صفقات استحواذ أو نتائج مالية أو قرارات من الجهات التنظيمية. لذلك لا يمكن اعتبار الخبر إعلانًا عن منتج جديد أو تغييرًا مؤكدًا في الرعاية السريرية. بالنسبة إلى أطباء الأنف والأذن والحنجرة، لا توجد حاليًا معلومات كافية لتحديد أثر عملي مباشر. وقد تتضح الأهمية عند الاطلاع على المقال الكامل ومعرفة الابتكارات المذكورة وما إذا كانت مدعومة بأدلة سريرية أو حاصلة على الموافقات اللازمة.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120703",
+      "title_ar": "ميدترونيك تحصل على علامة المطابقة الأوروبية CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robotic Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-07",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة المطابقة الأوروبية CE لمنصتها الروبوتية Stealth AXiS لاستخدامها في جراحات الأنف والأذن والحنجرة. وتتيح العلامة للشركة تسويق المنصة في الأسواق الأوروبية المعنية، وفقاً للمتطلبات المحلية. ولا يحدد التقرير الإجراءات التي تشملها المنصة، أو موعد توفرها، أو ما إذا كانت نتائج سريرية قد نُشرت. ويتعلق الإعلان بالموافقة التنظيمية الأوروبية، وليس بترخيص من إدارة الغذاء والدواء الأمريكية.",
+      "summary_en": "Medtronic has received a CE mark for its Stealth AXiS robotic platform for use in ENT surgery. The mark enables the company to market the platform in applicable European markets, subject to local requirements. The report does not specify which ENT procedures are covered, when the platform will be available, or whether clinical outcomes have been published. The announcement concerns European regulatory clearance, not FDA authorization.",
+      "practice_change_ar": "قد تتاح لجراحي الأنف والأذن والحنجرة في أوروبا منصة روبوتية إضافية، لكن الإعلان وحده لا يحدد توفرها أو الإجراءات المؤهلة أو فوائدها السريرية.",
+      "practice_change_en": "ENT surgeons in Europe may gain access to another robotic platform, but the announcement alone does not establish availability, eligible procedures, or clinical benefits.",
+      "future_impact_ar": "سيتوقف انتشار المنصة وتأثيرها في جراحات الأنف والأذن والحنجرة على طرحها، والإجراءات التي تدعمها، والأدلة السريرية والاقتصادية المقارنة.",
+      "future_impact_en": "The platform's adoption and influence on ENT surgery will depend on its rollout, the procedures it supports, and comparative clinical and economic evidence.",
+      "why_important_ar": "تمثل علامة CE خطوة تنظيمية مهمة، لكن الأدلة المتعلقة بالسلامة والنتائج وسير العمل والتكلفة هي التي ستحدد قيمتها العملية في رعاية مرضى الأنف والأذن والحنجرة.",
+      "why_important_en": "The CE mark is an important regulatory milestone, while evidence on safety, outcomes, workflow, and cost will determine its practical value for ENT care.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "تطور تنظيمي وتجاري مهم، لكن أثره السريري الفعلي غير واضح في غياب تفاصيل الاستخدام والنتائج.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية على علامة المطابقة الأوروبية CE لاستخدامها في جراحات الأنف والأذن والحنجرة. تمثل هذه الخطوة تقدماً تنظيمياً يتيح للشركة تسويق المنصة في الأسواق الأوروبية المعنية، مع الالتزام بالمتطلبات المحلية. لكن الخبر لا يوضح حتى الآن أي الإجراءات ستُجرى باستخدام المنصة، أو موعد توفرها للمؤسسات الصحية، ولا يعرض بيانات عن نتائجها السريرية. كما أن هذه الموافقة الأوروبية لا تعني حصول المنصة على ترخيص من إدارة الغذاء والدواء الأمريكية. بالنسبة إلى جراحي الأنف والأذن والحنجرة، قد تضيف المنصة خياراً روبوتياً جديداً، لكن تقييم فائدتها يتطلب معرفة مدى ملاءمتها للإجراءات، وتأثيرها في السلامة والنتائج وسير العمل، إلى جانب تكلفتها مقارنة بالبدائل. لذلك، تظل الخطوة مهمة من الناحية التنظيمية والتجارية، فيما سيعتمد أثرها العملي على تفاصيل الإطلاق والأدلة التي ستظهر لاحقاً.",
+      "mcq": []
+    }
+  ]
+}
