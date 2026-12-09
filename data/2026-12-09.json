@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:28:19Z",
+  "articles": [
+    {
+      "pmid": "43147350",
+      "title_ar": "Direct cerebrovascular bypass for resection of skull base lesions: A systematic review of the literature.",
+      "title_en": "Direct cerebrovascular bypass for resection of skull base lesions: A systematic review of the literature.",
+      "journal": "Neurosurgical review",
+      "pub_date": "2026-Dec-07",
+      "doi": "10.1007/s10143-026-04628-9",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147350/",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10143-026-04628-9.pdf",
+      "study_design": "Systematic review of 44 studies; 375 patients and 380 bypass procedures",
+      "summary_ar": "راجعت هذه الدراسة systematic review شملت 44 دراسة و375 مريضًا خضعوا لـ380 cerebrovascular bypass لتسهيل resection لأورام skull base. كان external carotid إلى internal carotid أكثر bypass configuration استخدامًا (73.8%)، مع شيوع superficial temporal artery وradial artery كـgrafts. تحقق gross total resection في 72.8% من الحالات، وبلغت bypass patency الإجمالية 92%. شملت المضاعفات graft stenosis بنسبة 7.4%، وischemic events بنسبة 2.9%، وgraft occlusion بنسبة 1.1%. ارتبطت aggressive tumor pathology وintracranial extension بنتائج أسوأ، ولم تظهر فروق ذات دلالة إحصائية في patency بين أنواع bypass أو graft. تشير النتائج إلى أن bypass قد يساعد على تحقيق resection أوسع مع الحفاظ على perfusion لدى مرضى مختارين، لكن تباين الدراسات وصغر بعض المجموعات يحدان من قوة الاستنتاجات.",
+      "summary_en": "This systematic review included 44 studies, 375 patients, and 380 cerebrovascular bypass procedures performed to facilitate skull base tumor resection. External carotid-to-internal carotid bypass was the most common configuration (73.8%), and the superficial temporal artery and radial artery were frequently used as grafts. Gross total resection was achieved in 72.8% of cases, while overall bypass patency was 92%. Reported complications included graft stenosis (7.4%), ischemic events (2.9%), and graft occlusion (1.1%). Aggressive tumor pathology and intracranial extension were associated with poorer outcomes. No statistically significant patency differences were identified across bypass configurations or graft types, but heterogeneity and small subgroup sizes limit these comparisons.",
+      "practice_change_ar": "لا تدعم النتائج تغييرًا روتينيًا للممارسة، لكنها تؤيد بحث cerebrovascular bypass كخيار لدى مرضى مختارين عندما يهدد استئصال الورم perfusion.",
+      "practice_change_en": "The findings do not support routine practice change, but support considering cerebrovascular bypass in selected patients when tumor resection threatens perfusion.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية متعددة المراكز على تحديد معايير اختيار المرضى وتحسين المقارنة بين bypass configurations وgrafts.",
+      "future_impact_en": "Future multicenter studies may clarify patient-selection criteria and enable stronger comparisons of bypass configurations and grafts.",
+      "why_important_ar": "تلخص الدراسة نتائج bypass المساعد لاستئصال skull base lesions، وهو تدخل قد يتيح resection أوسع مع الحفاظ على تدفق الدم في حالات معقدة.",
+      "why_important_en": "The review summarizes outcomes of bypass-assisted skull base lesion resection, an intervention that may enable more extensive resection while preserving blood flow in complex cases.",
+      "vs_previous_ar": "بدل الاعتماد على تقارير وسلاسل منفردة، تجمع هذه systematic review بيانات منشورة عن 375 مريضًا، لكنها لا تثبت تفوق تقنية bypass بعينها.",
+      "vs_previous_en": "Rather than relying on isolated reports and series, this systematic review aggregates published data from 375 patients, but does not establish superiority of a particular bypass technique.",
+      "stars": 4,
+      "stars_reason_ar": "تستند الدراسة إلى systematic review كبيرة نسبيًا وتقدم بيانات سريرية مفيدة عن patency والمضاعفات وextent of resection؛ إلا أن تباين الدراسات والطبيعة الانتقائية للحالات يجعلانها داعمة لاتخاذ القرار لا مغيرة للممارسة.",
+      "stars_reason_en": "This relatively substantial systematic review provides useful clinical data on patency, complications, and extent of resection; however, study heterogeneity and selected case populations make it informative rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسب للنقاش حول موازنة extent of resection مع الحفاظ على perfusion، وتقييم حدود الأدلة غير المتجانسة في جراحات skull base المعقدة.",
+      "jc_reason_en": "Suitable for discussion of balancing extent of resection with perfusion preservation and evaluating the limits of heterogeneous evidence in complex skull base surgery.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا استخدام direct cerebrovascular bypass كنهج جراحي مساعد في أورام skull base التي تتضمن الأوعية، مع الانتباه إلى الحاجة لاختيار دقيق للمرضى.",
+      "watch_detail_en": "Track direct cerebrovascular bypass as an adjunctive surgical approach for skull base tumors involving vessels, while recognizing the need for careful patient selection.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية معيارية ذات متابعة طويلة لتحديد عوامل اختيار المرضى ومقارنة bypass configurations وgrafts والنتائج الوظيفية.",
+      "research_gap_en": "Standardized prospective studies with long-term follow-up are needed to define patient-selection factors and compare bypass configurations, grafts, and functional outcomes.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نناقش اليوم systematic review عن direct cerebrovascular bypass لتسهيل استئصال skull base lesions. شملت المراجعة 44 دراسة، بمجموع 375 مريضًا أُجريت لهم 380 عملية bypass. كان التكوين الأكثر شيوعًا هو external carotid إلى internal carotid، وشملت grafts المستخدمة superficial temporal artery وradial artery. وصل gross total resection إلى 72.8%، فيما بلغت bypass patency نحو 92%. تضمنت المضاعفات graft stenosis بنسبة 7.4%، وischemic events بنسبة 2.9%، وgraft occlusion بنسبة 1.1%. ارتبطت aggressive tumor pathology وintracranial extension بنتائج أسوأ، ولم تكشف التحليلات عن فروق واضحة في patency حسب نوع bypass أو graft. ما الذي تعنيه هذه النتائج لفريق skull base؟ إنها تدعم التفكير في bypass لدى مرضى مختارين عندما يكون استئصال الورم مهددًا لتروية الدماغ، وقد تسمح بتحقيق resection أوسع مع الحفاظ على perfusion. لكنها لا تبرر استخدامه روتينيًا؛ فالدراسات غير متجانسة، وبعض المقارنات محدودة بصغر أعدادها، كما أن الحالات التي تحتاج bypass معقدة وانتقائية بطبيعتها. لذلك تبقى موازنة مخاطر الوعاء والورم واتخاذ القرار ضمن فريق متعدد التخصصات أمرًا أساسيًا. الخلاصة: هذه مراجعة مفيدة سريريًا، لكنها لا تحدد أفضل bypass configuration أو graft. نحتاج دراسات مستقبلية معيارية ومتابعة أطول لتوضيح اختيار المرضى والنتائج الوظيفية.",
+      "audio_script_en": "Today we review a systematic review of direct cerebrovascular bypass to facilitate resection of skull base lesions. It included 44 studies, with 375 patients undergoing 380 bypass procedures. The most common configuration connected the external carotid to the internal carotid, and commonly used grafts included the superficial temporal artery and radial artery. Gross total resection was achieved in 72.8% of cases, and overall bypass patency was 92%. Reported complications included graft stenosis in 7.4%, ischemic events in 2.9%, and graft occlusion in 1.1%. Aggressive tumor pathology and intracranial extension were associated with poorer outcomes. The review found no statistically significant patency differences by bypass configuration or graft type, although these subgroup comparisons were limited by heterogeneity and small samples. Clinically, the findings support considering bypass in carefully selected patients when tumor resection threatens cerebral perfusion, potentially allowing more extensive resection while maintaining blood flow. They do not establish a role for routine bypass or identify a best configuration or graft. These are complex, selectively treated cases, so individualized planning and multidisciplinary discussion remain essential. The main research need is prospective, standardized data with longer follow-up to clarify patient selection, comparative outcomes, and functional results.",
+      "mcq": [
+        {
+          "q_ar": "ما أكثر bypass configuration استخدامًا في المراجعة؟",
+          "q_en": "Which bypass configuration was most commonly used in the review?",
+          "options_ar": [
+            "أ) external carotid إلى internal carotid",
+            "ب) vertebral artery إلى basilar artery",
+            "ج) internal carotid إلى middle cerebral artery فقط",
+            "د) subclavian artery إلى vertebral artery"
+          ],
+          "options_en": [
+            "A) External carotid to internal carotid",
+            "B) Vertebral artery to basilar artery",
+            "C) Internal carotid to middle cerebral artery only",
+            "D) Subclavian artery to vertebral artery"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان external carotid إلى internal carotid أكثر configuration شيوعًا، إذ مثل 73.8% من الإجراءات.",
+          "explanation_en": "External carotid-to-internal carotid was the most common configuration, accounting for 73.8% of procedures."
+        },
+        {
+          "q_ar": "ما نسبة bypass patency الإجمالية التي أبلغت عنها المراجعة؟",
+          "q_en": "What overall bypass patency did the review report?",
+          "options_ar": [
+            "أ) 72.8%",
+            "ب) 82%",
+            "ج) 92%",
+            "د) 98.9%"
+          ],
+          "options_en": [
+            "A) 72.8%",
+            "B) 82%",
+            "C) 92%",
+            "D) 98.9%"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغت bypass patency الإجمالية 92%، بينما كان gross total resection 72.8%.",
+          "explanation_en": "Overall bypass patency was 92%, while gross total resection was achieved in 72.8% of cases."
+        },
+        {
+          "q_ar": "أي عاملين ارتبطا بنتائج أسوأ؟",
+          "q_en": "Which two factors were associated with poorer outcomes?",
+          "options_ar": [
+            "أ) graft stenosis وارتفاع patency",
+            "ب) aggressive tumor pathology وintracranial extension",
+            "ج) radial artery graft وexternal carotid donor",
+            "د) gross total resection وغياب ischemic events"
+          ],
+          "options_en": [
+            "A) Graft stenosis and high patency",
+            "B) Aggressive tumor pathology and intracranial extension",
+            "C) Radial artery graft and external carotid donor",
+            "D) Gross total resection and absence of ischemic events"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبطت aggressive tumor pathology وintracranial extension بنتائج أسوأ؛ أما مقارنات bypass وgraft فلم تُظهر فروقًا ذات دلالة إحصائية في patency.",
+          "explanation_en": "Aggressive tumor pathology and intracranial extension were associated with poorer outcomes; bypass and graft comparisons did not show statistically significant patency differences."
+        }
+      ]
+    },
+    {
+      "pmid": "43148989",
+      "title_ar": "Voice Changes and Laryngoscopic Findings After Exogenous Androgen Exposure in Adult Women.",
+      "title_en": "Voice Changes and Laryngoscopic Findings After Exogenous Androgen Exposure in Adult Women.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-07",
+      "doi": "10.1002/lary.71090",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148989/",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lary.71090",
+      "study_design": "Retrospective cohort n=24",
+      "summary_ar": "قيّمت هذه الدراسة retrospective cohort تضم 24 امرأة راجعن بسبب vocal complaints بعد exogenous androgen exposure، مع توقف جميع المشاركات عن الاستخدام قبل التقييم. كان testosterone هو androgen الأكثر شيوعًا، وكانت hoarseness وvoice deepening أكثر الشكاوى ورودًا. انخفض mean fundamental frequency (F0) من 185.3 إلى 155.7 Hz، بمتوسط انخفاض 29.6 Hz (95% CI, 17.6–41.6; p<0.001). أظهر laryngostroboscopy hypervascularization لدى 54.2% وapparent vocal fold fullness لدى 25% من المشاركات. ارتبط vocal fold fullness بانخفاض أكبر في F0، بينما أظهر 83.3% درجات VHI-10 غير طبيعية. تشير النتائج إلى احتمال استمرار تغيرات صوتية بعد androgen exposure لدى بعض النساء، لكنها لا تثبت السببية بسبب التصميم الاستعادي والانتقاء من مجموعة نساء لديهن أعراض.",
+      "summary_en": "This retrospective cohort included 24 women evaluated for vocal complaints after exogenous androgen exposure; all had stopped androgen use before assessment. Testosterone was the most commonly used androgen, and hoarseness and voice deepening were the leading complaints. Mean fundamental frequency (F0) decreased from 185.3 to 155.7 Hz, a mean reduction of 29.6 Hz (95% CI, 17.6–41.6; p<0.001). Laryngostroboscopy showed hypervascularization in 54.2% and apparent vocal fold fullness in 25% of participants. Vocal fold fullness was associated with a greater F0 reduction, and 83.3% had abnormal VHI-10 scores. The findings suggest persistent voice changes may occur after androgen exposure in some women, but the retrospective, symptom-selected cohort cannot establish causality.",
+      "practice_change_ar": "ينبغي سؤال النساء اللواتي يراجعن بسبب تغير الصوت عن androgen exposure وتوثيق voice measures، لكن هذه النتائج لا تبرر تغييرًا علاجيًا محددًا.",
+      "practice_change_en": "Clinicians should ask women presenting with voice changes about androgen exposure and document voice measures, but these findings do not justify a specific change in treatment.",
+      "future_impact_ar": "قد تدعم دراسات prospective أكبر تحديد مدى استمرار تغيرات F0 وعلاقتها بجرعة androgen ومدة الاستخدام.",
+      "future_impact_en": "Larger prospective studies may clarify how long F0 changes persist and how they relate to androgen dose and duration of exposure.",
+      "why_important_ar": "تلفت الدراسة الانتباه إلى ارتباط محتمل بين androgen exposure وتغيرات صوتية قد تؤثر في جودة الحياة لدى النساء.",
+      "why_important_en": "The study highlights a possible association between androgen exposure and voice changes that may affect quality of life in women.",
+      "vs_previous_ar": "تضيف الدراسة بيانات سريرية عن F0 وlaryngostroboscopy لدى نساء لديهن أعراض بعد androgen exposure، لكنها لا تقدم دليلًا يغير المعرفة الإرشادية.",
+      "vs_previous_en": "The study adds clinical F0 and laryngostroboscopy data in symptomatic women after androgen exposure, but does not provide evidence that changes guideline-level knowledge.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective cohort صغيرة من 24 مريضة في مجلة Laryngoscope، وتقدم معلومات سريرية مفيدة عن تغيرات الصوت بعد androgen exposure، لكن انتقاء الحالات وغياب مجموعة مقارنة يحدان من قوة الاستنتاج والتأثير على الممارسة.",
+      "stars_reason_en": "This small retrospective cohort of 24 patients in The Laryngoscope provides useful clinical information about voice changes after androgen exposure, but symptom-based selection and the absence of a comparison group limit inference and practice impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This laryngology-relevant study raises an important question about counseling women on androgen-related voice effects and offers useful grounds to discuss retrospective-study limitations.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا androgen exposure، وخصوصًا testosterone، بوصفه تعرضًا دوائيًا محتمل الصلة بتغيرات F0 وأعراض الصوت لدى النساء.",
+      "watch_detail_en": "Track androgen exposure, particularly testosterone, as a drug-related exposure potentially associated with F0 changes and voice symptoms in women.",
+      "watch_type": "drug",
+      "research_gap_ar": "هناك حاجة إلى دراسات prospective تشمل قياسات صوتية أساسية ومتكررة، وبيانات عن الجرعة والمدة، ومجموعة مقارنة لتحديد السببية وقابلية عكس التغيرات.",
+      "research_gap_en": "Prospective studies with baseline and serial voice measures, dose and duration data, and a comparison group are needed to assess causality and reversibility.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نراجع اليوم دراسة منشورة في The Laryngoscope عن تغيرات الصوت ونتائج laryngoscopy بعد التعرض لـ exogenous androgen لدى النساء البالغات. صُممت الدراسة كـ retrospective cohort وشملت 24 امرأة راجعن بسبب vocal complaints بعد استخدام androgen، وقد كنّ جميعًا قد أوقفن الاستخدام قبل التقييم. كان testosterone هو المركب الأكثر استخدامًا، بينما كان muscle gain أو تقليل body fat من الدوافع الشائعة.\\n\\nكانت أبرز الشكاوى hoarseness وvoice deepening. انخفض mean fundamental frequency، أو F0، من 185.3 إلى 155.7 Hz بعد التعرض، بفارق متوسط 29.6 Hz، وكانت النتيجة ذات دلالة إحصائية. أظهر laryngostroboscopy hypervascularization لدى أكثر من نصف المشاركات، وapparent vocal fold fullness لدى ربعهن تقريبًا. كما ارتبط وجود vocal fold fullness بانخفاض أكبر في F0. كانت درجات VHI-10 غير طبيعية لدى 83.3%، ما يشير إلى أن الأعراض كانت ذات أثر وظيفي لدى كثير من هؤلاء المريضات.\\n\\nالأهمية العملية هي تذكير اختصاصيي laryngology بالسؤال عن androgen exposure عند تقييم تغير الصوت لدى النساء، مع توثيق الشكاوى وقياسات الصوت عند الإمكان. لكن هذه الدراسة لا تثبت أن androgen وحده سبب التغيرات: العينة صغيرة، وجميع المشاركات كنّ مريضات ذوات أعراض، ولا توجد مجموعة مقارنة أو متابعة طولية توضح مسار التعافي بعد التوقف. لذلك لا ينبغي أن تُفسر النتائج على أنها تقدير لمعدل حدوث المشكلة بين جميع مستخدمات androgen.\\n\\nالخلاصة أن الدراسة تقدم بيانات مفيدة عن F0 ونتائج laryngostroboscopy لدى مجموعة مختارة من النساء، لكنها لا تغير الممارسة العلاجية الحالية. ستكون الخطوة التالية دراسات prospective أكبر، مع تسجيل الجرعة ومدة الاستخدام وقياسات صوتية قبل التعرض وبعده، لتوضيح العلاقة والمدة وقابلية عكس التغيرات.",
+      "audio_script_en": "Today’s article from The Laryngoscope examines voice changes and laryngoscopic findings after exogenous androgen exposure in adult women. It is a retrospective cohort of 24 women evaluated for vocal complaints after androgen use; all had discontinued treatment before assessment. Testosterone was the most commonly used androgen, and muscle gain or body-fat reduction was a common reason for use.\\n\\nThe leading complaints were hoarseness and voice deepening. Mean fundamental frequency, or F0, decreased from 185.3 to 155.7 Hz after exposure, a mean reduction of 29.6 Hz that was statistically significant. Laryngostroboscopy showed hypervascularization in just over half of the participants and apparent vocal fold fullness in one quarter. Participants with vocal fold fullness had a greater F0 reduction. VHI-10 scores were abnormal in 83.3%, indicating that many of these patients experienced a meaningful voice-related handicap.\\n\\nThe practical takeaway is to ask about androgen exposure when evaluating women with voice changes and to document symptoms and voice measures when feasible. However, this study does not establish that androgen exposure caused the findings. The sample was small and symptom-selected, there was no comparison group, and the study did not provide longitudinal data on recovery after discontinuation. Its findings also cannot estimate how often voice changes occur among all women using androgens.\\n\\nOverall, this is useful clinical information about F0 and laryngostroboscopic findings in a selected group, but it does not change current treatment practice. Larger prospective studies should record dose and duration of exposure and obtain voice measurements before and after treatment to clarify causality, persistence, and reversibility.",
+      "mcq": [
+        {
+          "q_ar": "ما متوسط انخفاض fundamental frequency (F0) بعد androgen exposure في هذه الدراسة؟",
+          "q_en": "What was the mean reduction in fundamental frequency (F0) after androgen exposure?",
+          "options_ar": [
+            "أ) 9.6 Hz",
+            "ب) 19.6 Hz",
+            "ج) 29.6 Hz",
+            "د) 53.5 Hz"
+          ],
+          "options_en": [
+            "A) 9.6 Hz",
+            "B) 19.6 Hz",
+            "C) 29.6 Hz",
+            "D) 53.5 Hz"
+          ],
+          "answer": 2,
+          "explanation_ar": "انخفض mean F0 من 185.3 إلى 155.7 Hz، أي بمتوسط 29.6 Hz.",
+          "explanation_en": "Mean F0 fell from 185.3 to 155.7 Hz, a mean reduction of 29.6 Hz."
+        },
+        {
+          "q_ar": "ما أكثر نتيجة شيوعًا في laryngostroboscopy؟",
+          "q_en": "What was the most common laryngostroboscopic finding?",
+          "options_ar": [
+            "أ) Vocal fold paralysis",
+            "ب) Hypervascularization",
+            "ج) Vocal fold ulceration",
+            "د) Leukoplakia"
+          ],
+          "options_en": [
+            "A) Vocal fold paralysis",
+            "B) Hypervascularization",
+            "C) Vocal fold ulceration",
+            "D) Leukoplakia"
+          ],
+          "answer": 1,
+          "explanation_ar": "سُجلت hypervascularization لدى 13 من أصل 24 مشاركة، أي 54.2%.",
+          "explanation_en": "Hypervascularization was reported in 13 of 24 participants, or 54.2%."
+        },
+        {
+          "q_ar": "ما القيد الأساسي الذي يمنع استنتاج السببية من هذه الدراسة؟",
+          "q_en": "What is the main limitation preventing causal conclusions from this study?",
+          "options_ar": [
+            "أ) كانت الدراسة animal study",
+            "ب) لم تُجرَ أي قياسات صوتية",
+            "ج) التصميم retrospective والعينة منتقاة من نساء لديهن أعراض دون مجموعة مقارنة",
+            "د) كان عدد المشاركات أقل من 10"
+          ],
+          "options_en": [
+            "A) It was an animal study",
+            "B) No voice measurements were performed",
+            "C) It was retrospective and symptom-selected, with no comparison group",
+            "D) Fewer than 10 participants were included"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم الاستعادي وانتقاء المشاركات بسبب الأعراض مع غياب مجموعة مقارنة يحد من استنتاج السببية أو تقدير شيوع الأثر.",
+          "explanation_en": "The retrospective design, symptom-based selection, and lack of a comparison group limit causal inference and estimates of how common the effect is."
+        }
+      ]
+    },
+    {
+      "pmid": "43149033",
+      "title_ar": "Applying GENDER-Q Adam's Apple to Laryngology: Discriminant Validity and Surgical Responsiveness.",
+      "title_en": "Applying GENDER-Q Adam's Apple to Laryngology: Discriminant Validity and Surgical Responsiveness.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-07",
+      "doi": "10.1002/lary.71092",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149033/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort study, n=81; paired pre/post-surgical analysis, n=13",
+      "summary_ar": "قيّمت هذه الدراسة استخدام GENDER-Q Adam's Apple (AA)، وهو patient-reported outcome measure لقياس dysphoria المرتبط بـlaryngeal prominence، لدى 81 شخصًا gender-expansive في عيادة tertiary-care laryngology. اختلفت درجات Rasch بحسب سبب الزيارة؛ إذ سجل مرضى voice-care فقط متوسطًا قدره 78.7، مقابل 25.1 لدى من استشاروا بشأن chondrolaryngoplasty ولم يخضعوا لها سابقًا، و61.2 لدى من لديهم تاريخ سابق للجراحة. بين المرضى ذوي الجراحة السابقة، كانت درجات من طلبوا revision أقل من درجات من لم يطلبوها، مع فرق ذي دلالة إحصائية (p=0.016). لدى 13 مريضًا توفرت لهم قياسات قبل الجراحة وبعدها، ارتفع متوسط الدرجة من 18.5 إلى 86.3 بعد chondrolaryngoplasty (p<0.001). تشير النتائج إلى أن المقياس يميّز بين مجموعات سريرية مختلفة ويستجيب للتغير بعد الجراحة. لكن التصميم retrospective وحجم مجموعة المتابعة الجراحية الصغير يحدّان من الاستنتاجات حول الفعالية طويلة الأمد أو اختيار المرضى للجراحة.",
+      "summary_en": "This retrospective study assessed the GENDER-Q Adam's Apple (AA), a patient-reported outcome measure of dysphoria related to the laryngeal prominence, in 81 gender-expansive individuals attending a tertiary-care laryngology practice. Rasch scores differed by visit reason: the mean was 78.7 for voice-care-only patients, 25.1 for surgery-naïve chondrolaryngoplasty consultations, and 61.2 for patients with prior surgery. Among those with prior chondrolaryngoplasty, patients seeking revision had lower scores than those not seeking revision (p=0.016). In 13 patients with paired peri-operative assessments, mean scores increased from 18.5 to 86.3 after chondrolaryngoplasty (p<0.001). These findings support the measure's ability to distinguish clinically different groups and detect change after surgery. The retrospective design and small paired surgical sample limit conclusions about long-term outcomes and patient selection.",
+      "practice_change_ar": "يمكن استخدام GENDER-Q AA لدعم تقييم dysphoria ومتابعة النتائج بعد chondrolaryngoplasty، لكنه لا يغيّر وحده معايير اختيار المرضى أو قرار الجراحة.",
+      "practice_change_en": "GENDER-Q AA may support dysphoria assessment and outcome monitoring after chondrolaryngoplasty, but it should not independently change surgical selection or decision-making.",
+      "future_impact_ar": "قد يساعد التحقق المستقبلي متعدد المراكز من GENDER-Q AA على توحيد قياس النتائج وتحديد المرضى الذين قد يستفيدون من revision surgery.",
+      "future_impact_en": "Multicenter validation of GENDER-Q AA may standardize outcome measurement and help identify patients who could benefit from revision surgery.",
+      "why_important_ar": "تقدم الدراسة أداة patient-reported outcome مرتبطة مباشرة بتجربة المريض، وتُظهر أنها تميّز مجموعات الزيارة وتلتقط التحسن بعد الجراحة.",
+      "why_important_en": "The study evaluates a patient-reported outcome measure directly relevant to patients and shows that it distinguishes visit groups and captures postoperative improvement.",
+      "vs_previous_ar": "تضيف الدراسة تطبيقًا سريريًا لـGENDER-Q AA في laryngology، مع بيانات أولية عن التمييز بين مجموعات المرضى والاستجابة بعد chondrolaryngoplasty.",
+      "vs_previous_en": "The study extends GENDER-Q AA into clinical laryngology, providing preliminary evidence of group discrimination and responsiveness after chondrolaryngoplasty.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort retrospective في مجلة The Laryngoscope، مع عينة إجمالية مفيدة لكن 13 مريضًا فقط في التحليل الجراحي المتزاوج؛ تقدم أداة ونتائج واعدة دون دليل كافٍ لتغيير الممارسة.",
+      "stars_reason_en": "A retrospective cohort in The Laryngoscope, with a useful overall sample but only 13 patients in the paired surgical analysis; it offers a promising measure and findings without sufficient evidence to change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion because it evaluates a new patient-reported outcome measure in laryngology and raises questions about score interpretation and its use in counseling and revision surgery.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج الأداة إلى دراسات prospective متعددة المراكز ذات متابعة أطول لتحديد الحد الأدنى للتغير المهم سريريًا والتحقق من فائدتها في اختيار المرضى للجراحة الأولية أو revision surgery.",
+      "research_gap_en": "Prospective multicenter studies with longer follow-up are needed to establish the minimal clinically important change and validate the measure for selecting patients for primary or revision surgery.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نراجع اليوم دراسة من The Laryngoscope عن تطبيق GENDER-Q Adam's Apple في عيادة gender-affirming laryngology. هذا المقياس هو patient-reported outcome measure يقدّر dysphoria المرتبط بـlaryngeal prominence، وتهدف الدراسة إلى معرفة ما إذا كان يميّز بين مجموعات المرضى وما إذا كانت درجاته تتغير بعد chondrolaryngoplasty.\n\nشملت الدراسة retrospective cohort من 81 شخصًا. كان متوسط Rasch score 78.7 لدى مرضى voice-care فقط، و25.1 لدى من حضروا لاستشارة chondrolaryngoplasty ولم يخضعوا لها سابقًا، و61.2 لدى من لديهم جراحة سابقة. وبين أصحاب الجراحة السابقة، كانت الدرجات أقل لدى من طلبوا revision مقارنة بمن لم يطلبوها، وكان الفرق ذا دلالة إحصائية. وفي مجموعة من 13 مريضًا لديهم قياسات قبل الجراحة وبعدها، ارتفع المتوسط من 18.5 إلى 86.3، مع p<0.001.\n\nالرسالة السريرية هي أن المقياس يبدو قادرًا على التمييز بين مجموعات تختلف في سبب الزيارة، كما يلتقط تحسنًا بعد الجراحة. وقد يكون مفيدًا في توثيق تجربة المريض ومتابعة النتائج، لكنه لا يثبت وحده أن الجراحة هي سبب التحسن ولا يحدد عتبة لاختيار الجراحة أو revision. كما أن التحليل الجراحي صغير، والتصميم retrospective، ولا تتوفر هنا بيانات عن المتابعة طويلة الأمد.\n\nتُصنّف الدراسة بثلاث نجوم وثقة متوسطة: هي إضافة مفيدة في مجال laryngology وتستحق journal club، لكنها لا تغيّر الممارسة اليوم. الخطوة التالية هي دراسات prospective متعددة المراكز لتحديد الحد الأدنى للتغير المهم سريريًا، والتحقق من موثوقية المقياس عبر الزمن، ودراسة علاقته بالرضا والنتائج طويلة الأمد. عمليًا، يمكن النظر إلى GENDER-Q AA كأداة مساعدة للحوار وتوثيق النتائج، لا كبديل عن التقييم السريري والمشاركة في اتخاذ القرار.",
+      "audio_script_en": "Today's review covers a study in The Laryngoscope evaluating GENDER-Q Adam's Apple in a gender-affirming laryngology practice. This patient-reported outcome measure assesses dysphoria associated with the laryngeal prominence. The investigators asked whether scores distinguish clinically different patient groups and whether they respond to chondrolaryngoplasty.\n\nThis retrospective cohort included 81 individuals. Mean Rasch scores were 78.7 among voice-care-only patients, 25.1 among surgery-naïve patients consulting about chondrolaryngoplasty, and 61.2 among those with prior surgery. Within the prior-surgery group, patients seeking revision had lower scores than those not seeking revision, with a statistically significant difference. In 13 patients with paired assessments, the mean score increased from 18.5 before surgery to 86.3 afterward, with p less than 0.001.\n\nThe clinical takeaway is that GENDER-Q AA appears to distinguish groups presenting for different reasons and to capture change after surgery. It may help clinicians document patient experience and monitor outcomes. However, the study does not establish that surgery alone caused the improvement, nor does it define a score threshold for primary or revision surgery. The paired surgical sample is small, the design is retrospective, and long-term outcomes are not established here.\n\nWe rate this three stars with moderate confidence. It is a useful contribution to laryngology and a good journal-club discussion, but it does not change practice today. Prospective multicenter research should establish the minimal clinically important change, test score reliability over time, and examine associations with satisfaction and long-term outcomes. For now, clinicians may use GENDER-Q AA as an aid to counseling and outcome documentation, not as a substitute for clinical assessment or shared decision-making.",
+      "mcq": [
+        {
+          "q_ar": "ما الغرض الأساسي من GENDER-Q Adam's Apple في هذه الدراسة؟",
+          "q_en": "What was the primary purpose of GENDER-Q Adam's Apple in this study?",
+          "options_ar": [
+            "أ) قياس dysphoria المرتبط بـlaryngeal prominence",
+            "ب) قياس جودة الصوت بعد voice therapy",
+            "ج) تشخيص شلل vocal fold",
+            "د) تحديد حجم الغضروف الدرقي بالتصوير"
+          ],
+          "options_en": [
+            "A) Measure dysphoria related to the laryngeal prominence",
+            "B) Measure voice quality after voice therapy",
+            "C) Diagnose vocal fold paralysis",
+            "D) Determine thyroid cartilage size on imaging"
+          ],
+          "answer": 0,
+          "explanation_ar": "استُخدم GENDER-Q AA بوصفه patient-reported outcome measure لقياس dysphoria المرتبط بـlaryngeal prominence.",
+          "explanation_en": "GENDER-Q AA was used as a patient-reported outcome measure of dysphoria associated with the laryngeal prominence."
+        },
+        {
+          "q_ar": "كم كان عدد المرضى الذين توفرت لهم قياسات متزاوجة قبل chondrolaryngoplasty وبعدها؟",
+          "q_en": "How many patients had paired assessments before and after chondrolaryngoplasty?",
+          "options_ar": [
+            "أ) 10",
+            "ب) 13",
+            "ج) 34",
+            "د) 81"
+          ],
+          "options_en": [
+            "A) 10",
+            "B) 13",
+            "C) 34",
+            "D) 81"
+          ],
+          "answer": 1,
+          "explanation_ar": "شمل التحليل الطولي المتزاوج 13 مريضًا خضعوا لـchondrolaryngoplasty خلال فترة الدراسة.",
+          "explanation_en": "The paired longitudinal analysis included 13 patients who underwent chondrolaryngoplasty during the study period."
+        },
+        {
+          "q_ar": "ما القيد الأهم عند تفسير التحسن بعد الجراحة؟",
+          "q_en": "What is the most important limitation when interpreting postoperative improvement?",
+          "options_ar": [
+            "أ) كانت الدراسة randomized وذات متابعة طويلة",
+            "ب) لم تُقَس أي نتائج بعد الجراحة",
+            "ج) التصميم retrospective وعدد التحليلات الجراحية المتزاوجة صغير",
+            "د) لم تشمل الدراسة أي مرضى laryngology"
+          ],
+          "options_en": [
+            "A) The study was randomized with long-term follow-up",
+            "B) No postoperative outcomes were measured",
+            "C) The study was retrospective and the paired surgical sample was small",
+            "D) The study included no laryngology patients"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم retrospective، ولم يتجاوز عدد المرضى ذوي القياسات المتزاوجة 13، ما يحد من قوة الاستنتاجات حول الاستجابة للجراحة.",
+          "explanation_en": "The retrospective design and the paired sample of only 13 patients limit the strength of conclusions about surgical responsiveness."
+        }
+      ]
+    },
+    {
+      "pmid": "43154527",
+      "title_ar": "Septoplasty Outcomes Under Local Anaesthesia With Comparison to General Anaesthesia: A Retrospective Study of 3098 Patients.",
+      "title_en": "Septoplasty Outcomes Under Local Anaesthesia With Comparison to General Anaesthesia: A Retrospective Study of 3098 Patients.",
+      "journal": "Clinical otolaryngology : official journal of ENT-UK ; official journal of Netherlands Society for Oto-Rhino-Laryngology & Cervico-Facial Surgery",
+      "pub_date": "2026-Dec-08",
+      "doi": "10.1111/coa.70204",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154527/",
+      "pdf_url": null,
+      "study_design": "Retrospective comparative cohort n=3098",
+      "summary_ar": "قارنت هذه الدراسة retrospective outcomes بعد septoplasty تحت local anaesthesia لدى 2098 مريضًا وتحت general anaesthesia لدى 1000 مريض في مركز إحالة ثالثي خلال 2007–2022. كان متوسط العمر متقاربًا، لكن اختلف توزيع الجنس والتدخين والأمراض المصاحبة بين المجموعتين، ما قد يحد من المقارنة المباشرة. كان متوسط مدة الجراحة أقصر مع local anaesthesia، إذ بلغ 53.9 دقيقة مقابل 59.8 دقيقة مع general anaesthesia، مع p<0.001. لم يظهر فرق ذو دلالة إحصائية في septal perforation أو الحاجة إلى revision septoplasty. كما لم تختلف معدلات postoperative pain/nausea أو postoperative bleeding بشكل دال إحصائيًا. تشير النتائج إلى أن local anaesthesia خيار ممكن في مرضى مختارين، لكن التصميم retrospective والاختلافات الأساسية بين المجموعتين لا يثبتان التكافؤ السببي.",
+      "summary_en": "This retrospective comparative cohort included 3,098 patients undergoing septoplasty at a tertiary referral centre between 2007 and 2022.\nA total of 2,098 procedures were performed under local anaesthesia and 1,000 under general anaesthesia.\nMean operative duration was shorter with local anaesthesia: 53.9 versus 59.8 minutes (p<0.001).\nSeptal perforation and revision septoplasty rates did not differ significantly between groups.\nPostoperative pain/nausea and bleeding rates were also not significantly different.\nBaseline differences, including smoking and comorbidity rates, and the retrospective design limit causal interpretation.",
+      "practice_change_ar": "لا تفرض النتائج تغييرًا فوريًا في الممارسة، لكنها تدعم عرض local anaesthesia كخيار مناسب لمرضى مختارين بعد تقييمهم ومناقشة تفضيلاتهم.",
+      "practice_change_en": "These findings do not mandate an immediate practice change, but support offering local anaesthesia as an option for selected patients after assessment and discussion of preferences.",
+      "future_impact_ar": "قد تساعد prospective studies مع ضبط اختيار المرضى وقياس patient-reported outcomes على تحديد المرضى الأنسب لكل نوع من anaesthesia.",
+      "future_impact_en": "Prospective studies that adjust for patient selection and measure patient-reported outcomes could clarify which patients are best suited to each anaesthesia approach.",
+      "why_important_ar": "تقدم الدراسة الكبيرة بيانات مقارنة واقعية حول safety وoperative duration في خيارين شائعين لإجراء septoplasty.",
+      "why_important_en": "This large real-world comparison provides useful data on safety and operative duration for two commonly used approaches to septoplasty.",
+      "vs_previous_ar": "تضيف هذه الدراسة مقارنة كبيرة بين local anaesthesia وgeneral anaesthesia، لكنها لا تثبت تفوقًا أو تكافؤًا بسبب طبيعتها retrospective والاختلافات بين المجموعتين.",
+      "vs_previous_en": "This study adds a large comparison of local and general anaesthesia, but does not establish superiority or equivalence because of its retrospective design and between-group differences.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective comparative cohort كبيرة، وتجد معدلات مضاعفات متقاربة مع مدة جراحة أقصر تحت local anaesthesia؛ لكنها لا تغير الممارسة وحدها بسبب احتمال confounding وعدم إثبات التكافؤ.",
+      "stars_reason_en": "This is a large retrospective comparative cohort reporting similar complication rates and shorter operative duration with local anaesthesia; however, confounding and lack of demonstrated equivalence limit its practice impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The large cohort and direct comparison make this suitable for discussion, particularly regarding confounding, patient selection, and interpretation of nonsignificant differences.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تلزم prospective comparative studies تضبط عوامل اختيار anaesthesia وتقيس patient-reported outcomes والتكلفة ورضا المرضى على المدى الطويل.",
+      "research_gap_en": "Prospective comparative studies are needed to adjust for anaesthesia selection factors and assess patient-reported outcomes, costs, and longer-term satisfaction.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "مرحبًا بكم في ORL Daily. نراجع اليوم دراسة بعنوان: “Septoplasty Outcomes Under Local Anaesthesia With Comparison to General Anaesthesia”، وهي retrospective comparative cohort شملت 3098 مريضًا في مركز إحالة ثالثي بين عامي 2007 و2022.\n\nخضع 2098 مريضًا إلى septoplasty تحت local anaesthesia، بينما خضع 1000 مريض للجراحة تحت general anaesthesia. كان متوسط العمر متقاربًا بين المجموعتين. لكن ظهرت اختلافات مهمة في الخصائص الأساسية: كان التدخين أكثر شيوعًا في مجموعة general anaesthesia، بينما كانت الأمراض المصاحبة أكثر شيوعًا في مجموعة local anaesthesia. هذه الاختلافات مهمة عند تفسير النتائج، لأنها قد تعكس اختيار المرضى لكل نوع من anaesthesia.\n\nبلغ متوسط مدة الجراحة 53.9 دقيقة مع local anaesthesia، مقارنة بـ59.8 دقيقة مع general anaesthesia، وكان الفرق ذا دلالة إحصائية. في المقابل، لم تظهر فروق دالة في septal perforation، أو الحاجة إلى revision septoplasty، أو postoperative pain/nausea، أو postoperative bleeding. على سبيل المثال، كانت septal perforation 1.3% مقابل 1.2%، وكانت revision septoplasty 2.0% مقابل 1.5%، على الترتيب.\n\nالخلاصة السريرية هي أن local anaesthesia قد يكون خيارًا عمليًا وآمنًا لمرضى مختارين، مع operative duration أقصر في هذه السلسلة. لكن عدم وجود فرق دال إحصائيًا لا يثبت أن النهجين متكافئان؛ فالدراسة retrospective وليست randomized، كما أن اختلاف التدخين والأمراض المصاحبة قد يسبب confounding. لذلك لا تبرر النتائج تغييرًا عامًا في الممارسة، بل تدعم مناقشة local anaesthesia ضمن اختيار فردي يأخذ في الحسبان خصائص المريض وتفضيلاته وخبرة الفريق.\n\nتستحق الدراسة journal club بسبب حجمها الكبير والمقارنة المباشرة، وتبقى الحاجة قائمة إلى prospective studies تقيس patient-reported outcomes، ورضا المرضى، والتكلفة، مع ضبط عوامل اختيار anaesthesia. التقييم الإجمالي ثلاث نجوم، والثقة متوسطة: هذه معرفة مفيدة، لكنها لا تحسم أفضل نهج لكل مريض.",
+      "audio_script_en": "Welcome to ORL Daily. Today we review “Septoplasty Outcomes Under Local Anaesthesia With Comparison to General Anaesthesia,” a retrospective comparative cohort of 3,098 patients treated at a tertiary referral centre from 2007 to 2022.\n\nA total of 2,098 patients underwent septoplasty under local anaesthesia, and 1,000 underwent the procedure under general anaesthesia. Mean age was similar across the groups. However, baseline characteristics differed: smoking was more common in the general anaesthesia group, while comorbidities were more common in the local anaesthesia group. These differences matter because they may reflect patient selection and influence outcomes.\n\nMean operative duration was 53.9 minutes with local anaesthesia and 59.8 minutes with general anaesthesia, a statistically significant difference. The study found no statistically significant differences in septal perforation, revision septoplasty, postoperative pain or nausea, or postoperative bleeding. Septal perforation rates, for example, were 1.3% and 1.2%, respectively; revision rates were 2.0% and 1.5%.\n\nThe clinical takeaway is that local anaesthesia may be a practical option for selected patients, and was associated with shorter operative duration in this cohort. However, a nonsignificant difference does not prove that the two approaches are equivalent. The retrospective, nonrandomized design and differences in smoking and comorbidities leave room for confounding. These results do not require a broad change in practice, but support individualized discussion of local anaesthesia based on patient factors, preferences, and team experience.\n\nThis article is appropriate for journal club because of its large sample and direct comparison. Future prospective studies should adjust for anaesthesia selection and assess patient-reported outcomes, satisfaction, and costs. Overall, this is a three-star study with moderate confidence: useful evidence, but not a definitive answer about the best approach for every patient.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد المرضى الذين خضعوا إلى septoplasty تحت local anaesthesia؟",
+          "q_en": "How many patients underwent septoplasty under local anaesthesia?",
+          "options_ar": [
+            "أ) 1000",
+            "ب) 2098",
+            "ج) 3098",
+            "د) 1098"
+          ],
+          "options_en": [
+            "A) 1,000",
+            "B) 2,098",
+            "C) 3,098",
+            "D) 1,098"
+          ],
+          "answer": 1,
+          "explanation_ar": "شملت مجموعة local anaesthesia عدد 2098 مريضًا، مقابل 1000 في مجموعة general anaesthesia.",
+          "explanation_en": "The local anaesthesia group included 2,098 patients, compared with 1,000 in the general anaesthesia group."
+        },
+        {
+          "q_ar": "أي نتيجة اختلفت بشكل دال إحصائيًا بين المجموعتين؟",
+          "q_en": "Which outcome differed statistically significantly between the groups?",
+          "options_ar": [
+            "أ) Septal perforation",
+            "ب) Revision septoplasty",
+            "ج) مدة الجراحة",
+            "د) Postoperative bleeding"
+          ],
+          "options_en": [
+            "A) Septal perforation",
+            "B) Revision septoplasty",
+            "C) Operative duration",
+            "D) Postoperative bleeding"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت مدة الجراحة أقصر مع local anaesthesia، بمتوسط 53.9 مقابل 59.8 دقيقة، مع p<0.001.",
+          "explanation_en": "Operative duration was shorter with local anaesthesia, averaging 53.9 versus 59.8 minutes (p<0.001)."
+        },
+        {
+          "q_ar": "ما القيد المنهجي الأبرز عند تفسير هذه المقارنة؟",
+          "q_en": "What is the principal methodological limitation when interpreting this comparison?",
+          "options_ar": [
+            "أ) الدراسة animal study",
+            "ب) التصميم retrospective مع اختلاف خصائص المجموعتين",
+            "ج) حجم العينة أقل من 10",
+            "د) غياب بيانات عن النتائج"
+          ],
+          "options_en": [
+            "A) It is an animal study",
+            "B) Retrospective design with differences in group characteristics",
+            "C) The sample size is fewer than 10",
+            "D) No outcome data are reported"
+          ],
+          "answer": 1,
+          "explanation_ar": "التصميم retrospective وغير randomized، كما اختلف التدخين والأمراض المصاحبة بين المجموعتين، ما يسمح بوجود confounding.",
+          "explanation_en": "The study was retrospective and nonrandomized, and smoking and comorbidity rates differed between groups, allowing for confounding."
+        }
+      ]
+    },
+    {
+      "pmid": "43149277",
+      "title_ar": "Video laryngoscopy and direct laryngoscopy for double lumen tube insertion in adults undergoing one-lung ventilation: a systematic review and network meta-analysis.",
+      "title_en": "Video laryngoscopy and direct laryngoscopy for double lumen tube insertion in adults undergoing one-lung ventilation: a systematic review and network meta-analysis.",
+      "journal": "Expert review of medical devices",
+      "pub_date": "2026-Dec-07",
+      "doi": "10.1080/17434440.2026.2772686",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149277/",
+      "pdf_url": null,
+      "study_design": "Systematic review and network meta-analysis of 22 RCTs (n=1,667)",
+      "summary_ar": "قارنت هذه systematic review وnetwork meta-analysis أداء direct laryngoscopy (DL) وأنواع مختلفة من videolaryngoscopy (VL) لإدخال double-lumen tubes (DLTs) لدى البالغين الذين يخضعون لـone-lung ventilation. شملت 22 RCTs بإجمالي 1,667 مشاركًا، وقيمت نجاح المحاولة الأولى ووقت intubation ورؤية larynx والحاجة إلى external maneuvers والمضاعفات. ارتبطت Macintosh-like VLs بارتفاع نجاح المحاولة الأولى مقارنةً بـDLs (RR 1.17؛ 95% CI 1.04–1.31)، وبوقت intubation أقصر (SMD 0.44؛ 95% CI 0.05–0.82). كما ارتبطت بانخفاض الحاجة إلى external laryngeal maneuvers وتحسن laryngeal visualization. حسّنت hyperangulated VLs رؤية glottis، لكنها ارتبطت بوقت intubation أطول وصعوبة أكبر في تحريك الأنبوب، بينما لم تُظهر channeled VLs تحسنًا في نجاح المحاولة الأولى. خلص الباحثون إلى أن Macintosh-like VLs حققت أفضل أداء إجمالي، مع ضرورة مراعاة اختلاف تصميم الجهاز وخبرة المستخدم عند اختيار التقنية.",
+      "summary_en": "This systematic review and network meta-analysis compared direct laryngoscopy (DL) with different videolaryngoscope (VL) designs for double-lumen tube (DLT) insertion in adults undergoing one-lung ventilation. It included 22 RCTs and 1,667 participants, assessing first-attempt success, intubation time, laryngeal view, external maneuvers, and complications. Macintosh-like VLs improved first-attempt success versus DL (RR 1.17; 95% CI 1.04–1.31) and were associated with shorter intubation time (SMD 0.44; 95% CI 0.05–0.82). They also reduced the need for external laryngeal maneuvers and improved laryngeal visualization. Hyperangulated VLs improved the glottic view but took longer and made tube manipulation more difficult. Channeled VLs did not improve first-attempt success compared with DL. The authors concluded that Macintosh-like VLs had the best overall performance, while device choice and operator experience remain relevant.",
+      "practice_change_ar": "عند اختيار VL لإدخال DLT، تدعم النتائج تفضيل Macintosh-like VL عند توفره، لكنها لا تبرر تغييرًا إلزاميًا للممارسة لدى جميع الفرق.",
+      "practice_change_en": "When selecting a VL for DLT insertion, the findings support favoring a Macintosh-like VL when available, but do not mandate a universal change in practice.",
+      "future_impact_ar": "قد تساعد هذه النتائج في توجيه اختيار تصميم VL، لكن يلزم إجراء RCTs أكبر تقارن المضاعفات والنتائج السريرية المهمة بين الأجهزة.",
+      "future_impact_en": "These findings may guide VL design selection, but larger RCTs comparing complications and clinically important outcomes across devices are needed.",
+      "why_important_ar": "إدخال DLT صعب بسبب حجمه، وتوضح هذه الدراسة أن تحسين رؤية glottis وحده لا يضمن إدخالًا أسرع أو أسهل.",
+      "why_important_en": "DLT insertion is challenging because of tube size, and this study shows that improved glottic visualization alone does not guarantee faster or easier insertion.",
+      "vs_previous_ar": "تتجاوز الدراسة المقارنات الثنائية السابقة عبر network meta-analysis تقارن DL بثلاثة تصاميم من VL، وتبرز اختلاف الأداء بحسب التصميم.",
+      "vs_previous_en": "This study extends prior pairwise comparisons with a network meta-analysis of DL and three VL designs, highlighting performance differences by design.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل تلوي لشبكة من 22 RCTs يوفر دليلًا مقارنًا قويًا، ويدعم فائدة Macintosh-like VL؛ لكن النتائج لا تثبت تغييرًا شاملًا للممارسة أو تفوقًا في النتائج السريرية النهائية.",
+      "stars_reason_en": "A network meta-analysis of 22 RCTs provides strong comparative evidence and supports Macintosh-like VLs, but does not establish a universal practice change or superiority in definitive clinical outcomes.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق الدراسة النقاش لأنها تجمع RCTs وتقارن تصاميم VL مختلفة، مع نتائج عملية متباينة بين تحسين الرؤية وسهولة تمرير DLT.",
+      "jc_reason_en": "This merits discussion because it synthesizes RCTs across distinct VL designs and shows that improved visualization does not necessarily mean easier DLT passage.",
+      "watch": true,
+      "watch_detail_ar": "راقبوا تطور واستخدام Macintosh-like videolaryngoscopes لإدخال DLT، إذ تشير النتائج إلى تحسن نجاح المحاولة الأولى وتقليل المناورات.",
+      "watch_detail_en": "Track the use and development of Macintosh-like videolaryngoscopes for DLT insertion, as the findings suggest improved first-attempt success and fewer maneuvers.",
+      "watch_type": "device",
+      "research_gap_ar": "هناك حاجة إلى RCTs مباشرة تقارن تصاميم VL مع مراعاة خبرة المستخدم، وصعوبة مجرى الهواء، والمضاعفات والنتائج السريرية ذات الأهمية.",
+      "research_gap_en": "Direct RCTs are needed to compare VL designs while accounting for operator experience, airway difficulty, complications, and clinically important outcomes.",
+      "subspecialty": "general",
+      "audio_script_ar": "في مراجعة اليوم، نناقش systematic review وnetwork meta-analysis قارنت direct laryngoscopy، أو DL، بتصاميم مختلفة من videolaryngoscopy، أو VL، لإدخال double-lumen tubes لدى البالغين الذين يحتاجون إلى one-lung ventilation. هذه الأنابيب كبيرة نسبيًا، ولذلك قد يكون إدخالها صعبًا حتى عندما تكون رؤية glottis جيدة.\n\nشملت الدراسة 22 RCTs و1,667 مشاركًا. وكانت النتيجة الأبرز أن Macintosh-like VLs ارتبطت بزيادة نجاح المحاولة الأولى مقارنةً بـDL، مع RR قدره 1.17 وconfidence interval من 1.04 إلى 1.31. كما ارتبط هذا التصميم بوقت intubation أقصر، وبانخفاض الحاجة إلى external laryngeal maneuvers، إلى جانب تحسين laryngeal visualization.\n\nلكن النتائج اختلفت بحسب تصميم الجهاز. فقد حسّنت hyperangulated VLs رؤية glottis، إلا أن intubation استغرق وقتًا أطول، وكانت مناورة DLT أصعب. أما channeled VLs فلم تُظهر تحسنًا في نجاح المحاولة الأولى مقارنةً بـDL. وهذا يذكّرنا بأن تحسين الصورة وحده لا يضمن تمرير الأنبوب بسهولة؛ فخصائص الأنبوب ومسار إدخاله مهمان أيضًا.\n\nعمليًا، تدعم النتائج تفضيل Macintosh-like VL عند اختيار جهاز لإدخال DLT، إذا كان متاحًا ومألوفًا للفريق. لكنها لا تفرض تغييرًا شاملًا للممارسة، لأن الدراسة لا تثبت تفوقًا في جميع المضاعفات أو النتائج السريرية النهائية، كما أن خبرة المستخدم قد تؤثر في الأداء. لذا فالدليل مفيد لاتخاذ قرار الجهاز، لكنه ليس مبررًا لتجاهل التدريب أو السياق السريري.\n\nتستحق الدراسة نقاش journal club لأنها تجمع أدلة RCTs وتقارن تصاميم VL بدل الاكتفاء بمقارنة جهاز واحد مع DL. الفجوة التالية هي إجراء RCTs مباشرة تقارن الأجهزة مع توثيق خبرة المستخدم وصعوبة مجرى الهواء والمضاعفات. الخلاصة: عند إدخال DLT، Macintosh-like VL يبدو الخيار الأكثر توازنًا بين النجاح والسرعة وسهولة الاستخدام، بينما لا تكفي رؤية glottis الأفضل وحدها لاختيار hyperangulated VL.",
+      "audio_script_en": "Today’s review examines a systematic review and network meta-analysis comparing direct laryngoscopy, or DL, with different videolaryngoscope, or VL, designs for double-lumen tube insertion in adults undergoing one-lung ventilation. Double-lumen tubes are relatively bulky, so insertion can be challenging even when the glottic view is adequate.\n\nThe analysis included 22 randomized controlled trials and 1,667 participants. The main finding was that Macintosh-like VLs were associated with higher first-attempt success than DL, with a risk ratio of 1.17 and a 95% confidence interval from 1.04 to 1.31. They were also associated with shorter intubation time, fewer external laryngeal maneuvers, and better laryngeal visualization.\n\nResults differed across device designs. Hyperangulated VLs improved the glottic view, but intubation took longer and DLT manipulation was more difficult. Channeled VLs did not improve first-attempt success compared with DL. This highlights an important practical point: a better view does not automatically make tube passage easier. Tube bulk and the path needed to advance it matter as well.\n\nFor practice, the findings support favoring a Macintosh-like VL when choosing a device for DLT insertion, if it is available and familiar to the team. They do not require a universal change in practice, because the study does not establish superiority across all complications or definitive clinical outcomes, and operator experience may influence performance. The evidence can inform device selection, but it does not replace training or clinical judgment.\n\nThis is a useful journal-club paper because it synthesizes randomized trials and compares VL designs rather than considering only one device against DL. The next research step is direct RCTs comparing devices while documenting operator experience, airway difficulty, and complications. Bottom line: for DLT insertion, Macintosh-like VL appears to offer the best balance of success, speed, and usability; a superior glottic view alone is not enough to make hyperangulated VL the preferred choice.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وعدد الدراسات التي شملها التحليل؟",
+          "q_en": "What was the study design and how many studies were included?",
+          "options_ar": [
+            "أ) دراسة أتراب مستقبلية واحدة",
+            "ب) systematic review وnetwork meta-analysis شملت 22 RCTs",
+            "ج) سلسلة حالات استعادية",
+            "د) تجربة حيوانية"
+          ],
+          "options_en": [
+            "A) A single prospective cohort study",
+            "B) A systematic review and network meta-analysis including 22 RCTs",
+            "C) A retrospective case series",
+            "D) An animal experiment"
+          ],
+          "answer": 1,
+          "explanation_ar": "جمعت الدراسة نتائج 22 RCTs، بإجمالي 1,667 مشاركًا، ضمن systematic review وnetwork meta-analysis.",
+          "explanation_en": "The systematic review and network meta-analysis included 22 RCTs and 1,667 participants."
+        },
+        {
+          "q_ar": "أي تصميم من VL ارتبط بأفضل أداء إجمالي لإدخال DLT؟",
+          "q_en": "Which VL design was associated with the best overall performance for DLT insertion?",
+          "options_ar": [
+            "أ) Channeled VL",
+            "ب) Hyperangulated VL",
+            "ج) Macintosh-like VL",
+            "د) لم يختلف أي تصميم عن DL"
+          ],
+          "options_en": [
+            "A) Channeled VL",
+            "B) Hyperangulated VL",
+            "C) Macintosh-like VL",
+            "D) No design differed from DL"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبط Macintosh-like VL بارتفاع نجاح المحاولة الأولى وقصر وقت intubation وانخفاض external maneuvers.",
+          "explanation_en": "Macintosh-like VL was associated with higher first-attempt success, shorter intubation time, and fewer external maneuvers."
+        },
+        {
+          "q_ar": "ما النتيجة المرتبطة بـhyperangulated VLs؟",
+          "q_en": "What finding was associated with hyperangulated VLs?",
+          "options_ar": [
+            "أ) تحسن رؤية glottis مع وقت intubation أطول وصعوبة أكبر في تحريك DLT",
+            "ب) عدم تحسن رؤية glottis مع انخفاض المضاعفات",
+            "ج) تحسن نجاح المحاولة الأولى دون أي صعوبة في تمرير الأنبوب",
+            "د) تفوقها في جميع النتائج على Macintosh-like VL"
+          ],
+          "options_en": [
+            "A) Improved glottic view but longer intubation time and more difficult DLT manipulation",
+            "B) No improvement in glottic view and fewer complications",
+            "C) Improved first-attempt success with no tube-passage difficulty",
+            "D) Superiority over Macintosh-like VL for all outcomes"
+          ],
+          "answer": 0,
+          "explanation_ar": "حسّنت hyperangulated VLs رؤية glottis، لكن ارتبطت بوقت أطول وصعوبة أكبر في مناورة الأنبوب.",
+          "explanation_en": "Hyperangulated VLs improved the glottic view but were associated with longer intubation and more difficult tube manipulation."
+        }
+      ]
+    },
+    {
+      "pmid": "43146491",
+      "title_ar": "Predictive value of the oxymetazoline decongestant test in medial flap inferior turbinoplasty",
+      "title_en": "Predictive value of the oxymetazoline decongestant test in medial flap inferior turbinoplasty",
+      "journal": "The Journal of laryngology and otology",
+      "pub_date": "2026-Dec-07",
+      "doi": "10.1017/S0022215126106653",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43146491/",
+      "pdf_url": null,
+      "study_design": "Prospective cohort n=115",
+      "summary_ar": "قيّمت هذه prospective cohort ما إذا كان اختبار oxymetazoline يتنبأ بالأعراض بعد medial flap turbinoplasty لدى 115 بالغًا خضعوا لإجراء bilateral لعلاج inferior turbinate hypertrophy. انخفض متوسط Nasal Obstruction Symptom Evaluation (NOSE) score من 78.5 عند baseline إلى 28.2 بعد oxymetazoline، ثم إلى 12.4 بعد ستة أشهر من الجراحة. عُرّف minimal residual nasal obstruction بأنه NOSE score لا يتجاوز 15، وحققه 89 مريضًا (77.4%). كان التمييز التنبؤي للـ post-decongestant score محدودًا، مع area under the curve قدرها 0.570. لكن عتبة post-decongestant NOSE score ≤15 حققت specificity بنسبة 100% للتنبؤ بتحقيق minimal obstruction بعد ستة أشهر. لذلك، قد تدعم الاستجابة الإيجابية توقع نتيجة جيدة، بينما لا تستبعد الاستجابة غير المكتملة حدوث تحسن بعد الجراحة.",
+      "summary_en": "This prospective cohort evaluated whether the oxymetazoline decongestant test predicts symptoms after medial flap turbinoplasty in 115 adults with inferior turbinate hypertrophy. Mean Nasal Obstruction Symptom Evaluation (NOSE) scores fell from 78.5 at baseline to 28.2 after oxymetazoline and 12.4 at six months after surgery. Minimal residual nasal obstruction was defined as a NOSE score of 15 or lower and was achieved by 89 patients (77.4%). Overall discrimination by the post-decongestant score was limited, with an area under the curve of 0.570. However, a post-decongestant score of 15 or lower had 100% specificity for identifying patients who achieved minimal obstruction at six months. A favorable test may therefore help identify likely good outcomes, but an incomplete response should not be used to rule out surgical improvement.",
+      "practice_change_ar": "لا ينبغي استخدام اختبار oxymetazoline وحده لاستبعاد المرضى من medial flap turbinoplasty، رغم أن NOSE score بعد الاختبار ≤15 قد يدعم توقع minimal obstruction.",
+      "practice_change_en": "Do not use the oxymetazoline test alone to exclude patients from medial flap turbinoplasty, although a post-test NOSE score of 15 or lower may support prediction of minimal obstruction.",
+      "future_impact_ar": "قد تساعد دراسات متعددة المراكز ذات follow-up أطول على تحديد كيفية دمج post-decongestant NOSE score في اختيار المرضى وتقديم المشورة لهم.",
+      "future_impact_en": "Multicenter studies with longer follow-up could clarify how to incorporate the post-decongestant NOSE score into patient selection and counseling.",
+      "why_important_ar": "توضح النتائج أن الاستجابة الجيدة لـ oxymetazoline قد تكون علامة نوعية على نتيجة جراحية جيدة، لكن الاختبار لا يميز النتائج بدقة إجمالًا.",
+      "why_important_en": "The findings suggest that a strong response to oxymetazoline may be a specific marker of a favorable surgical outcome, while the test has limited overall discrimination.",
+      "vs_previous_ar": "تضيف الدراسة تقديرًا كميًا للقيمة التنبؤية لاختبار decongestant قبل medial flap turbinoplasty، وتبين أن الاستجابة غير الكاملة لا تنفي التحسن.",
+      "vs_previous_en": "This study quantifies the predictive value of preoperative decongestant testing before medial flap turbinoplasty and shows that an incomplete response does not rule out improvement.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective cohort جيدة الحجم (n=115) في rhinology، لكنها وجدت قدرة تمييز محدودة ولم تثبت أن الاختبار يغير القرار السريري؛ وتبقى specificity العالية عند العتبة المحددة معلومة مفيدة وليست دليلًا كافيًا لتغيير الممارسة.",
+      "stars_reason_en": "This is a reasonably sized prospective cohort (n=115) in rhinology, but overall discrimination was limited and the study does not show that testing changes clinical decisions; the high specificity at the specified threshold is useful but insufficient to change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This is worth discussing because it juxtaposes high specificity at a selected threshold with weak overall predictive discrimination, raising a practical question about interpreting preoperative decongestant testing.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء validation خارجي ومقارنة عتبات NOSE score مع نتائج وظيفية ونتائج طويلة الأمد لتحديد القيمة الإضافية للاختبار.",
+      "research_gap_en": "External validation and comparison of NOSE score thresholds with functional and long-term outcomes are needed to establish the test's incremental value.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Predictive value of the oxymetazoline decongestant test in medial flap inferior turbinoplasty. هذه prospective cohort شملت 115 بالغًا لديهم inferior turbinate hypertrophy وخضعوا bilateral medial flap turbinoplasty. السؤال السريري هو: هل يمكن لاستجابة المريض إلى oxymetazoline قبل العملية أن تتنبأ بدرجة انسداد الأنف بعد الجراحة؟\n\nاستخدم الباحثون Nasal Obstruction Symptom Evaluation، أو NOSE score. كان متوسط الدرجة 78.5 عند baseline، وانخفض إلى 28.2 بعد oxymetazoline، ثم بلغ 12.4 بعد ستة أشهر من الجراحة. عرّفت الدراسة minimal residual nasal obstruction بأنه NOSE score يساوي 15 أو أقل. حقق هذا الهدف 89 مريضًا، أي 77.4 بالمئة.\n\nالنقطة الأساسية أن post-decongestant score لم يكن مميزًا جيدًا للنتيجة عند النظر إلى الأداء الكلي؛ إذ كانت area under the curve تساوي 0.570. مع ذلك، فإن score يساوي 15 أو أقل بعد oxymetazoline حقق specificity بنسبة 100 بالمئة للتنبؤ بتحقيق minimal obstruction عند ستة أشهر. وبعبارة عملية، كانت النتيجة الإيجابية وفق هذه العتبة شديدة النوعية في هذه العينة، لكن الاختبار لم يكن جيدًا عمومًا في التنبؤ بمن سيحقق النتيجة. كما أن الاستجابة غير المكتملة لا تعني أن المريض لن يتحسن بعد الجراحة.\n\nما الذي يتغير في الممارسة؟ لا ينبغي استخدام اختبار oxymetazoline وحده لرفض medial flap turbinoplasty أو لتحديد الأهلية للعملية. يمكن أن تكون النتيجة المواتية عنصرًا مساعدًا في شرح احتمال نتيجة جيدة، مع مراعاة التقييم السريري الكامل. الدراسة prospective وحجمها معقول، لكنها لا تثبت أن الاختبار يحسن اختيار المرضى أو النتائج، كما أن النتائج مبنية على follow-up مدته ستة أشهر. تستحق الدراسة النقاش بسبب الفرق بين specificity المرتفعة عند عتبة محددة وضعف التمييز الإجمالي. نحتاج إلى validation خارجي، ودراسات أطول، واختبار ما إذا كانت إضافة NOSE score بعد decongestant تحسن التنبؤ مقارنة بالتقييم المعتاد.",
+      "audio_script_en": "Today we are reviewing “Predictive value of the oxymetazoline decongestant test in medial flap inferior turbinoplasty.” This prospective cohort included 115 adults with inferior turbinate hypertrophy who underwent bilateral medial flap turbinoplasty. The clinical question is whether a patient's response to oxymetazoline before surgery can predict nasal obstruction after the operation.\n\nThe investigators used the Nasal Obstruction Symptom Evaluation, or NOSE score. The mean score was 78.5 at baseline, fell to 28.2 after oxymetazoline, and was 12.4 at six months after surgery. Minimal residual nasal obstruction was defined as a NOSE score of 15 or lower. Eighty-nine patients, or 77.4 percent, achieved this outcome.\n\nThe key finding is that the post-decongestant score had limited overall ability to distinguish outcomes: the area under the curve was 0.570. However, a post-decongestant score of 15 or lower had 100 percent specificity for predicting minimal obstruction at six months. In practical terms, this threshold was highly specific for a favorable outcome in this cohort, but the test was not a strong overall predictor. Importantly, an incomplete response to oxymetazoline did not mean that the patient would fail to improve after surgery.\n\nWhat should change in practice? The oxymetazoline test should not be used by itself to deny or determine eligibility for medial flap turbinoplasty. A favorable result may be considered as one part of counseling, alongside the full clinical assessment. The prospective design and sample size are useful strengths, but the study does not establish that testing improves patient selection or outcomes, and follow-up was limited to six months. This paper is suitable for journal club because it contrasts high specificity at one threshold with weak overall discrimination. External validation, longer follow-up, and comparisons against routine clinical assessment are needed to establish whether the post-decongestant NOSE score adds meaningful predictive value.",
+      "mcq": [
+        {
+          "q_ar": "ما تعريف minimal residual nasal obstruction المستخدم في الدراسة؟",
+          "q_en": "How did the study define minimal residual nasal obstruction?",
+          "options_ar": [
+            "أ) NOSE score يساوي 15 أو أقل",
+            "ب) NOSE score يساوي 28 أو أقل",
+            "ج) انخفاض NOSE score بنسبة 15%",
+            "د) غياب inferior turbinate hypertrophy بالفحص"
+          ],
+          "options_en": [
+            "A) A NOSE score of 15 or lower",
+            "B) A NOSE score of 28 or lower",
+            "C) A 15% reduction in NOSE score",
+            "D) No inferior turbinate hypertrophy on examination"
+          ],
+          "answer": 0,
+          "explanation_ar": "عرّفت الدراسة minimal residual nasal obstruction بأنه NOSE score ≤15.",
+          "explanation_en": "The study defined minimal residual nasal obstruction as a NOSE score of 15 or lower."
+        },
+        {
+          "q_ar": "ما قيمة area under the curve للقدرة التنبؤية الإجمالية لـ post-decongestant score؟",
+          "q_en": "What was the area under the curve for the overall predictive discrimination of the post-decongestant score?",
+          "options_ar": [
+            "أ) 0.570",
+            "ب) 0.774",
+            "ج) 0.890",
+            "د) 1.000"
+          ],
+          "options_en": [
+            "A) 0.570",
+            "B) 0.774",
+            "C) 0.890",
+            "D) 1.000"
+          ],
+          "answer": 0,
+          "explanation_ar": "بلغت area under the curve مقدار 0.570، ما يشير إلى تمييز تنبؤي محدود.",
+          "explanation_en": "The area under the curve was 0.570, indicating limited predictive discrimination."
+        },
+        {
+          "q_ar": "ما الاستنتاج السريري الأنسب بشأن الاستجابة غير المكتملة لـ oxymetazoline؟",
+          "q_en": "What is the most appropriate clinical interpretation of an incomplete response to oxymetazoline?",
+          "options_ar": [
+            "أ) تستبعد التحسن بعد الجراحة",
+            "ب) تثبت ضرورة إجراء الجراحة",
+            "ج) لا تستبعد التحسن بعد الجراحة",
+            "د) تتنبأ حتمًا بـ minimal obstruction"
+          ],
+          "options_en": [
+            "A) It rules out postoperative improvement",
+            "B) It proves surgery is necessary",
+            "C) It does not rule out postoperative improvement",
+            "D) It guarantees minimal obstruction"
+          ],
+          "answer": 2,
+          "explanation_ar": "خلصت الدراسة إلى أن الاستجابة غير المكتملة لا تستبعد حدوث تحسن بعد medial flap turbinoplasty.",
+          "explanation_en": "The study concluded that an incomplete response does not exclude improvement after medial flap turbinoplasty."
+        }
+      ]
+    },
+    {
+      "pmid": "43147900",
+      "title_ar": "Adipose Core Grafting for the Correction of Sunken Upper Eyelids.",
+      "title_en": "Adipose Core Grafting for the Correction of Sunken Upper Eyelids.",
+      "journal": "Aesthetic surgery journal",
+      "pub_date": "2026-Dec-07",
+      "doi": "10.1093/asj/sjag274",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147900/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=50",
+      "summary_ar": "درست هذه الدراسة retrospective نتائج core adipose grafting لدى 50 مريضًا لديهم sunken upper eyelids، مع تقسيمهم إلى مجموعتين بحسب شدة التشوه. أُخذت free core adipose grafts غالبًا من cervical region أثناء facelift، ثم وُضعت في preaponeurotic pocket عبر upper eyelid crease incision. شملت مقاييس النتائج standardized photographs وTarsal Plate Show (TPS) وratings من مقيمين مستقلين ورضا المرضى، بمتوسط follow-up بلغ 12 شهرًا. عند 6 أشهر، أبلغ 80-92% من المرضى و78.6-89.3% من المقيمين عن نتائج good-to-excellent، واستقر انخفاض الحجم عند نحو 30-35%. كانت المضاعفات غالبًا بسيطة وعابرة، ومنها temporary ptosis وedema وasymmetry وأحيانًا induration.",
+      "summary_en": "This retrospective study evaluated core adipose grafting in 50 patients with sunken upper eyelids, grouped by deformity severity. Free core adipose grafts were harvested mainly from the cervical region during facelift and placed in a preaponeurotic pocket through an upper eyelid crease incision. Outcomes included standardized photographs, Tarsal Plate Show measurements, independent ratings, and patient satisfaction, with a mean follow-up of 12 months. At 6 months, 80-92% of patients and 78.6-89.3% of evaluators rated results good to excellent. Volume reduction stabilized at approximately 30-35%, and reported complications were generally minor and transient.",
+      "practice_change_ar": "لا تكفي هذه retrospective series لتغيير الممارسة، لكنها تدعم اعتبار core adipose grafting خيارًا للمرضى المختارين الذين يكون لديهم volume deficiency واضح في upper eyelid.",
+      "practice_change_en": "This retrospective series is insufficient to change practice, but supports considering core adipose grafting for selected patients whose upper eyelid deformity is primarily due to volume deficiency.",
+      "future_impact_ar": "قد تساعد prospective comparative studies ذات follow-up أطول على تحديد ثبات graft ومقارنته ببدائل fat grafting الأخرى.",
+      "future_impact_en": "Prospective comparative studies with longer follow-up could clarify graft durability and compare this approach with other fat-grafting options.",
+      "why_important_ar": "تقدم الدراسة نتائج سريرية وأرقامًا عن volume retention والمضاعفات لتقنية قد تعالج hollowing لا يصححه upper blepharoplasty وحده.",
+      "why_important_en": "The study provides clinical outcome and volume-retention data for a technique that may address hollowing inadequately corrected by upper blepharoplasty alone.",
+      "vs_previous_ar": "على خلاف upper blepharoplasty التقليدي الذي قد لا يعالج volume deficiency الأساسي، تستخدم هذه التقنية graftًا دهنيًا بنيويًا، لكن الدراسة لا تقدم مقارنة مباشرة مع البدائل.",
+      "vs_previous_en": "Unlike conventional upper blepharoplasty, which may not address primary volume deficiency, this technique uses a structural adipose graft, although the study does not directly compare alternatives.",
+      "stars": 3,
+      "stars_reason_ar": "ثلاث نجوم: retrospective case series بحجم متوسط (n=50) ونتائج مشجعة وتقنية ذات فائدة محتملة، لكن غياب مجموعة مقارنة وقصر follow-up النسبي يحدان من قوة الدليل؛ كما أن المجلة ليست ضمن قائمة المجلات الأعلى تصنيفًا المحددة.",
+      "stars_reason_en": "Three stars: this is a moderately sized retrospective case series (n=50) with encouraging outcomes and a potentially useful technique, but the lack of a comparator and relatively limited follow-up constrain the evidence; the journal is not among the specified top-tier titles.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Worth discussing for patient selection, graft source, volume retention, and the need for direct comparison with other fat-grafting techniques.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج التقنية إلى prospective comparative trials تقيس outcomes موحدة ورضا المرضى ومعدل المضاعفات على مدى أطول، مع مقارنة مصادر graft وطرق النقل.",
+      "research_gap_en": "Prospective comparative trials are needed to assess standardized outcomes, patient satisfaction, and complications over longer follow-up while comparing graft sources and transfer techniques.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة عن core adipose grafting لتصحيح sunken upper eyelids، وهي مشكلة يكون فيها نقص الحجم هو العامل الأساسي، وقد لا يعالجه upper blepharoplasty التقليدي بشكل كافٍ.\n\nالدراسة retrospective وشملت 50 مريضًا لديهم upper eyelid hollowing بدرجات متفاوتة. أُخذت free core adipose grafts غالبًا من cervical region أثناء facelift، وشُكلت ثم وُضعت في preaponeurotic pocket عبر upper eyelid crease incision. قُيّمت النتائج باستخدام standardized photographs وTarsal Plate Show measurements وتقييم مستقل ورضا المرضى، وكان متوسط follow-up نحو 12 شهرًا.\n\nعند 6 أشهر، أبلغ 80 إلى 92 بالمئة من المرضى، و78.6 إلى 89.3 بالمئة من المقيمين، عن نتائج good-to-excellent. واستقر انخفاض الحجم عند نحو 30 إلى 35 بالمئة. كانت المضاعفات المبلغ عنها بسيطة وعابرة في معظمها، وتشمل temporary ptosis وedema وasymmetry وأحيانًا induration.\n\nما أهمية ذلك للممارسة؟ تقدم النتائج خيارًا إضافيًا للمرضى الذين يكون لديهم volume deficiency واضح، وقد تكون الاستفادة العملية أكبر عندما يمكن أخذ graft من cervical region خلال facelift قائم أصلًا. لكن هذه النتائج لا تثبت تفوق التقنية؛ فالدراسة لا تتضمن مجموعة مقارنة، وعدد المرضى محدود، كما أن follow-up لا يحدد الثبات على المدى الطويل.\n\nالتقييم ثلاث نجوم مع confidence متوسطة: نتائج مشجعة وتقنية جديرة بالمعرفة، لكنها لا تكفي لتغيير الممارسة وحدها. ومن المهم أن تناقش journal club اختيار المرضى، ودرجة فقد الحجم المتوقعة، ومصدر graft، والمقارنة مع injectable fat grafting وdermoadipose grafting. الخطوة البحثية التالية هي prospective comparative trials ذات outcomes موحدة وfollow-up أطول. هذه المقالة تخص facial plastics، وقد تهم جراحي ENT العاملين في هذا المجال.",
+      "audio_script_en": "Today’s article evaluates core adipose grafting for sunken upper eyelids, a deformity in which volume loss is the primary issue and conventional upper blepharoplasty may not provide adequate correction.\n\nThis retrospective case series included 50 patients with varying degrees of upper eyelid hollowing. Free core adipose grafts were harvested mainly from the cervical region during facelift, shaped, and inserted into a preaponeurotic pocket through an upper eyelid crease incision. Outcomes were assessed with standardized photographs, Tarsal Plate Show measurements, independent ratings, and patient satisfaction. Mean follow-up was 12 months.\n\nAt 6 months, 80 to 92 percent of patients and 78.6 to 89.3 percent of evaluators reported good-to-excellent outcomes. Volume reduction stabilized at approximately 30 to 35 percent. Reported complications were generally minor and temporary, including temporary ptosis, edema, asymmetry, and occasional induration.\n\nThe practical message is that this may be a useful option for selected patients whose deformity is primarily due to volume deficiency. Harvesting from the cervical region may be convenient when facelift is already being performed. However, the findings do not establish superiority: there was no comparison group, the sample was limited, and the follow-up does not establish long-term durability.\n\nThe article merits three stars with moderate confidence. It offers encouraging results and a technique worth knowing, but does not by itself justify a change in practice. Journal club discussion should consider patient selection, expected volume loss, graft source, and comparison with injectable fat grafting or dermoadipose grafting. Prospective comparative studies with standardized outcomes and longer follow-up are needed. This is a facial-plastics article with relevance to ENT surgeons who practice in that area.",
+      "mcq": [
+        {
+          "q_ar": "ما التصميم البحثي وحجم العينة في هذه الدراسة؟",
+          "q_en": "What were the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شمل 50 مريضًا",
+            "ب) Retrospective case series شملت 50 مريضًا",
+            "ج) Prospective cohort شملت 12 مريضًا",
+            "د) Case report لمريض واحد"
+          ],
+          "options_en": [
+            "A) An RCT of 50 patients",
+            "B) A retrospective case series of 50 patients",
+            "C) A prospective cohort of 12 patients",
+            "D) A case report of one patient"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة retrospective وشملت 50 مريضًا لديهم upper eyelid hollowing.",
+          "explanation_en": "The study was retrospective and included 50 patients with upper eyelid hollowing."
+        },
+        {
+          "q_ar": "أين وُضع graft في الإجراء الموصوف؟",
+          "q_en": "Where was the graft placed in the described procedure?",
+          "options_ar": [
+            "أ) داخل preaponeurotic pocket عبر upper eyelid crease incision",
+            "ب) داخل nasal cavity عبر endoscope",
+            "ج) في subglottic space عبر laryngoscopy",
+            "د) داخل middle ear عبر tympanoplasty incision"
+          ],
+          "options_en": [
+            "A) In a preaponeurotic pocket through an upper eyelid crease incision",
+            "B) In the nasal cavity using an endoscope",
+            "C) In the subglottic space using laryngoscopy",
+            "D) In the middle ear through a tympanoplasty incision"
+          ],
+          "answer": 0,
+          "explanation_ar": "أُدخلت free core adipose grafts في preaponeurotic pocket عبر upper eyelid crease incision.",
+          "explanation_en": "Free core adipose grafts were inserted into a preaponeurotic pocket through an upper eyelid crease incision."
+        },
+        {
+          "q_ar": "ما القيد الأبرز عند تفسير نتائج الدراسة؟",
+          "q_en": "What is the main limitation when interpreting the study findings?",
+          "options_ar": [
+            "أ) الدراسة حيوانية ولا تشمل مرضى",
+            "ب) لا توجد مجموعة مقارنة، والتصميم retrospective",
+            "ج) لم يُذكر أي follow-up",
+            "د) اقتصرت الدراسة على مريض واحد"
+          ],
+          "options_en": [
+            "A) It was an animal study with no patients",
+            "B) There was no comparison group and the design was retrospective",
+            "C) No follow-up was reported",
+            "D) The study included only one patient"
+          ],
+          "answer": 1,
+          "explanation_ar": "التصميم retrospective ولا توجد مجموعة مقارنة، لذلك لا يمكن الجزم بتفوق التقنية أو تعميم النتائج بقوة.",
+          "explanation_en": "The study was retrospective and lacked a comparison group, limiting conclusions about superiority and the strength of generalization."
+        }
+      ]
+    },
+    {
+      "pmid": "43155393",
+      "title_ar": "Nasal Eosinophil-Derived Neurotoxin (EDN) is a Biomarker Associated With Type 2 Inflammation and Eosinophilic Airway Disease.",
+      "title_en": "Nasal Eosinophil-Derived Neurotoxin (EDN) is a Biomarker Associated With Type 2 Inflammation and Eosinophilic Airway Disease.",
+      "journal": "Allergy",
+      "pub_date": "2026-Dec-08",
+      "doi": "10.1111/all.70565",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43155393/",
+      "pdf_url": null,
+      "study_design": "Prospective multicenter observational study; 414 patients with airway disease and 56 healthy controls, with pre/post-biologic sampling in 23 CRS patients",
+      "summary_ar": "قيّمت هذه الدراسة prospective multicenter مستويات granule proteins في nasal mucosal lining fluid وserum لدى 414 مريضًا بأمراض airway و56 healthy controls. ارتفعت مستويات EDN لدى مرضى allergic rhinitis وasthma وCRS مقارنةً بـhealthy controls، وكان EDN أفضل المؤشرات المقاسة من حيث الأداء التشخيصي. كان nasal EDN أعلى من serum EDN لدى مرضى allergic rhinitis وCRS، كما ميّز allergic rhinitis عن healthy controls بأداء أفضل من serum EDN، مع AUC قدره 0.81 مقابل 0.67. ارتبط nasal EDN بدرجة ضعيفة إلى متوسطة مع fractional exhaled nitric oxide وtotal IgE وBEC وserum EDN، بينما كان ارتباط serum EDN بـBEC أقوى. بعد العلاج بـdupilumab لدى 17 مريضًا، انخفض nasal EDN رغم ارتفاع BEC. تشير النتائج إلى أن nasal EDN قد يقدم قياسًا موضعيًا ومكملًا لـBEC، لكن دوره في التشخيص والمتابعة يحتاج إلى دراسات مستقبلية إضافية.",
+      "summary_en": "This prospective multicenter study measured granule proteins in nasal mucosal lining fluid and serum in 414 patients with airway disease and 56 healthy controls. EDN was elevated in patients with allergic rhinitis, asthma, and CRS and had the best diagnostic performance among the proteins assessed. Nasal EDN exceeded serum EDN in allergic rhinitis and CRS, and discriminated allergic rhinitis from healthy controls better than serum EDN (AUC 0.81 vs 0.67). Nasal EDN correlated weakly to moderately with fractional exhaled nitric oxide, total IgE, BEC, and serum EDN, while serum EDN correlated more strongly with BEC. In 17 patients treated with dupilumab, nasal EDN decreased despite increased BEC. The findings suggest nasal EDN may provide a local, complementary measure of Type 2 inflammation, but its diagnostic and monitoring role requires further prospective validation.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة حاليًا، لكنها تشير إلى أن nasal EDN قد يصبح اختبارًا مكملًا لتقييم Type 2 inflammation عند التحقق منه سريريًا.",
+      "practice_change_en": "These findings do not change practice today, but suggest nasal EDN could become a complementary test for assessing Type 2 inflammation if clinically validated.",
+      "future_impact_ar": "قد تساعد دراسات التحقق المستقبلية في تحديد ما إذا كان nasal EDN يوجّه التشخيص أو متابعة الاستجابة للعلاج في CRS وأمراض airway الأخرى.",
+      "future_impact_en": "Future validation studies may establish whether nasal EDN can guide diagnosis or treatment-response monitoring in CRS and other airway diseases.",
+      "why_important_ar": "تُظهر الدراسة أن biomarker موضعيًا في الأنف قد يعكس Type 2 inflammation بصورة تختلف عن مؤشرات الدم، بما فيها BEC.",
+      "why_important_en": "The study suggests a local nasal biomarker may reflect Type 2 inflammation differently from blood markers, including BEC.",
+      "vs_previous_ar": "على خلاف الاعتماد المعتاد على BEC ومؤشرات الدم، تقارن هذه الدراسة nasal EDN مباشرةً بـserum EDN وتجد له أداءً أفضل في التمييز بين allergic rhinitis وhealthy controls.",
+      "vs_previous_en": "Unlike approaches centered on BEC and blood markers, this study directly compares nasal with serum EDN and finds better discrimination of allergic rhinitis from healthy controls with nasal EDN.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة prospective multicenter جيدة الحجم مع نتيجة biomarker مبتكرة ومفيدة سريريًا، لكنها رصدية ولا تثبت أن استخدام nasal EDN يحسن القرارات أو النتائج؛ لذا تستحق 4 نجوم دون تغيير فوري للممارسة.",
+      "stars_reason_en": "A sizable prospective multicenter study with a novel, potentially useful biomarker finding, but its observational design does not show that using nasal EDN improves decisions or outcomes; therefore, it merits 4 stars without an immediate practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تطرح biomarker موضعيًا واعدًا، وتكشف اختلافًا بين nasal EDN وBEC أثناء العلاج بـdupilumab، مع أسئلة مهمة حول التحقق السريري والفائدة العملية.",
+      "jc_reason_en": "It merits discussion because it proposes a promising local biomarker, shows divergence between nasal EDN and BEC during dupilumab treatment, and raises important questions about validation and clinical utility.",
+      "watch": true,
+      "watch_detail_ar": "يستحق dupilumab المتابعة لأن انخفاض nasal EDN رغم ارتفاع BEC قد يساعد مستقبلًا على فهم ومراقبة الاستجابة البيولوجية للعلاج.",
+      "watch_detail_en": "Dupilumab is worth tracking because the fall in nasal EDN despite rising BEC may inform future understanding and monitoring of biologic treatment response.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم إجراء دراسات prospective أكبر تربط تغير nasal EDN بالنتائج السريرية وتحدد عتبات موثوقة للتشخيص ومراقبة الاستجابة للعلاج.",
+      "research_gap_en": "Larger prospective studies should relate changes in nasal EDN to clinical outcomes and establish reliable thresholds for diagnosis and treatment monitoring.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان: “Nasal Eosinophil-Derived Neurotoxin, أو EDN، هو biomarker مرتبط بـType 2 inflammation وeosinophilic airway disease”. أُجريت الدراسة ضمن prospective multicenter European cohort، وشملت 414 مريضًا بأمراض airway و56 healthy controls. كما جُمعت عينات من 23 مريضًا لديهم CRS قبل وبعد العلاج بـbiologic، ومن بينهم 17 تلقوا dupilumab.\n\nقاس الباحثون EDN وeosinophil cationic protein وmyeloperoxidase وneutrophil gelatinase-associated lipocalin في nasal mucosal lining fluid، المأخوذ باستخدام nasosorption، وفي serum. ارتفع EDN في العينات الأنفية والدموية لدى مرضى allergic rhinitis وasthma وCRS مقارنةً بالضوابط، وكان أفضل granule protein من حيث الأداء التشخيصي. والنتيجة اللافتة أن nasal EDN كان أعلى من serum EDN لدى مرضى allergic rhinitis وCRS. كما ميّز nasal EDN مرضى allergic rhinitis عن healthy controls أفضل من serum EDN: بلغت AUC 0.81 مقابل 0.67.\n\nارتباط nasal EDN مع fractional exhaled nitric oxide وtotal IgE وBEC وserum EDN كان ضعيفًا إلى متوسط، بينما ارتبط serum EDN بـBEC بقوة أكبر. وبعد dupilumab، انخفض nasal EDN لدى العينة المتاحة رغم ارتفاع BEC. قد يعني ذلك أن القياس الموضعي والقياس الدموي يقدمان معلومات مختلفة ومتكاملة عن Type 2 inflammation، لكن الدراسة لا تثبت أن قياس EDN يوجه العلاج أو يحسن النتائج.\n\nالخلاصة السريرية: لا يوجد تغيير فوري في الممارسة، ولا ينبغي استبدال BEC أو المؤشرات المعتمدة بـnasal EDN في الوقت الحالي. لكن الدراسة تستحق المتابعة والنقاش في journal club لأنها تقدم biomarker أنفيًا واعدًا، وتدعم الحاجة إلى مقارنات مستقبلية تربط مستوياته بالأعراض والنتائج العلاجية. نحتاج إلى cohorts أكبر، وعتبات تشخيصية واضحة، ودراسات تثبت القيمة الإضافية لـEDN في تشخيص CRS ومتابعة الاستجابة لـbiologic مثل dupilumab.",
+      "audio_script_en": "Today we review the study, “Nasal Eosinophil-Derived Neurotoxin, or EDN, is a Biomarker Associated With Type 2 Inflammation and Eosinophilic Airway Disease.” This prospective multicenter European study included 414 patients with airway disease and 56 healthy controls. A subgroup of 23 patients with CRS was sampled before and after biologic treatment; 17 of these patients received dupilumab.\n\nThe investigators measured EDN, eosinophil cationic protein, myeloperoxidase, and neutrophil gelatinase-associated lipocalin in nasal mucosal lining fluid collected by nasosorption and in serum. EDN was elevated in patients with allergic rhinitis, asthma, and CRS compared with healthy controls, and had the best diagnostic performance among the granule proteins tested. A notable finding was that nasal EDN levels were higher than serum EDN in allergic rhinitis and CRS. Nasal EDN also discriminated allergic rhinitis from healthy controls better than serum EDN, with an AUC of 0.81 versus 0.67.\n\nNasal EDN showed weak-to-moderate correlations with fractional exhaled nitric oxide, total IgE, BEC, and serum EDN. By contrast, serum EDN correlated more strongly with BEC. After dupilumab treatment, nasal EDN decreased in the available subgroup despite an increase in BEC. This divergence suggests that local nasal and blood measurements may provide different, potentially complementary information about Type 2 inflammation. However, the study does not show that measuring EDN changes treatment decisions or improves patient outcomes.\n\nThe clinical takeaway is that there is no immediate change to practice, and nasal EDN should not currently replace BEC or established clinical assessments. The finding is worth knowing and discussing because it identifies a promising local biomarker. Future larger prospective studies should establish diagnostic thresholds, assess associations with symptoms and outcomes, and test whether nasal EDN adds value when monitoring treatment response to biologics such as dupilumab.",
+      "mcq": [
+        {
+          "q_ar": "ما المؤشر الذي أظهر أفضل أداء تشخيصي بين granule proteins التي قاستها الدراسة؟",
+          "q_en": "Which marker had the best diagnostic performance among the granule proteins measured?",
+          "options_ar": [
+            "أ) EDN",
+            "ب) eosinophil cationic protein",
+            "ج) myeloperoxidase",
+            "د) neutrophil gelatinase-associated lipocalin"
+          ],
+          "options_en": [
+            "A) EDN",
+            "B) Eosinophil cationic protein",
+            "C) Myeloperoxidase",
+            "D) Neutrophil gelatinase-associated lipocalin"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان EDN أفضل granule protein من حيث الأداء التشخيصي، وحقق nasal EDN AUC أعلى من serum EDN للتمييز بين allergic rhinitis وhealthy controls.",
+          "explanation_en": "EDN had the best diagnostic performance among the granule proteins, and nasal EDN had a higher AUC than serum EDN for distinguishing allergic rhinitis from healthy controls."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بـnasal EDN مقارنةً بـserum EDN لدى مرضى allergic rhinitis وCRS؟",
+          "q_en": "What did the study find about nasal EDN compared with serum EDN in allergic rhinitis and CRS?",
+          "options_ar": [
+            "أ) كان nasal EDN أقل في المرضين",
+            "ب) كان nasal EDN أعلى في المرضين",
+            "ج) لم يظهر أي اختلاف بينهما",
+            "د) ارتفع nasal EDN في CRS فقط"
+          ],
+          "options_en": [
+            "A) Nasal EDN was lower in both diseases",
+            "B) Nasal EDN was higher in both diseases",
+            "C) There was no difference",
+            "D) Nasal EDN was higher only in CRS"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت مستويات EDN في nasal mucosal lining fluid أعلى من مستويات serum لدى مرضى allergic rhinitis وCRS.",
+          "explanation_en": "EDN levels in nasal mucosal lining fluid were higher than serum levels in patients with allergic rhinitis and CRS."
+        },
+        {
+          "q_ar": "ماذا حدث لـnasal EDN وBEC بعد dupilumab لدى المجموعة المدروسة؟",
+          "q_en": "What happened to nasal EDN and BEC after dupilumab in the subgroup studied?",
+          "options_ar": [
+            "أ) ارتفع كلاهما",
+            "ب) انخفض كلاهما",
+            "ج) انخفض nasal EDN وارتفع BEC",
+            "د) ارتفع nasal EDN وانخفض BEC"
+          ],
+          "options_en": [
+            "A) Both increased",
+            "B) Both decreased",
+            "C) Nasal EDN decreased while BEC increased",
+            "D) Nasal EDN increased while BEC decreased"
+          ],
+          "answer": 2,
+          "explanation_ar": "بعد dupilumab لدى 17 مريضًا، انخفض nasal EDN مع ملاحظة ارتفاع BEC، ما يشير إلى أن المؤشرين قد يعكسان جوانب مختلفة من Type 2 inflammation.",
+          "explanation_en": "After dupilumab in 17 patients, nasal EDN decreased while BEC increased, suggesting that the two markers may reflect different aspects of Type 2 inflammation."
+        }
+      ]
+    },
+    {
+      "pmid": "43148118",
+      "title_ar": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+      "title_en": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+      "journal": "Neurology",
+      "pub_date": "2027-Jan",
+      "doi": "10.1212/WNL.0000000000218862",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148118/",
+      "pdf_url": "https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218862",
+      "study_design": "Prospective cohort study (UK Biobank, n=499,162) with cross-sectional imaging analyses in symptomatic cSVD cohorts (n=678)",
+      "summary_ar": "درست هذه الدراسة ارتباط chronic sinusitis بمخاطر ischemic stroke وCHD وdementia في prospective UK Biobank cohort، إضافة إلى ارتباط Lund-Mackay scores بعلامات cSVD في مجموعة أخرى. خلال متابعة وسيطها 14.1 سنة، ارتبط chronic sinusitis بارتفاع مخاطر ischemic stroke (HR 1.394)، وCHD (HR 1.166)، وdementia (HR 1.692). توسطت مؤشرات الالتهاب، ومنها C-reactive protein وinterleukin-6، جزءًا محدودًا من بعض هذه الارتباطات. في مجموعة cSVD، ارتفعت lacunes وcerebral microbleeds مع زيادة Lund-Mackay scores. لم يظهر ارتباط واضح مع WMH أو mean diffusivity أو مؤشرات CSF dynamics أو 11C-PK11195 PET ligand binding. تشير النتائج إلى ارتباط محتمل بين chronic sinusitis والمخاطر الوعائية والمعرفية، لكنها لا تثبت السببية ولا تغيّر الممارسة السريرية حاليًا.",
+      "summary_en": "This study examined chronic sinusitis (CS) and vascular and cognitive outcomes in the prospective UK Biobank, alongside imaging analyses in symptomatic cSVD cohorts.\nAmong 499,162 participants followed for a median of 14.1 years, CS was associated with higher risks of ischemic stroke, CHD, and dementia.\nInflammatory markers mediated a limited proportion of some associations, with interleukin-6 also mediating a small proportion of the dementia association.\nIn the cSVD cohort, higher Lund-Mackay scores were associated with more lacunes and cerebral microbleeds.\nAssociations with WMH, mean diffusivity, CSF dynamics markers, and 11C-PK11195 PET ligand binding were weak or absent.\nThe observational findings suggest possible links but do not establish causality or justify a change in clinical management.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة الحالية؛ فلا مبرر لاستخدام chronic sinusitis وحده لتقدير مخاطر stroke أو dementia أو لتعديل العلاج.",
+      "practice_change_en": "These findings do not change current practice; chronic sinusitis alone should not be used to estimate stroke or dementia risk or alter treatment.",
+      "future_impact_ar": "قد تدعم هذه النتائج دراسات مستقبلية تختبر ما إذا كان علاج chronic sinusitis يقلل المخاطر الوعائية أو المعرفية عبر مسارات الالتهاب.",
+      "future_impact_en": "These findings may motivate prospective studies testing whether treating chronic sinusitis reduces vascular or cognitive risks through inflammatory pathways.",
+      "why_important_ar": "تربط الدراسة chronic sinusitis بنتائج صحية مهمة طويلة الأمد، وتبرز احتمال ارتباطه ببعض علامات cSVD.",
+      "why_important_en": "The study links chronic sinusitis with important long-term outcomes and identifies possible associations with selected cSVD lesions.",
+      "vs_previous_ar": "تتجاوز الدراسة الملاحظات المقطعية السابقة باستخدام بيانات cohort مستقبلية كبيرة، مع فحص inflammatory markers وCSF dynamics دون إثبات السببية.",
+      "vs_previous_en": "Compared with prior cross-sectional observations, this study uses a large prospective cohort and examines inflammatory and CSF-dynamics pathways, while still not establishing causality.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort مستقبلية كبيرة تدعم معرفة ارتباطية مهمة، لكن النتائج رصدية ولا تثبت السببية أو تغيّر تدبير chronic sinusitis؛ لذا تستحق المتابعة دون أن تكون ممارسةً مغيرة.",
+      "stars_reason_en": "This large prospective cohort adds useful associative evidence, but the observational findings neither establish causality nor change chronic sinusitis management.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The large UK Biobank sample, clinically important neurological outcomes, and evaluation of inflammatory and CSF-dynamics pathways make this useful for discussing confounding and causal inference.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات طولية أو تدخلية لتحديد ما إذا كان علاج chronic sinusitis يغيّر مخاطر stroke أو dementia، ولتوضيح الآليات السببية المحتملة.",
+      "research_gap_en": "Longitudinal or interventional studies are needed to determine whether treating chronic sinusitis changes stroke or dementia risk and to clarify potential causal mechanisms.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics، نُشرت في Neurology. تبحث الدراسة ما إذا كان chronic sinusitis يرتبط بمخاطر ischemic stroke وCHD وdementia، وما إذا كان الالتهاب أو اضطراب CSF dynamics قد يفسران هذه العلاقة.\n\nاستخدم الباحثون UK Biobank، وهي prospective cohort كبيرة تضم 499,162 مشاركًا، بمتابعة وسيطها 14.1 سنة. كان لدى 5,000 مشارك chronic sinusitis. ارتبطت الحالة بارتفاع hazard ischemic stroke إلى 1.394، وCHD إلى 1.166، وdementia إلى 1.692. توسطت مؤشرات مثل C-reactive protein وwhite blood cell count وneutrophil-to-lymphocyte ratio وinterleukin-6 نسبة محدودة من بعض الارتباطات؛ وكان توسط interleukin-6 لارتباط dementia نحو 2.8 بالمئة.\n\nوفي مجموعة منفصلة من 678 مريضًا لديهم symptomatic cSVD، ارتبط ارتفاع Lund-Mackay scores بزيادة lacunes وcerebral microbleeds. لكن الارتباط كان ضعيفًا أو غير موجود مع WMH وmean diffusivity، وكذلك مع مؤشرات CSF dynamics و11C-PK11195 PET ligand binding.\n\nالرسالة الأساسية أن chronic sinusitis ارتبط بنتائج وعائية ومعرفية مهمة، وببعض العلامات البؤرية لـcSVD، لكن الدراسة رصدية ولا تثبت أن sinusitis يسبب هذه النتائج. كما أن mediation عبر inflammatory markers كان محدودًا، وقد تبقى عوامل confounding غير مقاسة.\n\nسريريًا، لا تدعم الدراسة تغيير علاج chronic sinusitis، ولا تبرر فحصًا عصبيًا أو تصويرًا روتينيًا لمجرد وجوده. أهميتها أنها تفتح أسئلة بحثية حول الالتهاب والاتصال بين الأنف والدماغ، وتدعو إلى دراسات مستقبلية أو تدخلية لاختبار ما إذا كان علاج chronic sinusitis يغيّر هذه المخاطر. لذلك تُصنف كمعرفة جديرة بالمتابعة، لا كممارسة مغيرة اليوم.",
+      "audio_script_en": "Today we are reviewing “Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics,” published in Neurology. The authors asked whether chronic sinusitis is associated with ischemic stroke, CHD, and dementia, and whether systemic inflammation or altered CSF dynamics might help explain those associations.\n\nThe main analysis used the prospective UK Biobank cohort of 499,162 participants, with a median follow-up of 14.1 years. Five thousand participants had chronic sinusitis. The condition was associated with higher risks of ischemic stroke, with a hazard ratio of 1.394; CHD, with a hazard ratio of 1.166; and dementia, with a hazard ratio of 1.692. Several inflammatory markers—including C-reactive protein, white blood cell count, neutrophil-to-lymphocyte ratio, and interleukin-6—mediated a limited proportion of some associations. Interleukin-6 mediated about 2.8% of the association with dementia.\n\nA separate cohort of 678 people with symptomatic cSVD showed that higher Lund-Mackay scores were associated with more lacunes and cerebral microbleeds. Associations with WMH and mean diffusivity were weak or absent. The study also found no clear association with CSF-dynamics markers or 11C-PK11195 PET ligand binding.\n\nThe key message is that chronic sinusitis was associated with important vascular and cognitive outcomes and with selected focal cSVD lesions. However, these are observational findings and cannot establish that sinusitis causes stroke or dementia. The limited mediation by inflammatory markers and the possibility of residual confounding also matter when interpreting the results.\n\nFor ENT practice, this study does not justify changing chronic sinusitis treatment, routine neurological screening, or imaging solely because a patient has sinusitis. Its value is in generating testable hypotheses about inflammation and possible connections between the nasal region and intracranial processes. Future longitudinal and interventional studies should determine whether treating chronic sinusitis changes these outcomes. This is useful evidence to know and discuss, but it is not practice-changing today.",
+      "mcq": [
+        {
+          "q_ar": "ما النتائج التي ارتبط بها chronic sinusitis في UK Biobank؟",
+          "q_en": "Which outcomes were associated with chronic sinusitis in the UK Biobank?",
+          "options_ar": [
+            "أ) Ischemic stroke وCHD وdementia",
+            "ب) Stroke فقط",
+            "ج) Dementia فقط",
+            "د) لم يرتبط بأي من هذه النتائج"
+          ],
+          "options_en": [
+            "A) Ischemic stroke, CHD, and dementia",
+            "B) Stroke only",
+            "C) Dementia only",
+            "D) None of these outcomes"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط chronic sinusitis بارتفاع مخاطر ischemic stroke وCHD وdementia في cohort.",
+          "explanation_en": "Chronic sinusitis was associated with increased risks of ischemic stroke, CHD, and dementia in the cohort."
+        },
+        {
+          "q_ar": "ما علامتا cSVD اللتان ارتبطتا بارتفاع Lund-Mackay scores؟",
+          "q_en": "Which cSVD markers were associated with higher Lund-Mackay scores?",
+          "options_ar": [
+            "أ) WMH وmean diffusivity",
+            "ب) Lacunes وcerebral microbleeds",
+            "ج) CSF dynamics وPET ligand binding",
+            "د) لم ترتبط أي علامات تصويرية"
+          ],
+          "options_en": [
+            "A) WMH and mean diffusivity",
+            "B) Lacunes and cerebral microbleeds",
+            "C) CSF dynamics and PET ligand binding",
+            "D) No imaging markers were associated"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبطت Lund-Mackay scores الأعلى بزيادة lacunes وcerebral microbleeds، لا بوضوح مع مؤشرات الضرر المنتشر.",
+          "explanation_en": "Higher Lund-Mackay scores were associated with more lacunes and cerebral microbleeds, but not clearly with diffuse white matter markers."
+        },
+        {
+          "q_ar": "ما الاستنتاج السريري الأنسب من هذه الدراسة؟",
+          "q_en": "What is the most appropriate clinical conclusion from this study?",
+          "options_ar": [
+            "أ) علاج chronic sinusitis ثبت أنه يمنع dementia",
+            "ب) يجب إجراء brain imaging لكل مريض لديه chronic sinusitis",
+            "ج) النتائج ارتباطية ولا تبرر تغيير الممارسة حاليًا",
+            "د) ثبت أن CSF dynamics هي الآلية الأساسية"
+          ],
+          "options_en": [
+            "A) Treating chronic sinusitis has been proven to prevent dementia",
+            "B) All patients with chronic sinusitis should undergo brain imaging",
+            "C) The findings are associative and do not currently justify a practice change",
+            "D) CSF dynamics were established as the primary mechanism"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم الرصدي لا يثبت السببية، ولم تُظهر الدراسة ارتباطًا واضحًا بمؤشرات CSF dynamics؛ لذلك لا تبرر تغيير الممارسة.",
+          "explanation_en": "The observational design cannot establish causality, and no clear association with CSF-dynamics markers was found; a practice change is not justified."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026120901",
+      "title_ar": "ميدترونيك وكارل شتورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-09",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل شتورز تعاونهما لتطوير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة، وفقًا لموقع ماس ديفايس. ويشير الإعلان إلى شراكة بين الشركتين العاملتين في مجال التكنولوجيا الطبية، لكن وصف الخبر المتاح لا يحدد المنتجات أو موعد طرحها أو الشروط التجارية. ولم يُذكر صدور قرار تنظيمي أو إتمام عملية استحواذ.",
+      "summary_en": "Medtronic and Karl Storz are collaborating on integrated surgical solutions for ear, nose, and throat care, according to MassDevice. The announcement signals a partnership between the medical-technology companies, but the available report description does not specify the products, launch timeline, or commercial terms. No regulatory decision or acquisition is reported.",
+      "practice_change_ar": "في الوقت الحالي، لا ينبغي للجراحين توقع تغيّر مؤكد في سير العمل السريري، إذ لم تُعلن تفاصيل المنتجات أو آلية تطبيقها.",
+      "practice_change_en": "For now, surgeons should not expect a confirmed change to clinical workflows, as specific products and implementation details have not been reported.",
+      "future_impact_ar": "قد تفضي الشراكة إلى أنظمة جراحية أكثر تكاملًا في تخصص الأنف والأذن والحنجرة، لكن أثرها العملي سيتوقف على المنتجات التي ستُطوّر ومدى توافرها.",
+      "future_impact_en": "The partnership may lead to more connected ENT surgical systems, but its practical impact will depend on the products developed and their availability.",
+      "why_important_ar": "قد يؤثر دمج تقنيات شركتين راسختين في مجال الأجهزة الجراحية مستقبلًا في خيارات المعدات وسير العمل داخل غرف العمليات في تخصص الأنف والأذن والحنجرة.",
+      "why_important_en": "Integrating technologies from two established surgical-device companies could eventually affect equipment options and operating-room workflows in ENT.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "شراكة قد تهمّ مستقبل تقنيات الجراحة، لكن تفاصيل المنتجات والأثر السريري غير متاحة حتى الآن.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك وكارل شتورز عن تعاون لتطوير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة، بحسب موقع ماس ديفايس. ويجمع هذا التعاون بين شركتين تعملان في مجال التكنولوجيا الطبية، وقد يفتح المجال أمام أنظمة جراحية أكثر ترابطًا مستقبلًا. لكن المعلومات المنشورة في وصف الخبر لا توضح ماهية المنتجات، أو موعد طرحها، أو الشروط التجارية للشراكة. كما لا يتضمن الإعلان، وفق المعلومات المتاحة، قرارًا تنظيميًا أو عملية استحواذ. بالنسبة إلى جراحي الأنف والأذن والحنجرة، لا توجد حاليًا تفاصيل تكفي لتوقع تغيّر مباشر في الممارسة أو سير العمل داخل غرفة العمليات. وتكمن أهمية الخبر في احتمال تأثير التعاون لاحقًا في خيارات المعدات والتكامل بين التقنيات، إذا نتجت عنه منتجات جديدة وأصبحت متاحة للاستخدام السريري. سنحتاج إلى معرفة تفاصيل الحلول ومواعيد إطلاقها قبل تقدير أثرها العملي على التخصص.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120902",
+      "title_ar": "شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التقنيات الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-09",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "يتناول الخبر، وفق عنوانه، شركات رائدة تقود الابتكار في التقنيات الطبية بمجال الأنف والأذن والحنجرة. لكن المادة المتاحة لا تحدد أسماء الشركات أو التقنيات أو التطورات التي يناقشها التقرير. كما لا تتضمن تفاصيل عن استحواذ أو دعوى قضائية أو تحرك في الأسهم أو قرار تنظيمي أو دراسة سريرية، لذلك لا يمكن تأكيد حدث تجاري أو سريري بعينه استناداً إلى المعلومات المتاحة.",
+      "summary_en": "The SNS Insider item is titled as an overview of leading companies driving medical technology innovation in otolaryngology. The supplied news entry does not identify the companies, technologies, or specific developments discussed. It also provides no details of an acquisition, lawsuit, stock movement, regulatory decision, or clinical study, so no particular business or clinical event can be confirmed from the available information.",
+      "practice_change_ar": "لا يمكن استنتاج أي تغيير فوري في الممارسة السريرية من دون تفاصيل عن التقنيات أو الأدلة التي يناقشها التقرير.",
+      "practice_change_en": "No immediate change to clinical practice can be inferred without details about the technologies or evidence discussed.",
+      "future_impact_ar": "قد يقدم التقرير نظرة عامة على نشاط القطاع، لكن أثره على طب الأنف والأذن والحنجرة يعتمد على الشركات والتقنيات التي يتناولها بالتحديد.",
+      "future_impact_en": "The report may offer a broad view of industry activity, but its implications for ENT will depend on the specific companies and technologies covered.",
+      "why_important_ar": "قد يؤثر الابتكار التقني في طب الأنف والأذن والحنجرة على التشخيص والعلاج مستقبلاً، لكن الخبر لا يقدم أثراً سريرياً محدداً لتقييمه.",
+      "why_important_en": "ENT technology innovation may affect future diagnosis and treatment, but this item provides no specific clinical impact to assess.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة لأن المادة المتاحة لا تتضمن تفاصيل قابلة للتقييم عن شركات أو منتجات أو قرارات مؤثرة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول عنوان الخبر تقريراً من «إس إن إس إنسايدر» عن الشركات الرائدة التي تقود الابتكار في التقنيات الطبية بمجال الأنف والأذن والحنجرة. لكن المعلومات المتاحة هنا تقتصر على العنوان، ولا تذكر أسماء الشركات أو المنتجات أو التطورات التي يعرضها التقرير. كذلك لا تشير إلى استحواذ، أو قرار من إدارة الغذاء والدواء، أو نتائج دراسة سريرية، أو تغير في أسعار الأسهم. لذلك لا يمكن تحديد ما إذا كان هناك منتج جديد أو تقنية قد تؤثر في عمل عيادات الأنف والأذن والحنجرة، ولا ينبغي اعتبار الخبر دليلاً على تغيير في الممارسة السريرية. قد يكون التقرير مفيداً بوصفه نظرة عامة على نشاط القطاع، لكن تقييم أهميته يتطلب الاطلاع على تفاصيل الشركات والتقنيات، ومدى توافرها، والأدلة على سلامتها وفعاليتها. وبالنسبة للأطباء، الخلاصة الحالية هي أن الخبر لا يقدم معلومات كافية لاتخاذ قرار سريري أو تجاري.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026120903",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robotic Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-09",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت شركة ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة للاستخدام في جراحات الأنف والأذن والحنجرة، وفقاً لموقع MassDevice. وتشير العلامة إلى توافق الجهاز مع المتطلبات الأوروبية المعمول بها، لكن الخبر لا يحدد الإجراءات أو الاستطبابات التي يشملها الترخيص. ولم يتضمن الإعلان تفاصيل عن موعد التوافر التجاري أو الأسعار أو النتائج السريرية. كما لم يشر إلى حصول المنصة على موافقة إدارة الغذاء والدواء الأمريكية.",
+      "summary_en": "Medtronic has received a CE mark for its Stealth AXiS robotic platform for use in ENT surgery, according to MassDevice. The CE mark indicates conformity with applicable European requirements for the device, but the report does not specify which procedures or indications are covered. The announcement does not provide details on commercial availability, pricing, or clinical outcomes. No U.S. FDA clearance is reported.",
+      "practice_change_ar": "قد تتيح العلامة لجراحي الأنف والأذن والحنجرة في أوروبا فرصة تقييم المنصة، رهناً بالاستطبابات المعتمدة والتوافر المحلي ومتطلبات المؤسسات الصحية.",
+      "practice_change_en": "For ENT surgeons in Europe, the mark may open a path to evaluating the platform, subject to its approved indications, local availability, and institutional requirements.",
+      "future_impact_ar": "ستتمثل المؤشرات المهمة التالية في تفاصيل طرح المنصة والإجراءات المعتمدة والخبرة السريرية التي توضح كيفية اندماج Stealth AXiS في ممارسة الأنف والأذن والحنجرة.",
+      "future_impact_en": "The next meaningful signals will be details on rollout, approved procedures, and clinical experience that clarify how Stealth AXiS fits into ENT practice.",
+      "why_important_ar": "قد تضيف المنصات الروبوتية خياراً تقنياً آخر لإجراءات الأنف والأذن والحنجرة، لكن قيمتها السريرية ستعتمد على الأدلة والاستطبابات المناسبة وإمكانية الوصول إليها.",
+      "why_important_en": "Robotic platforms could add another technology option for ENT procedures, but their clinical value will depend on evidence, appropriate indications, and practical access.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي مهم يفتح المجال لتقنية روبوتية جديدة في أوروبا، لكن تفاصيل الاستطبابات والتوافر والأثر السريري غير متاحة بعد.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم قطاع الأنف والأذن والحنجرة، أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية على علامة CE للاستخدام في جراحات هذا التخصص، بحسب موقع MassDevice. تعني العلامة أن الجهاز استوفى المتطلبات الأوروبية المعمول بها، لكنها لا توضح وحدها ما الإجراءات التي أصبح مسموحاً باستخدام المنصة فيها، أو متى ستتوافر في المستشفيات.\n\nلم يتضمن الإعلان تفاصيل عن الأسعار أو النتائج السريرية، كما لم يذكر حصول المنصة على موافقة إدارة الغذاء والدواء الأمريكية. لذلك، لا يعني الخبر تغييراً فورياً في الممارسة اليومية، لكنه قد يتيح للمراكز الأوروبية المؤهلة دراسة المنصة وفق الاستطبابات المعتمدة والأنظمة المحلية.\n\nبالنسبة للجراحين، ستعتمد أهمية هذه التقنية على الأدلة التي تظهر فائدتها مقارنة بالخيارات الحالية، وعلى سهولة دمجها في سير العمل وتكلفتها وإمكانية تدريب الفرق عليها. وتستحق المتابعة تفاصيل الطرح التجاري والإجراءات المشمولة بالترخيص، إلى جانب الخبرة السريرية التي ستتراكم مع الاستخدام.",
+      "mcq": []
+    }
+  ]
+}
