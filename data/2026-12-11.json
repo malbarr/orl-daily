@@ -1,0 +1,1275 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:24:44Z",
+  "articles": [
+    {
+      "pmid": "43165234",
+      "title_ar": "Elexacaftor-Tezacaftor-Ivacaftor and Chronic Rhinosinusitis in Cystic Fibrosis: A Systematic Review With Synthesis Without Meta-Analysis.",
+      "title_en": "Elexacaftor-Tezacaftor-Ivacaftor and Chronic Rhinosinusitis in Cystic Fibrosis: A Systematic Review With Synthesis Without Meta-Analysis.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-10",
+      "doi": "10.1002/alr.70317",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165234/",
+      "pdf_url": null,
+      "study_design": "Systematic review with SWiM synthesis; 33 reports from 27 cohorts",
+      "summary_ar": "راجعت هذه الدراسة المنهجية 33 تقريرًا من 27 cohort حول أثر elexacaftor-tezacaftor-ivacaftor (ETI) على chronic rhinosinusitis لدى مرضى cystic fibrosis، واستخدمت synthesis without meta-analysis بسبب اختلاف الدراسات والنتائج ومدد المتابعة. أظهرت جميع cohort الـ17 التي قيّمت الأعراض تحسنًا، وانخفضت درجات SNOT-22 بمقدار 4.5–13.7 نقطة في خمس cohort للبالغين. تحسنت نتائج CT في جميع cohort الـ12 التي قاستها، بينما كانت النتائج الميكروبية متباينة وانخفض استخدام antibiotics في cohort الأربع التي توفرت فيها بيانات قبل العلاج وبعده. من أصل ثلاث دراسات مقارنة حول ESS، أظهرت اثنتان انخفاضًا في العمليات؛ ففي إحدى cohort انخفض المعدل من 0.37 إلى 0.07 عملية لكل مريض-سنة. وأظهرت دراسة قاعدة بيانات مع propensity matching أن معدل ESS خلال أربع سنوات كان 1.63% مع ETI مقابل 3.75% دون modulator، بنسبة خطر 0.43 (95% CI 0.33–0.56). مع ذلك، صُنّف اليقين بأنه منخفض لنتائج CT ومنخفض جدًا لبقية النتائج، لذلك لا تثبت الأدلة بعد أن ETI يقلل الحاجة إلى ESS.",
+      "summary_en": "This systematic review included 33 reports from 27 cohorts examining elexacaftor-tezacaftor-ivacaftor (ETI) for chronic rhinosinusitis in cystic fibrosis, with findings synthesized without meta-analysis because of substantial variation across studies. Symptoms improved in all 17 cohorts reporting symptom outcomes, and SNOT-22 scores decreased by 4.5–13.7 points in five adult cohorts. CT scores improved in all 12 cohorts measuring them; microbiological findings were mixed, while antibiotic use declined in all four cohorts with before-and-after data. Of three comparative studies of ESS, two reported fewer operations after ETI, including a cohort in which the rate fell from 0.37 to 0.07 procedures per patient-year. A propensity-matched database study reported a 4-year ESS frequency of 1.63% with ETI versus 3.75% without a modulator (risk ratio 0.43, 95% CI 0.33–0.56). Certainty was low for CT outcomes and very low for other outcomes, so reduced need for ESS remains uncertain.",
+      "practice_change_ar": "لا تبرر النتائج تغيير معايير ESS حاليًا، لكن ينبغي متابعة أعراض sinonasal disease بعد بدء ETI وإعادة تقييم الحاجة إلى الجراحة سريريًا.",
+      "practice_change_en": "The findings do not justify changing ESS criteria today, but sinonasal symptoms should be reassessed after ETI initiation and surgical need evaluated individually.",
+      "future_impact_ar": "قد يؤدي توفر مقارنات طويلة الأمد بين مستخدمي ETI والمرضى غير القادرين على تلقيه إلى توضيح أثره على تكرار ESS ومسار chronic rhinosinusitis.",
+      "future_impact_en": "Long-term comparisons of ETI users with patients unable to receive it may clarify its effects on ESS frequency and the course of chronic rhinosinusitis.",
+      "why_important_ar": "تجمع الدراسة الأدلة المتزايدة على تحسن أعراض الأنف والجيوب ونتائج CT مع ETI، مع إظهار عدم اليقين حول تجنب ESS.",
+      "why_important_en": "The review consolidates evidence of improved sinonasal symptoms and CT findings with ETI while highlighting uncertainty about avoiding ESS.",
+      "vs_previous_ar": "تضيف هذه المراجعة تجميعًا منظمًا للأدلة الخاصة بـ ETI على النتائج الأنفية والجيبية، لكنها لا تقدم تقديرًا موحدًا للأثر بسبب غياب meta-analysis وتباين الدراسات.",
+      "vs_previous_en": "This review systematically consolidates ETI-specific sinonasal evidence, but provides no pooled effect estimate because a meta-analysis was not feasible and studies varied substantially.",
+      "stars": 4,
+      "stars_reason_ar": "مراجعة منهجية ذات تصميم قوي شملت 33 تقريرًا، وتتناول سؤالًا مهمًا سريريًا؛ لكن تفاوت الدراسات واليقين المنخفض أو المنخفض جدًا يمنعان اعتبار النتائج مغيرة للممارسة.",
+      "stars_reason_en": "A systematic review with a strong design and 33 reports addresses an important clinical question; however, heterogeneity and low to very low certainty prevent practice-changing conclusions.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تلخص أثر علاج CF المعدّل للمرض على sinonasal disease وتوضح الفرق بين تحسن الأعراض وبين الدليل غير الحاسم على تقليل ESS.",
+      "jc_reason_en": "Suitable for journal club because it reviews the sinonasal effects of a disease-modifying CF therapy and distinguishes consistent symptom improvement from uncertain evidence about reducing ESS.",
+      "watch": true,
+      "watch_detail_ar": "تستحق متابعة ETI بوصفه علاجًا دوائيًا لـ CF قد يحسن sinonasal disease وربما يقلل الحاجة المستقبلية إلى ESS.",
+      "watch_detail_en": "ETI is worth tracking as a CF drug that may improve sinonasal disease and potentially reduce future ESS need.",
+      "watch_type": "drug",
+      "research_gap_ar": "تلزم دراسات مقارنة طويلة الأمد، مع قياس موحد للأعراض وCT واستخدام antibiotics وESS، لتقدير أثر ETI على النتائج الأنفية والجيبية.",
+      "research_gap_en": "Long-term comparative studies with standardized symptom, CT, antibiotic-use, and ESS outcomes are needed to estimate ETI's sinonasal effects.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "في هذه المراجعة المنهجية، بحث المؤلفون أثر elexacaftor-tezacaftor-ivacaftor، أو ETI، على chronic rhinosinusitis لدى مرضى cystic fibrosis. شملت المراجعة 33 تقريرًا من 27 cohort، ونُظمت النتائج باستخدام synthesis without meta-analysis لأن تصميم الدراسات والنتائج وفترات المتابعة كانت متفاوتة.\n\nالنتائج المتعلقة بالأعراض متسقة: أبلغت cohort الـ17 التي قاست الأعراض عن تحسن بعد ETI. وفي خمس cohort للبالغين، انخفضت درجات SNOT-22 بمقدار يتراوح بين 4.5 و13.7 نقطة. كما تحسنت درجات CT في جميع cohort الـ12 التي سجلتها. في المقابل، كانت نتائج microbiology متباينة، رغم انخفاض استخدام antibiotics في cohort الأربع التي أبلغت عن بيانات قبل العلاج وبعده.\n\nالسؤال الأهم للجراحين هو ما إذا كان ETI يقلل الحاجة إلى endoscopic sinus surgery، أو ESS. من ثلاث دراسات مقارنة، وجدت اثنتان عمليات أقل بعد بدء ETI، بينما أشارت دراسة ثالثة إلى زيادة غير دقيقة في revision surgery. في إحدى cohort، انخفض معدل العمليات من 0.37 إلى 0.07 لكل مريض-سنة. وفي دراسة قاعدة بيانات استخدمت propensity matching، كان تواتر ESS خلال أربع سنوات 1.63% مع ETI مقابل 3.75% دون modulator، مع risk ratio بلغ 0.43 و95% confidence interval من 0.33 إلى 0.56.\n\nلكن ينبغي تفسير هذه الأرقام بحذر. قيّم الباحثون اليقين بأنه منخفض لنتائج CT ومنخفض جدًا للنتائج الأخرى، بما فيها الجراحة. لذلك تدعم المراجعة وجود تحسن في الأعراض والتصوير، لكنها لا تثبت بعد أن ETI يمنع ESS أو يغير توقيت الجراحة. عمليًا، لا توجد مبررات لتغيير معايير ESS اليوم؛ الأفضل متابعة الأعراض بعد بدء ETI واتخاذ قرار الجراحة وفق حالة المريض. الخطوة البحثية المهمة هي إجراء مقارنات طويلة الأمد، خصوصًا مع المرضى الذين لا يستطيعون تلقي ETI، وباستخدام نتائج موحدة.",
+      "audio_script_en": "This systematic review examined whether elexacaftor-tezacaftor-ivacaftor, or ETI, improves chronic rhinosinusitis in people with cystic fibrosis. It included 33 reports from 27 cohorts. Because study designs, outcomes, and follow-up differed, the authors synthesized findings without meta-analysis.\n\nThe symptom findings were consistent: all 17 cohorts that reported symptom outcomes found improvement after ETI. In five adult cohorts, SNOT-22 scores decreased by 4.5 to 13.7 points. CT scores improved in all 12 cohorts that assessed them. Microbiological findings, however, were mixed. Antibiotic use declined in each of the four cohorts reporting before-and-after data.\n\nFor ENT surgeons, a key question is whether ETI reduces the need for endoscopic sinus surgery, or ESS. Of three comparative studies, two found fewer operations after ETI, while a third suggested an imprecise increase in revision surgery. In one cohort, the procedure rate fell from 0.37 to 0.07 per patient-year. A propensity-matched database study reported a 4-year ESS frequency of 1.63% with ETI versus 3.75% without a modulator, with a risk ratio of 0.43 and a 95% confidence interval from 0.33 to 0.56.\n\nThese estimates need careful interpretation. The review rated certainty as low for CT outcomes and very low for other outcomes, including surgery. The evidence supports improvement in symptoms and imaging, but does not yet establish that ETI prevents ESS or changes when surgery should be offered. For current practice, ESS criteria should not be changed on the basis of this review alone. Clinicians can reassess sinonasal symptoms after ETI begins and make surgical decisions according to the individual patient. Longer-term comparisons, particularly including patients unable to receive ETI and using standardized outcomes, are needed to clarify its effects.",
+      "mcq": [
+        {
+          "q_ar": "ما النمط العام لتحسن الأعراض بعد ETI في الدراسات المشمولة؟",
+          "q_en": "What was the overall pattern of symptom improvement after ETI in the included studies?",
+          "options_ar": [
+            "أ) تحسنت الأعراض في جميع cohort الـ17 التي أبلغت عنها",
+            "ب) لم تتحسن الأعراض في أي cohort",
+            "ج) تحسنت الأعراض فقط في دراستين جراحيتين",
+            "د) لم تقِس أي دراسة الأعراض"
+          ],
+          "options_en": [
+            "A) Symptoms improved in all 17 cohorts reporting them",
+            "B) Symptoms did not improve in any cohort",
+            "C) Symptoms improved only in two surgical studies",
+            "D) No study measured symptoms"
+          ],
+          "answer": 0,
+          "explanation_ar": "أبلغت جميع cohort الـ17 التي قيّمت الأعراض عن تحسن بعد ETI.",
+          "explanation_en": "All 17 cohorts assessing symptom outcomes reported improvement after ETI."
+        },
+        {
+          "q_ar": "ما مدى يقين الأدلة على أن ETI يقلل الحاجة إلى ESS؟",
+          "q_en": "How certain is the evidence that ETI reduces the need for ESS?",
+          "options_ar": [
+            "أ) يقين مرتفع ويثبت تجنب الجراحة",
+            "ب) يقين متوسط ويغير معايير الجراحة",
+            "ج) يقين منخفض جدًا، وما زال الأثر غير مؤكد",
+            "د) لا توجد أي بيانات عن ESS"
+          ],
+          "options_en": [
+            "A) High certainty, proving surgery can be avoided",
+            "B) Moderate certainty, sufficient to change surgical criteria",
+            "C) Very low certainty; the effect remains uncertain",
+            "D) No data on ESS are available"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت الأدلة على معظم النتائج منخفضة جدًا في اليقين، والدراسات المقارنة حول ESS محدودة ومتفاوتة.",
+          "explanation_en": "Certainty for most outcomes was very low, and the comparative ESS evidence was limited and inconsistent."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب للممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion for current practice?",
+          "options_ar": [
+            "أ) إيقاف تقييم ESS لدى جميع مرضى CF الذين يتلقون ETI",
+            "ب) تغيير معايير ESS فورًا بناءً على هذه المراجعة",
+            "ج) إعادة تقييم الأعراض بعد ETI مع إبقاء قرار ESS فرديًا",
+            "د) استخدام antibiotics طويل الأمد لكل مريض"
+          ],
+          "options_en": [
+            "A) Stop considering ESS in all patients with CF receiving ETI",
+            "B) Change ESS criteria immediately based on this review",
+            "C) Reassess symptoms after ETI while individualizing ESS decisions",
+            "D) Prescribe long-term antibiotics to every patient"
+          ],
+          "answer": 2,
+          "explanation_ar": "تشير النتائج إلى تحسن الأعراض، لكنها لا تثبت أن ETI يمنع ESS، لذا يبقى القرار معتمدًا على الحالة السريرية.",
+          "explanation_en": "Symptoms appear to improve, but the evidence does not establish that ETI prevents ESS; decisions should remain individualized."
+        }
+      ]
+    },
+    {
+      "pmid": "42961123",
+      "title_ar": "Postradiotherapy Voice Outcomes in Early-Stage Laryngeal Cancer: A Systematic Review.",
+      "title_en": "Postradiotherapy Voice Outcomes in Early-Stage Laryngeal Cancer: A Systematic Review.",
+      "journal": "Journal of speech, language, and hearing research : JSLHR",
+      "pub_date": "2026-Dec-10",
+      "doi": "10.1044/2026_JSLHR-26-00166",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42961123/",
+      "pdf_url": null,
+      "study_design": "Systematic review of 48 studies; 1,747 patients",
+      "summary_ar": "راجعت هذه systematic review نتائج الصوت بعد radiotherapy لدى مرضى early-stage laryngeal cancer، مع تصنيف النتائج إلى مراحل acute وsubacute وchronic. شمل البحث 48 دراسة وبيانات 1,747 مريضًا. وُجد dysphonia في مجموعة من المرضى خلال المراحل الثلاث، وليس فقط في المرحلة chronic. ظهرت التغيرات عبر مجالات متعددة من تقييم الصوت، باستثناء self-assessment. تشير النتائج إلى أن الاكتفاء بتقييم الصوت المتأخر قد يفوّت مشكلات تظهر مبكرًا بعد العلاج. يوصي المؤلفون بإجراء voice screening بشكل روتيني والإحالة عند الحاجة إلى speech-language pathologist لإجراء multidimensional voice evaluation وتقديم التدخل المناسب.",
+      "summary_en": "This systematic review examined voice outcomes after radiotherapy for early-stage laryngeal cancer across acute, subacute, and chronic phases.\nIt included 48 studies comprising data from 1,747 patients.\nA subgroup of patients showed dysphonia in all three post-treatment phases.\nDysphonia was identified across multiple voice-assessment domains, but not in self-assessment.\nThe findings suggest that focusing only on chronic outcomes may miss earlier voice changes.\nThe authors support routine voice screening and timely referral to a speech-language pathologist for multidimensional assessment and intervention when indicated.",
+      "practice_change_ar": "ينبغي التفكير في voice screening المبكر والمتكرر بعد radiotherapy، مع الإحالة إلى speech-language pathologist عند وجود مؤشرات على dysphonia.",
+      "practice_change_en": "Consider early and repeated voice screening after radiotherapy, with referral to a speech-language pathologist when dysphonia is suspected.",
+      "future_impact_ar": "قد تدعم هذه النتائج وضع مسارات متابعة موحدة تحدد توقيت voice screening والإحالة والتدخل بعد radiotherapy.",
+      "future_impact_en": "These findings may support standardized follow-up pathways defining the timing of voice screening, referral, and intervention after radiotherapy.",
+      "why_important_ar": "تُظهر المراجعة أن مشكلات الصوت قد تبدأ قبل المرحلة chronic، ما يتيح فرصة للتعرف عليها والتعامل معها مبكرًا.",
+      "why_important_en": "The review shows that voice problems can arise before the chronic phase, creating an opportunity for earlier recognition and care.",
+      "vs_previous_ar": "على خلاف التركيز السابق على النتائج chronic، تجمع هذه المراجعة الأدلة عبر المراحل acute وsubacute وchronic وتلفت الانتباه إلى dysphonia المبكر.",
+      "vs_previous_en": "Unlike prior emphasis on chronic outcomes, this review synthesizes evidence across acute, subacute, and chronic phases and highlights early dysphonia.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review واسعة نسبيًا شملت 48 دراسة و1,747 مريضًا، وتقدم فائدة سريرية عملية لدعم surveillance المبكر؛ لكنها لا تثبت أن الفحص الروتيني يحسن النتائج أو تحدد بروتوكولًا موحدًا.",
+      "stars_reason_en": "This relatively broad systematic review included 48 studies and 1,747 patients and offers useful support for early surveillance, but it does not establish that routine screening improves outcomes or define a standardized protocol.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تجمع الأدلة عبر مراحل التعافي المختلفة وتثير سؤالًا تطبيقيًا حول توقيت تقييم الصوت والإحالة بعد radiotherapy.",
+      "jc_reason_en": "It is suitable for journal club because it synthesizes evidence across recovery phases and raises a practical question about when to assess voice and refer patients after radiotherapy.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج الدراسات المستقبلية إلى تقييم prospectively ما إذا كان voice screening المبكر والإحالة الموجهة يحسنان النتائج الصوتية وجودة الحياة، مع تحديد جدول متابعة موحد.",
+      "research_gap_en": "Future prospective studies should determine whether early voice screening and targeted referral improve voice outcomes and quality of life, and establish a standardized follow-up schedule.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نناقش اليوم systematic review حول نتائج الصوت بعد radiotherapy لدى مرضى early-stage laryngeal cancer. تكمن أهمية الموضوع في أن dysphonia قد تكون من آثار العلاج، لكن الأبحاث السابقة ركزت غالبًا على النتائج chronic، مع اهتمام أقل بالتغيرات التي تظهر في وقت مبكر.\n\nضمّت المراجعة 48 دراسة، بإجمالي بيانات من 1,747 مريضًا، وصنّفت النتائج بحسب مراحل acute وsubacute وchronic بعد radiotherapy. أظهرت النتائج وجود dysphonia لدى مجموعة من المرضى في المراحل الثلاث. كما ظهرت التغيرات في مجالات متعددة من تقييم الصوت، بينما لم يظهر النمط نفسه في self-assessment. لذلك، قد لا يكفي الاعتماد على تقييم المريض وحده أو الانتظار حتى المرحلة chronic لرصد جميع المشكلات.\n\nالرسالة العملية هي التفكير في voice screening مبكرًا ومتكررًا بعد العلاج، وإحالة المرضى الذين تستدعي حالتهم ذلك إلى speech-language pathologist لإجراء multidimensional voice evaluation وتقديم التدخل المناسب. لكن ينبغي تفسير التوصية ضمن حدود المراجعة: فهي تلخص نتائج دراسات متعددة، ولا تثبت بحد ذاتها أن screening الروتيني يحسن النتائج، كما لا تقدم جدولًا موحدًا للفحص أو معايير إحالة محددة.\n\nتُعد هذه المراجعة جديرة بالنقاش في journal club لأنها توسع النظرة من النتائج الصوتية المتأخرة إلى المتابعة عبر مراحل العلاج. ومن أسئلة البحث المهمة إجراء دراسات prospective لتحديد أفضل توقيت للفحص، ومعرفة ما إذا كانت الإحالة المبكرة تحسن الصوت وجودة الحياة. الخلاصة: قد تظهر dysphonia مبكرًا بعد radiotherapy، لذا من المفيد إبقاء متابعة الصوت ضمن الرعاية، مع توجيه الإحالة والتدخل بحسب الحاجة.",
+      "audio_script_en": "Today’s review examines voice outcomes after radiotherapy for early-stage laryngeal cancer. Dysphonia is a recognized treatment sequela, but prior work has largely emphasized chronic outcomes, leaving less clarity about when voice changes first appear.\n\nThis systematic review included 48 studies and data from 1,747 patients. The authors grouped outcomes into acute, subacute, and chronic phases after radiotherapy. A subgroup of patients demonstrated dysphonia in all three phases. Changes were found across multiple domains of voice assessment, although not in self-assessment. This suggests that relying on late follow-up alone—or on patient self-assessment alone—may not identify every voice problem.\n\nThe practical message is to consider early and repeated voice screening after treatment, with referral to a speech-language pathologist when indicated for multidimensional voice evaluation and intervention. The findings support clinical vigilance, but they should not be overstated: the review does not itself prove that routine screening improves outcomes, and it does not specify a validated screening schedule or referral threshold.\n\nThis is a useful journal-club paper because it broadens the discussion from chronic voice outcomes to the full post-treatment timeline. Important next steps include prospective studies to define the optimal timing of screening and to test whether early referral improves voice outcomes and quality of life. In short, dysphonia may occur early after radiotherapy, so voice follow-up should remain part of care, with assessment and intervention tailored to the patient’s needs.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد الدراسات والمرضى الذين شملتهم systematic review؟",
+          "q_en": "How many studies and patients were included in the systematic review?",
+          "options_ar": [
+            "أ) 12 دراسة و400 مريض",
+            "ب) 48 دراسة و1,747 مريضًا",
+            "ج) 100 دراسة و5,000 مريض",
+            "د) 1,747 دراسة و48 مريضًا"
+          ],
+          "options_en": [
+            "A) 12 studies and 400 patients",
+            "B) 48 studies and 1,747 patients",
+            "C) 100 studies and 5,000 patients",
+            "D) 1,747 studies and 48 patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "شملت المراجعة 48 دراسة تضمنت بيانات 1,747 مريضًا.",
+          "explanation_en": "The review included 48 studies comprising data from 1,747 patients."
+        },
+        {
+          "q_ar": "في أي مراحل بعد radiotherapy ظهرت dysphonia لدى مجموعة من المرضى؟",
+          "q_en": "In which post-radiotherapy phases did a subgroup of patients show dysphonia?",
+          "options_ar": [
+            "أ) في المرحلة chronic فقط",
+            "ب) في المرحلتين acute وchronic فقط",
+            "ج) في المراحل acute وsubacute وchronic",
+            "د) لم تظهر dysphonia في أي مرحلة"
+          ],
+          "options_en": [
+            "A) Chronic phase only",
+            "B) Acute and chronic phases only",
+            "C) Acute, subacute, and chronic phases",
+            "D) Dysphonia was not found in any phase"
+          ],
+          "answer": 2,
+          "explanation_ar": "أفادت المراجعة بوجود dysphonia لدى مجموعة من المرضى عبر المراحل الثلاث.",
+          "explanation_en": "The review found dysphonia in a subgroup of patients across all three phases."
+        },
+        {
+          "q_ar": "ما الخطوة السريرية التي تدعمها استنتاجات المؤلفين؟",
+          "q_en": "What clinical step is supported by the authors’ conclusions?",
+          "options_ar": [
+            "أ) إيقاف متابعة الصوت بعد radiotherapy",
+            "ب) إجراء voice screening والإحالة عند الحاجة إلى speech-language pathologist",
+            "ج) إجراء laryngectomy لكل مريض لديه dysphonia",
+            "د) الاعتماد على self-assessment وحده"
+          ],
+          "options_en": [
+            "A) Stop voice follow-up after radiotherapy",
+            "B) Perform voice screening and refer to a speech-language pathologist when indicated",
+            "C) Perform laryngectomy for every patient with dysphonia",
+            "D) Rely on self-assessment alone"
+          ],
+          "answer": 1,
+          "explanation_ar": "توصي المراجعة بالمتابعة المبكرة للصوت والإحالة عند الحاجة لتقييم متعدد الأبعاد وتدخل مناسب.",
+          "explanation_en": "The review supports early voice surveillance and referral when needed for multidimensional assessment and appropriate intervention."
+        }
+      ]
+    },
+    {
+      "pmid": "43159168",
+      "title_ar": "Short- and Long-Term Effects of Biologic Therapies on SNOT-22 Domain-Specific Health-Related Quality-of-Life Burden in Chronic Rhinosinusitis With Nasal Polyps: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Data.",
+      "title_en": "Short- and Long-Term Effects of Biologic Therapies on SNOT-22 Domain-Specific Health-Related Quality-of-Life Burden in Chronic Rhinosinusitis With Nasal Polyps: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Data.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-09",
+      "doi": "10.1002/alr.70315",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159168/",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alr.70315",
+      "study_design": "Systematic review and meta-analysis of RCTs and secondary analyses",
+      "summary_ar": "قيّمت هذه systematic review وmeta-analysis أثر biologic therapies على المجالات الخمسة لمقياس SNOT-22 لدى مرضى CRSwNP مقارنةً بـplacebo. شملت النتائج nasal وsleep وfunction وemotion وear/facial domains، مع قياس التغير عن baseline عند 24–28 أسبوعًا وعند 52 أسبوعًا. ظهر تحسن ذو دلالة في nasal domain عند الفترتين، وكان LSMD -0.82 قصير الأمد و-1.19 عند 52 أسبوعًا. كما تحسنت sleep وfunction وemotion وear/facial domains في كلا التوقيتين، مع فواصل ثقة استبعدت الصفر. جرى توحيد الدرجات على مقياس من 0 إلى 5، وتدعم النتائج تحسنًا متعدد الأبعاد في HRQoL مع biologics. لا يحدد الملخص عدد الدراسات أو المرضى أو نتائج كل biologic على حدة، لذلك لا تكفي هذه البيانات وحدها لاختيار دواء بعينه.",
+      "summary_en": "This systematic review and meta-analysis assessed biologic therapies versus placebo for the five SNOT-22 domains in patients with CRSwNP.\nThe domains were nasal, sleep, function, emotion, and ear/facial, evaluated at 24–28 and 52 weeks.\nAll five domains showed statistically significant improvement at both follow-up intervals.\nThe nasal domain had the largest reported improvement, with LSMDs of -0.82 short term and -1.19 at 52 weeks.\nScores were standardized to a 0–5 scale, and confidence intervals for all reported effects excluded zero.\nThe findings support broad HRQoL benefits but do not establish which individual biologic is best.",
+      "practice_change_ar": "تدعم النتائج مناقشة تحسن مجالات HRQoL المختلفة مع المرضى عند وصف biologic لـCRSwNP، لكنها لا تغيّر اختيار العلاج الحالي أو معايير وصفه.",
+      "practice_change_en": "The findings support discussing broad HRQoL improvements with patients receiving biologics for CRSwNP, but do not change current treatment selection or prescribing criteria.",
+      "future_impact_ar": "قد تساعد نتائج المجالات المنفصلة في توجيه اختيار biologic مستقبلًا وفق الأعراض الأكثر إزعاجًا للمريض، إذا أكدت دراسات مقارنة مباشرة هذه الفروق.",
+      "future_impact_en": "Domain-specific results may eventually help tailor biologic selection to patients’ most burdensome symptoms if confirmed by direct comparative studies.",
+      "why_important_ar": "توضح الدراسة أن فائدة biologics في CRSwNP تمتد إلى جوانب النوم والوظيفة والمزاج والأعراض الوجهية، وليس فقط مجموع SNOT-22.",
+      "why_important_en": "The analysis shows that biologic benefits in CRSwNP extend to sleep, function, emotional, and ear/facial burden, not only the SNOT-22 total score.",
+      "vs_previous_ar": "على خلاف الملخصات السابقة التي ركزت غالبًا على endpoints التقليدية أو SNOT-22 total score، تجمع هذه الدراسة نتائج المجالات الخمسة على المدى القصير والطويل.",
+      "vs_previous_en": "Unlike prior syntheses that largely emphasized conventional endpoints or the SNOT-22 total score, this study pools all five domains at short- and longer-term follow-up.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review وmeta-analysis لبيانات RCTs، وتقدم معلومات مفيدة عن تحسن HRQoL عبر مجالات SNOT-22؛ لكنها لا تثبت تفوق biologic محدد ولا تغيّر الممارسة مباشرة.",
+      "stars_reason_en": "This systematic review and meta-analysis of RCT data provides useful evidence of improvement across SNOT-22 HRQoL domains, but does not identify a superior biologic or directly change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تفصل أثر biologics على مجالات SNOT-22 المهمة للمرضى، مع فرصة لمراجعة تجانس الدراسات والاختلافات بين العلاجات.",
+      "jc_reason_en": "Worth discussing because it separates biologic effects across patient-relevant SNOT-22 domains and invites appraisal of study heterogeneity and differences among therapies.",
+      "watch": true,
+      "watch_detail_ar": "تابع biologic therapies في CRSwNP، إذ تشير النتائج إلى تحسن مستمر في مجالات HRQoL حتى 52 أسبوعًا، مع الحاجة إلى بيانات مقارنة خاصة بكل دواء.",
+      "watch_detail_en": "Track biologic therapies for CRSwNP: the analysis suggests sustained HRQoL-domain improvements through 52 weeks, while drug-specific comparative evidence remains important.",
+      "watch_type": "drug",
+      "research_gap_ar": "تحتاج الأبحاث إلى مقارنات مباشرة بين biologics، وإلى تقييم استدامة التحسن وارتباطه بالاستجابة الفردية والنتائج السريرية الأخرى.",
+      "research_gap_en": "Research should directly compare individual biologics and assess durability, patient-level response, and associations with other clinical outcomes.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن biologic therapies لدى مرضى chronic rhinosinusitis with nasal polyps، أو CRSwNP. بدل التركيز على SNOT-22 total score وحده، جمعت هذه systematic review وmeta-analysis بيانات RCTs وsecondary analyses لفحص المجالات الخمسة للمقياس: nasal، وsleep، وfunction، وemotion، وear/facial.\n\nقورنت التغيرات عن baseline مع placebo عند 24 إلى 28 أسبوعًا، ثم عند 52 أسبوعًا. وأُبلغ عن النتائج كـleast-squares mean differences على مقياس موحد من صفر إلى خمسة. تحسنت المجالات الخمسة جميعها تحسنًا ذا دلالة إحصائية في كلا التوقيتين. كان التحسن في nasal domain هو الأكبر بحسب التقديرات المعروضة: LSMD بلغ -0.82 في المتابعة القصيرة و-1.19 عند 52 أسبوعًا. أما sleep domain فتحسن بمقدار -0.80 ثم -0.94، وfunction بمقدار -0.72 ثم -0.77. كما ظهرت تحسينات في emotion وear/facial domains. فواصل الثقة المبلّغ عنها استبعدت الصفر.\n\nما أهمية ذلك؟ تُظهر النتائج أن الفائدة التي يشعر بها المريض قد تشمل النوم والوظيفة اليومية والحالة العاطفية وأعراض الأذن والوجه، إلى جانب الأعراض الأنفية. وهذا يثري النقاش السريري عند شرح فوائد biologic therapy للمرضى، ويؤكد قيمة تقييم المجالات الفردية بدل الاعتماد على الدرجة الكلية وحدها.\n\nمع ذلك، لا تقدم النتائج سببًا لتغيير اختيار العلاج اليوم. الملخص لا يذكر عدد الدراسات أو المرضى، ولا يعرض نتائج منفصلة لكل biologic، ولذلك لا يمكن استنتاج أي دواء هو الأفضل أو تحديد الفروق بين الأدوية. الثقة هنا متوسطة: تصميم التحليل قوي من حيث اعتماده على RCT data، لكن أهميته العملية الحالية تتمثل في تحسين فهم HRQoL أكثر من تغيير التدبير.\n\nالخلاصة: biologic therapies ارتبطت بتحسن متعدد المجالات ومستمر حتى 52 أسبوعًا في مرضى CRSwNP. وتتمثل الخطوة البحثية المهمة التالية في إجراء مقارنات مباشرة بين biologics، وربط تغير كل مجال باستجابة المريض والنتائج السريرية الأخرى.",
+      "audio_script_en": "Today’s review examines biologic therapies for chronic rhinosinusitis with nasal polyps, or CRSwNP. Rather than focusing only on the SNOT-22 total score, this systematic review and meta-analysis pooled randomized-trial and secondary-analysis data for the five SNOT-22 domains: nasal, sleep, function, emotion, and ear/facial.\n\nChanges from baseline versus placebo were assessed at 24 to 28 weeks and at 52 weeks. Results were reported as least-squares mean differences on a standardized 0-to-5 scale. All five domains showed statistically significant improvement at both follow-up intervals. The largest reported improvement was in the nasal domain, with LSMDs of -0.82 at short-term follow-up and -1.19 at 52 weeks. Sleep improved by -0.80 and -0.94, while function improved by -0.72 and -0.77, respectively. Emotion and ear/facial burden also improved. The reported confidence intervals excluded zero.\n\nWhy does this matter? The findings suggest that patients may experience benefits beyond nasal symptoms, including better sleep and function and reduced emotional and ear/facial burden. This can make discussions of biologic therapy more patient-centered and highlights the value of looking at individual SNOT-22 domains rather than relying only on the total score.\n\nThe results do not, however, justify changing treatment selection today. The abstract does not report the number of studies or participants, and it does not provide drug-specific results. We therefore cannot determine which biologic is best or infer comparative differences between agents. Confidence is moderate: the synthesis draws on randomized-trial data, but its main current contribution is a more detailed understanding of HRQoL rather than a change in management.\n\nIn summary, biologic therapies were associated with sustained, multidimensional SNOT-22 improvement through 52 weeks in CRSwNP. Important next steps include direct comparisons among biologics and studies connecting domain-level changes to individual patient response and other clinical outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما المجالات الخمسة في SNOT-22 التي قيّمتها الدراسة؟",
+          "q_en": "Which five SNOT-22 domains did the analysis evaluate?",
+          "options_ar": [
+            "أ) nasal وsleep وfunction وemotion وear/facial",
+            "ب) smell وvision وbalance وvoice وhearing",
+            "ج) nasal وlung وcardiac وsleep وpain",
+            "د) function وtaste وhearing وvision وemotion"
+          ],
+          "options_en": [
+            "A) Nasal, sleep, function, emotion, and ear/facial",
+            "B) Smell, vision, balance, voice, and hearing",
+            "C) Nasal, lung, cardiac, sleep, and pain",
+            "D) Function, taste, hearing, vision, and emotion"
+          ],
+          "answer": 0,
+          "explanation_ar": "استخدمت الدراسة إطار SNOT-22 ذي المجالات الخمسة: nasal وsleep وfunction وemotion وear/facial.",
+          "explanation_en": "The analysis used the five-domain SNOT-22 framework: nasal, sleep, function, emotion, and ear/facial."
+        },
+        {
+          "q_ar": "في أي توقيتين قُيّمت نتائج المجالات مقارنةً بـplacebo؟",
+          "q_en": "At which two time points were domain outcomes assessed versus placebo?",
+          "options_ar": [
+            "أ) 4 و12 أسبوعًا",
+            "ب) 12 و24 أسبوعًا",
+            "ج) 24–28 و52 أسبوعًا",
+            "د) 52 و104 أسبوعًا"
+          ],
+          "options_en": [
+            "A) 4 and 12 weeks",
+            "B) 12 and 24 weeks",
+            "C) 24–28 and 52 weeks",
+            "D) 52 and 104 weeks"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت نقاط المتابعة المحددة 24–28 أسبوعًا و52 أسبوعًا.",
+          "explanation_en": "The specified follow-up intervals were 24–28 weeks and 52 weeks."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق النتائج على اختيار biologic؟",
+          "q_en": "What is the most appropriate conclusion about applying these results to biologic selection?",
+          "options_ar": [
+            "أ) تثبت النتائج تفوق biologic واحد على جميع البدائل",
+            "ب) تدعم النتائج تحسن مجالات HRQoL، لكنها لا تحدد أفضل biologic",
+            "ج) لا يظهر أي تحسن في SNOT-22",
+            "د) تبرر النتائج إيقاف العلاج القياسي لدى جميع المرضى"
+          ],
+          "options_en": [
+            "A) The results establish that one biologic is superior to all alternatives",
+            "B) The results support HRQoL-domain improvement but do not identify the best biologic",
+            "C) No SNOT-22 improvement was observed",
+            "D) The results justify stopping standard treatment in all patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "أظهر التحليل تحسنًا في المجالات الخمسة، لكن الملخص لا يقدم نتائج مقارنة منفصلة لكل biologic ولا يحدد دواءً متفوقًا.",
+          "explanation_en": "The analysis found improvement across all five domains, but the abstract gives no drug-specific comparative results and does not establish a superior agent."
+        }
+      ]
+    },
+    {
+      "pmid": "43159161",
+      "title_ar": "Environmental Predictors of Chronic Rhinosinusitis: The Role of Traffic Exposure and Greenspace.",
+      "title_en": "Environmental Predictors of Chronic Rhinosinusitis: The Role of Traffic Exposure and Greenspace.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-09",
+      "doi": "10.1002/alr.70316",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159161/",
+      "pdf_url": null,
+      "study_design": "Matched case-control study, n=13,046",
+      "summary_ar": "قيّمت هذه الدراسة matched case-control ارتباط التعرض للطرق والمساحات الخضراء بتشخيص chronic rhinosinusitis (CRS) غير التحسسي لدى 6,523 حالة و6,523 ضابطًا. طابقت المجموعتين بحسب العمر والجنس والعرق ومؤشر الحرمان في census tract، واستخدمت conditional logistic regression بعد ضبط عوامل منها smoking وasthma. ارتبط السكن على مسافة لا تتجاوز 400 متر من interstate highway بارتفاع odds تشخيص CRS (OR 1.216؛ 95% CI 1.061–1.394). لم يظهر ارتباط مماثل للقرب من state أو arterial highways. ارتبط ارتفاع greenspace ضمن نطاقي 1,500 و2,500 متر بانخفاض odds، لكن الارتباط لم يكن دالًا إحصائيًا ضمن 500 متر. تشير النتائج إلى ارتباطات بيئية مفيدة لفهم CRS، لكنها لا تثبت السببية ولا تغيّر التدبير السريري الحالي.",
+      "summary_en": "This matched case-control study examined environmental correlates of non-allergic chronic rhinosinusitis (CRS) in 6,523 cases and 6,523 controls.\nParticipants were matched on age, sex, race, and census-tract deprivation; models also adjusted for factors including smoking and asthma.\nResidence within 400 m of an interstate highway was associated with higher odds of CRS (OR 1.216; 95% CI 1.061–1.394).\nProximity to state or arterial highways was not significantly associated with CRS.\nGreater greenspace within 1,500- and 2,500-m buffers was associated with lower odds, while the 500-m association was not significant.\nThe findings suggest environmental associations, but do not establish causality or justify a change in current clinical management.",
+      "practice_change_ar": "لا تبرر هذه النتائج تغيير التدبير السريري اليوم، لكنها تدعم أخذ التعرض البيئي بعين الاعتبار ضمن تقييم المخاطر مستقبلًا.",
+      "practice_change_en": "These findings do not justify changing clinical management today, but support considering environmental exposure in future risk assessment.",
+      "future_impact_ar": "قد تساعد دراسات طولية وتدخلية في تحديد ما إذا كان الحد من التعرض لتلوث الطرق أو تحسين greenspace يقلل حدوث CRS أو شدته.",
+      "future_impact_en": "Longitudinal and intervention studies may establish whether reducing traffic exposure or improving greenspace can lower CRS incidence or severity.",
+      "why_important_ar": "تضيف الدراسة دليلًا سكانيًا واسعًا يربط التعرض السكني للطرق والمساحات الخضراء باحتمالات تشخيص CRS.",
+      "why_important_en": "This large population-based analysis links residential traffic exposure and greenspace with the odds of CRS diagnosis.",
+      "vs_previous_ar": "بدل التركيز على العوامل الفردية وحدها، تفحص الدراسة مؤشرات بيئية على مستوى الحي، مع بقاء النتائج ارتباطية وغير كافية لإثبات السببية.",
+      "vs_previous_en": "Rather than focusing only on individual risk factors, this study evaluates neighborhood-level environmental measures, while remaining observational and unable to establish causality.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة matched case-control كبيرة وذات صلة سريرية، وتضيف معرفة عن عوامل بيئية محتملة، لكن طبيعتها الرصدية وعدم إثبات السببية يعنيان أنها لا تغيّر الممارسة حاليًا.",
+      "stars_reason_en": "A large, clinically relevant matched case-control study that adds knowledge about potential environmental risks, but its observational design and inability to establish causality mean it does not change practice today.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Worth discussing because of its large sample, matching and confounder adjustment, and the importance of evaluating environmental exposure measurement and causal interpretation.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات طولية متعددة المراكز تستخدم قياسات أدق للتلوث والتعرض الشخصي، وتختبر ما إذا كانت الارتباطات تختلف بحسب شدة CRS أو النمط الظاهري.",
+      "research_gap_en": "Multicenter longitudinal studies with more precise pollution and personal-exposure measures are needed to assess causality and whether associations vary by CRS severity or phenotype.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نناقش اليوم دراسة بعنوان «Environmental Predictors of Chronic Rhinosinusitis: The Role of Traffic Exposure and Greenspace»، المنشورة في International Forum of Allergy & Rhinology. تتناول الدراسة سؤالًا مهمًا في rhinology: هل يرتبط مكان السكن، وخصوصًا القرب من الطرق الرئيسية أو المساحات الخضراء، بتشخيص chronic rhinosinusitis، أو CRS؟\n\nاستخدم الباحثون تصميم matched case-control شمل 6,523 مريضًا لديهم non-allergic CRS و6,523 ضابطًا، بإجمالي 13,046 شخصًا جرى تقييمهم في مركز أكاديمي بين عامي 2013 و2023. طابقت المجموعتان بحسب العمر والجنس والعرق ومؤشر الحرمان في census tract. جرى geocoding للعناوين، وقيس القرب من interstate وstate أو arterial highways، كما قيس greenspace باستخدام enhanced vegetation index ضمن نطاقات مكانية مختلفة. استخدم الباحثون conditional logistic regression وضبطوا عوامل منها socioeconomic deprivation وsmoking وalcohol use وasthma.\n\nكانت النتيجة الأساسية أن السكن على مسافة 400 متر أو أقل من interstate highway ارتبط بارتفاع odds تشخيص CRS، مع OR يساوي 1.216 و95% confidence interval من 1.061 إلى 1.394. أما القرب من state أو arterial highways فلم يرتبط بزيادة دالة. وارتبط وجود greenspace أكثر ضمن نطاقي 1,500 و2,500 متر بانخفاض odds، لكن النتيجة ضمن 500 متر لم تكن دالة إحصائيًا.\n\nما أهمية ذلك؟ تقدم الدراسة دليلًا سكانيًا واسعًا على أن البيئة المحيطة بالمنزل قد ترتبط بـCRS، وتفتح مجالًا لدراسة دور تلوث المرور والمساحات الخضراء. لكنها دراسة رصدية في مركز واحد، ولا تثبت أن التعرض للطريق يسبب المرض أو أن زيادة greenspace تمنعه. كما لا تحدد نتائجها تدخلًا علاجيًا يمكن تطبيقه الآن.\n\nلذلك، التقييم العملي هو أن هذه النتائج مفيدة لتوليد الفرضيات وفهم عوامل المخاطر، لكنها لا تغيّر علاج CRS أو القرارات السريرية اليوم. تستحق الدراسة النقاش في journal club، خصوصًا حول دقة قياس التعرض البيئي، والعوامل المربكة المتبقية، وقابلية تعميم النتائج. والخطوة التالية هي دراسات طولية متعددة المراكز تقيس التعرض الشخصي وتدرس السببية واختلاف الأثر بحسب شدة المرض أو نمطه الظاهري.",
+      "audio_script_en": "Today we review “Environmental Predictors of Chronic Rhinosinusitis: The Role of Traffic Exposure and Greenspace,” published in the International Forum of Allergy & Rhinology. The study asks a relevant rhinology question: are residential proximity to major roads and neighborhood greenspace associated with a diagnosis of chronic rhinosinusitis, or CRS?\n\nThe investigators conducted a matched case-control study of 6,523 patients with non-allergic CRS and 6,523 controls, for a total of 13,046 people evaluated at a tertiary academic center between 2013 and 2023. Cases and controls were matched on age, sex, race, and census-tract deprivation. Addresses were geocoded, and the researchers assessed proximity to interstate and state or arterial highways, as well as greenspace using enhanced vegetation index across different buffer distances. Conditional logistic regression adjusted for factors including socioeconomic deprivation, smoking, alcohol use, and asthma.\n\nThe main finding was that living within 400 meters of an interstate highway was associated with higher odds of CRS diagnosis: the odds ratio was 1.216, with a 95% confidence interval of 1.061 to 1.394. Proximity to state or arterial highways was not significantly associated with CRS. Greater greenspace within 1,500- and 2,500-meter buffers was associated with lower odds, whereas the result within 500 meters was not statistically significant.\n\nWhy does this matter? This large analysis suggests that the residential environment may be associated with CRS and supports further investigation of traffic-related pollution and greenspace. However, it is observational and conducted at a single center. It cannot demonstrate that highway exposure causes CRS or that greenspace prevents it, and it does not identify a treatment that clinicians can implement today.\n\nThe practical takeaway is that these findings are useful for risk research and hypothesis generation, but they do not change CRS treatment or clinical decisions at present. The article is suitable for journal club, especially to discuss environmental exposure measurement, residual confounding, and generalizability. Next steps should include multicenter longitudinal studies that measure personal exposure more precisely and investigate causality and differences by disease severity or phenotype.",
+      "mcq": [
+        {
+          "q_ar": "ما الارتباط الذي وُجد بين السكن قرب interstate highway وCRS؟",
+          "q_en": "What association was found between residence near an interstate highway and CRS?",
+          "options_ar": [
+            "أ) انخفاض دال في odds تشخيص CRS",
+            "ب) ارتفاع odds تشخيص CRS عند السكن ضمن 400 متر",
+            "ج) عدم وجود أي ارتباط في جميع التحليلات",
+            "د) ارتفاع odds فقط قرب state أو arterial highways"
+          ],
+          "options_en": [
+            "A) A significant reduction in the odds of CRS diagnosis",
+            "B) Higher odds of CRS diagnosis when living within 400 m",
+            "C) No association in any analysis",
+            "D) Higher odds only near state or arterial highways"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط السكن ضمن 400 متر من interstate highway بارتفاع odds تشخيص CRS (OR 1.216؛ 95% CI 1.061–1.394).",
+          "explanation_en": "Living within 400 m of an interstate highway was associated with higher odds of CRS diagnosis (OR 1.216; 95% CI 1.061–1.394)."
+        },
+        {
+          "q_ar": "ضمن أي نطاقات ارتبط greenspace أكثر بانخفاض odds تشخيص CRS؟",
+          "q_en": "At which buffer distances was greater greenspace associated with lower odds of CRS diagnosis?",
+          "options_ar": [
+            "أ) 500 متر فقط",
+            "ب) 500 و1,000 متر",
+            "ج) 1,500 و2,500 متر",
+            "د) لم يظهر ارتباط ضمن أي نطاق"
+          ],
+          "options_en": [
+            "A) 500 m only",
+            "B) 500 m and 1,000 m",
+            "C) 1,500 m and 2,500 m",
+            "D) No association was found at any distance"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان الارتباط الوقائي دالًا ضمن نطاقي 1,500 و2,500 متر، لكنه لم يكن دالًا ضمن 500 متر.",
+          "explanation_en": "The protective association was significant at 1,500- and 2,500-m buffers, but not at 500 m."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر هذه الدراسة على الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about this study's impact on current practice?",
+          "options_ar": [
+            "أ) تثبت السببية وتفرض تغيير علاج CRS",
+            "ب) تبرر وصف دواء وقائي للمرضى القاطنين قرب الطرق",
+            "ج) تقدم ارتباطات مفيدة للبحث، لكنها لا تثبت السببية ولا تغيّر التدبير حاليًا",
+            "د) تستبعد وجود أي دور محتمل للبيئة"
+          ],
+          "options_en": [
+            "A) It proves causality and requires a change in CRS treatment",
+            "B) It justifies prescribing preventive medication to people living near roads",
+            "C) It provides useful associations but does not establish causality or change management now",
+            "D) It rules out any possible environmental contribution"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم case-control رصدي؛ لذا يكشف ارتباطات ولا يثبت السببية أو يحدد تدخلًا سريريًا قابلًا للتطبيق حاليًا.",
+          "explanation_en": "The case-control design is observational, so it identifies associations but cannot establish causality or define a currently actionable clinical intervention."
+        }
+      ]
+    },
+    {
+      "pmid": "43161419",
+      "title_ar": "Diagnostic functional electrical stimulation with the novel ECE50 endoscopic cap electrode in bilateral vocal fold motion impairment.",
+      "title_en": "Diagnostic functional electrical stimulation with the novel ECE50 endoscopic cap electrode in bilateral vocal fold motion impairment.",
+      "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "pub_date": "2026-Dec-10",
+      "doi": "10.1007/s00405-026-10861-1",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43161419/",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00405-026-10861-1.pdf",
+      "study_design": "Prospective single-site cross-sectional study n=28",
+      "summary_ar": "قيّمت هذه الدراسة prospective single-site cross-sectional استخدام ECE50 endoscopic cap electrode لإجراء functional electrical stimulation (FES) لدى 28 مريضًا لديهم bilateral vocal fold motion impairment (VFMI). قورنت نتائج FES مع laryngostroboscopy وlaryngeal electromyography (LEMG) لتقدير حالة التعصيب والتمييز بين الأسباب neurogenic وmechanical. أحدث ECE50 استجابة vocal fold abduction في 59.1% من الحالات. كان التوافق مع laryngostroboscopy وحده 55.3%، وارتفع إلى 78.5% عند المقارنة مع laryngostroboscopy و/أو LEMG. في بعض الحالات، أظهر ECE50 استجابة لم تكشفها الفحوص الأخرى أو كانت نتائجها غير حاسمة. تحمّل جميع المرضى الإجراء، الذي أُجري تحت sedation، دون مشكلات مذكورة. تشير النتائج إلى أن الأداة قد تضيف تقييمًا وظيفيًا آنيًا ومحددًا للعضلات، لكن الدراسة لا تثبت بعد تحسن النتائج العلاجية أو تفوقها على الفحوص المعتادة.",
+      "summary_en": "This prospective, single-site cross-sectional study evaluated the ECE50 endoscopic cap electrode for functional electrical stimulation (FES) in 28 patients with bilateral vocal fold motion impairment (VFMI). Findings were compared with laryngostroboscopy and laryngeal electromyography (LEMG) to assess vocal fold innervation and help distinguish neurogenic from mechanical causes. ECE50 elicited vocal fold abduction in 59.1% of cases. Concordance was 55.3% with laryngostroboscopy alone and 78.5% when compared with laryngostroboscopy and/or LEMG. In some cases, ECE50 detected a response when the other tests did not or were inconclusive. The procedure under sedation was well tolerated by all patients. The results suggest that ECE50 may add real-time, muscle-specific functional information, but do not yet demonstrate improved treatment outcomes or superiority over standard tests.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة الروتينية حاليًا، لكن يمكن النظر إلى ECE50 كفحص مساعد في حالات VFMI الثنائية غير المحسومة ضمن مراكز ذات خبرة.",
+      "practice_change_en": "These findings do not change routine practice today, but ECE50 may be considered an adjunct in unresolved bilateral VFMI at experienced centers.",
+      "future_impact_ar": "إذا تأكدت فائدته في دراسات أكبر، فقد يساعد ECE50 على اختيار المرضى المناسبين لتقنيات إعادة التأهيل الكهربائي أو reinnervation.",
+      "future_impact_en": "If validated in larger studies, ECE50 could help select patients for electrical rehabilitation techniques or reinnervation.",
+      "why_important_ar": "يقدم ECE50 وسيلة إضافية لتقييم الاستجابة الوظيفية لعضلات الحنجرة عندما تكون نتائج الفحوص التقليدية غير حاسمة.",
+      "why_important_en": "ECE50 offers an additional way to assess intrinsic laryngeal muscle function when conventional test results are inconclusive.",
+      "vs_previous_ar": "على خلاف laryngostroboscopy وLEMG وحدهما، يضيف ECE50 تحفيزًا كهربائيًا مباشرًا مع ملاحظة الاستجابة الحركية الآنية، دون أن يحل محل الاختبارات القائمة.",
+      "vs_previous_en": "Unlike laryngostroboscopy and LEMG alone, ECE50 adds direct electrical stimulation with real-time observation of movement, while remaining complementary to existing tests.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective cross-sectional صغيرة في موقع واحد (n=28) تقدم جهازًا تشخيصيًا جديدًا ونتائج واعدة، لكن التوافق المتفاوت وغياب بيانات عن أثره على العلاج أو النتائج السريرية يحدان من قوة الدليل.",
+      "stars_reason_en": "This small, single-site prospective cross-sectional study evaluates a novel diagnostic device and reports promising findings, but variable concordance and the lack of treatment or clinical outcome data limit the evidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of the added value of a novel functional test for bilateral VFMI, including the small sample and need for independent validation.",
+      "watch": true,
+      "watch_detail_ar": "يجدر متابعة ECE50 endoscopic cap electrode بوصفه device قد يضيف تقييمًا وظيفيًا مباشرًا ويساعد في اختيار المرضى لتدخلات إعادة التأهيل المستقبلية.",
+      "watch_detail_en": "Track the ECE50 endoscopic cap electrode as a device that may provide direct functional assessment and inform future rehabilitation selection.",
+      "watch_type": "device",
+      "research_gap_ar": "يلزم إجراء دراسات متعددة المراكز ذات عينات أكبر تقارن ECE50 بمرجع تشخيصي مستقل وتختبر أثر استخدامه على اختيار العلاج والنتائج الوظيفية.",
+      "research_gap_en": "Larger multicenter studies should compare ECE50 with an independent diagnostic reference and test its impact on treatment selection and functional outcomes.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن أداة تشخيصية جديدة لحالات bilateral vocal fold motion impairment، أو VFMI. شملت الدراسة 28 مريضًا، وصُممت كدراسة prospective cross-sectional في مركز واحد. قارن الباحثون الفحوص المعتادة، وهي laryngostroboscopy وlaryngeal electromyography أو LEMG، مع functional electrical stimulation أو FES باستخدام ECE50 endoscopic cap electrode.\n\nالفكرة هي أن ملاحظة حركة vocal folds وقياس النشاط الكهربائي قد لا يقدمان دائمًا صورة حاسمة عن كون السبب neurogenic أو mechanical. لذلك يحفّز ECE50 عضلات الحنجرة مباشرة، مع تقييم الاستجابة الحركية في الوقت الفعلي. ظهرت vocal fold abduction بعد التحفيز في 59.1% من الحالات. بلغ التوافق مع laryngostroboscopy وحده 55.3%، وارتفع إلى 78.5% عند المقارنة مع laryngostroboscopy و/أو LEMG. كما كشف الجهاز استجابة في بعض الحالات التي كانت نتائج الفحوص الأخرى فيها سلبية أو غير حاسمة. أُجري الإجراء تحت sedation وكان جيد التحمل لدى جميع المرضى.\n\nما أهمية ذلك؟ قد يضيف الاختبار معلومات وظيفية ومحددة للعضلات، ويساعد مستقبلًا في تحديد المرضى الذين قد يستفيدون من neuromuscular electrical stimulation أو تقنيات إعادة التأهيل الديناميكي. لكنه لا يغيّر الممارسة المعتادة حاليًا؛ فالدراسة صغيرة، من مركز واحد، ولا تثبت أن استخدام الجهاز يحسن اختيار العلاج أو النتائج السريرية. كما أن التوافق مع الفحوص الأخرى متغير، ولا يقدم الملخص تحققًا مقابل مرجع تشخيصي مستقل.\n\nالخلاصة: ECE50 device واعد كاختبار مساعد في حالات bilateral VFMI غير المحسومة، وليس بديلًا عن الفحوص القائمة. تستحق التقنية المتابعة، مع الحاجة إلى دراسات متعددة المراكز أكبر تقيس أثرها على القرارات العلاجية والنتائج الوظيفية.",
+      "audio_script_en": "Today we review a study of a novel diagnostic tool for bilateral vocal fold motion impairment, or VFMI. The prospective, single-site cross-sectional study included 28 patients. Investigators compared routine laryngostroboscopy and laryngeal electromyography, or LEMG, with functional electrical stimulation using the ECE50 endoscopic cap electrode.\n\nThe rationale is that visual assessment of vocal fold movement and electrical testing may not always clarify whether VFMI is neurogenic or mechanical. ECE50 directly stimulates intrinsic laryngeal muscles, allowing clinicians to observe movement in real time. Stimulation elicited vocal fold abduction in 59.1% of cases. Concordance with laryngostroboscopy alone was 55.3%, increasing to 78.5% when findings were compared with laryngostroboscopy and/or LEMG. In some patients, ECE50 identified a response when other tests were negative or inconclusive. The procedure was performed under sedation and was well tolerated by all participants.\n\nWhy does this matter? The device may add muscle-specific functional information and could eventually help identify patients for neuromuscular electrical stimulation or other dynamic rehabilitation approaches. However, it does not change routine practice today. The study is small and single-site, and it does not show that using ECE50 improves treatment selection or clinical outcomes. Concordance was variable, and the abstract does not report validation against an independent diagnostic reference.\n\nThe takeaway is that ECE50 is a promising adjunct for unresolved bilateral VFMI, not a replacement for existing tests. The technology merits follow-up, particularly in larger multicenter studies examining how it affects management decisions and functional outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما نوع تصميم الدراسة وحجم عينتها؟",
+          "q_en": "What was the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شملت 120 مريضًا",
+            "ب) دراسة prospective single-site cross-sectional شملت 28 مريضًا",
+            "ج) دراسة retrospective شملت أكثر من 100 مريض",
+            "د) سلسلة حالات شملت 8 مرضى"
+          ],
+          "options_en": [
+            "A) An RCT with 120 patients",
+            "B) A prospective single-site cross-sectional study with 28 patients",
+            "C) A retrospective study with more than 100 patients",
+            "D) A case series with 8 patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة prospective cross-sectional في موقع واحد، وضمت 28 مريضًا لديهم bilateral VFMI.",
+          "explanation_en": "The study was a prospective cross-sectional investigation at one site and included 28 patients with bilateral VFMI."
+        },
+        {
+          "q_ar": "في أي نسبة من الحالات أحدث ECE50 استجابة vocal fold abduction؟",
+          "q_en": "In what proportion of cases did ECE50 elicit vocal fold abduction?",
+          "options_ar": [
+            "أ) 28.0%",
+            "ب) 55.3%",
+            "ج) 59.1%",
+            "د) 78.5%"
+          ],
+          "options_en": [
+            "A) 28.0%",
+            "B) 55.3%",
+            "C) 59.1%",
+            "D) 78.5%"
+          ],
+          "answer": 2,
+          "explanation_ar": "أحدث تحفيز ECE50 استجابة vocal fold abduction في 59.1% من الحالات؛ أما 55.3% و78.5% فهما نسبتا التوافق مع مجموعات الفحوص.",
+          "explanation_en": "ECE50 stimulation elicited vocal fold abduction in 59.1% of cases; 55.3% and 78.5% were concordance figures."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن الاستخدام السريري الحالي لـ ECE50؟",
+          "q_en": "What is the most appropriate conclusion about current clinical use of ECE50?",
+          "options_ar": [
+            "أ) ينبغي أن يحل فورًا محل LEMG وlaryngostroboscopy",
+            "ب) ثبت أنه يحسن النتائج العلاجية في جميع مرضى VFMI",
+            "ج) قد يكون اختبارًا مساعدًا، لكن الأدلة لا تبرر تغيير الممارسة الروتينية بعد",
+            "د) لا يمكن تحمله عند إجرائه تحت sedation"
+          ],
+          "options_en": [
+            "A) It should immediately replace LEMG and laryngostroboscopy",
+            "B) It has been proven to improve treatment outcomes in all patients with VFMI",
+            "C) It may be an adjunct, but current evidence does not yet justify changing routine practice",
+            "D) It is not tolerated when performed under sedation"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة تشير إلى فائدة تشخيصية إضافية محتملة، لكنها صغيرة ولا تثبت أثر الجهاز على العلاج أو النتائج، لذا يُعد اختبارًا مساعدًا لا بديلًا مثبتًا.",
+          "explanation_en": "The study suggests potential additional diagnostic value but is small and does not establish an effect on treatment or outcomes, so the device remains an adjunct rather than a proven replacement."
+        }
+      ]
+    },
+    {
+      "pmid": "43162230",
+      "title_ar": "Association of Prior Surgical Completeness and Short-Term Dupilumab Outcomes for CRSwNP.",
+      "title_en": "Association of Prior Surgical Completeness and Short-Term Dupilumab Outcomes for CRSwNP.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-09",
+      "doi": "10.1002/alr.70318",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43162230/",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alr.70318",
+      "study_design": "Prospective multicenter cohort n=58",
+      "summary_ar": "درست هذه prospective multicenter cohort ما إذا كانت درجة اكتمال جراحة الجيوب السابقة، المقاسة باستخدام Completion of Surgery Index (CoSI) على baseline CT scans، ترتبط بنتائج dupilumab لدى مرضى CRSwNP. شملت الدراسة 58 مريضًا، بينهم 16 دون جراحة سابقة، و21 بدرجة CoSI من 1 إلى 69، و21 بدرجة 70 أو أكثر. بعد 12 أسبوعًا، تحسنت درجات SNOT-22 في المجموعات الثلاث، وكان متوسط التحسن العددي أكبر في مجموعة CoSI 1–69، مع اختلاف إجمالي دال إحصائيًا بين المجموعات (p=0.026). لكن CoSI لم يكن متنبئًا مستقلًا بتحسن SNOT-22 بعد ضبط العوامل المربكة، بما فيها baseline SNOT-22. لم تظهر فروق دالة بين المجموعات في تحسن NPS أو LMCT أو LKES أو QOD-NS أو OCES أو NPIF أو total TDI، باستثناء ارتباط اكتمال جراحة ethmoid بتحسن QOD-NS (p=0.047). تشير النتائج إلى أن التحسن قصير الأمد مع dupilumab حدث عبر درجات مختلفة من اكتمال الجراحة السابقة، مع ضرورة الحذر بسبب حجم العينة وقصر المتابعة.",
+      "summary_en": "This prospective, multicenter cohort examined whether prior sinus surgery completeness, measured by the Completion of Surgery Index (CoSI) on baseline CT scans, was associated with dupilumab outcomes in CRSwNP. The 58 participants included 16 with no prior surgery, 21 with CoSI 1–69, and 21 with CoSI 70 or higher. At 12 weeks, SNOT-22 improved in all groups; the numerical improvement was greatest in the incomplete-surgery group, and the between-group difference was statistically significant (p=0.026). However, CoSI was not an independent predictor of SNOT-22 improvement after adjustment, including for baseline SNOT-22. Improvements in NPS, LMCT, LKES, QOD-NS, OCES, NPIF, and total TDI did not differ significantly across groups, apart from an association between ethmoid surgical completeness and QOD-NS (p=0.047). Overall, short-term improvement with dupilumab was observed across different levels of prior surgical completeness, but the small cohort and short follow-up limit certainty.",
+      "practice_change_ar": "لا تدعم هذه النتائج تغيير اختيار dupilumab أو اشتراط اكتمال الجراحة السابقة قبل استخدامه لدى مرضى CRSwNP.",
+      "practice_change_en": "These findings do not support changing dupilumab selection or requiring complete prior surgery before treatment for CRSwNP.",
+      "future_impact_ar": "تحتاج الدراسات الأكبر والأطول متابعة إلى تحديد ما إذا كانت درجة CoSI تؤثر في الاستجابة المستدامة أو النتائج طويلة الأمد.",
+      "future_impact_en": "Larger studies with longer follow-up are needed to determine whether CoSI affects sustained response or long-term outcomes.",
+      "why_important_ar": "تتناول الدراسة سؤالًا عمليًا حول ما إذا كان مدى الجراحة السابقة يفسر الاستجابة قصيرة الأمد لـ dupilumab.",
+      "why_important_en": "The study addresses a practical question about whether the extent of prior surgery explains short-term response to dupilumab.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة كمية لنتائج dupilumab بحسب CoSI، بينما لا تثبت أن اكتمال الجراحة السابقة يحدد الاستجابة.",
+      "vs_previous_en": "The study adds a quantitative comparison of dupilumab outcomes by CoSI, but does not establish prior surgical completeness as a response determinant.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort مستقبلية متعددة المراكز ذات صلة سريرية، لكن حجمها صغير ومتابعتها 12 أسبوعًا، ولم يظهر CoSI كمتنبئ مستقل؛ لذا تقدم معرفة مفيدة دون تغيير الممارسة.",
+      "stars_reason_en": "This clinically relevant prospective multicenter cohort offers useful evidence, but its small sample and 12-week follow-up, together with the lack of an independent CoSI association, do not justify a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club because it tests whether prior surgical completeness explains variation in dupilumab response and raises discussion of baseline SNOT-22 adjustment and sample size.",
+      "watch": true,
+      "watch_detail_ar": "يستحق dupilumab المتابعة بوصفه biologic مستخدمًا في CRSwNP، وهذه الدراسة تفحص ما إذا كانت الجراحة السابقة تعدل نتائجه.",
+      "watch_detail_en": "Dupilumab merits continued tracking as a biologic for CRSwNP; this study examines whether prior surgery modifies its outcomes.",
+      "watch_type": "drug",
+      "research_gap_ar": "هناك حاجة إلى دراسات أكبر مع متابعة أطول لتقييم أثر CoSI في الاستجابة المستدامة، والانتكاس، والحاجة إلى جراحة لاحقة.",
+      "research_gap_en": "Larger, longer-term studies are needed to assess whether CoSI relates to sustained response, recurrence, or subsequent surgery.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نناقش اليوم دراسة عن العلاقة بين اكتمال جراحة الجيوب السابقة ونتائج dupilumab لدى مرضى CRSwNP. استخدم الباحثون Completion of Surgery Index، أو CoSI، المحسوب من baseline CT scans، في prospective multicenter cohort شملت 58 مريضًا. لم يخضع 16 مريضًا لجراحة سابقة، بينما توزّع الباقون بالتساوي تقريبًا بين CoSI من 1 إلى 69، وCoSI يبلغ 70 أو أكثر. بعد 12 أسبوعًا من dupilumab، تحسنت درجات SNOT-22 في جميع المجموعات. وكان متوسط التحسن العددي أكبر لدى مجموعة CoSI 1–69، كما وُجد اختلاف دال بين المجموعات. لكن بعد ضبط العوامل المربكة، بما فيها baseline SNOT-22، لم يعد CoSI متنبئًا مستقلًا بتحسن SNOT-22. كذلك لم تختلف التحسينات بين المجموعات في معظم المقاييس الأخرى، ومنها NPS وLMCT وNPIF وtotal TDI. ظهرت إشارة منفردة إلى ارتباط اكتمال جراحة ethmoid بنتيجة QOD-NS، لكنها لا تكفي لإثبات أثر سريري ثابت. عمليًا، لا توحي هذه النتائج بأننا ينبغي أن نشترط جراحة سابقة كاملة قبل وصف dupilumab، ولا أنها تبرر تغيير اختيار المرضى حاليًا. أهمية الدراسة أنها تختبر سؤالًا شائعًا في تدبير CRSwNP، لكن حجم العينة الصغير والمتابعة القصيرة يحدان من قوة الاستنتاج. الخطوة التالية هي دراسات أكبر وأطول تتابع الاستجابة المستدامة، والانتكاس، والحاجة إلى جراحة لاحقة، مع ضبط baseline symptom burden. الخلاصة: تحسن قصير الأمد شوهد عبر درجات مختلفة من اكتمال الجراحة، لكن CoSI لم يثبت كمتنبئ مستقل للاستجابة.",
+      "audio_script_en": "Today we’re reviewing a study of prior sinus surgery completeness and dupilumab outcomes in CRSwNP. The investigators used the Completion of Surgery Index, or CoSI, calculated from baseline CT scans, in a prospective multicenter cohort of 58 patients. Sixteen had no previous surgery; the remainder were split evenly between CoSI 1–69 and CoSI 70 or higher. After 12 weeks of dupilumab, SNOT-22 scores improved in all three groups. The numerical improvement was largest in the CoSI 1–69 group, and the unadjusted between-group comparison was statistically significant. However, after adjustment for confounders, including baseline SNOT-22, CoSI was not an independent predictor of symptom improvement. Improvements in most other measures—including NPS, LMCT, NPIF, and total TDI—also did not differ significantly between groups. One exception was an association between ethmoid surgical completeness and QOD-NS, but this isolated finding does not establish a consistent clinical effect. For practice today, the results do not support requiring complete prior surgery before prescribing dupilumab, or changing treatment selection based on CoSI. The paper is useful because it addresses a practical question about whether prior surgical extent modifies biologic response. Still, the modest sample size and 12-week follow-up limit confidence, and the unadjusted SNOT-22 difference did not persist in the multivariable model. Larger studies should evaluate longer-term response, recurrence, and subsequent surgery while accounting for baseline symptom burden. In brief, short-term improvement occurred across surgical-completeness groups, but CoSI was not shown to independently predict that improvement.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وحجم العينة؟",
+          "q_en": "What were the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شملت 58 مريضًا",
+            "ب) prospective multicenter cohort شملت 58 مريضًا",
+            "ج) retrospective case series شملت أكثر من 100 مريض",
+            "د) systematic review لعدد من الدراسات"
+          ],
+          "options_en": [
+            "A) An RCT of 58 patients",
+            "B) A prospective multicenter cohort of 58 patients",
+            "C) A retrospective case series of more than 100 patients",
+            "D) A systematic review of multiple studies"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة prospective multicenter cohort وضمت 58 مريضًا مصابًا بـ CRSwNP.",
+          "explanation_en": "The study was a prospective multicenter cohort and included 58 patients with CRSwNP."
+        },
+        {
+          "q_ar": "ما النتيجة الرئيسية بعد ضبط العوامل المربكة؟",
+          "q_en": "What was the main finding after adjustment for confounders?",
+          "options_ar": [
+            "أ) كان CoSI متنبئًا مستقلًا بتحسن SNOT-22",
+            "ب) لم يكن CoSI متنبئًا مستقلًا بتحسن SNOT-22",
+            "ج) لم تتحسن SNOT-22 في أي مجموعة",
+            "د) تدهورت NPS في جميع المجموعات"
+          ],
+          "options_en": [
+            "A) CoSI independently predicted SNOT-22 improvement",
+            "B) CoSI did not independently predict SNOT-22 improvement",
+            "C) SNOT-22 did not improve in any group",
+            "D) NPS worsened in every group"
+          ],
+          "answer": 1,
+          "explanation_ar": "رغم وجود فرق غير مضبوط في تحسن SNOT-22 بين المجموعات، لم يكن CoSI متنبئًا دالًا بعد الضبط، بما فيه baseline SNOT-22.",
+          "explanation_en": "Although unadjusted SNOT-22 improvement differed across groups, CoSI was not a significant predictor after adjustment, including for baseline SNOT-22."
+        },
+        {
+          "q_ar": "ما الاستنتاج العملي الأنسب من الدراسة؟",
+          "q_en": "What is the most appropriate practical conclusion?",
+          "options_ar": [
+            "أ) يجب إكمال جراحة الجيوب قبل بدء dupilumab",
+            "ب) يجب تجنب dupilumab بعد أي جراحة سابقة",
+            "ج) لا تثبت النتائج أن اكتمال الجراحة السابقة يحدد الاستجابة قصيرة الأمد لـ dupilumab",
+            "د) يضمن CoSI المرتفع تحسن الشم"
+          ],
+          "options_en": [
+            "A) Sinus surgery must be completed before starting dupilumab",
+            "B) Dupilumab should be avoided after any prior surgery",
+            "C) The findings do not establish prior surgical completeness as a determinant of short-term dupilumab response",
+            "D) A high CoSI guarantees improved olfaction"
+          ],
+          "answer": 2,
+          "explanation_ar": "تحسن المرضى عبر درجات مختلفة من CoSI، ولم يظهر CoSI كمتنبئ مستقل؛ لذا لا تدعم الدراسة اشتراط اكتمال الجراحة أو تغيير الممارسة.",
+          "explanation_en": "Patients improved across CoSI groups, and CoSI was not an independent predictor; the study therefore does not support requiring complete surgery or changing practice."
+        }
+      ]
+    },
+    {
+      "pmid": "43158910",
+      "title_ar": "Tracheotomy and tracheal suctioning experiences of patients with laryngeal cancer: a phenomenological study.",
+      "title_en": "Tracheotomy and tracheal suctioning experiences of patients with laryngeal cancer: a phenomenological study.",
+      "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+      "pub_date": "2026-Dec-09",
+      "doi": "10.1007/s00520-026-11582-1",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158910/",
+      "pdf_url": null,
+      "study_design": "Qualitative phenomenological study; in-depth interviews with 15 patients",
+      "summary_ar": "استكشفت هذه الدراسة النوعية تجارب 15 مريضًا واعيًا لديهم temporary tracheotomy بعد جراحة laryngeal cancer، مع التركيز على tracheal suctioning. حدّد التحليل خمسة محاور رئيسية، شملت التكيف مع tracheotomy، وردود الفعل الجسدية والعاطفية أثناء suctioning، والعوامل التي تسهّل الإجراء أو تزيد صعوبته. وصف المرضى suctioning بأنه قد يسبب الألم والإحساس بالاختناق وفقدان السيطرة، إلى جانب كونه تجربة مؤلمة نفسيًا. كما أثّرت صعوبات التواصل والاعتماد على الآخرين والانسحاب الاجتماعي في جودة التجربة. اعتبر المشاركون decannulation نقطة تحول باتجاه التعافي، وقدموا توصيات لتحسين الرعاية. تشير النتائج إلى ضرورة دمج تجارب المرضى في protocols وتبنّي رعاية داعمة تراعي trauma والتواصل والاحتياجات الفردية.",
+      "summary_en": "This qualitative study explored the experiences of 15 conscious patients with a temporary tracheotomy after surgery for laryngeal cancer, focusing on tracheal suctioning. Thematic analysis identified five main themes, including adjustment to tracheotomy, reactions to suctioning, factors affecting the procedure, decannulation, and patient recommendations. Participants described suctioning as potentially painful and frightening, with sensations of suffocation and loss of control. Communication difficulties, dependence on others, and social withdrawal contributed to psychosocial burden. Decannulation was viewed as a turning point toward recovery. The findings support incorporating patient experience into protocols and providing individualized, communication-focused supportive care.",
+      "practice_change_ar": "ينبغي شرح tracheal suctioning بوضوح، والاستجابة لألم المريض وضيقته، وتوفير وسائل تواصل ودعم فردي أثناء الرعاية.",
+      "practice_change_en": "Clinicians should explain tracheal suctioning clearly, respond to distress and pain, and provide communication aids and individualized support during care.",
+      "future_impact_ar": "قد تساعد دراسات تدخلية أكبر في تحديد ممارسات التمريض التي تخفف الضيق وتحسن تجربة المرضى أثناء tracheotomy وtracheal suctioning.",
+      "future_impact_en": "Larger intervention studies could identify nursing practices that reduce distress and improve experiences during tracheotomy and tracheal suctioning.",
+      "why_important_ar": "تُظهر الدراسة أن الإجراءات الروتينية مثل tracheal suctioning قد تُعاش كتجارب مؤلمة نفسيًا وجسديًا، وأن التواصل جزء أساسي من الرعاية.",
+      "why_important_en": "The study shows that routine procedures such as tracheal suctioning may be physically and psychologically distressing, making communication an essential part of care.",
+      "vs_previous_ar": "بدل التركيز على الإجراء من منظور سريري فقط، تضيف الدراسة روايات المرضى وتبرز الألم وفقدان السيطرة وصعوبات التواصل.",
+      "vs_previous_en": "Rather than focusing solely on the procedure clinically, this study adds patients’ accounts and highlights pain, loss of control, and communication barriers.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة نوعية phenomenological صغيرة شملت 15 مريضًا؛ تقدم معرفة مفيدة لتحسين الرعاية المتمحورة حول المريض، لكنها لا تثبت فعالية تدخل محدد أو تغيّر الممارسة مباشرة.",
+      "stars_reason_en": "This small phenomenological study included 15 patients and offers useful insights for patient-centered care, but it does not test a specific intervention or directly establish a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Useful for discussing how patient experiences can inform nursing protocols and the limits of inference from a small qualitative sample.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات متعددة المراكز واختبار تدخلات محددة للتواصل وتخفيف الضيق، مع تقييم أثرها على تجربة المرضى ونتائجهم.",
+      "research_gap_en": "Multicenter studies should test specific communication and distress-reduction interventions and assess their effects on patient experience and outcomes.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة نوعية عن تجارب مرضى laryngeal cancer الذين خضعوا لجراحة وكان لديهم temporary tracheotomy. أُجريت مقابلات معمقة مع 15 مريضًا واعيًا في عيادات ENT بمستشفيين جامعيين، ثم حُللت المقابلات باستخدام thematic analysis.\n\nحدّد الباحثون خمسة محاور: الانتقال من فقدان القدرة على التكيف إلى القبول، وردود الفعل الجسدية والعاطفية أثناء tracheal suctioning، والعوامل التي تسهّل الإجراء أو تعيقه، ودور decannulation كنقطة تحول نحو التعافي، وتوصيات المرضى. وصف بعض المشاركين suctioning بأنه مؤلم ومخيف، مع إحساس بالاختناق وفقدان السيطرة. كذلك زادت صعوبات التواصل والاعتماد على الآخرين والانسحاب الاجتماعي من العبء النفسي. وتبرز الدراسة أن تجربة tracheotomy لا تقتصر على الجوانب الجسدية، بل تمس الاستقلالية والرفاه النفسي أيضًا.\n\nعمليًا، لا تثبت هذه الدراسة فاعلية تدخل بعينه، ولا تفرض تغييرًا علاجيًا محددًا. لكنها تذكّر فرق ENT والتمريض بأهمية شرح الإجراء، والانتباه إلى الألم والخوف، وتوفير وسيلة تواصل مناسبة ودعم فردي. وتدعو إلى رعاية تراعي الصدمة النفسية وتجربة المريض عند إجراء tracheal suctioning.\n\nقوة الدليل محدودة لأن الدراسة نوعية وصغيرة، لكنها تقدم معرفة مفيدة للممارسة وتصلح للنقاش في journal club، خصوصًا حول كيفية ترجمة روايات المرضى إلى protocols أفضل. من الفجوات المهمة إجراء دراسات أكبر واختبار تدخلات محددة لخفض الضيق وتحسين التواصل. لا تتناول الدراسة دواءً أو جهازًا أو تقنية جديدة تستدعي المتابعة.",
+      "audio_script_en": "Today’s paper explores the experiences of patients with laryngeal cancer who underwent surgery and had a temporary tracheotomy. Researchers conducted in-depth interviews with 15 conscious patients at ENT clinics in two university hospitals and analyzed the interviews thematically.\n\nThe analysis identified five themes: moving from loss toward acceptance; physical and emotional reactions during tracheal suctioning; factors that helped or hindered the experience; decannulation as a turning point toward recovery; and recommendations from patients. Participants described suctioning as painful and frightening, sometimes involving a sense of suffocation and loss of control. Communication difficulties, dependence on others, and social withdrawal added to the psychosocial burden. The study emphasizes that tracheotomy affects not only physical health but also independence, communication, and emotional well-being.\n\nThis study does not test a particular intervention and does not mandate a specific change in clinical management. It does, however, remind ENT and nursing teams to explain procedures, attend to pain and fear, offer communication support, and tailor care to individual needs. A trauma-informed, patient-centered approach may improve the experience of tracheal suctioning.\n\nThe evidence is limited by the small qualitative sample, but the findings are useful for practice and suitable for journal-club discussion, particularly on translating patient accounts into better protocols. Future multicenter research should test specific communication and distress-reduction measures. The article does not introduce a new drug, device, or technology to track.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة؟",
+          "q_en": "What was the study design?",
+          "options_ar": [
+            "أ) تجربة عشوائية مضبوطة",
+            "ب) دراسة phenomenological نوعية بمقابلات معمقة",
+            "ج) مراجعة منهجية",
+            "د) دراسة حيوانية"
+          ],
+          "options_en": [
+            "A) Randomized controlled trial",
+            "B) Qualitative phenomenological study with in-depth interviews",
+            "C) Systematic review",
+            "D) Animal study"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدم الباحثون تصميمًا نوعيًا phenomenological وأجروا مقابلات معمقة مع 15 مريضًا.",
+          "explanation_en": "The researchers used a qualitative phenomenological design and conducted in-depth interviews with 15 patients."
+        },
+        {
+          "q_ar": "كيف وصف المرضى تجربة tracheal suctioning؟",
+          "q_en": "How did patients describe tracheal suctioning?",
+          "options_ar": [
+            "أ) إجراء غير مؤلم ولا يسبب قلقًا",
+            "ب) تجربة قد تتضمن الألم والاختناق وفقدان السيطرة",
+            "ج) سببًا لتحسن التواصل فورًا",
+            "د) إجراءً لا يؤثر إلا في النوم"
+          ],
+          "options_en": [
+            "A) A painless procedure that caused no anxiety",
+            "B) An experience that could involve pain, suffocation, and loss of control",
+            "C) A cause of immediate improvement in communication",
+            "D) A procedure affecting sleep only"
+          ],
+          "answer": 1,
+          "explanation_ar": "أفاد المشاركون بأن suctioning قد يكون مؤلمًا ومخيفًا ويرتبط بالإحساس بالاختناق وفقدان السيطرة.",
+          "explanation_en": "Participants reported that suctioning could be painful and frightening, with sensations of suffocation and loss of control."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر هذه الدراسة على الممارسة؟",
+          "q_en": "What is the most appropriate conclusion about this study’s practice impact?",
+          "options_ar": [
+            "أ) تثبت أن دواءً جديدًا يمنع مضاعفات tracheotomy",
+            "ب) تفرض استبدال tracheal suctioning بإجراء آخر",
+            "ج) تدعم رعاية متمحورة حول المريض والتواصل، لكنها لا تختبر تدخلًا محددًا",
+            "د) تثبت تفوق تقنية جراحية جديدة"
+          ],
+          "options_en": [
+            "A) It proves a new drug prevents tracheotomy complications",
+            "B) It requires replacing tracheal suctioning with another procedure",
+            "C) It supports patient-centered, communication-focused care but does not test a specific intervention",
+            "D) It proves the superiority of a new surgical technique"
+          ],
+          "answer": 2,
+          "explanation_ar": "تقدم الدراسة رؤى مفيدة لتطوير الدعم والتواصل، لكنها دراسة نوعية استكشافية ولا تقيس فعالية تدخل محدد.",
+          "explanation_en": "The study offers useful insights for support and communication, but it is exploratory qualitative research and does not measure the effectiveness of a specific intervention."
+        }
+      ]
+    },
+    {
+      "pmid": "43159207",
+      "title_ar": "Overall Symptom Severity and SNOT-22 Score Criteria for the Classification of Chronic Rhinosinusitis Symptom Severity and Remission.",
+      "title_en": "Overall Symptom Severity and SNOT-22 Score Criteria for the Classification of Chronic Rhinosinusitis Symptom Severity and Remission.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-09",
+      "doi": "10.1002/alr.70313",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159207/",
+      "pdf_url": null,
+      "study_design": "Multicenter cross-sectional symptom-threshold study, n=452",
+      "summary_ar": "هدفت هذه الدراسة متعددة المراكز إلى تحديد حدود درجات OSS وSNOT-22 لتصنيف شدة أعراض CRS وتحديد معايير عرضية للهدأة. شملت 452 مريضًا من أربعة مراكز في ثلاث قارات، وصنّف المشاركون أعراضهم على أنها معدومة أو خفيفة أو متوسطة أو شديدة. ميّزت درجة OSS أقل من 4 أو SNOT-22 أقل من 27 بين الأعراض الخفيفة والمتوسطة، بينما ميّزت OSS ≥7 أو SNOT-22 >55 الأعراض الشديدة عن المتوسطة. ارتبط غياب الأعراض بدرجة OSS <1 أو SNOT-22 <10، مع AUC بلغ نحو 0.83 لكلا المقياسين. اقترح الباحثون تصنيفًا عمليًا إلى خفيف ومتوسط وشديد باستخدام حدود OSS وSNOT-22، وكانت النتائج متسقة لدى مرضى CRSwNP وCRSsNP. تدعم النتائج توحيد وصف شدة الأعراض، لكنها لا تثبت أن هذه الحدود تحسن النتائج العلاجية أو تحدد الهدأة الكاملة للمرض خارج نطاق الأعراض.",
+      "summary_en": "This multicenter study aimed to establish OSS and SNOT-22 thresholds for classifying CRS symptom severity and defining symptom criteria for remission. It included 452 patients from four centers across three continents, who rated their symptoms as none, mild, moderate, or severe. OSS <4 or SNOT-22 <27 best distinguished mild from moderate symptoms, while OSS ≥7 or SNOT-22 >55 best separated severe from moderate symptoms. No perceived CRS symptoms were best identified by OSS <1 or SNOT-22 <10, with an AUC of approximately 0.83 for both measures. The authors proposed practical mild, moderate, and severe categories using OSS and SNOT-22 cutoffs, with similar findings in CRSwNP and CRSsNP. These thresholds may standardize symptom reporting, but the study does not show that using them improves treatment outcomes or defines remission beyond symptom status.",
+      "practice_change_ar": "يمكن استخدام حدود OSS وSNOT-22 المقترحة لتوحيد تصنيف شدة أعراض CRS وتوثيق غياب الأعراض، مع عدم اعتبارها بديلًا عن التقييم السريري الشامل.",
+      "practice_change_en": "Clinicians can use the proposed OSS and SNOT-22 cutoffs to standardize CRS symptom severity and document symptom absence, without treating them as a substitute for comprehensive clinical assessment.",
+      "future_impact_ar": "قد تساعد هذه الحدود في توحيد معايير الأعراض ضمن الدراسات المستقبلية وتقييم الاستجابة، إذا جرى التحقق منها طوليًا وربطها بنتائج المريض.",
+      "future_impact_en": "These thresholds may help standardize symptom criteria in future studies and response assessment if longitudinally validated against patient outcomes.",
+      "why_important_ar": "تقدّم الدراسة حدودًا كمية قابلة للتطبيق لتحويل التقدير الذاتي لشدة أعراض CRS إلى تصنيفات أكثر اتساقًا.",
+      "why_important_en": "The study provides usable quantitative cutoffs to make subjective CRS symptom severity classifications more consistent.",
+      "vs_previous_ar": "بدل الاعتماد على أوصاف الأعراض وحدها، تقترح الدراسة حدودًا رقمية محددة عبر OSS وSNOT-22، لكنها لا تثبت تفوقها على الإرشادات القائمة.",
+      "vs_previous_en": "Rather than relying only on symptom labels, the study proposes explicit OSS and SNOT-22 thresholds, but does not establish superiority over existing guidance.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقطعية متعددة المراكز على 452 مريضًا تقدم حدودًا مفيدة ومدعومة بتحليل ROC، لكنها لا تختبر أثر تطبيقها على القرارات العلاجية أو النتائج السريرية.",
+      "stars_reason_en": "This multicenter cross-sectional study of 452 patients offers useful ROC-derived thresholds, but does not test whether applying them changes treatment decisions or clinical outcomes.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion for proposing practical CRS symptom severity and remission thresholds, while raising questions about validity beyond self-reported symptom status.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم التحقق مستقبلًا من هذه الحدود في دراسات طولية وربطها بنتائج العلاج والتقييم السريري الموضوعي.",
+      "research_gap_en": "Future longitudinal studies should validate these cutoffs against treatment outcomes and objective clinical assessment.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة تبحث عن طريقة عملية لتصنيف شدة أعراض التهاب الأنف والجيوب الأنفية المزمن، أو CRS، وتحديد غياب الأعراض باستخدام مقياسي OSS وSNOT-22. شملت الدراسة 452 مريضًا من أربعة مراكز في ثلاث قارات. قيّم المرضى أعراضهم بوصفها معدومة أو خفيفة أو متوسطة أو شديدة، ثم استخدم الباحثون تحليل ROC لتحديد الحدود الأكثر تمييزًا بين هذه الفئات.\n\nكانت درجة OSS أقل من 4، أو SNOT-22 أقل من 27، أفضل ما يميز الأعراض الخفيفة عن المتوسطة. أما الأعراض الشديدة فارتبطت بدرجة OSS تساوي 7 أو أكثر، أو SNOT-22 أعلى من 55. ولتحديد المرضى الذين لا يشعرون بأي أعراض CRS، اقترح الباحثون OSS أقل من 1 أو SNOT-22 أقل من 10. وكانت النتائج متقاربة لدى مرضى CRSwNP وCRSsNP.\n\nالأهمية العملية هي وجود حدود رقمية يمكن أن تجعل وصف شدة الأعراض وتسجيلها أكثر اتساقًا بين الأطباء والدراسات. لكن ينبغي فهم هذه الحدود على أنها أدوات لتصنيف الأعراض المبلغ عنها من المريض، وليست دليلًا مستقلًا على زوال المرض أو بديلًا عن الفحص والتقييم السريري. كما أن الدراسة لا تثبت أن استخدام هذه التصنيفات يغير العلاج أو يحسن النتائج.\n\nتُقيّم هذه الدراسة بثلاث نجوم، وبثقة متوسطة: حجمها جيد ومتعددة المراكز، لكنها دراسة تصنيفية لا تختبر أثر التطبيق على النتائج. تستحق النقاش في اجتماع علمي، خصوصًا بشأن إمكانية تعميم الحدود ومدى توافقها مع التقييم الموضوعي. والخطوة البحثية التالية هي التحقق منها طوليًا وربطها بالاستجابة للعلاج وبالمقاييس السريرية. الخلاصة: أداة مفيدة لتوحيد لغة الأعراض، وليست معيارًا منفردًا لاتخاذ القرار العلاجي.",
+      "audio_script_en": "Today’s article asks whether practical score thresholds can classify chronic rhinosinusitis, or CRS, symptom severity and identify patients who report no symptoms. The multicenter study included 452 patients from four centers across three continents. Participants rated their symptoms as absent, mild, moderate, or severe, and the investigators used receiver operating characteristic analysis to identify the thresholds that best separated these categories.\n\nAn OSS score below 4 or a SNOT-22 score below 27 best distinguished mild from moderate symptoms. Severe symptoms were best separated from moderate symptoms by OSS of 7 or higher or SNOT-22 above 55. For patients reporting no CRS symptoms, the proposed thresholds were OSS below 1 or SNOT-22 below 10. The findings were similar in patients with CRSwNP and CRSsNP.\n\nThe practical contribution is a set of numerical thresholds that may make symptom documentation more consistent across clinicians and studies. These measures should be interpreted as tools for classifying patient-reported symptoms, not as independent proof that the disease has resolved or as a replacement for clinical assessment. The study also does not show that adopting these categories changes treatment or improves outcomes.\n\nWe rate the article three stars, with moderate confidence. Its sample is substantial and multicenter, but it establishes classification thresholds rather than testing their effect on care. It is suitable for journal club, particularly to discuss generalizability and how symptom scores align with objective assessment. Future longitudinal work should validate the cutoffs against treatment response and clinical outcomes. In short, this is a useful way to standardize symptom language, not a stand-alone treatment decision rule.",
+      "mcq": [
+        {
+          "q_ar": "ما الحد المقترح لدرجة OSS الذي يميّز غياب أعراض CRS؟",
+          "q_en": "Which OSS cutoff was proposed to identify the absence of CRS symptoms?",
+          "options_ar": [
+            "أ) أقل من 1",
+            "ب) أقل من 4",
+            "ج) 4 إلى أقل من 7",
+            "د) 7 أو أكثر"
+          ],
+          "options_en": [
+            "A) Below 1",
+            "B) Below 4",
+            "C) 4 to below 7",
+            "D) 7 or higher"
+          ],
+          "answer": 0,
+          "explanation_ar": "اقترحت الدراسة OSS <1 لتحديد المشاركين الذين لم يشعروا بأعراض CRS.",
+          "explanation_en": "The study proposed OSS <1 to identify participants who reported no CRS symptoms."
+        },
+        {
+          "q_ar": "أي حد من SNOT-22 ميّز الأعراض الشديدة عن المتوسطة؟",
+          "q_en": "Which SNOT-22 threshold distinguished severe from moderate symptoms?",
+          "options_ar": [
+            "أ) أقل من 10",
+            "ب) أقل من 27",
+            "ج) 25 إلى 54",
+            "د) أكثر من 55"
+          ],
+          "options_en": [
+            "A) Below 10",
+            "B) Below 27",
+            "C) 25 to 54",
+            "D) Above 55"
+          ],
+          "answer": 3,
+          "explanation_ar": "كان SNOT-22 >55 أفضل حد للفصل بين الأعراض الشديدة والمتوسطة في التحليل.",
+          "explanation_en": "SNOT-22 >55 was the best threshold for separating severe from moderate symptoms in the analysis."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن استخدام الحدود المقترحة؟",
+          "q_en": "What is the most appropriate conclusion about using the proposed cutoffs?",
+          "options_ar": [
+            "أ) ثبت أنها تحسن النتائج العلاجية",
+            "ب) يمكن أن توحّد تصنيف الأعراض، لكنها لا تثبت تحسن النتائج",
+            "ج) تغني عن التقييم السريري",
+            "د) لا تنطبق على CRSwNP"
+          ],
+          "options_en": [
+            "A) They have been shown to improve treatment outcomes",
+            "B) They may standardize symptom classification, but improved outcomes have not been demonstrated",
+            "C) They replace clinical assessment",
+            "D) They do not apply to CRSwNP"
+          ],
+          "answer": 1,
+          "explanation_ar": "حددت الدراسة حدودًا لتصنيف الأعراض، لكنها لم تختبر أثر استخدامها على العلاج أو النتائج، وكانت النتائج متسقة في CRSwNP وCRSsNP.",
+          "explanation_en": "The study established symptom classification thresholds but did not test their effect on care or outcomes; findings were consistent in CRSwNP and CRSsNP."
+        }
+      ]
+    },
+    {
+      "pmid": "43159439",
+      "title_ar": "Videolaryngoscopes and video stylets versus direct laryngoscopy for anatomical and physiological difficult airway management: A systematic review and network meta-analysis.",
+      "title_en": "Videolaryngoscopes and video stylets versus direct laryngoscopy for anatomical and physiological difficult airway management: A systematic review and network meta-analysis.",
+      "journal": "PloS one",
+      "pub_date": "2026",
+      "doi": "10.1371/journal.pone.0364371",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159439/",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364371&type=printable",
+      "study_design": "Systematic review and network meta-analysis of 60 RCTs (8,644 patients)",
+      "summary_ar": "شملت هذه systematic review وnetwork meta-analysis عدد 60 RCTs بإجمالي 8,644 مريضًا بالغًا لديهم anatomical أو physiological difficult airway، وقارنت video-assisted devices مع direct laryngoscopy. كان المخرج الأساسي هو first-attempt success (FAS). حسّن VL-standard، بتصميم Macintosh-like، احتمالية FAS مقارنةً بـ direct laryngoscopy (OR 3.28, 95% CrI 1.73–6.36)، كما حسّنها hyperangulated VL (OR 2.25, 95% CrI 1.29–3.93). لم يظهر channelled VL فائدة ذات دلالة إحصائية في التحليل الحالي. أشارت النتائج إلى أن video stylet من نوع VS-semi قد يحتاج إلى 50 استخدامًا سابقًا أو أكثر قبل ملاحظة تحسن في FAS، لكن اليقين في أدلة video stylets كان منخفضًا جدًا. لم تصل trial sequential analysis إلى information size المطلوبة، ما يحد من الحسم بشأن بعض المقارنات. خلص الباحثون إلى أن VL-standard يقدم أداءً أكثر اتساقًا، مع بقاء اختيار الجهاز معتمدًا على الحالة وخبرة المشغّل.",
+      "summary_en": "This systematic review and network meta-analysis included 60 RCTs and 8,644 adults with anatomical or physiological difficult airways.\nThe primary outcome was first-attempt success (FAS) with video-assisted devices versus direct laryngoscopy.\nVL-standard (Macintosh-like) improved FAS versus direct laryngoscopy (OR 3.28, 95% CrI 1.73–6.36).\nHyperangulated VL also improved FAS (OR 2.25, 95% CrI 1.29–3.93), while channelled VL showed no significant benefit.\nVS-semi may require at least 50 prior uses to improve FAS, but evidence for video stylets was very low certainty.\nTrial sequential analysis did not reach the required information size, so some comparisons remain inconclusive.",
+      "practice_change_ar": "تدعم النتائج اختيار VL-standard كخيار أول عملي عند إدارة difficult airway، مع مراعاة خبرة المشغّل وتوفر الجهاز.",
+      "practice_change_en": "The findings support VL-standard as a practical first-choice device for difficult airway management, while accounting for operator experience and device availability.",
+      "future_impact_ar": "قد تساعد دراسات أكبر ومباشرة على تحديد المرضى والأجهزة التي تحقق أفضل نتائج، خصوصًا لـ video stylets وchannelled VL.",
+      "future_impact_en": "Larger direct comparative studies may clarify which patients and devices benefit most, particularly for video stylets and channelled VL.",
+      "why_important_ar": "تجمع الدراسة أدلة RCTs واسعة حول أجهزة video-assisted في difficult airway، وتوضح تفاوت النتائج بحسب نوع الجهاز.",
+      "why_important_en": "This study synthesizes a large body of RCT evidence on video-assisted devices for difficult airways and highlights differences between device types.",
+      "vs_previous_ar": "على خلاف الإرشادات العامة التي تفضّل videolaryngoscope، تركز هذه الدراسة حصريًا على anatomical وphysiological difficult airway وتقارن فئات الأجهزة ضمن network meta-analysis.",
+      "vs_previous_en": "Unlike general guidelines that favor videolaryngoscopy, this review focuses specifically on anatomical and physiological difficult airways and compares device categories using network meta-analysis.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review وnetwork meta-analysis قوية التصميم تضم 60 RCTs، وتقدم معلومات سريرية مفيدة عن اختيار الجهاز؛ لكن عدم اكتمال المعلومات الإحصائية لبعض المقارنات وعدم وضوح أثرها على الممارسة يمنعان تقييمًا أعلى.",
+      "stars_reason_en": "This is a strong-design systematic review and network meta-analysis of 60 RCTs that provides useful clinical evidence on device selection; however, incomplete information size for some comparisons and uncertain practice impact limit a higher rating.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it compares several difficult-airway device categories and raises important questions about network meta-analysis limitations and the certainty of video-stylet evidence.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا تطور videolaryngoscopes وvideo stylets، إذ تشير النتائج إلى تفوق بعض الفئات مع احتمال اعتماد نجاح video stylet على خبرة المشغّل.",
+      "watch_detail_en": "Track videolaryngoscopes and video stylets: some categories showed improved success, while video-stylet performance may depend on operator experience.",
+      "watch_type": "device",
+      "research_gap_ar": "هناك حاجة إلى RCTs أكبر ومقارنات مباشرة موحدة، مع قياس أثر خبرة المشغّل ونوع difficult airway والنتائج المهمة للمريض.",
+      "research_gap_en": "Larger, standardized head-to-head RCTs are needed to assess operator experience, difficult-airway subtype, and patient-important outcomes.",
+      "subspecialty": "general",
+      "audio_script_ar": "تتناول هذه الدراسة سؤالًا عمليًا في إدارة difficult airway: أي الأجهزة المساعدة بالفيديو تحقق أفضل فرصة للنجاح من المحاولة الأولى مقارنةً بـ direct laryngoscopy؟ أجرى الباحثون systematic review وnetwork meta-analysis شملت 60 RCTs و8,644 مريضًا بالغًا لديهم anatomical أو physiological difficult airway. وكان المخرج الأساسي هو first-attempt success، أو FAS.\n\nأظهرت النتائج أن VL-standard، وهو videolaryngoscope بتصميم Macintosh-like، حسّن FAS مقارنةً بـ direct laryngoscopy، مع odds ratio قدره 3.28 وفاصل credible interval من 1.73 إلى 6.36. كما حقق hyperangulated VL تحسنًا، إذ بلغ odds ratio 2.25. في المقابل، لم تظهر فائدة ذات دلالة إحصائية لـ channelled VL في الأدلة المتاحة. وبالنسبة إلى video stylets، أشارت النتائج إلى أن VS-semi قد لا يحسن النجاح إلا بعد خبرة تقارب 50 استخدامًا سابقًا أو أكثر؛ لكن اليقين في هذه الأدلة كان منخفضًا جدًا.\n\nمن المهم ألا نبالغ في تفسير النتائج: trial sequential analysis لم تبلغ information size المطلوبة، لذلك تبقى بعض المقارنات غير حاسمة، وخصوصًا ما يتعلق بـ video stylets. وتفيد meta-regression بأن ميزة VL في تقليل الوقت قد تزداد كلما كانت صعوبة intubation الأساسية أكبر، بينما ظل VL-standard أكثر ثباتًا عبر أنواع difficult airway وخبرة المشغّل وحالة ASA.\n\nعمليًا، تدعم الدراسة تفضيل VL-standard كخيار أول معقول في difficult airway، كما تدعم فائدة hyperangulated VL مقارنةً بـ direct laryngoscopy. لكنها لا تثبت أن جهازًا واحدًا هو الأفضل لكل مريض، ولا تبرر اعتماد video stylets قبل توفر التدريب والخبرة المناسبة. قيمة الدراسة أنها تجمع أدلة كبيرة ومباشرة الصلة بالممارسة، لكنها تترك مجالًا لدراسات head-to-head أكبر، مع توحيد تعريف difficult airway وقياس خبرة المشغّل والنتائج المهمة للمريض. لهذا تُعد الورقة مفيدة للنقاش السريري، لكن أثرها على الممارسة يظل تدريجيًا وليس تغييرًا جذريًا للإرشادات.",
+      "audio_script_en": "This study addresses a practical difficult-airway question: which video-assisted devices improve first-attempt success compared with direct laryngoscopy? The authors conducted a systematic review and network meta-analysis of 60 RCTs involving 8,644 adults with anatomical or physiological difficult airways. The primary outcome was first-attempt success, or FAS.\n\nVL-standard, using a Macintosh-like design, improved FAS compared with direct laryngoscopy, with an odds ratio of 3.28 and a 95% credible interval from 1.73 to 6.36. Hyperangulated VL also improved FAS, with an odds ratio of 2.25. In contrast, the available evidence did not show a statistically significant benefit for channelled VL. For video stylets, the analysis suggested that VS-semi may require around 50 or more prior uses before a benefit in FAS becomes apparent. However, certainty in the video-stylet evidence was very low.\n\nThese findings need cautious interpretation. Trial sequential analysis did not reach the required information size, so some comparisons remain inconclusive, particularly those involving video stylets. Meta-regression suggested that the time-saving advantage of VL may increase as baseline intubation difficulty increases. VL-standard was also relatively consistent across airway subtypes, operator experience, and ASA status.\n\nFor current practice, the results support VL-standard as a reasonable first-choice option in difficult airway management, and they support hyperangulated VL over direct laryngoscopy. They do not establish one device as best for every patient, nor do they support video-stylet use without adequate training and experience. The article is valuable because it synthesizes a large, clinically relevant evidence base, but it leaves important questions for larger head-to-head trials. Future studies should standardize difficult-airway definitions and assess operator experience and patient-important outcomes. Overall, this is a useful paper for clinical discussion, with a measured rather than practice-revolutionary impact.",
+      "mcq": [
+        {
+          "q_ar": "ما الجهاز الذي أظهر أعلى فائدة متسقة في first-attempt success مقارنةً بـ direct laryngoscopy؟",
+          "q_en": "Which device showed the most consistent benefit in first-attempt success compared with direct laryngoscopy?",
+          "options_ar": [
+            "أ) Channelled VL",
+            "ب) VL-standard بتصميم Macintosh-like",
+            "ج) Video stylet دون خبرة سابقة",
+            "د) Direct laryngoscopy"
+          ],
+          "options_en": [
+            "A) Channelled VL",
+            "B) VL-standard with a Macintosh-like design",
+            "C) Video stylet without prior experience",
+            "D) Direct laryngoscopy"
+          ],
+          "answer": 1,
+          "explanation_ar": "حسّن VL-standard احتمالية FAS مقارنةً بـ direct laryngoscopy، مع نتائج متسقة عبر مجموعات المرضى والمشغّلين.",
+          "explanation_en": "VL-standard improved FAS compared with direct laryngoscopy and showed consistency across patient and operator subgroups."
+        },
+        {
+          "q_ar": "ما خلاصة الأدلة المتعلقة بـ video stylets؟",
+          "q_en": "What was the overall conclusion regarding video stylets?",
+          "options_ar": [
+            "أ) أثبتت تفوقها بيقين مرتفع في جميع المرضى",
+            "ب) لم تظهر أي دراسة عنها",
+            "ج) قد يتطلب VS-semi نحو 50 استخدامًا سابقًا أو أكثر لتحقيق فائدة، مع يقين منخفض جدًا",
+            "د) تفوقت على VL-standard في كل التحليلات"
+          ],
+          "options_en": [
+            "A) They were proven superior with high certainty in all patients",
+            "B) No studies evaluated them",
+            "C) VS-semi may require about 50 or more prior uses for benefit, with very low-certainty evidence",
+            "D) They outperformed VL-standard in every analysis"
+          ],
+          "answer": 2,
+          "explanation_ar": "اقترحت الدراسة عتبة خبرة لـ VS-semi، لكن الأدلة على video stylets بقيت منخفضة اليقين وغير حاسمة.",
+          "explanation_en": "The review suggested an experience threshold for VS-semi, but the video-stylet evidence remained very low certainty and inconclusive."
+        },
+        {
+          "q_ar": "ماذا يعني أن trial sequential analysis لم تصل إلى information size المطلوبة؟",
+          "q_en": "What does it mean that trial sequential analysis did not reach the required information size?",
+          "options_ar": [
+            "أ) أن جميع المقارنات ثبتت بصورة نهائية",
+            "ب) أن بعض النتائج والمقارنات ما زالت غير حاسمة",
+            "ج) أن الدراسات لم تكن RCTs",
+            "د) أن الدراسة استبعدت المرضى ذوي difficult airway"
+          ],
+          "options_en": [
+            "A) All comparisons were definitively established",
+            "B) Some findings and comparisons remain inconclusive",
+            "C) The included studies were not RCTs",
+            "D) Patients with difficult airways were excluded"
+          ],
+          "answer": 1,
+          "explanation_ar": "عدم بلوغ المعلومات المطلوبة يعني أن قاعدة الأدلة قد لا تكون كافية للحسم في بعض المقارنات، رغم النتائج المجمعة.",
+          "explanation_en": "Failure to reach the required information size means the evidence base may be insufficient to resolve some comparisons, despite the pooled results."
+        }
+      ]
+    },
+    {
+      "pmid": "43167359",
+      "title_ar": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea.",
+      "title_en": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea.",
+      "journal": "Nature genetics",
+      "pub_date": "2026-Dec-10",
+      "doi": "10.1038/s41588-026-02881-8",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167359/",
+      "pdf_url": "https://www.medrxiv.org/content/medrxiv/early/2025/11/12/2025.11.08.25339824.full.pdf",
+      "study_design": "Genome-wide association study meta-analysis",
+      "summary_ar": "أجرى الباحثون genome-wide association study meta-analysis لبيانات أشخاص من أصول أوروبية من خمس دول، شملت 232,292 حالة OSA و1,259,390 من الضوابط. حدد التحليل 147 موضعًا جينيًا مستقلًا، وقدّر SNP-based heritability بنسبة 16%. وفي تحليل منفصل لأشخاص من أصول إفريقية، حُددت ستة مواضع مستقلة. أشارت تحليلات إثراء الجينات إلى دور neural circuits المرتبطة بـsynaptic transmission، بما في ذلك GABAergic وglutamatergic signaling وإعادة تشكيل الهيكل الخلوي. تنبأت polygenic risk scores بحالة OSA التي حددها الأطباء وببعض ميزات النوم المستمدة من Fitbit وبالأعراض والشخير لدى مشاركين من أصول متنوعة. أشار الباحثون أيضًا إلى علاقات سببية محتملة مع ADHD والاكتئاب والألم المزمن متعدد المواقع وBMI والفصام، مع وجود مكون وراثي لخطر OSA يتجاوز التأثيرات الجينية المشتركة مع BMI.",
+      "summary_en": "This genome-wide association study meta-analysis included European-ancestry data from five countries, with 232,292 OSA cases and 1,259,390 controls.\nIt identified 147 independent loci and estimated SNP-based heritability at 16%.\nA separate African-ancestry analysis identified six independent loci.\nGene-enrichment analyses implicated neural circuits involved in synaptic transmission, including GABAergic and glutamatergic signaling.\nOSA-derived polygenic risk scores predicted clinician-ascertained OSA, Fitbit-derived sleep features, and symptom-based OSA risk and snoring across diverse ancestry groups.\nThe authors reported putative causal relationships with several conditions and traits, including BMI, while finding genetic contributions to OSA beyond shared effects with BMI.",
+      "practice_change_ar": "لا يغيّر هذا البحث التشخيص أو العلاج السريري لـOSA اليوم، لكنه يوسّع فهمنا للعوامل الوراثية والبيولوجية المرتبطة بها.",
+      "practice_change_en": "This study does not change OSA diagnosis or treatment today, but broadens understanding of its genetic and biological underpinnings.",
+      "future_impact_ar": "قد تساعد دراسات التحقق المستقبلية على تطوير polygenic risk scores قابلة للاستخدام السريري لتقدير خطر OSA عبر مجموعات سكانية متنوعة.",
+      "future_impact_en": "Future validation studies may help develop clinically usable polygenic risk scores for OSA across diverse populations.",
+      "why_important_ar": "يقدم البحث دليلًا واسع النطاق على وجود مكون وراثي لـOSA ومسارات عصبية محتملة تتجاوز الارتباط المعروف مع BMI.",
+      "why_important_en": "The study provides large-scale evidence for a genetic component to OSA and implicates neural pathways beyond its shared genetic relationship with BMI.",
+      "vs_previous_ar": "يتجاوز الفهم السابق الذي ركز بدرجة كبيرة على BMI عبر تحديد 147 موضعًا جينيًا ومسارات عصبية مرتبطة بـOSA، لكنه لا يقدم بعد أداة سريرية جاهزة.",
+      "vs_previous_en": "It extends prior BMI-centered understanding by identifying 147 loci and neural pathways associated with OSA, but does not yet provide a ready-to-use clinical tool.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل GWAS meta-analysis واسع النطاق ومبتكر في مجلة وراثة مرموقة، ويضيف معرفة مهمة عن بيولوجيا OSA؛ لكنه لا يغيّر الممارسة السريرية حاليًا.",
+      "stars_reason_en": "This large, novel GWAS meta-analysis in a leading genetics journal adds important knowledge about OSA biology, but does not currently change clinical practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion for its large-scale design, inclusion of multiple ancestry groups, and potential implications for genetic risk prediction and understanding neural pathways in OSA.",
+      "watch": true,
+      "watch_detail_ar": "تُتابع polygenic risk scores المشتقة من OSA بوصفها تقنية بحثية واعدة، مع الحاجة إلى مزيد من التحقق قبل استخدامها لتوجيه الرعاية.",
+      "watch_detail_en": "Track OSA-derived polygenic risk scores as a promising research technology, while noting that further validation is needed before they can guide care.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم التحقق من أداء polygenic risk scores سريريًا، خصوصًا لدى مجموعات سكانية متنوعة، وتحديد ما إذا كان استخدامها يحسن التشخيص أو النتائج العلاجية.",
+      "research_gap_en": "Polygenic risk scores need clinical validation, especially across diverse populations, and studies must determine whether their use improves diagnosis or treatment outcomes.",
+      "subspecialty": "sleep",
+      "audio_script_ar": "يتناول هذا البحث الأساس الوراثي لـobstructive sleep apnea، أو OSA، وهو اضطراب شائع ذو عوامل خطر متعددة. أجرى الباحثون genome-wide association study meta-analysis شمل بيانات من خمسة بلدان لأشخاص من أصول أوروبية، مع 232,292 حالة و1,259,390 من الضوابط. كما أجروا تحليلًا منفصلًا لبيانات أشخاص من أصول إفريقية.\n\nكانت النتيجة الرئيسية تحديد 147 موضعًا جينيًا مستقلًا في التحليل الأوروبي، مع تقدير SNP-based heritability بنسبة 16%. وفي التحليل الإفريقي، حُددت ستة مواضع مستقلة. أشارت تحليلات إثراء الجينات إلى ارتباط OSA بمسارات عصبية تشمل GABAergic وglutamatergic signaling، إضافة إلى synaptic transmission وإعادة تشكيل الهيكل الخلوي. وتشير هذه النتائج إلى أن بيولوجيا OSA قد تتضمن آليات عصبية إلى جانب العوامل التشريحية والاستقلابية المعروفة.\n\nاختبر الباحثون أيضًا polygenic risk scores المشتقة من OSA، ووجدوا أنها تنبأت بحالات حددها الأطباء، وبعض ميزات النوم المستمدة من Fitbit، وكذلك مخاطر قائمة على الأعراض والشخير، لدى مشاركين من أصول متنوعة. كما أشاروا إلى علاقات سببية محتملة مع ADHD والاكتئاب والألم المزمن متعدد المواقع وBMI والفصام. ومع ذلك، فإن هذه العلاقات لا تعني أن السببية حُسمت سريريًا، كما أن القدرة على التنبؤ لا تعني أن هذه الدرجات جاهزة للاستخدام في العيادة.\n\nالأهمية السريرية الحالية محدودة: لا يقدم البحث تغييرًا مباشرًا في الفحص أو استخدام CPAP أو غيره من خيارات العلاج. لكنه يقدم خريطة وراثية واسعة ويعزز فكرة أن خطر OSA لا يفسره BMI وحده. من نقاط القوة حجم العينة الكبير وتضمين تحليل لأصول إفريقية، بينما تظل هناك حاجة إلى مزيد من التمثيل والتحقق عبر السكان. الرسالة العملية لأطباء sleep medicine وENT هي اعتبار النتائج تقدمًا بحثيًا مهمًا، لا اختبارًا سريريًا جديدًا. ينبغي متابعة تطور polygenic risk scores ودراسة ما إذا كانت ستضيف فائدة فعلية للتشخيص أو لتحسين النتائج العلاجية.",
+      "audio_script_en": "This study examines the genetic basis of obstructive sleep apnea, or OSA, a common disorder with multiple contributing risk factors. The investigators conducted a genome-wide association study meta-analysis using European-ancestry data from five countries, including 232,292 cases and 1,259,390 controls. They also performed a separate analysis using African-ancestry data.\n\nThe main finding was the identification of 147 independent loci in the European-ancestry analysis, with SNP-based heritability estimated at 16%. The African-ancestry analysis identified six independent loci. Gene-enrichment analyses implicated neural pathways, including GABAergic and glutamatergic signaling, synaptic transmission, and cytoskeletal remodeling. These findings suggest that OSA biology may involve neural mechanisms in addition to familiar anatomical and metabolic contributors.\n\nThe researchers also evaluated OSA-derived polygenic risk scores. These scores predicted clinician-ascertained OSA, some Fitbit-derived sleep features, and symptom-based OSA risk and snoring in participants from diverse ancestry backgrounds. The study additionally reported putative causal relationships with ADHD, depression, multisite chronic pain, BMI, and schizophrenia. These findings should be interpreted as research evidence: they do not establish that every proposed relationship is clinically proven, and predictive performance does not make the scores ready for routine care.\n\nThe immediate clinical impact is limited. The study does not change current approaches to OSA assessment, CPAP use, or other treatment decisions. Its contribution is a large genetic map that supports the idea that OSA risk is not explained by BMI alone. Strengths include the very large sample and the additional African-ancestry analysis, although further validation and broader representation remain important. For sleep medicine and ENT clinicians, this is a substantial advance in understanding rather than a new clinical test. Polygenic risk scores are worth tracking, but future work must show whether they improve diagnosis or patient outcomes before they can guide care.",
+      "mcq": [
+        {
+          "q_ar": "كم موضعًا جينيًا مستقلًا حدد التحليل meta-analysis لدى المشاركين من أصول أوروبية؟",
+          "q_en": "How many independent loci did the meta-analysis identify in participants of European ancestry?",
+          "options_ar": [
+            "أ) 6",
+            "ب) 16",
+            "ج) 147",
+            "د) 232,292"
+          ],
+          "options_en": [
+            "A) 6",
+            "B) 16",
+            "C) 147",
+            "D) 232,292"
+          ],
+          "answer": 2,
+          "explanation_ar": "حدد التحليل الأوروبي 147 موضعًا جينيًا مستقلًا؛ أما تحليل أصول إفريقية منفصل فحدد ستة.",
+          "explanation_en": "The European-ancestry analysis identified 147 independent loci; a separate African-ancestry analysis identified six."
+        },
+        {
+          "q_ar": "ما تقدير SNP-based heritability لـOSA في الدراسة؟",
+          "q_en": "What was the study's estimate of SNP-based heritability for OSA?",
+          "options_ar": [
+            "أ) 6%",
+            "ب) 16%",
+            "ج) 46%",
+            "د) 147%"
+          ],
+          "options_en": [
+            "A) 6%",
+            "B) 16%",
+            "C) 46%",
+            "D) 147%"
+          ],
+          "answer": 1,
+          "explanation_ar": "قدّر الباحثون SNP-based heritability بنسبة 16%.",
+          "explanation_en": "The researchers estimated SNP-based heritability at 16%."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن الأثر السريري الفوري لهذه النتائج؟",
+          "q_en": "Which conclusion best describes the immediate clinical impact of these findings?",
+          "options_ar": [
+            "أ) أنها تثبت ضرورة إجراء genetic testing لكل مريض",
+            "ب) أنها تستبدل قياس sleep study بتقييم جيني",
+            "ج) أنها تغيّر علاج OSA اليوم",
+            "د) أنها تقدم معرفة وراثية مهمة، لكن استخدامها السريري يحتاج إلى تحقق إضافي"
+          ],
+          "options_en": [
+            "A) They establish a need for genetic testing in every patient",
+            "B) They replace sleep studies with genetic assessment",
+            "C) They change OSA treatment today",
+            "D) They provide important genetic knowledge, but clinical use requires further validation"
+          ],
+          "answer": 3,
+          "explanation_ar": "تقدم الدراسة معرفة وراثية واسعة ونتائج واعدة لـpolygenic risk scores، لكنها لا تثبت جاهزيتها لتوجيه الرعاية السريرية.",
+          "explanation_en": "The study provides extensive genetic insights and promising polygenic risk score results, but does not establish readiness to guide clinical care."
+        }
+      ]
+    },
+    {
+      "pmid": "43170207",
+      "title_ar": "Middle Fossa Craniotomy for Vestibular Schwannoma With Cerebellopontine Angle Extension.",
+      "title_en": "Middle Fossa Craniotomy for Vestibular Schwannoma With Cerebellopontine Angle Extension.",
+      "journal": "Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology",
+      "pub_date": "2026-Dec-10",
+      "doi": "10.1097/MAO.0000000000005147",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170207/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=70",
+      "summary_ar": "قيّمت هذه الدراسة retrospective outcomes بعد إجراء middle fossa craniotomy (MFC) لدى 70 مريضًا لديهم vestibular schwannoma (VS) مع cerebellopontine angle (CPA) extension وhearing قابل للخدمة قبل الجراحة. بلغ gross total resection نسبة 98.6%، وحافظ 55.7% على hearing وفق معيار word recognition score≥50%. كان House-Brackmann function جيدًا لدى 90% في postoperative day 1 و95.7% في آخر متابعة. كان tumor-brainstem distance أقوى predictors للنتائج، وارتبط بصورة مستقلة بكل من hearing preservation وearly facial nerve function. عند cutoff قدره 2.5 mm، بلغت معدلات hearing preservation 69.6% مقابل 29.2% بين المجموعتين. لم يرتبط tumor size أو مقدار CPA extension أو internal auditory canal extension بالنتائج في هذه العينة.",
+      "summary_en": "This retrospective series evaluated 70 patients with serviceable preoperative hearing who underwent middle fossa craniotomy (MFC) for vestibular schwannoma (VS) with cerebellopontine angle (CPA) extension. Gross total resection was achieved in 98.6%, and 55.7% retained hearing based on a word recognition score of at least 50%. Good House-Brackmann function was present in 90% on postoperative day 1 and 95.7% at latest follow-up. Tumor-brainstem distance was the strongest predictor of outcomes, independently associated with hearing preservation and early facial nerve function. A 2.5 mm cutoff separated groups with hearing preservation rates of 69.6% and 29.2%. Tumor size, CPA extension, and internal auditory canal extension were not associated with outcomes in this cohort.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة الحالية، لكنها تدعم قياس tumor-brainstem distance ومناقشته عند اختيار المرضى وتقديم المشورة قبل MFC.",
+      "practice_change_en": "These findings do not change current practice, but support measuring and discussing tumor-brainstem distance when selecting patients and counseling them before MFC.",
+      "future_impact_ar": "قد تساعد دراسة prospective متعددة المراكز في التحقق من cutoff البالغ 2.5 mm وتحديد مدى فائدته في اختيار المرضى.",
+      "future_impact_en": "A prospective multicenter study could validate the 2.5 mm cutoff and determine its usefulness for patient selection.",
+      "why_important_ar": "توضح الدراسة أن tumor-brainstem distance قد يقدم معلومات إنذارية أكثر فائدة من امتداد الورم داخل CPA أو internal auditory canal في هذه المجموعة.",
+      "why_important_en": "The study suggests that tumor-brainstem distance may offer more prognostic information than CPA or internal auditory canal extension in this cohort.",
+      "vs_previous_ar": "تضيف الدراسة عاملًا شعاعيًا تنبؤيًا محددًا إلى الأدلة حول MFC في VS مع CPA extension، لكنها لا تثبت بعد معيارًا جديدًا لاختيار المرضى.",
+      "vs_previous_en": "The study adds a specific radiographic prognostic factor to evidence on MFC for VS with CPA extension, but does not yet establish a new patient-selection standard.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective متوسطة الحجم شملت 70 مريضًا في موضوع مهم لجراحة skull_base، وتقدم مؤشرًا تنبؤيًا مفيدًا؛ لكن تصميمها أحادي المركز والنتائج لا تكفي لتغيير الممارسة.",
+      "stars_reason_en": "This moderately sized retrospective study of 70 patients addresses an important skull-base surgery question and offers a useful prognostic marker, but its single-center design and findings are insufficient to change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club discussion on MFC patient selection and the limitations of applying a radiographic cutoff derived from a single retrospective study.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم تحقق prospective ومتعدد المراكز من العلاقة بين tumor-brainstem distance والنتائج، مع تقييم reproducibility للقياس وصلاحيته للتنبؤ الفردي.",
+      "research_gap_en": "Prospective multicenter validation is needed to confirm the association between tumor-brainstem distance and outcomes and to assess measurement reproducibility and individual predictive value.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "نستعرض اليوم دراسة عن middle fossa craniotomy، أو MFC، لعلاج vestibular schwannoma مع امتداد إلى cerebellopontine angle، أو CPA. شملت الدراسة retrospective chart review لسبعين مريضًا لديهم hearing قابل للخدمة قبل الجراحة، وكان امتداد الورم إلى CPA لا يقل عن مليمترين. استُبعد المرضى الذين سبق أن خضعوا لجراحة أو radiosurgery، وأُجريت العمليات في مركز أكاديمي واحد بين عامي 2017 و2024.\n\nحقق الفريق gross total resection في 98.6% من الحالات. بقي hearing محفوظًا، وفق تعريف الدراسة وهو word recognition score لا يقل عن 50%، لدى 55.7%. أما facial nerve function الجيد، فقُيّم باستخدام House-Brackmann grade، وبلغ 90% في postoperative day 1 ثم 95.7% في آخر متابعة. هذه النتائج تشير إلى أن MFC قد يتيح tumor control جيدًا مع الحفاظ على الوظيفة لدى مرضى مختارين، لكنها لا تمثل مقارنة مباشرة مع approaches جراحية أخرى.\n\nالنتيجة الأبرز تتعلق بـtumor-brainstem distance. كان هذا القياس أقوى predictor للنتائج، وارتبط بصورة مستقلة بكل من hearing preservation وearly facial nerve function. وعند استخدام cutoff قدره 2.5 mm، كانت hearing preservation أعلى في مجموعة المسافة الأكبر: 69.6% مقابل 29.2%. في المقابل، لم يُظهر tumor size أو CPA extension أو internal auditory canal extension ارتباطًا بالنتائج ضمن هذه العينة. من المهم عدم تفسير هذه النتائج على أنها تثبت السببية أو تجعل cutoff معيارًا نهائيًا لاختيار المرضى؛ فالدراسة retrospective، أحادية المركز، وقد تتأثر بانتقاء الحالات وخبرة الجراح ومدة المتابعة.\n\nعمليًا، لا تغيّر الدراسة معايير العلاج اليوم، لكنها تدعم أخذ tumor-brainstem distance في الاعتبار عند counseling المرضى ومناقشة احتمالات hearing وfacial nerve outcomes قبل MFC. كما تطرح سؤالًا مهمًا: هل يمكن اعتماد هذا القياس للتنبؤ الفردي، وهل يظل cutoff البالغ 2.5 mm صالحًا في مراكز أخرى؟ يلزم prospective multicenter validation، مع تقييم دقة القياس وإضافة عوامل سريرية وجراحية أخرى. خلاصة المقال أن المسافة بين الورم وجذع الدماغ قد تكون علامة إنذارية مفيدة في VS مع CPA extension، لكنها تحتاج إلى تحقق قبل أن تغيّر اختيار المرضى أو الممارسة الجراحية.",
+      "audio_script_en": "Today we are reviewing a study of middle fossa craniotomy, or MFC, for vestibular schwannoma with cerebellopontine angle, or CPA, extension. This retrospective chart review included 70 patients with serviceable preoperative hearing and at least 2 mm of CPA extension. Patients with prior surgery or radiosurgery were excluded. The procedures were performed at a single academic center between 2017 and 2024.\n\nGross total resection was achieved in 98.6% of cases. Hearing was preserved in 55.7%, using a word recognition score of at least 50% as the study’s definition. Good facial nerve function, measured by House-Brackmann grade, was reported in 90% on postoperative day 1 and 95.7% at latest follow-up. These results suggest that MFC can provide tumor control with functional preservation in selected patients, but the study does not directly compare MFC with other surgical approaches.\n\nThe key finding concerns tumor-brainstem distance. It was the strongest predictor of outcomes and was independently associated with both hearing preservation and early facial nerve function. Using a 2.5 mm cutoff, hearing preservation was 69.6% in the group with the greater distance, compared with 29.2% in the other group. Tumor size, CPA extension, and internal auditory canal extension were not associated with outcomes in this cohort. The cutoff should not be treated as a proven causal threshold or a definitive selection rule: this was a retrospective, single-center study, and results may be affected by patient selection, surgeon experience, and follow-up duration.\n\nFor current practice, the findings do not establish a new standard, but they support considering tumor-brainstem distance when counseling patients about MFC and discussing expected hearing and facial nerve outcomes. The next question is whether this measurement can reliably predict outcomes for individual patients and whether the 2.5 mm cutoff generalizes to other centers. Prospective multicenter validation should assess measurement reproducibility and incorporate additional clinical and surgical factors. In short, tumor-brainstem distance may be a useful prognostic marker in VS with CPA extension, but further validation is needed before it changes patient selection or surgical practice.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة المرضى الذين حافظوا على hearing وفق تعريف الدراسة؟",
+          "q_en": "What proportion of patients preserved hearing according to the study definition?",
+          "options_ar": [
+            "أ) 29.2%",
+            "ب) 55.7%",
+            "ج) 69.6%",
+            "د) 98.6%"
+          ],
+          "options_en": [
+            "A) 29.2%",
+            "B) 55.7%",
+            "C) 69.6%",
+            "D) 98.6%"
+          ],
+          "answer": 1,
+          "explanation_ar": "حافظ 55.7% على hearing، وكان التعريف word recognition score≥50%.",
+          "explanation_en": "Hearing was preserved in 55.7%, defined as a word recognition score of at least 50%."
+        },
+        {
+          "q_ar": "أي قياس شعاعي كان أقوى predictor للنتائج؟",
+          "q_en": "Which radiographic measure was the strongest predictor of outcomes?",
+          "options_ar": [
+            "أ) Tumor size",
+            "ب) CPA extension",
+            "ج) Internal auditory canal extension",
+            "د) Tumor-brainstem distance"
+          ],
+          "options_en": [
+            "A) Tumor size",
+            "B) CPA extension",
+            "C) Internal auditory canal extension",
+            "D) Tumor-brainstem distance"
+          ],
+          "answer": 3,
+          "explanation_ar": "كان tumor-brainstem distance أقوى predictor وارتبط بصورة مستقلة بـhearing preservation وearly facial nerve function.",
+          "explanation_en": "Tumor-brainstem distance was the strongest predictor and was independently associated with hearing preservation and early facial nerve function."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب لـcutoff البالغ 2.5 mm؟",
+          "q_en": "What is the most appropriate interpretation of the 2.5 mm cutoff?",
+          "options_ar": [
+            "أ) معيار مؤكد يفرض اختيار MFC",
+            "ب) حد سببي مثبت لتحسين hearing",
+            "ج) نتيجة تنبؤية تحتاج إلى تحقق خارجي",
+            "د) دليل على أن tumor size لا يؤثر في أي مريض"
+          ],
+          "options_en": [
+            "A) A definitive criterion requiring MFC selection",
+            "B) A proven causal threshold for improving hearing",
+            "C) A prognostic finding requiring external validation",
+            "D) Proof that tumor size never affects any patient"
+          ],
+          "answer": 2,
+          "explanation_ar": "استُمد cutoff من دراسة retrospective أحادية المركز، ولذلك ينبغي التحقق منه قبل استخدامه كقاعدة لاختيار المرضى.",
+          "explanation_en": "The cutoff comes from a single-center retrospective study and should be validated before being used as a patient-selection rule."
+        }
+      ]
+    },
+    {
+      "pmid": "43166678",
+      "title_ar": "Automated Eosinophil Quantification in Nasal Polyp Histopathology Using Hematoxylin-Enhanced Deep Learning With Reviewable Detection.",
+      "title_en": "Automated Eosinophil Quantification in Nasal Polyp Histopathology Using Hematoxylin-Enhanced Deep Learning With Reviewable Detection.",
+      "journal": "Laboratory investigation; a journal of technical methods and pathology",
+      "pub_date": "2026-Dec-10",
+      "doi": "10.1016/j.labinv.2026.106189",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166678/",
+      "pdf_url": null,
+      "study_design": "دراسة تطوير نموذج AI مع validation داخلي وخارجي",
+      "summary_ar": "طوّر الباحثون نموذج YOLOv8s لعدّ eosinophil في صور H&E من nasal polyp، واختبروه على مجموعة خارجية من مؤسسة مختلفة. قورنت إعدادات متعددة، وكان إدخال RGB+H بدقة 1,024 بكسل الأفضل في الأداء الخارجي، إذ بلغ F1 مقدار 0.868 وmAP50 مقدار 0.904. بلغ متوسط الخطأ المطلق في العدّ 2.93 داخليًا و7.70 خارجيًا، مع توافق مرتفع مع العدّ اليدوي الذي راجعه الخبراء. بلغت دقة تصنيف فئات العدّ 98.4% داخليًا و95.0% خارجيًا، وكانت الحساسية عند ≥10 eosinophil لكل HPF تساوي 100% في المجموعتين. أتاح النموذج عرض مواضع الخلايا المكتشفة لمراجعتها، ما يدعم الإشراف من قبل pathologist بدل الاعتماد على نتيجة آلية غير قابلة للتدقيق. النتائج واعدة، لكن مساهمة hematoxylin-enhanced input تعتمد على إعداد النموذج وتحتاج إلى تأكيد في مجموعات مستقلة أخرى.",
+      "summary_en": "The investigators developed a YOLOv8s model to count eosinophils in H&E images of nasal polyps and tested it in an external cohort from another institution.\nThey compared multiple configurations; the RGB+H input at 1,024-pixel resolution had the best reported external performance, with an F1 of 0.868 and mAP50 of 0.904.\nMean absolute count error was 2.93 internally and 7.70 externally, with strong agreement against expert-reviewed manual counts.\nAccuracy for count categories was 98.4% internally and 95.0% externally; sensitivity at ≥10 eosinophils per HPF was 100% in both cohorts.\nDetections were visually reviewable, supporting pathologist-supervised use rather than unreviewed automated reporting.\nThe results are promising, but the contribution of hematoxylin-enhanced input was configuration-dependent and requires confirmation in further independent cohorts.",
+      "practice_change_ar": "لا يغيّر هذا النموذج الممارسة اليوم، لكنه قد يساعد pathologists على إجراء قياس أكثر كفاءة وقابلية للتكرار لـ eosinophil في nasal polyp بعد التحقق الإضافي.",
+      "practice_change_en": "This model does not change practice today, but may help pathologists quantify eosinophils in nasal polyps more efficiently and reproducibly after further validation.",
+      "future_impact_ar": "إذا تأكد الأداء عبر مؤسسات وأجهزة تصوير متعددة، فقد يدعم النموذج قياسًا موحدًا لـ tissue eosinophilia في CRSwNP وتقييمًا أدق للبحث السريري.",
+      "future_impact_en": "If performance is confirmed across institutions and imaging systems, the model could support standardized tissue eosinophilia measurement in CRSwNP and more consistent clinical research.",
+      "why_important_ar": "يستهدف العمل عبء العدّ اليدوي وتباينه، ويقدّم طريقة AI قابلة للمراجعة مع اختبار خارجي في nasal polyp histopathology.",
+      "why_important_en": "The study addresses the burden and variability of manual counting and presents reviewable AI detection with external testing in nasal polyp histopathology.",
+      "vs_previous_ar": "على خلاف العدّ اليدوي التقليدي، يجمع هذا النهج بين deep learning وكشف بصري قابل للمراجعة، مع مقارنة خارجية، لكنه لا يثبت بعد تفوقه على نطاق واسع.",
+      "vs_previous_en": "Unlike conventional manual counting, this approach combines deep learning with visually reviewable detections and external testing, but broad superiority is not yet established.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة تطوير نموذج مع validation خارجي وأداء واعد، لكنها ليست تجربة سريرية ولا تغيّر تدبير CRSwNP حاليًا؛ لذا تستحق المتابعة دون أن تكون ممارسةً معيارية.",
+      "stars_reason_en": "This model-development study includes external validation and promising performance, but it is not a clinical trial and does not currently change CRSwNP management; it merits attention without establishing a new standard.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for journal club because it evaluates a reviewable AI tool in an external cohort and raises questions about generalizability, error sources, and clinical implementation.",
+      "watch": true,
+      "watch_detail_ar": "ينبغي متابعة تقنية YOLOv8s مع RGB+H لأنها قد تتيح عدّ eosinophil قابلًا للمراجعة وأكثر اتساقًا في nasal polyp histopathology.",
+      "watch_detail_en": "Track the YOLOv8s RGB+H technology because it may enable reviewable and more consistent eosinophil counting in nasal polyp histopathology.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم تحقق مستقبلي متعدد المؤسسات وعلى مستوى المرضى، مع تقييم أثر النموذج على قرارات التصنيف والتدبير وتكاليف سير العمل.",
+      "research_gap_en": "Further multicenter, patient-level validation is needed, including assessment of effects on classification and management decisions and workflow costs.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه الدراسة مشكلة عملية في تقييم chronic rhinosinusitis with nasal polyps، أو CRSwNP: قياس eosinophil في عينات النسيج. العدّ اليدوي على شرائح H&E يستغرق وقتًا، وقد يتأثر بالتشابهات الشكلية وباختلافات الصبغ والتصوير.\n\nطوّر الباحثون نموذج deep learning من نوع YOLOv8s لتحليل صور high-power field، واختبروا أداءه على مجموعة خارجية من مؤسسة أخرى. شمل التقييم كشف الخلايا، توافق العدد مع العدّ اليدوي الذي راجعه الخبراء، وتصنيف الحقول بحسب عتبات عددية. حقق إعداد RGB+H بدقة 1,024 بكسل أداءً خارجيًا جيدًا، مع F1 يساوي 0.868 وmAP50 يساوي 0.904. بلغ متوسط الخطأ المطلق في العدد 2.93 داخليًا و7.70 خارجيًا، وكانت دقة تصنيف الفئات 98.4% و95.0% على التوالي. كما بلغت الحساسية عند عتبة 10 eosinophil لكل HPF مئة بالمئة في المجموعتين.\n\nمن النقاط المهمة أن مواضع الخلايا المكتشفة قابلة للعرض والمراجعة؛ لذلك قد يعمل النظام كأداة مساعدة تحت إشراف pathologist، لا كبديل مستقل عن التقييم البشري. كما أن اختبارًا خارجيًا يضيف قيمة مقارنة بتقييم النموذج على بيانات التدريب وحدها. لكن هذه النتائج تخص صورًا وحقولًا نسيجية، ولا تثبت أن استخدام الأداة يحسّن اختيار العلاج أو نتائج المرضى. كذلك كان أثر hematoxylin-enhanced input معتمدًا على إعداد النموذج، ويحتاج إلى تأكيد في مجموعات مستقلة أوسع.\n\nالخلاصة السريرية: لا يوجد ما يغيّر الممارسة اليوم، لكن التقنية جديرة بالمتابعة. قبل اعتمادها، نحتاج إلى تحقق متعدد المؤسسات والأجهزة، وتقييم أثرها على سير عمل المختبر، واتساق تصنيف tissue eosinophilia، وما إذا كانت تغيّر قرارات علاج CRSwNP. هذه دراسة مناسبة لنادي المجلة لمناقشة قابلية التعميم، ومصادر الخطأ، وحدود استخدام AI في histopathology.",
+      "audio_script_en": "This study addresses a practical issue in chronic rhinosinusitis with nasal polyps, or CRSwNP: measuring tissue eosinophilia. Manual eosinophil counting on H&E slides is time-consuming and can be affected by morphologic mimics and variation in staining and image acquisition.\n\nThe investigators developed a YOLOv8s deep-learning model to analyze high-power-field images and evaluated it in an external cohort from a separate institution. They assessed cell detection, agreement with expert-reviewed manual counts, and classification into count categories. The RGB+H configuration at 1,024-pixel resolution had good reported external performance, with an F1 of 0.868 and mAP50 of 0.904. Mean absolute count error was 2.93 internally and 7.70 externally; category accuracy was 98.4% and 95.0%, respectively. Sensitivity at the threshold of 10 eosinophils per HPF was 100% in both cohorts.\n\nAn important feature is that detected cell locations can be displayed and reviewed. This makes the system potentially useful as a pathologist-supervised aid rather than a stand-alone replacement for human assessment. External testing also adds value beyond evaluating a model only on its development data. However, these results are based on histology images and fields; they do not show that using the tool improves treatment selection or patient outcomes. The contribution of hematoxylin-enhanced input also depended on the model configuration and needs confirmation in larger independent cohorts.\n\nThe clinical bottom line is that this does not change practice today, but the technology is worth tracking. Before adoption, it needs validation across institutions and imaging systems, along with assessment of laboratory workflow, reproducibility of tissue eosinophilia classification, and whether it affects CRSwNP treatment decisions. This is a useful journal-club paper for discussing generalizability, sources of error, and the limits of AI in histopathology.",
+      "mcq": [
+        {
+          "q_ar": "ما نوع النموذج الذي طوّره الباحثون لعدّ eosinophil؟",
+          "q_en": "Which model did the investigators develop to count eosinophils?",
+          "options_ar": [
+            "أ) YOLOv8s",
+            "ب) نموذج لغوي كبير لتحليل تقارير الأشعة",
+            "ج) خوارزمية لتصنيف CT فقط",
+            "د) أداة لقياس olfactory function"
+          ],
+          "options_en": [
+            "A) YOLOv8s",
+            "B) A large language model for radiology reports",
+            "C) A CT-only classification algorithm",
+            "D) An olfactory function measurement tool"
+          ],
+          "answer": 0,
+          "explanation_ar": "استخدمت الدراسة نموذج YOLOv8s لكشف eosinophil في صور H&E من nasal polyp.",
+          "explanation_en": "The study used a YOLOv8s model to detect eosinophils in H&E images of nasal polyps."
+        },
+        {
+          "q_ar": "كم بلغت الحساسية عند عتبة ≥10 eosinophil لكل HPF؟",
+          "q_en": "What was sensitivity at the threshold of ≥10 eosinophils per HPF?",
+          "options_ar": [
+            "أ) 75% في المجموعتين",
+            "ب) 88% داخليًا و90% خارجيًا",
+            "ج) 100% في المجموعتين",
+            "د) لم تُقيّم الدراسة هذه العتبة"
+          ],
+          "options_en": [
+            "A) 75% in both cohorts",
+            "B) 88% internally and 90% externally",
+            "C) 100% in both cohorts",
+            "D) The study did not evaluate this threshold"
+          ],
+          "answer": 2,
+          "explanation_ar": "أبلغت الدراسة عن حساسية قدرها 100% عند عتبة ≥10 eosinophil لكل HPF في المجموعتين الداخلية والخارجية.",
+          "explanation_en": "The study reported 100% sensitivity at ≥10 eosinophils per HPF in both the internal and external cohorts."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق النموذج سريريًا؟",
+          "q_en": "What is the most appropriate conclusion about clinical implementation?",
+          "options_ar": [
+            "أ) ينبغي أن يستبدل pathologist فورًا",
+            "ب) يثبت أن قرارات العلاج ونتائج المرضى تتحسن",
+            "ج) قد يكون أداة مساعدة قابلة للمراجعة، لكن يحتاج إلى تحقق إضافي",
+            "د) لا يمكن استخدامه في histopathology"
+          ],
+          "options_en": [
+            "A) It should immediately replace the pathologist",
+            "B) It proves that treatment decisions and patient outcomes improve",
+            "C) It may be a reviewable aid, but requires further validation",
+            "D) It cannot be used in histopathology"
+          ],
+          "answer": 2,
+          "explanation_ar": "تدعم النتائج استخدامًا مساعدًا تحت إشراف pathologist، لكنها لا تثبت تحسن نتائج المرضى وتحتاج إلى تحقق مستقل أوسع.",
+          "explanation_en": "The findings support potential use as a pathologist-supervised aid, but do not establish improved patient outcomes and require broader independent validation."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026121101",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة في الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-11",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز تعاونهما لتطوير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة، وفقاً لموقع MassDevice. ويُعرض الإعلان على أنه شراكة تهدف إلى دمج منتجات الشركتين أو تنسيقها، وليس عملية استحواذ. ولا تتضمن المعلومات المتاحة تفاصيل عن المنتجات أو موعد طرحها أو الشروط التجارية أو الأدلة السريرية المتعلقة بهذه الحلول.",
+      "summary_en": "Medtronic and Karl Storz are collaborating on integrated surgical solutions for ear, nose, and throat care, according to MassDevice. The announcement describes a partnership focused on combining or coordinating their offerings, rather than an acquisition. The available report does not specify the products, launch timing, commercial terms, or clinical evidence for the solutions.",
+      "practice_change_ar": "ينبغي لجراحي الأنف والأذن والحنجرة انتظار تفاصيل الأنظمة المحددة وتوافرها قبل التفكير في تغيير المعدات أو سير العمل.",
+      "practice_change_en": "ENT surgeons should await details on the specific systems and their availability before considering changes to equipment or workflow.",
+      "future_impact_ar": "قد تشير هذه الشراكة إلى استمرار دمج تقنيات التصوير والأدوات الجراحية وغيرها ضمن حلول متكاملة لغرف عمليات الأنف والأذن والحنجرة.",
+      "future_impact_en": "The partnership may signal continued consolidation of imaging, instrumentation, and other technologies into integrated ENT operating-room solutions.",
+      "why_important_ar": "إذا أسفر التعاون عن أنظمة متوافقة وأكثر سلاسة، فقد يسهّل سير العمليات الجراحية، لكن المعلومات المتاحة لا تثبت حتى الآن أي فائدة سريرية.",
+      "why_important_en": "If the collaboration produces compatible, streamlined systems, it could simplify surgical workflows, but no clinical benefit has yet been established in the information provided.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "شراكة صناعية قد تؤثر في تكامل المعدات وسير العمل، لكن التفاصيل والتأثير السريري غير معروفين بعد.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك وكارل ستورز عن تعاون لتطوير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة، بحسب تقرير لموقع MassDevice. الإعلان يشير إلى شراكة بين الشركتين، وليس إلى استحواذ إحداهما على الأخرى. لكن المعلومات المنشورة حتى الآن لا تحدد المنتجات التي ستشملها الشراكة، ولا موعد إتاحتها، ولا الشروط التجارية أو وجود بيانات سريرية تدعم فوائدها. بالنسبة إلى جراحي الأنف والأذن والحنجرة، قد يتيح تكامل الأنظمة تبسيط تجهيزات غرفة العمليات أو تنسيق سير العمل، لكن لا ينبغي افتراض تحسن النتائج السريرية قبل ظهور الأدلة والتفاصيل. لذا، تظل أهمية الخبر في احتمال تطوير حلول أكثر تكاملاً، مع ضرورة متابعة الإعلانات المقبلة بشأن المنتجات والتوافر والتقييم السريري.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121102",
+      "title_ar": "الشركات الرائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التقنيات الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-11",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "يتناول العنوان المتاح بصورة عامة شركات تقود الابتكار في التقنيات الطبية الخاصة برعاية الأنف والأذن والحنجرة. ولا يحدد الوصف المقدّم أسماء الشركات أو المنتجات أو التطورات التي يناقشها المقال. كما لا يذكر استحواذًا أو دعوى قضائية أو تحركًا في الأسهم أو قرارًا تنظيميًا أو نتيجة سريرية. ويلزم الاطلاع على تفاصيل إضافية لتقييم أي شركة أو تقنية بعينها.",
+      "summary_en": "The available item is a broad industry headline about companies driving innovation in medical technology for ear, nose, and throat care. The supplied description does not identify the companies, products, or specific developments discussed. It reports no acquisition, lawsuit, stock movement, regulatory decision, or clinical finding. Further details would be needed to assess any particular company or technology.",
+      "practice_change_ar": "لا يمكن استنتاج أي تغيير فوري في الممارسة السريرية، إذ لا يورد الخبر تقنية محددة أو أدلة داعمة.",
+      "practice_change_en": "No immediate change to clinical practice can be inferred because the item provides no specific technology or evidence.",
+      "future_impact_ar": "إذا ثبتت الفاعلية السريرية لهذه الابتكارات وحصلت على الموافقات التنظيمية، فقد تؤثر في رعاية مرضى الأنف والأذن والحنجرة، لكن هذا الخبر لا يثبت تحقق ذلك.",
+      "future_impact_en": "If these innovations prove clinically effective and gain regulatory approval, they could influence ENT care, but this item does not establish that outcome.",
+      "why_important_ar": "يشير العنوان إلى نشاط مستمر في مجال التقنيات الخاصة بطب الأنف والأذن والحنجرة، لكن من دون منتجات محددة أو بيانات سريرية تظل صلته برعاية المرضى غير واضحة.",
+      "why_important_en": "The headline points to ongoing technology activity in ENT, but without named products or clinical data its relevance to patient care is unclear.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة لغياب تفاصيل عن الشركات أو التقنيات أو أثر سريري أو تجاري محدد.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول عنوان منشور في «إس إن إس إنسايدر» شركات رائدة تقود الابتكار في التقنيات الطبية لطب الأنف والأذن والحنجرة. لكن المعلومات المتاحة هنا تقتصر على العنوان، ولا تحدد أسماء الشركات أو التقنيات أو المنتجات التي يتناولها المقال. كما لا تتضمن تفاصيل عن صفقات استحواذ، أو قرارات تنظيمية، أو نتائج سريرية، أو تحركات في الأسواق المالية. لذلك لا يمكن استخلاص أثر مباشر على قرارات الأطباء أو رعاية المرضى في الوقت الحالي. إذا ظهرت تفاصيل إضافية عن تقنيات محددة، فسيكون من المهم تقييم الأدلة السريرية، وحالة الموافقات التنظيمية، ومدى توافرها، وتأثيرها المحتمل في سير العمل والنتائج العلاجية. وحتى ذلك الحين، يُنظر إلى الخبر بوصفه إشارة عامة إلى نشاط الابتكار في القطاع، لا إعلانًا عن تغيير وشيك في الممارسة السريرية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121103",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robotic Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-11",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصتها الروبوتية Stealth AXiS للاستخدام في جراحات الأنف والأذن والحنجرة. وتتيح العلامة للشركة تسويق المنصة للاستخدام المحدد في السوق الأوروبية، وفق المتطلبات المعمول بها. ولا يعني الإعلان حصول المنصة على موافقة إدارة الغذاء والدواء الأمريكية، كما لا تتوافر هنا تفاصيل عن إجراءات محددة أو موعد التوافر أو النتائج السريرية. ويضيف هذا التطور منصة روبوتية أخرى إلى مجال سيعتمد تبني تقنياته على الأدلة وملاءمة سير العمل والجدوى الاقتصادية.",
+      "summary_en": "Medtronic has received a CE mark for its Stealth AXiS robotic platform for use in ENT surgery. The mark allows the company to market the platform for the indicated use in the European market, subject to applicable requirements. The announcement does not establish US FDA clearance or provide details here about specific procedures, availability, or clinical outcomes. The development adds another robotic platform to a field where adoption will depend on evidence, workflow fit, and economics.",
+      "practice_change_ar": "ينبغي للجراحين حالياً اعتبار ذلك إنجازاً تنظيمياً أوروبياً، لا دليلاً على التوافر الفوري أو تغيير الممارسة المعتادة.",
+      "practice_change_en": "For now, surgeons should view this as a European regulatory milestone rather than evidence of immediate availability or a change in standard practice.",
+      "future_impact_ar": "قد يعزز هذا الإنجاز المنافسة في مجال الروبوتات الخاصة بجراحة الأنف والأذن والحنجرة، بينما سيتوقف انتشار الاستخدام على التوافر والتدريب والنتائج والتكلفة.",
+      "future_impact_en": "The milestone could intensify competition in ENT robotics, while broader adoption will hinge on access, training, outcomes, and cost.",
+      "why_important_ar": "قد تفتح علامة CE الطريق أمام استخدام المنصة في أوروبا، لكن قيمتها السريرية ستعتمد على الأدلة الخاصة بكل إجراء وأدائها في الممارسة الواقعية.",
+      "why_important_en": "The CE mark may open a path to European use, but clinical value will depend on procedure-specific evidence and how the system performs in real-world practice.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "تطور تنظيمي مهم قد يمهد لدخول المنصة السوق الأوروبية، لكن أثره السريري والتوافر الفعلي غير واضحين.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية على علامة CE للاستخدام في جراحات الأنف والأذن والحنجرة. وتمثل هذه العلامة خطوة تنظيمية تتيح للشركة تسويق المنصة في السوق الأوروبية للاستخدام المحدد، وفق المتطلبات ذات الصلة.\n\nلكن من المهم التمييز بين هذه الخطوة وبين موافقة إدارة الغذاء والدواء الأمريكية؛ فالإعلان لا يشير إلى حصول المنصة على موافقة أمريكية. كما أن المعلومات المتاحة لا تحدد الإجراءات التي ستُستخدم فيها المنصة، أو موعد توافرها، أو نتائج سريرية تثبت فوائدها.\n\nبالنسبة إلى جراحي الأنف والأذن والحنجرة، لا يعني الخبر تغييراً فورياً في الممارسة. وستتوقف أهمية المنصة على الأدلة السريرية، وسهولة دمجها في سير العمل، ومتطلبات التدريب، والتكلفة. وقد يزيد هذا التطور المنافسة في مجال الروبوتات الجراحية، لكن الحكم على أثره العملي سيحتاج إلى بيانات وتجربة استخدام أوسع.",
+      "mcq": []
+    }
+  ]
+}
