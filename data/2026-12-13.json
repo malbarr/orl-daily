@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:20:53Z",
+  "articles": [
+    {
+      "pmid": "43178963",
+      "title_ar": "Role of basophils in airway type 2 inflammation beyond the immunoglobulin E response.",
+      "title_en": "Role of basophils in airway type 2 inflammation beyond the immunoglobulin E response.",
+      "journal": "Clinical & translational immunology",
+      "pub_date": "2026",
+      "doi": "10.1002/cti2.70133",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43178963/",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cti2.70133",
+      "study_design": "Narrative review",
+      "summary_ar": "تستعرض المقالة دور basophils في type 2 inflammation في airway diseases، بما فيها asthma وallergic rhinitis وchronic rhinosinusitis with nasal polyps. وتوضح أن basophils قد تُفعّل بآليات مستقلة عن IgE، ومن بينها إشارات IL-3 وIL-33. قد تؤدي هذه الإشارات إلى degranulation وإطلاق histamine، أو إلى إنتاج مستمر للسيتوكينات وتعديل الاستجابة المناعية، بما يسهم في chronic inflammation وtissue remodelling واستمرار المرض. وتناقش المقالة القيمة المحتملة لـ basophil activation tests وsurface markers في التشخيص وتحديد endotypes ومتابعة الاستجابة العلاجية. وقد أظهرت basophil activation tests specificity بين 88.9% و100% لتشخيص allergic rhinitis في مجموعات ومحفزات مختلفة. وتشير الأدلة السريرية إلى أن biologics المؤثرة في type 2 inflammation قد تثبط basophils مباشرة أو بصورة غير مباشرة، لكن هذه المراجعة لا تقدم بيانات سريرية أصلية أو توصيات علاجية جديدة.",
+      "summary_en": "This review examines basophils in airway type 2 inflammation, including asthma, allergic rhinitis, and chronic rhinosinusitis with nasal polyps. It describes IgE-independent activation pathways, including signaling by IL-3 and IL-33. Basophil responses may include degranulation and histamine release, sustained cytokine production, and immunomodulation that contribute to chronic inflammation, tissue remodeling, and disease persistence. The authors discuss potential clinical uses of basophil activation tests and surface markers for diagnosis, endotyping, and monitoring treatment response. Reported basophil activation test specificity for allergic rhinitis ranges from 88.9% to 100% across different phenotypes and allergen triggers. The review also notes that biologics targeting type 2 inflammation may inhibit basophils directly or indirectly, while emphasizing that it provides no original clinical data or new treatment recommendations.",
+      "practice_change_ar": "لا تغيّر هذه المراجعة الممارسة اليوم، لكنها تدعم متابعة الأدلة قبل اعتماد basophil assays لاتخاذ قرارات التشخيص أو العلاج.",
+      "practice_change_en": "This review does not change practice today, but supports following the evidence before using basophil assays to guide diagnosis or treatment.",
+      "future_impact_ar": "قد تساعد دراسات التحقق السريري في تحديد ما إذا كانت basophil assays ستُحسن endotyping ومتابعة الاستجابة لـ biologics في airway diseases.",
+      "future_impact_en": "Clinical validation studies may determine whether basophil assays improve endotyping and monitoring of biologic response in airway diseases.",
+      "why_important_ar": "توضح المقالة أن basophils قد تسهم في type 2 inflammation بآليات تتجاوز IgE، وتلخص إمكاناتها كـ biomarkers سريرية.",
+      "why_important_en": "The article highlights how basophils may contribute to type 2 inflammation beyond IgE and summarizes their potential as clinical biomarkers.",
+      "vs_previous_ar": "توسع المراجعة الفهم التقليدي الذي يربط تنشيط basophils أساسًا بـ IgE، لكنها لا تقدم إرشادات جديدة أو نتائج أصلية.",
+      "vs_previous_en": "The review broadens the traditional view of basophil activation as primarily IgE-mediated, but offers neither new guidelines nor original results.",
+      "stars": 3,
+      "stars_reason_ar": "هذه مراجعة سردية وليست دراسة سريرية أصلية، وتتناول موضوعًا مفيدًا لتخصص rhinology مع مؤشرات تشخيصية واعدة، لكن الأدلة الملخصة لا تغيّر الممارسة الحالية.",
+      "stars_reason_en": "This is a narrative review rather than an original clinical study. It offers useful rhinology-related insights and promising diagnostic markers, but the evidence summarized does not change current practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تجمع آليات تنشيط basophils المستقلة عن IgE مع القيمة المحتملة للاختبارات والارتباط بـ biologics، مع ضرورة تقييم قوة الأدلة السريرية.",
+      "jc_reason_en": "It merits discussion because it links IgE-independent basophil activation mechanisms with potential assay applications and biologic effects, while prompting appraisal of the underlying clinical evidence.",
+      "watch": true,
+      "watch_detail_ar": "تستحق basophil activation tests المتابعة بوصفها تقنية تشخيصية محتملة لـ allergic rhinitis ومتابعة الاستجابة، إلى حين تأكيد فائدتها سريريًا.",
+      "watch_detail_en": "Basophil activation tests are worth tracking as a potential technology for diagnosing allergic rhinitis and monitoring response, pending confirmation of clinical utility.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية موحدة تقارن أداء basophil assays بين endotypes مختلفة وتتحقق من قدرتها على تحسين قرارات العلاج ومتابعة الاستجابة لـ biologics.",
+      "research_gap_en": "Prospective standardized studies are needed to compare basophil assay performance across endotypes and determine whether these tests improve treatment decisions and biologic-response monitoring.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه المراجعة دور basophils في type 2 inflammation ضمن أمراض مجرى الهواء، مع صلة واضحة بتخصص rhinology، خصوصًا allergic rhinitis وchronic rhinosinusitis with nasal polyps. الفكرة الأساسية هي أن دور basophils لا يقتصر على الاستجابة المرتبطة بـ IgE. إذ يمكن أن تنشط أيضًا بفعل إشارات مثل IL-3 وIL-33. وقد ينتج عن ذلك degranulation وإطلاق histamine، أو إنتاج مستمر للسيتوكينات وتعديل للاستجابة المناعية. وترتبط هذه التأثيرات المحتملة باستمرار chronic inflammation وtissue remodelling.\n\nومن الناحية السريرية، تناقش المقالة basophil activation tests وsurface markers بوصفها أدوات محتملة للتشخيص وتحديد endotypes ومتابعة الاستجابة للعلاج. وتذكر أن specificity لاختبارات basophil activation في allergic rhinitis تراوحت بين 88.9% و100% عبر مجموعات ومحفزات مختلفة. كما تلخص أدلة تشير إلى أن biologics التي تستهدف type 2 inflammation قد تثبط basophils بصورة مباشرة أو غير مباشرة.\n\nلكن هذه المقالة مراجعة، وليست دراسة سريرية أصلية، ولذلك لا تثبت أن استخدام هذه الاختبارات يحسن النتائج أو يغيّر قرارات العلاج. كما لا تقدم توصيات جديدة للممارسة اليومية. تقييمنا هو ثلاث نجوم وثقة متوسطة: موضوعها مهم ومفيد، لكن أثره الحالي معرفي أكثر من كونه تغييرًا للممارسة. لذلك تصلح للنقاش في journal club، خصوصًا لمراجعة جودة الدراسات التي تدعم الأرقام المذكورة ومدى قابليتها للتطبيق على المرضى. الفجوة البحثية الأهم هي الحاجة إلى دراسات مستقبلية موحدة تتحقق من أداء هذه الاختبارات عبر endotypes مختلفة، وتبين إن كانت ستساعد فعلًا في اختيار العلاج أو متابعة الاستجابة لـ biologics. سنراقب تطور basophil activation tests كتقنية محتملة، دون اعتمادها حاليًا كبديل عن التقييم السريري المعتاد.",
+      "audio_script_en": "This review examines basophils in airway type 2 inflammation, with particular relevance to rhinology and conditions such as allergic rhinitis and chronic rhinosinusitis with nasal polyps. Its central message is that basophil activity is not limited to IgE-mediated responses. Basophils may also be activated by signals such as IL-3 and IL-33. These pathways can lead to degranulation and histamine release, as well as sustained cytokine production and immunomodulation. These effects may contribute to persistent chronic inflammation and tissue remodeling.\n\nClinically, the authors discuss basophil activation tests and surface markers as possible tools for diagnosis, endotyping, and treatment-response monitoring. They report specificity ranging from 88.9% to 100% for basophil activation tests in allergic rhinitis across different phenotypes and allergen triggers. The review also summarizes evidence that biologics targeting type 2 inflammation may inhibit basophils directly or indirectly.\n\nHowever, this is a review, not an original clinical study, and it does not establish that these assays improve outcomes or treatment decisions. It offers no new recommendations for routine practice. We rate it three stars with moderate confidence: the topic is useful and clinically relevant, but its immediate value is primarily educational rather than practice-changing. It is suitable for journal club, particularly to examine the quality and applicability of the evidence behind the reported diagnostic performance. The key research gap is the need for standardized prospective studies across different endotypes, including assessment of whether testing can guide treatment choices or biologic-response monitoring. Basophil activation tests are worth watching as an emerging diagnostic technology, but should not yet replace usual clinical assessment.",
+      "mcq": [
+        {
+          "q_ar": "ما الفكرة الرئيسية حول تنشيط basophils التي تبرزها المراجعة؟",
+          "q_en": "What central point about basophil activation does the review emphasize?",
+          "options_ar": [
+            "أ) يعتمد تنشيط basophils دائمًا على IgE",
+            "ب) يمكن أن يحدث تنشيط basophils بآليات مستقلة عن IgE",
+            "ج) لا تشارك basophils في type 2 inflammation",
+            "د) يقتصر دور basophils على إطلاق histamine"
+          ],
+          "options_en": [
+            "A) Basophil activation always depends on IgE",
+            "B) Basophils can be activated through IgE-independent mechanisms",
+            "C) Basophils do not participate in type 2 inflammation",
+            "D) Basophils only release histamine"
+          ],
+          "answer": 1,
+          "explanation_ar": "توضح المراجعة أن إشارات مثل IL-3 وIL-33 قد تنشط basophils بصورة مستقلة عن IgE.",
+          "explanation_en": "The review explains that signals such as IL-3 and IL-33 can activate basophils independently of IgE."
+        },
+        {
+          "q_ar": "ما مدى specificity المذكور لـ basophil activation tests في allergic rhinitis؟",
+          "q_en": "What specificity range is reported for basophil activation tests in allergic rhinitis?",
+          "options_ar": [
+            "أ) 50% إلى 65%",
+            "ب) 66% إلى 79%",
+            "ج) 80% إلى 87%",
+            "د) 88.9% إلى 100%"
+          ],
+          "options_en": [
+            "A) 50% to 65%",
+            "B) 66% to 79%",
+            "C) 80% to 87%",
+            "D) 88.9% to 100%"
+          ],
+          "answer": 3,
+          "explanation_ar": "تذكر المراجعة specificity بين 88.9% و100% عبر مجموعات ومحفزات allergen مختلفة.",
+          "explanation_en": "The review reports specificity from 88.9% to 100% across different phenotypes and allergen triggers."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر المقالة على الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about this article's effect on current practice?",
+          "options_ar": [
+            "أ) تفرض اعتماد basophil activation tests لكل المرضى",
+            "ب) تقدم تغييرًا فوريًا في علاج chronic rhinosinusitis with nasal polyps",
+            "ج) تقدم معرفة مفيدة، لكن لا تثبت تغييرًا مطلوبًا للممارسة",
+            "د) تثبت أن biologics لا تؤثر في basophils"
+          ],
+          "options_en": [
+            "A) It requires basophil activation testing for all patients",
+            "B) It mandates an immediate change in chronic rhinosinusitis with nasal polyps treatment",
+            "C) It provides useful knowledge but does not establish a required practice change",
+            "D) It proves that biologics do not affect basophils"
+          ],
+          "answer": 2,
+          "explanation_ar": "المقالة مراجعة تلخص آليات وأدلة واعدة، لكنها لا تقدم بيانات أصلية أو توصيات تغيّر الممارسة الحالية.",
+          "explanation_en": "The article reviews mechanisms and promising evidence but provides neither original data nor recommendations that change current practice."
+        }
+      ]
+    },
+    {
+      "pmid": "43173155",
+      "title_ar": "Comparative Effectiveness of Nasal Packing and Septal Stabilization Techniques After Septoplasty.",
+      "title_en": "Comparative Effectiveness of Nasal Packing and Septal Stabilization Techniques After Septoplasty.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-11",
+      "doi": "10.1002/lary.71104",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43173155/",
+      "pdf_url": null,
+      "study_design": "Network meta-analysis of 87 studies, 9,773 patients",
+      "summary_ar": "قارنت هذه network meta-analysis بين 87 دراسة شملت 9,773 مريضًا لتقييم تقنيات التثبيت بعد septoplasty. شملت الخيارات non-absorbable packing وabsorbable packing وsplint/clip/retainer وtrans-septal suturing وfibrin glue وتقنيات أخرى، مع تقييم bleeding وhealing-related وpatient-centered outcomes. ارتبطت عدة بدائل بانخفاض postoperative pain مقارنةً بـ non-absorbable packing؛ كما انخفض headache وsleep disturbance مع trans-septal suturing، وانخفض sleep disturbance مع splint-based stabilization. أظهرت absorbable packing وsplints/retainers نتائج مواتية لـ clinically significant bleeding، بينما كان fibrin glue مواتيًا لـ overall bleeding. انخفضت synechia/adhesion مع splints/retainers وtrans-septal suturing، ولم يظهر تفوق واضح لأي تقنية في septal perforation. كانت تقديرات hematoma غير مؤكدة بسبب قلة الأحداث، كما أشارت prediction intervals إلى تفاوت النتائج بين البيئات؛ لذلك تدعم النتائج النظر في airway-preserving stabilization دون إثبات ضرورة تغيير الممارسة بصورة قاطعة.",
+      "summary_en": "This network meta-analysis included 87 studies and 9,773 patients evaluating stabilization strategies after septoplasty.\nInterventions included packing, splints/retainers, trans-septal suturing, fibrin glue, and other approaches.\nSeveral alternatives to non-absorbable packing were associated with less postoperative pain.\nTrans-septal suturing reduced headache and sleep disturbance; splint-based stabilization reduced sleep disturbance.\nAbsorbable packing and splints/retainers had favorable profiles for clinically significant bleeding, while fibrin glue favored overall bleeding.\nSynechia/adhesion was reduced with splints/retainers and trans-septal suturing, but no approach clearly reduced septal perforation.\nSparse hematoma events and variable prediction intervals limit certainty and argue against a definitive practice-changing conclusion.",
+      "practice_change_ar": "يمكن للأطباء مناقشة airway-preserving stabilization مثل splints/retainers أو trans-septal suturing بدلًا من routine occlusive non-absorbable packing، مع مراعاة سياق المريض وعدم اعتبار النتائج حاسمة.",
+      "practice_change_en": "Clinicians can consider airway-preserving stabilization, such as splints/retainers or trans-septal suturing, instead of routine occlusive non-absorbable packing, while individualizing decisions because the evidence is not definitive.",
+      "future_impact_ar": "قد تساعد دراسات مقارنة مباشرة ذات نتائج موحدة على تحديد المرضى والتقنيات التي تحقق أفضل توازن بين comfort وbleeding prevention وhealing.",
+      "future_impact_en": "Direct comparative studies using standardized outcomes may clarify which patients and techniques best balance comfort, bleeding prevention, and healing.",
+      "why_important_ar": "تجمع الدراسة أدلة واسعة حول خيارات شائعة بعد septoplasty وتوضح أن تقليل discomfort قد لا يتطلب التضحية بالوقاية من بعض complications.",
+      "why_important_en": "The review synthesizes evidence on common post-septoplasty options and suggests that reducing discomfort need not compromise prevention of some complications.",
+      "vs_previous_ar": "تتجاوز الدراسة المقارنات المحدودة بين تقنيتين عبر network meta-analysis لعدة خيارات، لكنها لا تثبت تفوقًا شاملًا أو تلغي الحاجة إلى clinical judgment.",
+      "vs_previous_en": "Unlike comparisons limited to two techniques, this network meta-analysis evaluates multiple options, but it does not establish an overall winner or replace clinical judgment.",
+      "stars": 4,
+      "stars_reason_ar": "هذه network meta-analysis كبيرة ومنشورة في The Laryngoscope، ما يمنحها أساسًا قويًا وأهمية سريرية؛ لكنها تقدم معرفة مفيدة أكثر من كونها تغييرًا مؤكدًا للممارسة بسبب تفاوت النتائج وقلة أحداث بعض complications.",
+      "stars_reason_en": "This large network meta-analysis in The Laryngoscope has a strong evidence-design and journal foundation, but it is more useful than practice-changing because results vary and some complications were sparse.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش بسبب حجمها ومقارنتها بين خيارات متعددة، مع فرصة لمراجعة أثر prediction intervals وتفاوت الدراسات على تطبيق النتائج.",
+      "jc_reason_en": "It merits discussion because of its size and multi-intervention comparison, with useful debate about how prediction intervals and study heterogeneity affect application.",
+      "watch": true,
+      "watch_detail_ar": "يجدر متابعة splint/clip/retainer devices بوصفها خيارات airway-preserving قد تحسن comfort وتحد من بعض complications بعد septoplasty.",
+      "watch_detail_en": "Splint/clip/retainer devices merit tracking as airway-preserving options that may improve comfort and reduce some complications after septoplasty.",
+      "watch_type": "device",
+      "research_gap_ar": "تظل الحاجة قائمة إلى RCTs مباشرة تقارن التقنيات باستخدام تعريفات موحدة لـ bleeding وpain وhealing outcomes مع متابعة كافية.",
+      "research_gap_en": "Direct RCTs comparing techniques with standardized definitions of bleeding, pain, and healing outcomes and adequate follow-up remain needed.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه المقالة سؤالًا عمليًا شائعًا في rhinology: ما أفضل طريقة لتثبيت septum بعد septoplasty، وهل نحتاج فعلًا إلى routine occlusive non-absorbable packing؟ أجرى الباحثون network meta-analysis شملت 87 دراسة و9,773 مريضًا، وقارنوا non-absorbable packing وabsorbable packing وsplints أو retainers وtrans-septal suturing وfibrin glue وتقنيات أخرى.\n\nكانت أبرز النتائج أن عدة بدائل ارتبطت بانخفاض postoperative pain مقارنةً بـ non-absorbable packing. ارتبط trans-septal suturing بانخفاض headache وsleep disturbance، بينما ارتبطت splint-based stabilization بانخفاض sleep disturbance. وبالنسبة إلى bleeding، أظهرت absorbable packing وsplints/retainers نتائج مواتية لـ clinically significant bleeding، في حين كان fibrin glue مواتيًا لـ overall bleeding. كما انخفضت synechia/adhesion مع splints/retainers وtrans-septal suturing.\n\nلكن لا ينبغي تفسير النتائج على أنها تثبت وجود خيار واحد أفضل للجميع. لم يظهر تفوق واضح لأي تدخل في septal perforation، وكانت تقديرات hematoma غير مؤكدة بسبب قلة الأحداث. كذلك أشارت prediction intervals إلى تفاوت النتائج بين البيئات، ما يحد من اليقين عند نقل النتائج إلى مريض أو ممارسة بعينها.\n\nالخلاصة العملية هي أن airway-preserving stabilization، مثل splints/retainers أو trans-septal suturing، قد يوفر توازنًا مناسبًا بين comfort والوقاية من بعض complications. يمكن مناقشة هذه الخيارات بدلًا من routine occlusive non-absorbable packing، مع مراعاة عوامل المريض وخبرة الجراح. هذه دراسة قوية ومفيدة للنقاش في journal club، لكنها لا تبرر وحدها تغييرًا إلزاميًا في الممارسة. وتبقى الحاجة إلى RCTs مباشرة تستخدم تعريفات موحدة للـ bleeding وpain وhealing outcomes، وتتابع المرضى مدة كافية.",
+      "audio_script_en": "This article addresses a practical rhinology question: how should the septum be stabilized after septoplasty, and is routine occlusive non-absorbable packing necessary? The authors conducted a network meta-analysis of 87 studies involving 9,773 patients. They compared non-absorbable and absorbable packing, splints or retainers, trans-septal suturing, fibrin glue, and other approaches.\n\nSeveral alternatives to non-absorbable packing were associated with less postoperative pain. Trans-septal suturing was associated with lower headache and sleep disturbance, while splint-based stabilization was associated with lower sleep disturbance. For bleeding outcomes, absorbable packing and splints or retainers had favorable profiles for clinically significant bleeding, and fibrin glue had a favorable profile for overall bleeding. Synechia or adhesion was reduced with splints or retainers and trans-septal suturing.\n\nThese findings do not establish one best strategy for every patient. No intervention clearly reduced septal perforation, and hematoma estimates were uncertain because events were sparse. Prediction intervals also indicated considerable variation across settings, limiting how confidently results can be applied to an individual patient or practice.\n\nThe practical takeaway is that airway-preserving stabilization, including splints or retainers and trans-septal suturing, may offer a useful balance between comfort and prevention of some complications. Clinicians can consider these approaches instead of routine occlusive non-absorbable packing while individualizing decisions according to the patient and surgeon experience. This is a substantial and journal-club-worthy synthesis, but it does not by itself mandate a change in practice. Direct RCTs with standardized bleeding, pain, and healing outcomes and adequate follow-up are still needed.",
+      "mcq": [
+        {
+          "q_ar": "كم دراسة ومريضًا شملتهم network meta-analysis؟",
+          "q_en": "How many studies and patients were included in the network meta-analysis?",
+          "options_ar": [
+            "أ) 27 دراسة و1,200 مريض",
+            "ب) 87 دراسة و9,773 مريضًا",
+            "ج) 50 دراسة و5,000 مريض",
+            "د) 100 دراسة و12,000 مريض"
+          ],
+          "options_en": [
+            "A) 27 studies and 1,200 patients",
+            "B) 87 studies and 9,773 patients",
+            "C) 50 studies and 5,000 patients",
+            "D) 100 studies and 12,000 patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "شملت الدراسة 87 دراسة و9,773 مريضًا خضعوا لتقييم تقنيات التثبيت بعد septoplasty.",
+          "explanation_en": "The review included 87 studies and 9,773 patients evaluating stabilization after septoplasty."
+        },
+        {
+          "q_ar": "أي تدخلين ارتبطا بانخفاض synechia/adhesion؟",
+          "q_en": "Which interventions were associated with reduced synechia/adhesion?",
+          "options_ar": [
+            "أ) Non-absorbable packing وno stabilization",
+            "ب) Fibrin glue وnegative pressure drainage فقط",
+            "ج) Splints/retainers وtrans-septal suturing",
+            "د) كل التقنيات أظهرت النتائج نفسها"
+          ],
+          "options_en": [
+            "A) Non-absorbable packing and no stabilization",
+            "B) Fibrin glue and negative pressure drainage only",
+            "C) Splints/retainers and trans-septal suturing",
+            "D) All techniques showed the same results"
+          ],
+          "answer": 2,
+          "explanation_ar": "أشارت النتائج إلى انخفاض synechia/adhesion مع splints/retainers وtrans-septal suturing.",
+          "explanation_en": "The findings indicated reduced synechia/adhesion with splints/retainers and trans-septal suturing."
+        },
+        {
+          "q_ar": "ما أهم سبب لعدم اعتبار النتائج حاسمة لتغيير الممارسة؟",
+          "q_en": "What is a key reason the findings are not definitive enough to mandate a practice change?",
+          "options_ar": [
+            "أ) الدراسة اقتصرت على animal models",
+            "ب) لم تتضمن أي نتائج سريرية",
+            "ج) prediction intervals أظهرت تفاوتًا، وكانت بعض الأحداث نادرة",
+            "د) جميع الدراسات كانت case reports"
+          ],
+          "options_en": [
+            "A) The study was limited to animal models",
+            "B) It reported no clinical outcomes",
+            "C) Prediction intervals showed variability, and some events were sparse",
+            "D) All included studies were case reports"
+          ],
+          "answer": 2,
+          "explanation_ar": "تفاوت prediction intervals وقلة أحداث مثل hematoma يحدان من اليقين بشأن التطبيق العام.",
+          "explanation_en": "Variable prediction intervals and sparse events such as hematoma limit confidence in broad application."
+        }
+      ]
+    },
+    {
+      "pmid": "43167427",
+      "title_ar": "How strong is the evidence for robotic laryngectomy? An umbrella review of systematic reviews and meta-analyses of transoral robotic surgery for laryngeal cancer.",
+      "title_en": "How strong is the evidence for robotic laryngectomy? An umbrella review of systematic reviews and meta-analyses of transoral robotic surgery for laryngeal cancer.",
+      "journal": "Journal of robotic surgery",
+      "pub_date": "2026-Dec-11",
+      "doi": "10.1007/s11701-026-04210-x",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167427/",
+      "pdf_url": null,
+      "study_design": "Umbrella review of 11 systematic reviews and quantitative syntheses",
+      "summary_ar": "جمعت هذه umbrella review عدد 11 systematic review أو synthesis كميًا لدراسة نتائج transoral robotic surgery لعلاج laryngeal cancer، ونُشرت بين 2019 و2026. وفق AMSTAR 2، صُنّفت مراجعتان بمستوى ثقة متوسط، وخمس بمستوى منخفض، وأربع بمستوى منخفض جدًا. كان التداخل بين المراجعات مرتفعًا؛ إذ استندت المراجعات السبع الخاصة بـ supraglottic cancer إلى 29 دراسة أولية متميزة فقط، مع corrected covered area بلغ 39.1%. تراوحت معدلات 5-year overall survival بين 78.0% و80.2%، واقتربت local control من 90%؛ وبلغت postoperative bleeding نسبة 3.74% وairway complications نسبة 4.92%، بينما احتاج نحو خُمس المرضى إلى temporary tracheostomy. كانت البيانات المتعلقة بـ robotic glottic surgery وrobotic total laryngectomy محدودة وغير متسقة، وسُجل pooled fistula rate قدره 23.2% بعد total laryngectomy. يخلص المؤلفون إلى أن robotic supraglottic laryngectomy تبدو آمنة وذات نتائج oncologic مقبولة لدى مرضى مختارين، لكن certainty منخفضة إلى منخفضة جدًا، ولا تثبت تفوقها على الخيارات الأخرى.",
+      "summary_en": "This umbrella review synthesized 11 systematic reviews or quantitative syntheses of transoral robotic surgery for laryngeal cancer, published from 2019 to 2026.\nUsing AMSTAR 2, two reviews had moderate confidence, five low confidence, and four critically low confidence.\nOverlap was substantial: seven supraglottic reviews relied on only 29 distinct primary studies, with a corrected covered area of 39.1%.\nReported 5-year overall survival for supraglottic cancer was 78.0–80.2%, with local control near 90%; bleeding was 3.74% and airway complications 4.92%.\nAbout one in five patients received a temporary tracheostomy; evidence for robotic glottic surgery and total laryngectomy was sparse and inconsistent.\nThe review concludes that robotic supraglottic laryngectomy appears safe and oncologically sound in selected patients, but certainty is low to very low.",
+      "practice_change_ar": "لا تبرر النتائج تغيير الاختيار الجراحي اليوم؛ يمكن اعتبار TORS خيارًا لمرضى مختارين مع توضيح محدودية الأدلة ومناقشة البدائل.",
+      "practice_change_en": "These findings do not justify changing surgical selection today; TORS may be considered for selected patients while discussing the limited evidence and alternatives.",
+      "future_impact_ar": "قد تؤدي comparative prospective studies عالية الجودة إلى توضيح موضع robotic surgery مقارنةً بالعلاجات الجراحية الأخرى.",
+      "future_impact_en": "High-quality prospective comparative studies may clarify the role of robotic surgery relative to other surgical treatments.",
+      "why_important_ar": "توضح المقالة أن كثرة systematic reviews لا تعني قوة الأدلة، لأن كثيرًا منها يعيد تحليل مجموعة صغيرة ومتداخلة من الدراسات.",
+      "why_important_en": "The review shows that a large number of systematic reviews does not mean strong evidence when they repeatedly analyze a small, overlapping set of studies.",
+      "vs_previous_ar": "بدلًا من إضافة تقديرات مجمعة جديدة فقط، تقيّم هذه umbrella review موثوقية المراجعات وتكشف تداخل مصادرها ومحدودية الأدلة.",
+      "vs_previous_en": "Rather than simply adding another pooled estimate, this umbrella review assesses review quality and exposes overlap and limitations in the underlying evidence.",
+      "stars": 3,
+      "stars_reason_ar": "هذه umbrella review ذات تصميم قوي مبدئيًا، لكنها تكشف أن المراجعات المضمنة منخفضة الثقة ومتداخلة، وأن النتائج لا تغيّر الممارسة حاليًا؛ لذا تستحق القراءة دون أن تكون دليلًا حاسمًا.",
+      "stars_reason_en": "This umbrella review has a strong design in principle, but finds that the included reviews are low-confidence and highly overlapping; its findings are useful without being practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لنادي المجلات لأنها تتيح مناقشة جودة evidence synthesis، وAMSTAR 2، وتداخل الدراسات، وحدود الاستنتاجات بشأن TORS.",
+      "jc_reason_en": "Suitable for journal club discussion of evidence-synthesis quality, AMSTAR 2 appraisal, study overlap, and the limits of conclusions about TORS.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا تطور transoral robotic surgery في laryngeal cancer، مع التركيز على ما إذا كانت الدراسات المقارنة المستقبلية ستثبت فائدة سريرية تتجاوز النتائج الحالية لدى مرضى مختارين.",
+      "watch_detail_en": "Track the development of transoral robotic surgery for laryngeal cancer, particularly whether future comparative studies demonstrate clinical benefit beyond current outcomes in selected patients.",
+      "watch_type": "device",
+      "research_gap_ar": "هناك حاجة إلى prospective comparative studies كبيرة تسجل النتائج oncologic والوظيفية والمضاعفات، وتقلل الاعتماد على سلاسل الحالات الصغيرة المتداخلة.",
+      "research_gap_en": "Larger prospective comparative studies are needed to report oncologic and functional outcomes and complications, rather than relying on small, overlapping case series.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "في هذه المراجعة الجامعة، يسأل الباحثون سؤالًا مهمًا: ما مدى قوة الدليل على استخدام الجراحة الروبوتية عبر الفم لعلاج سرطان الحنجرة؟ جمعوا 11 systematic review وملخصًا كميًا نُشرت بين عامي 2019 و2026، ثم قيّموا موثوقيتها باستخدام AMSTAR 2.\n\nالنتيجة الأساسية هي أن وفرة المراجعات قد تعطي انطباعًا مضللًا عن قوة الدليل. فقد حصلت مراجعتان فقط على تقييم ثقة متوسط، بينما كان تقييم خمس منخفضًا وأربع منخفضًا جدًا. كما كان التداخل كبيرًا؛ إذ استندت سبع مراجعات عن supraglottic cancer إلى 29 دراسة أولية متميزة فقط.\n\nبالنسبة إلى supraglottic laryngectomy، تراوحت 5-year overall survival بين 78 و80.2%، واقتربت local control من 90%. بلغ postoperative bleeding نحو 3.74%، وairway complications نحو 4.92%، واحتاج قرابة مريض واحد من كل خمسة إلى temporary tracheostomy. تبدو النتائج مطمئنة لدى مرضى مختارين، لكنها لا تثبت تفوق الجراحة الروبوتية على البدائل.\n\nأما robotic glottic surgery وrobotic total laryngectomy، فالأعداد قليلة والنتائج غير متسقة. شملت بيانات total laryngectomy 37 مريضًا، وكان pooled fistula rate نحو 23.2%، وهو تقدير يجب تفسيره بحذر في ضوء صغر العينة.\n\nعمليًا، لا تدعم هذه المقالة تغيير اختيار العلاج اليوم. يمكن أن تبقى TORS خيارًا لمرضى مختارين، مع مناقشة عدم اليقين والبدائل. وأهم رسالة بحثية هي الحاجة إلى prospective comparative studies ذات جودة عالية، بدل إعادة تحليل السلاسل الصغيرة نفسها. هذه المقالة مناسبة لنادي المجلات لأنها تفرّق بوضوح بين كثرة المراجعات وقوة الدليل الحقيقي.",
+      "audio_script_en": "This umbrella review asks a practical question: how strong is the evidence for transoral robotic surgery in laryngeal cancer? The authors brought together 11 systematic reviews and quantitative syntheses published between 2019 and 2026, and assessed their reliability using AMSTAR 2.\n\nThe central message is that numerous reviews can create a misleading impression of a strong evidence base. Only two reviews received moderate confidence ratings; five were rated low and four critically low. Overlap was substantial: seven reviews of supraglottic cancer drew on just 29 distinct primary studies.\n\nFor supraglottic laryngectomy, reported 5-year overall survival ranged from 78 to 80.2%, and local control was close to 90%. Postoperative bleeding occurred in 3.74% and airway complications in 4.92%; approximately one in five patients received a temporary tracheostomy. These results appear reassuring for selected patients, but they do not establish that robotic surgery is superior to alternatives.\n\nThe evidence for robotic glottic surgery and robotic total laryngectomy is much thinner and inconsistent. The total-laryngectomy data included only 37 patients, with a pooled fistula rate of 23.2%—an estimate that needs cautious interpretation given the small sample.\n\nFor practice today, the review does not support changing treatment selection. TORS may remain an option for selected patients, with clear discussion of uncertainty and alternatives. The main research need is high-quality prospective comparative studies, not further re-analysis of the same small case series. This is a useful journal-club paper because it distinguishes the number of reviews from the strength of the underlying evidence.",
+      "mcq": [
+        {
+          "q_ar": "كم مراجعة شملتها umbrella review؟",
+          "q_en": "How many reviews were included in the umbrella review?",
+          "options_ar": [
+            "أ) 5",
+            "ب) 7",
+            "ج) 11",
+            "د) 29"
+          ],
+          "options_en": [
+            "A) 5",
+            "B) 7",
+            "C) 11",
+            "D) 29"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت المراجعة 11 systematic review أو synthesis كميًا.",
+          "explanation_en": "The umbrella review included 11 systematic reviews or quantitative syntheses."
+        },
+        {
+          "q_ar": "ما التقييم الأكثر شيوعًا لموثوقية المراجعات وفق AMSTAR 2؟",
+          "q_en": "What was the most common AMSTAR 2 confidence rating among the reviews?",
+          "options_ar": [
+            "أ) مرتفع",
+            "ب) متوسط",
+            "ج) منخفض",
+            "د) جميعها مرتفعة"
+          ],
+          "options_en": [
+            "A) High",
+            "B) Moderate",
+            "C) Low",
+            "D) All were high"
+          ],
+          "answer": 2,
+          "explanation_ar": "صُنّفت خمس مراجعات بأنها منخفضة الثقة وأربع بأنها منخفضة جدًا؛ وحصلت مراجعتان فقط على تقييم متوسط.",
+          "explanation_en": "Five reviews were rated low and four critically low; only two received a moderate rating."
+        },
+        {
+          "q_ar": "ما الاستنتاج العملي الأنسب من هذه المقالة؟",
+          "q_en": "What is the most appropriate clinical takeaway from this article?",
+          "options_ar": [
+            "أ) ينبغي اعتماد TORS لجميع حالات laryngeal cancer",
+            "ب) تثبت النتائج تفوق robotic total laryngectomy",
+            "ج) يمكن اعتبار TORS لمرضى مختارين، لكن الأدلة منخفضة اليقين ولا تبرر تغيير الممارسة",
+            "د) يجب إيقاف جميع robotic laryngeal procedures"
+          ],
+          "options_en": [
+            "A) TORS should be adopted for all laryngeal cancer cases",
+            "B) The findings establish the superiority of robotic total laryngectomy",
+            "C) TORS may be considered for selected patients, but low-certainty evidence does not justify changing practice",
+            "D) All robotic laryngeal procedures should be stopped"
+          ],
+          "answer": 2,
+          "explanation_ar": "تبدو نتائج robotic supraglottic laryngectomy مطمئنة لدى مرضى مختارين، لكن certainty منخفضة إلى منخفضة جدًا ولا تثبت التفوق.",
+          "explanation_en": "Robotic supraglottic laryngectomy appears reassuring in selected patients, but certainty is low to very low and superiority is unproven."
+        }
+      ]
+    },
+    {
+      "pmid": "43179967",
+      "title_ar": "Radiological and Surgical Evaluation of Anatomical Variations of the Frontal Recess and Their Impact on Endoscopic Management of Frontal Sinus Disease.",
+      "title_en": "Radiological and Surgical Evaluation of Anatomical Variations of the Frontal Recess and Their Impact on Endoscopic Management of Frontal Sinus Disease.",
+      "journal": "Acta otorrinolaringologica espanola",
+      "pub_date": "2026-Dec-12",
+      "doi": "10.1016/j.otoeng.2026.512430",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179967/",
+      "pdf_url": null,
+      "study_design": "Prospective interventional study, n=40 patients (80 frontal sinuses)",
+      "summary_ar": "شملت الدراسة prospective 40 مريضًا مصريًا مصابين بـ chronic frontal sinusitis، وخضعوا لـ preoperative multiplanar CT ثم endoscopic sinus surgery مع frontal recess dissection. وُجد agger nasi cell في 90% من الجوانب، وكانت الخلايا الصغيرة مرتبطة بصعوبة جراحية أكبر (p<0.001). ارتبط Type 1 uncinate attachment بسهولة الجراحة، بينما أظهرت Types 4 و6 معدلات صعوبة أعلى (p=0.003). لم ترتبط frontal cell Types 1 و2 بصعوبة، في حين ارتبط Type 3 وType 4 بصعوبة ملحوظة. كما ارتبط frontal sinus ostium الضيق (3 إلى أقل من 6 mm) بصعوبة في 66.7% من الحالات، مقارنةً بعدم تسجيل صعوبة مع ostia بقياس 9 mm أو أكثر. تدعم النتائج استخدام CT لتوقع صعوبة frontal recess dissection، لكن ارتباطات المتغيرات النادرة تستند إلى أعداد قليلة وتحتاج إلى تأكيد.",
+      "summary_en": "This prospective study included 40 patients with chronic frontal sinusitis (80 frontal sinuses) who underwent multiplanar preoperative CT followed by endoscopic sinus surgery and frontal recess dissection.\nAn agger nasi cell was present on 90% of sides; small cells were associated with greater surgical difficulty (p<0.001).\nType 1 uncinate attachment was associated with easier surgery, while Types 4 and 6 had higher difficulty rates (p=0.003).\nFrontal cell Types 1 and 2 were not associated with difficult surgery, whereas Types 3 and 4 were associated with substantial difficulty.\nA narrow frontal sinus ostium (3 to <6 mm) was associated with difficulty in 66.7% of cases, compared with 0% for ostia ≥9 mm.\nThe findings support CT-based anticipation of surgical difficulty, but associations involving infrequent variants require confirmation.",
+      "practice_change_ar": "عمليًا، ينبغي مراجعة multiplanar CT قبل frontal recess dissection لتحديد المتغيرات التشريحية وتوقع الصعوبة، دون اعتبار هذه النتائج دليلًا كافيًا لتغيير التقنية الجراحية.",
+      "practice_change_en": "In practice, review multiplanar CT before frontal recess dissection to identify anatomical variants and anticipate difficulty, without treating these findings as sufficient evidence to change surgical technique.",
+      "future_impact_ar": "قد تساعد دراسات أكبر ومتعددة المراكز على التحقق من هذه الارتباطات وتطوير أدوات موثوقة لتقدير صعوبة frontal sinus surgery قبل العملية.",
+      "future_impact_en": "Larger, multicenter studies could validate these associations and support reliable preoperative tools for estimating difficulty in frontal sinus surgery.",
+      "why_important_ar": "تربط الدراسة بين سمات CT محددة وصعوبة frontal recess dissection، ما قد يحسن الاستعداد الجراحي وتوقع الحالات المعقدة.",
+      "why_important_en": "The study links specific CT features with frontal recess dissection difficulty, potentially improving surgical preparation and anticipation of challenging cases.",
+      "vs_previous_ar": "تضيف الدراسة ارتباطات سريرية محلية بين سمات frontal recess على CT ودرجة الصعوبة الجراحية، لكنها لا تثبت تفوقًا على الإرشادات أو المعرفة التشريحية السابقة.",
+      "vs_previous_en": "The study adds local clinical correlations between CT features of the frontal recess and surgical difficulty, but does not establish superiority over existing guidance or anatomical knowledge.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective على 40 مريضًا تقدم معرفة مفيدة للتخطيط قبل الجراحة، لكن حجمها محدود، ولا توجد مجموعة مقارنة أو تحقق خارجي، لذا لا تغيّر الممارسة وحدها.",
+      "stars_reason_en": "This prospective study of 40 patients offers useful preoperative planning information, but its small sample, lack of a comparison group, and absence of external validation mean it does not change practice on its own.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion of CT-based planning for frontal sinus surgery, including the sample size, definition of surgical difficulty, and interpretation of findings for rare variants.",
+      "watch": true,
+      "watch_detail_ar": "راقب استخدام multiplanar CT كوسيلة لتخطيط frontal recess؛ فالدراسة تشير إلى ارتباطه بتوقع الصعوبة، لكنها لا تختبر تقنية تصوير جديدة.",
+      "watch_detail_en": "Track the use of multiplanar CT for frontal recess road-mapping; the study suggests it may help anticipate difficulty but does not evaluate a novel imaging technology.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسة أكبر متعددة المراكز، مع تعريف موحد للصعوبة الجراحية وتقييم موثوقية قراءة CT والتحقق من النتائج لدى جراحين ومجموعات مرضى مختلفة.",
+      "research_gap_en": "A larger multicenter study is needed, using standardized surgical-difficulty criteria and assessing CT-reading reliability, with validation across surgeons and patient populations.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن العلاقة بين تشريح frontal recess على التصوير المقطعي وصعوبة الجراحة بالمنظار لعلاج chronic frontal sinusitis. كانت الدراسة prospective وشملت 40 مريضًا، أي 80 frontal sinus، في مستشفى جامعي بمصر. أجرى الباحثون multiplanar CT قبل العملية، ثم frontal recess dissection، وسجلوا درجة سهولة الجراحة على مقياس من عشر نقاط.\n\nكان agger nasi cell موجودًا في 90% من الجوانب. ارتبطت الخلايا الصغيرة بصعوبة أكبر، بينما كانت الخلايا متوسطة الحجم هي الأكثر شيوعًا. ارتبط Type 1 uncinate attachment بسهولة الجراحة، في حين سجلت Types 4 و6 صعوبة أكثر. وبالنسبة إلى frontoethmoidal cells، لم تُسجل صعوبة مع Types 1 و2، لكن Types 3 و4 ارتبطت بصعوبة ملحوظة. كذلك كان frontal sinus ostium بقياس 3 إلى أقل من 6 millimeters مرتبطًا بصعوبة في نحو ثلثي الحالات، مقارنةً بصفر صعوبة عندما بلغ القياس 9 millimeters أو أكثر.\n\nما أهمية ذلك؟ تذكّرنا النتائج بأن مراجعة CT قبل العملية قد تساعد الجراح على تحديد التشريح وتوقع الحالات التي تتطلب تخطيطًا أدق. لكنها لا تبرر بمفردها تغيير التقنية أو اعتبار أي متغير تشريحي مانعًا للجراحة. الدراسة صغيرة، ومن المرجح أن بعض الارتباطات، خصوصًا للمتغيرات الأقل شيوعًا، تعتمد على أعداد محدودة. كما لا يوجد تحقق خارجي أو مقارنة بين استراتيجيات جراحية مختلفة.\n\nالخلاصة العملية: استخدموا multiplanar CT كخريطة تشريحية قبل frontal recess dissection، مع تفسير النتائج ضمن خبرة الجراح والسياق السريري. نحتاج إلى دراسات أكبر متعددة المراكز، بتعريف موحد للصعوبة وتقييم موثوقية قراءات CT، قبل تحويل هذه المؤشرات إلى نموذج تنبؤي معتمد.",
+      "audio_script_en": "Today’s paper examines whether CT anatomy of the frontal recess is associated with difficulty during endoscopic surgery for chronic frontal sinusitis. This prospective study included 40 patients, representing 80 frontal sinuses, at a university hospital in Egypt. Patients underwent multiplanar CT before surgery, followed by frontal recess dissection. The investigators graded surgical ease on a ten-point scale.\n\nAn agger nasi cell was present on 90% of sides. Small cells were associated with greater difficulty, while medium-sized cells were most common. Type 1 uncinate attachment was associated with easier surgery; Types 4 and 6 had higher rates of difficulty. For frontoethmoidal cells, Types 1 and 2 were not associated with difficult surgery, while Types 3 and 4 were associated with substantial difficulty. A frontal sinus ostium measuring 3 to less than 6 millimeters was associated with difficulty in about two-thirds of cases, compared with no difficult cases when the ostium measured 9 millimeters or more.\n\nWhy does this matter? The findings reinforce the value of reviewing CT before surgery to map anatomy and anticipate cases that may require more careful planning. However, they do not independently justify changing surgical technique or treating a particular anatomical variant as a contraindication. The study is small, and some associations—especially those involving less frequent variants—may rely on very few cases. There was also no external validation or comparison of different surgical strategies.\n\nThe practical takeaway is to use multiplanar CT as an anatomical road map before frontal recess dissection, while interpreting it alongside surgical experience and the clinical context. Larger multicenter studies, with standardized definitions of difficulty and assessment of CT-reading reliability, are needed before these features can form a validated predictive model.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة الجوانب التي وُجد فيها agger nasi cell في الدراسة؟",
+          "q_en": "What proportion of sides had an agger nasi cell in this study?",
+          "options_ar": [
+            "أ) 50%",
+            "ب) 63.8%",
+            "ج) 90%",
+            "د) 100%"
+          ],
+          "options_en": [
+            "A) 50%",
+            "B) 63.8%",
+            "C) 90%",
+            "D) 100%"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان agger nasi cell موجودًا في 90% من الجوانب التي خضعت للتقييم.",
+          "explanation_en": "An agger nasi cell was present on 90% of the evaluated sides."
+        },
+        {
+          "q_ar": "أي قياس لـ frontal sinus ostium ارتبط بأعلى نسبة صعوبة جراحية ضمن البيانات المذكورة؟",
+          "q_en": "Which frontal sinus ostium measurement was associated with the highest reported rate of surgical difficulty?",
+          "options_ar": [
+            "أ) 3 إلى أقل من 6 mm",
+            "ب) 6 إلى أقل من 9 mm",
+            "ج) 9 mm أو أكثر",
+            "د) لم يرتبط القياس بالصعوبة"
+          ],
+          "options_en": [
+            "A) 3 to <6 mm",
+            "B) 6 to <9 mm",
+            "C) ≥9 mm",
+            "D) Ostium size was not associated with difficulty"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط القياس من 3 إلى أقل من 6 mm بصعوبة أو صعوبة شديدة في 66.7% من الحالات.",
+          "explanation_en": "An ostium measuring 3 to less than 6 mm was associated with difficult or very difficult surgery in 66.7% of cases."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب لقوة الدليل الذي تقدمه هذه الدراسة؟",
+          "q_en": "What is the most appropriate interpretation of the strength of evidence from this study?",
+          "options_ar": [
+            "أ) دليل حاسم يفرض تغيير التقنية الجراحية",
+            "ب) معرفة مفيدة للتخطيط، مع حاجة إلى تحقق أكبر",
+            "ج) لا توجد أي صلة سريرية بنتائج الدراسة",
+            "د) تجربة عشوائية تثبت السببية"
+          ],
+          "options_en": [
+            "A) Definitive evidence requiring a change in surgical technique",
+            "B) Useful planning information that requires further validation",
+            "C) The findings have no clinical relevance",
+            "D) A randomized trial proving causation"
+          ],
+          "answer": 1,
+          "explanation_ar": "الدراسة prospective ومفيدة للتخطيط، لكنها شملت 40 مريضًا فقط ولا تثبت السببية أو تعمم ارتباطات المتغيرات النادرة.",
+          "explanation_en": "The prospective study may inform planning, but it included only 40 patients and cannot establish causation or robustly generalize findings for rare variants."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026121301",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-13",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز عن تعاون يركز على حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ولا يوضح العنوان المنتجات المعنية أو النطاق التقني أو موعد الإطلاق أو الشروط التجارية. ولا تتضمن المعلومات المتاحة إعلانًا عن استحواذ أو قرار تنظيمي أو بيانات عن النتائج السريرية.",
+      "summary_en": "Medtronic and Karl Storz announced a collaboration focused on integrated surgical solutions for ear, nose, and throat care. The headline does not specify the products, technical scope, launch timing, or commercial terms. No acquisition, regulatory decision, or clinical-outcome data is reported in the available information.",
+      "practice_change_ar": "قد تتاح لجراحي الأنف والأذن والحنجرة مستقبلًا أدوات جراحية أكثر تكاملًا، لكن الإعلان وحده لا يثبت حدوث تغيير قريب في الممارسة السريرية.",
+      "practice_change_en": "ENT surgeons may eventually have access to more integrated surgical tools, but the announcement alone does not establish a near-term change in clinical practice.",
+      "future_impact_ar": "قد يشير هذا التعاون إلى توجه أوسع نحو حلول مترابطة لغرف عمليات الأنف والأذن والحنجرة، رهنًا بتوافر تفاصيل المنتجات وإمكانية الحصول عليها والأدلة الداعمة.",
+      "future_impact_en": "The collaboration could signal a broader move toward connected ENT operating-room solutions, pending details about products, availability, and evidence.",
+      "why_important_ar": "قد يسهم تكامل تقنيات الشركتين في تبسيط سير العمل باستخدام المعدات، لكن أي فائدة سريرية لا تزال بحاجة إلى إثبات.",
+      "why_important_en": "Closer integration between surgical technology companies could streamline equipment workflows, although any clinical benefit remains to be demonstrated.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يهم اختيار المعدات مستقبلًا، لكن التفاصيل والأثر السريري غير واضحين.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم قطاع جراحة الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز عن تعاون يركز على تطوير حلول جراحية متكاملة. وقد يفتح هذا التعاون المجال أمام تنسيق أفضل بين التقنيات والمعدات المستخدمة داخل غرفة العمليات. لكن المعلومات المنشورة في العنوان لا تحدد المنتجات التي يشملها الاتفاق، ولا موعد طرحها أو شروطها التجارية. كما لا توجد في المعلومات المتاحة بيانات عن نتائج سريرية أو قرار تنظيمي جديد. لذلك، لا ينبغي اعتبار الإعلان سببًا لتغيير الممارسة الحالية في الوقت الراهن. ما يستحق المتابعة هو تفاصيل المنتجات، ومدى توافقها مع الأنظمة الموجودة، وتوافرها، وأي أدلة تثبت أنها تحسن سير العمل أو نتائج المرضى.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121302",
+      "title_ar": "شركات رائدة في مجال الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-13",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "يُقدَّم الخبر بوصفه استعراضًا لشركات رائدة تقود الابتكار في تقنيات طب الأنف والأذن والحنجرة. ولا يحدد الوصف المتاح أسماء الشركات أو المنتجات أو التطورات التي يناقشها المقال. كما لا يورد تفاصيل عن عمليات استحواذ أو قرارات تنظيمية أو أدلة سريرية أو نتائج مالية.",
+      "summary_en": "The item is presented as an overview of leading companies driving innovation in ENT medical technology. The available description does not identify the companies, products, or specific developments discussed. It also provides no details about acquisitions, regulatory decisions, clinical evidence, or financial results.",
+      "practice_change_ar": "لا يمكن استنتاج تغيير فوري في الممارسة السريرية، إذ لا يحدد الخبر المتاح تقنيات بعينها أو أدلة داعمة لها.",
+      "practice_change_en": "No immediate change to clinical practice can be inferred because the available item does not identify specific technologies or evidence.",
+      "future_impact_ar": "قد يسهم الاتجاه الأوسع نحو الابتكار في التكنولوجيا الطبية في تشكيل سوق الأنف والأذن والحنجرة، لكن تبعاته ستعتمد على المنتجات والأدلة والتطورات التنظيمية المحددة.",
+      "future_impact_en": "The broader trend toward medical technology innovation may shape the ENT market, but its implications will depend on the specific products, evidence, and regulatory developments involved.",
+      "why_important_ar": "قد تؤثر تطورات تقنيات الأنف والأذن والحنجرة في خيارات التشخيص والعلاج مستقبلًا، لكن وصف المصدر لا يقدم أثرًا سريريًا محددًا يمكن تقييمه.",
+      "why_important_en": "ENT technology developments may affect future diagnostic and treatment options, but the source description provides no specific clinical impact to assess.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة لغياب تفاصيل عن شركات أو منتجات أو نتائج سريرية محددة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول عنوان الخبر شركات رائدة يُقال إنها تقود الابتكار في التكنولوجيا الطبية بمجال الأنف والأذن والحنجرة. لكن الوصف المتاح لا يذكر أسماء هذه الشركات، ولا يحدد الأجهزة أو التقنيات التي يعرضها المقال. كذلك لا توجد معلومات عن نتائج سريرية، أو موافقات تنظيمية، أو صفقات تجارية، ولذلك لا يمكن استخلاص أثر مباشر على قرارات الأطباء أو على رعاية المرضى. من حيث المبدأ، قد تفتح التقنيات الجديدة فرصًا لتحسين التشخيص والعلاج، إلا أن تقييم أي منتج يتطلب معرفة الأدلة السريرية، ومدى سلامته وفعاليته، وتوافره، وتكلفته. بناءً على المعلومات المتاحة، لا يوجد ما يبرر تغييرًا فوريًا في الممارسة. يُصنَّف الخبر بأهمية منخفضة للأطباء إلى أن تتوفر تفاصيل محددة عن الشركات والتقنيات والبيانات الداعمة.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121303",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Receives CE Mark for Stealth AXiS ENT Surgery Robot Platform",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-13",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة للاستخدام في جراحات الأنف والأذن والحنجرة، وفقاً لموقع MassDevice. وتتيح العلامة تسويق المنصة في الاتحاد الأوروبي، مع الالتزام بالمتطلبات المعمول بها. ولم يحدد التقرير الإجراءات الجراحية أو الأسواق الأوروبية التي ستبدأ باستخدام النظام، كما لم يقدم بيانات عن النتائج السريرية. ويمثل الإعلان إنجازاً تنظيمياً وتجارياً، لكنه لا يشكل بحد ذاته دليلاً على تحسن نتائج المرضى.",
+      "summary_en": "Medtronic has received CE mark for its Stealth AXiS robot platform for use in ENT surgery, according to MassDevice. The mark enables the platform to be marketed in the European Union, subject to applicable requirements. The report does not specify which procedures or European markets will be the first to use the system, nor does it provide clinical outcome data. The announcement is a regulatory and commercial milestone, not evidence by itself of improved patient outcomes.",
+      "practice_change_ar": "قد تتاح لجراحي الأنف والأذن والحنجرة في أوروبا منصة روبوتية إضافية، لكن فائدتها لكل ممارسة ستعتمد على توافرها والتدريب عليها والأدلة الخاصة بإجراءات معينة.",
+      "practice_change_en": "ENT surgeons in Europe may gain access to another robotic platform, but its relevance to individual practices will depend on availability, training, and evidence for specific procedures.",
+      "future_impact_ar": "قد يؤثر انتشار المنصة والخبرة السريرية المنشورة بها في كيفية دمج التقنيات الروبوتية في جراحات الأنف والأذن والحنجرة بأوروبا.",
+      "future_impact_en": "The platform’s uptake and published clinical experience may shape how robotic technology is incorporated into ENT surgery in Europe.",
+      "why_important_ar": "تمثل علامة CE خطوة مهمة نحو الاستخدام السريري في أوروبا، فيما يلزم توفر أدلة مقارنة لتحديد القيمة العملية والسريرية للمنصة.",
+      "why_important_en": "The CE mark is an important step toward European clinical use, while comparative evidence will be needed to establish the platform’s practical and clinical value.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي وتجاري مهم بشأن منصة روبوتية جديدة، لكن أثرها السريري لم يتضح بعد.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم جراحي الأنف والأذن والحنجرة، حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة لجراحات هذا التخصص، بحسب موقع MassDevice. وتمثل علامة CE خطوة تنظيمية تتيح تسويق المنصة في الاتحاد الأوروبي، مع مراعاة المتطلبات المعمول بها. لكن الخبر لا يحدد الإجراءات التي ستُستخدم فيها المنصة أولاً، ولا الأسواق التي ستبدأ بتطبيقها، كما لا يعرض بيانات عن النتائج السريرية. لذلك ينبغي النظر إلى الإعلان بوصفه milestone تنظيمياً وتجارياً، وليس دليلاً مستقلاً على أن التقنية تحسن النتائج أو تتفوق على الأساليب القائمة. بالنسبة إلى الجراحين، قد يعني ذلك خياراً تقنياً إضافياً في أوروبا مستقبلاً، لكن أثره على الممارسة سيتوقف على التوافر والتدريب والأدلة المنشورة لكل إجراء. وستكون متابعة الاستخدام الفعلي والدراسات السريرية مهمة لتقييم قيمة المنصة للمرضى والفرق الجراحية.",
+      "mcq": []
+    }
+  ]
+}
