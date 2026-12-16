@@ -1,0 +1,1079 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T14:18:34Z",
+  "articles": [
+    {
+      "pmid": "43188881",
+      "title_ar": "Costal Cartilage Ossification Analyzed on Computed Tomography Scans: A Study of 1800 Patients to Inform Surgical Planning for Graft Harvest in Rhinoplasty.",
+      "title_en": "Costal Cartilage Ossification Analyzed on Computed Tomography Scans: A Study of 1800 Patients to Inform Surgical Planning for Graft Harvest in Rhinoplasty.",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "pub_date": "2026-Dec-14",
+      "doi": "10.1177/26893614261514921",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43188881/",
+      "pdf_url": null,
+      "study_design": "Retrospective CT study n=1800",
+      "summary_ar": "راجعت هذه الدراسة retrospectively صور thoracic CT لدى 1800 مريضًا، لتقييم ossification في costal cartilages من الرابع إلى السابع واختيار graft مناسب لـ septorhinoplasty. عُرّف ossification بأنه opacity تتجاوز 150 HUs، وقُيّمت 7200 costal cartilages باستخدام ossification score وgraft suitability score يعتمد على وجود مقطع غير متكلس بطول ≥30 mm. بلغت prevalence of ossification نحو 72.4% لدى النساء و75.7% لدى الرجال، دون فرق statistically significant بين الجنسين (p=0.11). ازدادت ossification بوضوح مع العمر، مع adjusted odds ratio قدره 2.7 لكل decade (p<0.001)، لكنها ظلت متفاوتة بين الأفراد في كل فئة عمرية. كان seventh costal cartilage الأكثر suitability، بينما كان fourth الأقل suitability. تشير النتائج إلى أن تقييم thoracic CT للمقطع غير المتكلس، بدل الاعتماد على العمر وحده، قد يساعد في تحديد توافر graft قبل الجراحة.",
+      "summary_en": "This retrospective study reviewed thoracic CT scans from 1,800 patients to assess ossification of the fourth through seventh costal cartilages and identify potential grafts for septorhinoplasty. Ossification was defined as opacity greater than 150 HUs; 7,200 cartilages were scored, with graft suitability based on a nonossified segment at least 30 mm long. Ossification prevalence was 72.4% in women and 75.7% in men, with no statistically significant sex difference (p=0.11). Ossification increased substantially with age, with an adjusted odds ratio of 2.7 per decade (p<0.001), but varied among individuals in every age group. The seventh cartilage had the highest suitability and the fourth the lowest. The findings suggest that assessing an adequate nonossified segment on preoperative thoracic CT may be more informative than relying on age alone.",
+      "practice_change_ar": "عند توفر thoracic CT قبل septorhinoplasty، يمكن تقييم طول المقطع غير المتكلس في costal cartilage بدل استبعاد المرضى اعتمادًا على العمر وحده.",
+      "practice_change_en": "When preoperative thoracic CT is available for septorhinoplasty, assess the length of the nonossified costal cartilage segment rather than excluding patients based on age alone.",
+      "future_impact_ar": "قد تدعم هذه النتائج تطوير معايير CT موحدة للتنبؤ بتوافر costal cartilage graft، إذا جرى التحقق منها مقابل نتائج harvest والجراحة.",
+      "future_impact_en": "These findings may support standardized CT criteria for predicting costal cartilage graft availability if validated against harvest and surgical outcomes.",
+      "why_important_ar": "توضح الدراسة أن العمر لا يتنبأ وحده بإمكانية الحصول على costal cartilage graft، وأن التباين الفردي قد يبرر التقييم المباشر بالتصوير.",
+      "why_important_en": "The study shows that age alone does not determine costal cartilage graft availability and that individual variation may justify direct imaging assessment.",
+      "vs_previous_ar": "تضيف الدراسة بيانات كمية واسعة حسب العمر والجنس وموقع cartilage، وتقترح معيارًا تشريحيًا عمليًا هو وجود مقطع غير متكلس بطول ≥30 mm بدل الاعتماد على العمر.",
+      "vs_previous_en": "The study adds large-scale age-, sex-, and cartilage-specific data and proposes an anatomic criterion—a nonossified segment of at least 30 mm—instead of relying on age.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective كبيرة تشمل 1800 مريض، وتقدم بيانات مفيدة للتخطيط، لكن النتائج مبنية على CT ولا تثبت أن score يتنبأ بنجاح harvest أو بنتائج الجراحة؛ لذلك أثرها عملي محدود حاليًا.",
+      "stars_reason_en": "This large retrospective study of 1,800 patients provides useful planning data, but its CT-based scores are not validated against graft harvest success or surgical outcomes, limiting immediate practice impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تختبر افتراض استخدام العمر لتقدير ossification وتقترح معيارًا بالتصوير، مع حاجة واضحة للتحقق السريري من صلاحية هذا المعيار.",
+      "jc_reason_en": "Suitable for journal club because it challenges age-based assumptions about ossification and proposes an imaging criterion that still requires clinical validation.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا استخدام thoracic CT وقياس HUs لتقييم costal cartilage graft suitability، مع ضرورة معرفة ما إذا كان هذا النهج يحسن اختيار graft أو النتائج الجراحية.",
+      "watch_detail_en": "Track the use of thoracic CT and HU measurement to assess costal cartilage graft suitability, while awaiting evidence that this approach improves graft selection or surgical outcomes.",
+      "watch_type": "technology",
+      "research_gap_ar": "ينبغي إجراء دراسة prospective تربط CT-based graft suitability score بالطول الفعلي للمقطع القابل للـ harvest وبنتائج septorhinoplasty ومضاعفات donor site.",
+      "research_gap_en": "A prospective study should link the CT-based graft suitability score to harvestable segment length, septorhinoplasty outcomes, and donor-site complications.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نناقش اليوم دراسة عن ossification في costal cartilage وأهميتها في التخطيط لـ septorhinoplasty. اعتمد الباحثون على مراجعة retrospective لصور thoracic CT لدى 1800 مريض، نصفهم من النساء ونصفهم من الرجال، بأعمار بين 21 و65 عامًا. فُحصت cartilages من الرابع إلى السابع، أي ما مجموعه 7200 cartilage. اعتبر الباحثون أن ossification موجودة عندما تتجاوز opacity مقدار 150 HUs، واستخدموا score لتقييم ossification وآخر لتقدير graft suitability. عُدّ cartilage مناسبًا إذا احتوى على مقطع غير متكلس بطول لا يقل عن 30 mm.\n\nبلغت ossification prevalence 72.4% لدى النساء و75.7% لدى الرجال، ولم يكن الفرق بين الجنسين ذا دلالة إحصائية. في المقابل، ازداد ossification مع العمر؛ إذ بلغ adjusted odds ratio 2.7 لكل decade. لكن العمر لم يكن حاسمًا: ظل التفاوت بين الأفراد واضحًا في كل الفئات العمرية، واستمر وجود مرضى أكبر سنًا لديهم graft مناسب. كان seventh costal cartilage الأكثر suitability، والرابع الأقل. ولم تتجاوز نسبة عدم suitability النصف إلا لدى الرجال بعد سن الستين.\n\nالرسالة العملية هي ألا يُستبعد المريض لمجرد عمره إذا كان thoracic CT متاحًا؛ يمكن بدلًا من ذلك النظر إلى وجود مقطع غير متكلس مناسب. مع ذلك، لا تثبت هذه الدراسة أن score يتنبأ بنجاح harvest أو بتحسن نتائج الجراحة، ولذلك لا يكفي هذا البحث وحده لتغيير الممارسة بصورة إلزامية. التقييم retrospective، والنتائج radiographic وليست outcomes جراحية. نمنح الدراسة ثلاث نجوم وثقة متوسطة: إنها تضيف معلومات مفيدة وكبيرة الحجم، لكنها تحتاج إلى validation prospective تربط CT findings بالـ harvest الفعلي ونتائج septorhinoplasty ومضاعفات donor site.",
+      "audio_script_en": "Today’s article examines costal cartilage ossification and its relevance to graft planning for septorhinoplasty. The authors retrospectively reviewed thoracic CT scans from 1,800 patients, equally divided between women and men and aged 21 to 65. They assessed the fourth through seventh costal cartilages, for a total of 7,200 cartilages. Ossification was defined as opacity above 150 HUs. The investigators applied an ossification score and a graft suitability score; a cartilage was considered suitable if it contained a nonossified segment at least 30 millimeters long.\n\nOssification prevalence was 72.4% in women and 75.7% in men, with no statistically significant difference by sex. Ossification increased with age, with an adjusted odds ratio of 2.7 per decade. However, age was not determinative: substantial individual variation remained in every age group, and suitable grafts were still present in many older patients. The seventh cartilage showed the highest suitability, while the fourth showed the lowest. Unsuitability exceeded 50% only in men over 60.\n\nThe practical takeaway is not to rule out a patient based on age alone when thoracic CT is available; instead, assess whether an adequate nonossified segment is present. However, this study does not establish that the score predicts successful harvest or better surgical outcomes, so it is not sufficient on its own to mandate a change in practice. The evidence is retrospective and radiographic rather than based on surgical outcomes. We give it three stars and moderate confidence: it offers useful, large-scale data, but prospective validation should connect CT findings to actual harvest, septorhinoplasty outcomes, and donor-site complications.",
+      "mcq": [
+        {
+          "q_ar": "كيف عرّفت الدراسة costal cartilage بأنه مناسب كـ graft؟",
+          "q_en": "How did the study define a suitable costal cartilage graft?",
+          "options_ar": [
+            "أ) وجود مقطع غير متكلس بطول ≥30 mm",
+            "ب) غياب ossification بالكامل عن cartilages الأربعة",
+            "ج) وجود opacity أعلى من 150 HUs",
+            "د) العمر أقل من 40 سنة"
+          ],
+          "options_en": [
+            "A) A nonossified segment at least 30 mm long",
+            "B) No ossification in all four cartilages",
+            "C) Opacity greater than 150 HUs",
+            "D) Age under 40 years"
+          ],
+          "answer": 0,
+          "explanation_ar": "استند graft suitability score إلى وجود مقطع غير متكلس بطول ≥30 mm.",
+          "explanation_en": "The graft suitability score was based on the presence of a nonossified segment at least 30 mm long."
+        },
+        {
+          "q_ar": "ما العلاقة التي وجدتها الدراسة بين العمر وossification؟",
+          "q_en": "What association between age and ossification did the study find?",
+          "options_ar": [
+            "أ) لم تتغير ossification مع العمر",
+            "ب) انخفضت ossification مع العمر",
+            "ج) ازدادت، مع adjusted odds ratio قدره 2.7 لكل decade",
+            "د) ازدادت لدى النساء فقط"
+          ],
+          "options_en": [
+            "A) Ossification did not change with age",
+            "B) Ossification decreased with age",
+            "C) It increased, with an adjusted odds ratio of 2.7 per decade",
+            "D) It increased only in women"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبط تقدم العمر بزيادة واضحة في ossification، بمقدار adjusted odds ratio 2.7 لكل decade.",
+          "explanation_en": "Older age was associated with substantially greater ossification, with an adjusted odds ratio of 2.7 per decade."
+        },
+        {
+          "q_ar": "ما أهم قيد على تطبيق نتائج الدراسة مباشرة في الممارسة؟",
+          "q_en": "What is the main limitation when applying the findings directly to practice?",
+          "options_ar": [
+            "أ) الدراسة شملت أقل من 10 مرضى",
+            "ب) الدراسة لم تتضمن CT",
+            "ج) لم تتحقق من score مقابل نجاح harvest أو النتائج الجراحية",
+            "د) اقتصرت على مرضى دون سن 21"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) The study did not include CT",
+            "C) The score was not validated against harvest success or surgical outcomes",
+            "D) It included only patients younger than 21"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت النتائج radiographic؛ ولم تربط الدراسة score بنجاح harvest أو النتائج السريرية بعد الجراحة.",
+          "explanation_en": "The findings were radiographic; the study did not link the score to harvest success or postoperative clinical outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43184410",
+      "title_ar": "A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy.",
+      "title_en": "A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy.",
+      "journal": "Plastic and reconstructive surgery",
+      "pub_date": "2026-Dec-14",
+      "doi": "10.1097/PRS.0000000000013656",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184410/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=44",
+      "summary_ar": "قيّمت هذه الدراسة retrospective case series تقنية reverse lateral osteotomy لدى 44 مريضًا خضعوا لـ rhinoplasty، بينهم 33 primary و11 revision. استُخدمت conventional osteotomy في الجانب المنحرف وreverse lateral osteotomy في الجانب المقابل بهدف تحسين التحكم بتحريك nasal bones وإعادة bony vault إلى midline. اكتملت جميع العمليات دون مضاعفات intraoperative، ولم تُسجّل حالات uncontrolled fracture أو open roof deformity أو postoperative instability أو revision بسبب فشل osteotomy. زال mild edema وecchymosis خلال 10–14 يومًا. بعد سنة، قيّم 39 مريضًا النتيجة بأنها very good وخمسة بأنها good، وكان mean satisfaction score هو 4.89 ± 0.32 على مقياس Likert من 5 نقاط، مع p < 0.001 مقارنة بالقيمة المحايدة. تشير النتائج إلى إمكانية استخدام التقنية في تصحيح dorsal deviation، لكن غياب مجموعة مقارنة وتصميم الدراسة retrospective يحدّان من الاستنتاج بشأن تفوقها أو سلامتها النسبية.",
+      "summary_en": "This retrospective case series evaluated reverse lateral osteotomy in 44 patients undergoing rhinoplasty: 33 primary and 11 revision cases.\nConventional osteotomy was performed on the deviated side and reverse lateral osteotomy on the contralateral side to help mobilize and realign the bony vault.\nAll procedures were completed without intraoperative complications, and no uncontrolled fractures, open roof deformities, postoperative instability, or osteotomy-failure revisions were reported.\nMild edema and ecchymosis resolved within 10–14 days.\nAt 12 months, 39 patients rated outcomes very good and five rated them good; mean satisfaction was 4.89 ± 0.32 on a 5-point Likert scale.\nThe results are encouraging, but the retrospective design and lack of a comparison group prevent conclusions about comparative efficacy or safety.",
+      "practice_change_ar": "لا تدعم هذه الدراسة تغيير الممارسة اليوم، لكنها تطرح reverse lateral osteotomy كخيار تقني محتمل للحالات المختارة ذات dorsal deviation أو عدم التناظر.",
+      "practice_change_en": "This study does not warrant changing practice today, but presents reverse lateral osteotomy as a potential option for selected cases with dorsal deviation or asymmetry.",
+      "future_impact_ar": "قد توضح دراسات prospective مقارنة ما إذا كانت التقنية تحسّن دقة تصحيح bony vault أو تقلل المضاعفات مقارنةً بـ conventional lateral osteotomy.",
+      "future_impact_en": "Prospective comparative studies could determine whether the technique improves bony vault correction or reduces complications relative to conventional lateral osteotomy.",
+      "why_important_ar": "تقدم الدراسة وصفًا سريريًا لتقنية osteotomy جديدة تستهدف تحسين التحكم بتحريك nasal bones في حالات rhinoplasty الأكثر تحديًا.",
+      "why_important_en": "The study describes a novel osteotomy technique intended to improve nasal bone mobilization control in challenging rhinoplasty cases.",
+      "vs_previous_ar": "على خلاف conventional lateral osteotomy وحدها، تجمع الطريقة بين conventional osteotomy في الجانب المنحرف وreverse lateral osteotomy في الجانب المقابل، لكن لم تُقارن مباشرةً بالأسلوب المعتاد.",
+      "vs_previous_en": "Unlike using conventional lateral osteotomy alone, this approach combines it on the deviated side with reverse lateral osteotomy contralaterally, although it was not directly compared with standard practice.",
+      "stars": 3,
+      "stars_reason_ar": "تستند النتائج إلى retrospective case series من 44 مريضًا، وتعرض تقنية جديدة ونتائج رضا مشجعة؛ لكن غياب مجموعة مقارنة والمتابعة أحادية المركز يحدّان من قوة الدليل، لذا فهي مفيدة للمعرفة ولا تغيّر الممارسة بعد.",
+      "stars_reason_en": "This retrospective case series of 44 patients describes a novel technique and encouraging satisfaction outcomes, but the lack of a comparator limits the evidence; it is useful to know rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تصلح للنقاش حول الابتكار الجراحي وكيفية تقييمه، مع التركيز على غياب المقارنة المباشرة والاعتماد على patient-reported satisfaction.",
+      "jc_reason_en": "Suitable for discussion of surgical innovation and its evaluation, particularly the absence of a direct comparator and reliance on patient-reported satisfaction.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة prospective مقارنة ذات مقاييس موضوعية للانحراف ونتائج وظيفية، مع متابعة أطول لتقييم الفعالية والمضاعفات.",
+      "research_gap_en": "A prospective comparative study using objective deviation measures and functional outcomes, with longer follow-up, is needed to assess efficacy and complications.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان: “A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy”، المنشورة في Plastic and Reconstructive Surgery.\n\nهذه retrospective case series شملت 44 مريضًا خضعوا لـ rhinoplasty بين عامي 2021 و2024. كان 33 منهم في عمليات primary و11 في عمليات revision. الفكرة هي استخدام conventional osteotomy على الجانب المنحرف من الأنف، وإضافة reverse lateral osteotomy على الجانب المقابل للمساعدة في تحريك nasal bones وإعادة bony vault نحو midline، خصوصًا عند وجود انحراف أو عدم تناظر واضح.\n\nأُنجزت العمليات جميعها دون مضاعفات intraoperative. لم تُسجل حالات uncontrolled fracture أو open roof deformity أو postoperative instability، ولم تكن هناك عمليات revision بسبب فشل osteotomy. زال mild edema وecchymosis خلال 10 إلى 14 يومًا. وعند تقييم النتائج بعد 12 شهرًا، وصف 39 مريضًا النتيجة بأنها very good، ووصفها خمسة بأنها good. بلغ mean satisfaction score مقدار 4.89 من 5، وكان أعلى إحصائيًا من القيمة المحايدة.\n\nما أهمية ذلك؟ تقدم الدراسة وصفًا سريريًا لتقنية جديدة قد توفر للجراح تحكمًا إضافيًا في تصحيح dorsal deviation في حالات مختارة، بما فيها بعض حالات revision rhinoplasty. ومع ذلك، يجب تفسير النتائج بحذر: الدراسة retrospective، وعدد المرضى محدود، ولم تتضمن مجموعة مقارنة تتلقى conventional lateral osteotomy وحدها. كما أن رضا المرضى لا يثبت بحد ذاته تفوق التقنية من حيث الدقة التشريحية أو الوظيفة أو المضاعفات.\n\nالخلاصة العملية: هذه التقنية تستحق أن يعرفها جراحو facial plastics المهتمون بتصحيح bony vault، لكنها لا تكفي لتغيير الممارسة أو إعلان تفوقها. ستكون الخطوة التالية دراسة prospective مقارنة تستخدم قياسات موضوعية للانحراف، ونتائج وظيفية، ومتابعة أطول لتقييم السلامة والفعالية.",
+      "audio_script_en": "Today’s review is of “A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy,” published in Plastic and Reconstructive Surgery.\n\nThis retrospective case series included 44 patients who underwent rhinoplasty from 2021 through 2024. Thirty-three patients had primary rhinoplasty and 11 had revision surgery. The approach used conventional osteotomy on the deviated side and reverse lateral osteotomy on the opposite side, with the aim of improving nasal bone mobilization and bringing the bony vault toward the midline, particularly in markedly deviated or asymmetric noses.\n\nAll procedures were completed without intraoperative complications. The authors reported no uncontrolled fractures, open roof deformities, postoperative instability, or revisions related to osteotomy failure. Mild edema and ecchymosis resolved within 10 to 14 days. At 12 months, 39 patients rated their outcome very good and five rated it good. The mean satisfaction score was 4.89 out of 5, significantly above the neutral midpoint.\n\nWhy does this matter? The report introduces a surgical option that may give surgeons additional control when correcting dorsal deviation in selected cases, including some revision rhinoplasties. However, the findings need cautious interpretation. This was a retrospective series with a relatively small sample and no comparison group receiving conventional lateral osteotomy alone. Patient satisfaction is encouraging, but it does not establish superior anatomic correction, functional outcomes, or complication rates.\n\nThe practical takeaway is that facial plastic surgeons may find the technique worth considering and discussing, but this evidence does not justify a change in standard practice or a claim of superiority. A prospective comparative study with objective measurements of deviation, functional outcomes, and longer follow-up would help establish its effectiveness and safety.",
+      "mcq": [
+        {
+          "q_ar": "كيف وُزّعت تقنيات osteotomy في النهج المدروس؟",
+          "q_en": "How were the osteotomy techniques allocated in the studied approach?",
+          "options_ar": [
+            "أ) reverse lateral osteotomy في الجانبين",
+            "ب) conventional osteotomy في الجانب المنحرف وreverse lateral osteotomy في الجانب المقابل",
+            "ج) conventional osteotomy في الجانب المقابل فقط",
+            "د) لم تُجرَ osteotomy"
+          ],
+          "options_en": [
+            "A) Reverse lateral osteotomy on both sides",
+            "B) Conventional osteotomy on the deviated side and reverse lateral osteotomy on the contralateral side",
+            "C) Conventional osteotomy only on the contralateral side",
+            "D) No osteotomy was performed"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدمت الدراسة conventional osteotomy في الجانب المنحرف وreverse lateral osteotomy في الجانب المقابل للمساعدة على تحريك bony vault وإعادته إلى midline.",
+          "explanation_en": "The study used conventional osteotomy on the deviated side and reverse lateral osteotomy contralaterally to help mobilize and realign the bony vault."
+        },
+        {
+          "q_ar": "ما التصميم البحثي لهذه الدراسة؟",
+          "q_en": "What was the study design?",
+          "options_ar": [
+            "أ) RCT",
+            "ب) Prospective controlled study",
+            "ج) Retrospective case series شملت 44 مريضًا",
+            "د) Systematic review"
+          ],
+          "options_en": [
+            "A) RCT",
+            "B) Prospective controlled study",
+            "C) Retrospective case series of 44 patients",
+            "D) Systematic review"
+          ],
+          "answer": 2,
+          "explanation_ar": "راجع الباحثون بأثر رجعي نتائج 44 مريضًا، ولم تُذكر مجموعة مقارنة أو توزيع عشوائي.",
+          "explanation_en": "The authors retrospectively reviewed outcomes in 44 patients, with no reported comparison group or randomization."
+        },
+        {
+          "q_ar": "ما القيد الأهم عند تفسير النتائج؟",
+          "q_en": "What is the most important limitation when interpreting the findings?",
+          "options_ar": [
+            "أ) الدراسة تضمنت أقل من 10 مرضى",
+            "ب) عدم وجود مجموعة مقارنة وتصميم retrospective",
+            "ج) عدم وجود أي نتائج بعد الجراحة",
+            "د) اقتصرت الدراسة على نموذج حيواني"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) There was no comparison group and the design was retrospective",
+            "C) No postoperative outcomes were reported",
+            "D) The study was limited to an animal model"
+          ],
+          "answer": 1,
+          "explanation_ar": "على الرغم من النتائج المشجعة، فإن retrospective design وغياب مجموعة مقارنة يمنعان تحديد التفوق النسبي للتقنية أو تقدير الفرق في النتائج بثقة.",
+          "explanation_en": "Despite encouraging outcomes, the retrospective design and absence of a comparator prevent determining the technique’s relative superiority or confidently estimating differences in outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43192823",
+      "title_ar": "Artificial Intelligence in Rhinoplasty: A Narrative Review of Current Applications and Evidence.",
+      "title_en": "Artificial Intelligence in Rhinoplasty: A Narrative Review of Current Applications and Evidence.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-15",
+      "doi": "10.1055/a-3023-7949",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192823/",
+      "pdf_url": null,
+      "study_design": "Narrative review; 28 original studies",
+      "summary_ar": "راجعت هذه الدراسة 28 دراسة أصلية حول تطبيقات AI في rhinoplasty، وصنفتها إلى patient education and communication، وpreoperative planning and simulation، وobjective aesthetic evaluation. قيّم المؤلفون مستوى الدليل باستخدام Oxford Centre for Evidence-Based Medicine، وكانت غالبية الدراسات من المستوى IV أو V. أظهرت دراسات حديثة مؤشرات أولية على تحسن patient communication وpreoperative anxiety وsurgical planning وpatient-reported outcomes. مع ذلك، كانت الدراسات متفاوتة منهجيًا واعتمدت غالبًا على datasets صغيرة أو منتقاة، مع محدودية external validation. ركزت غالبية الأبحاث على الأداء التقني بدلًا من النتائج ذات الأهمية السريرية للمرضى. خلصت المراجعة إلى أن AI واعد كأداة مساعدة، لكن الأدلة الحالية لا تكفي لدعم تطبيقه الروتيني.",
+      "summary_en": "This narrative review included 28 original studies on AI applications in rhinoplasty. Applications were grouped into patient education and communication, preoperative planning and simulation, and objective aesthetic evaluation. Most studies provided Oxford Centre for Evidence-Based Medicine level IV or V evidence. Recent studies reported preliminary improvements in patient communication, preoperative anxiety, surgical planning, and patient-reported outcomes. The literature was methodologically heterogeneous, often used small or selected datasets, and had limited external validation. Most research emphasized technical performance rather than clinically meaningful patient outcomes. The authors conclude that AI is promising as an adjunct but is not yet supported for routine implementation.",
+      "practice_change_ar": "لا تدعم الأدلة الحالية تغيير الممارسة الروتينية؛ يمكن اعتبار AI أداة مساعدة للنقاش والتخطيط مع توضيح محدودية التحقق السريري.",
+      "practice_change_en": "Current evidence does not support changing routine practice; AI may be considered an adjunct for discussion and planning while its clinical validation remains limited.",
+      "future_impact_ar": "قد يحسن AI مستقبلًا التواصل والتخطيط في rhinoplasty إذا أُثبتت فائدته عبر دراسات prospective وبيانات ممثلة والتحقق الخارجي.",
+      "future_impact_en": "AI may improve communication and planning in rhinoplasty if future prospective studies establish benefit using representative datasets and external validation.",
+      "why_important_ar": "تلخص المقالة مجالًا سريع التطور وتوضح الفجوة بين الأداء التقني لأدوات AI والفائدة السريرية المثبتة للمرضى.",
+      "why_important_en": "The review summarizes a rapidly developing field and highlights the gap between AI technical performance and demonstrated clinical benefit for patients.",
+      "vs_previous_ar": "على خلاف المعرفة السابقة التي ركزت على إمكانات AI التقنية، تجمع هذه المراجعة الأدلة بحسب الاستخدام السريري وتبرز محدودية النتائج الموجهة للمريض.",
+      "vs_previous_en": "Unlike earlier discussions focused mainly on AI's technical potential, this review organizes evidence by clinical application and emphasizes the scarcity of patient-centered outcomes.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة سردية لـ28 دراسة وليست systematic review أو دراسة تدخلية؛ تقدم ملخصًا مفيدًا لتطبيقات ناشئة، لكن غالبية الأدلة منخفضة المستوى ولا تثبت تغييرًا للممارسة.",
+      "stars_reason_en": "A narrative review of 28 studies rather than a systematic review or interventional study; it provides a useful overview of emerging applications, but most evidence is low-level and does not establish a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "موضوع مناسب للنقاش بسبب انتشار أدوات AI، مع فرصة لمناقشة ضعف التحقق السريري والتمييز بين الأداء التقني والفائدة التي تهم المرضى.",
+      "jc_reason_en": "Suitable for discussion given the growing use of AI tools and the opportunity to examine limited clinical validation and the distinction between technical performance and patient benefit.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا أدوات AI المستخدمة في simulation وaesthetic evaluation في rhinoplasty، مع التركيز على external validation والنتائج التي يبلغ عنها المرضى.",
+      "watch_detail_en": "Track AI tools for simulation and aesthetic evaluation in rhinoplasty, particularly their external validation and patient-reported outcomes.",
+      "watch_type": "technology",
+      "research_gap_ar": "توجد حاجة إلى دراسات prospective متعددة المراكز تستخدم datasets ممثلة وتقييمًا موحدًا ونتائج سريرية وpatient-reported outcomes مع external validation.",
+      "research_gap_en": "Prospective multicenter studies are needed with representative datasets, standardized evaluation, clinical and patient-reported outcomes, and external validation.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "تتناول هذه المراجعة السردية دور الذكاء الاصطناعي في جراحة تجميل الأنف، rhinoplasty. شملت المراجعة 28 دراسة أصلية جرى العثور عليها عبر بحث في PubMed حتى يوليو 2026، وقُسمت التطبيقات إلى ثلاثة مجالات: تثقيف المرضى والتواصل، والتخطيط والمحاكاة قبل الجراحة، والتقييم الموضوعي للنتائج الجمالية.\n\nمن حيث جودة الأدلة، قيّم المؤلفون الدراسات باستخدام مستويات Oxford Centre for Evidence-Based Medicine. كانت معظم الدراسات من المستوى الرابع أو الخامس، أي إن قاعدة الأدلة ما زالت استكشافية أو قائمة على إثبات المفهوم، وليست قوية بما يكفي لتوجيه تطبيق روتيني. مع ذلك، تشير بعض الدراسات الأحدث إلى فوائد سريرية أولية في التواصل مع المرضى، وتقليل القلق قبل الجراحة، ودعم التخطيط الجراحي، وتحسين patient-reported outcomes.\n\nالنقطة المهمة هي أن هذه النتائج لا تعني أن أدوات الذكاء الاصطناعي أصبحت جاهزة لتحل محل الحكم السريري أو أن فائدتها مؤكدة لكل مريض. تشمل القيود datasets صغيرة أو منتقاة، وقلة external validation، واختلاف طرق تقييم الأدوات. كما ركزت كثير من الأبحاث على الأداء التقني، مثل جودة المحاكاة أو دقة التقييم، أكثر من تركيزها على نتائج تهم المرضى فعليًا.\n\nلذلك، لا توصي هذه المراجعة بتغيير الممارسة اليومية. يمكن النظر إلى AI بوصفه أداة مساعدة للتواصل والتخطيط، مع شرح حدوده وعدم التعامل مع المحاكاة باعتبارها ضمانًا للنتيجة الجراحية. قيمة المقال أنه يجمع تطبيقات متفرقة في مجال سريع النمو ويوضح الفجوة بين الوعد التقني والدليل السريري.\n\nالخطوة التالية هي إجراء دراسات prospective، ويفضل أن تكون متعددة المراكز، مع datasets ممثلة للسكان، وطرق تقييم موحدة، وقياس نتائج سريرية وpatient-reported outcomes. كما يلزم اختبار الأدوات على مجموعات مستقلة قبل تعميمها. الخلاصة: AI واعد في rhinoplasty، لكنه حاليًا يستحق المتابعة والنقاش، لا الاعتماد الروتيني.",
+      "audio_script_en": "This narrative review examines artificial intelligence in rhinoplasty. It included 28 original studies identified through a PubMed search through July 2026. The applications were grouped into three areas: patient education and communication, preoperative planning and simulation, and objective aesthetic evaluation.\n\nThe authors assessed evidence using the Oxford Centre for Evidence-Based Medicine levels. Most studies were level IV or V, meaning the evidence remains exploratory or proof-of-concept rather than strong enough to support routine implementation. Some more recent studies do suggest early clinical benefits, including better patient communication, lower preoperative anxiety, support for surgical planning, and improved patient-reported outcomes.\n\nThese early findings do not establish that AI is ready to replace clinical judgment or that it will benefit every patient. Important limitations include small or selected datasets, limited external validation, and heterogeneous methods of evaluating the tools. Much of the literature measures technical performance, such as simulation quality or evaluation accuracy, rather than outcomes that matter directly to patients.\n\nFor current practice, this review does not justify a routine change. AI can be considered an adjunct to communication and planning, but clinicians should explain its limitations and avoid presenting a simulation as a guarantee of the surgical result. The article is useful because it brings together a rapidly growing literature and clarifies the gap between technical promise and demonstrated clinical benefit.\n\nFuture research should include prospective, preferably multicenter studies using representative datasets, standardized evaluation methods, and clinically meaningful as well as patient-reported outcomes. Tools also need testing on independent datasets before wider adoption. The take-home message is that AI in rhinoplasty is promising and worth watching, but the current evidence supports cautious evaluation rather than routine reliance.",
+      "mcq": [
+        {
+          "q_ar": "ما المجالات الثلاثة الرئيسية لتطبيق AI التي حددتها المراجعة؟",
+          "q_en": "Which three main application areas for AI did the review identify?",
+          "options_ar": [
+            "أ) تشخيص sleep apnea، وFESS، وcochlear implant",
+            "ب) تثقيف المرضى والتواصل، والتخطيط والمحاكاة قبل الجراحة، والتقييم الجمالي الموضوعي",
+            "ج) علاج rhinitis، وtonsillectomy، وlaryngoscopy",
+            "د) التخدير، والعناية المركزة، وإعادة التأهيل"
+          ],
+          "options_en": [
+            "A) Sleep apnea diagnosis, FESS, and cochlear implants",
+            "B) Patient education and communication, preoperative planning and simulation, and objective aesthetic evaluation",
+            "C) Rhinitis treatment, tonsillectomy, and laryngoscopy",
+            "D) Anesthesia, intensive care, and rehabilitation"
+          ],
+          "answer": 1,
+          "explanation_ar": "صنفت المراجعة الدراسات ضمن patient education and communication، وpreoperative planning and simulation، وobjective aesthetic evaluation.",
+          "explanation_en": "The review grouped studies into patient education and communication, preoperative planning and simulation, and objective aesthetic evaluation."
+        },
+        {
+          "q_ar": "ما مستوى الدليل الذي قدمته غالبية الدراسات المشمولة؟",
+          "q_en": "What level of evidence did most included studies provide?",
+          "options_ar": [
+            "أ) OCEBM level I",
+            "ب) OCEBM level II",
+            "ج) OCEBM level III",
+            "د) OCEBM level IV أو V"
+          ],
+          "options_en": [
+            "A) OCEBM level I",
+            "B) OCEBM level II",
+            "C) OCEBM level III",
+            "D) OCEBM level IV or V"
+          ],
+          "answer": 3,
+          "explanation_ar": "كانت غالبية الدراسات استكشافية أو إثباتًا للمفهوم، وصُنفت ضمن OCEBM level IV أو V.",
+          "explanation_en": "Most studies were exploratory or proof-of-concept and were classified as OCEBM level IV or V."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن استخدام AI في rhinoplasty اليوم؟",
+          "q_en": "What is the most appropriate conclusion about using AI in rhinoplasty today?",
+          "options_ar": [
+            "أ) أصبح بديلًا مثبتًا للحكم السريري",
+            "ب) ينبغي اعتماده روتينيًا لجميع المرضى",
+            "ج) قد يكون أداة مساعدة، لكن الأدلة لا تكفي لدعم التطبيق الروتيني",
+            "د) لا توجد له أي تطبيقات ذات صلة سريرية"
+          ],
+          "options_en": [
+            "A) It is an established replacement for clinical judgment",
+            "B) It should be routinely adopted for all patients",
+            "C) It may be an adjunct, but evidence is insufficient to support routine implementation",
+            "D) It has no clinically relevant applications"
+          ],
+          "answer": 2,
+          "explanation_ar": "تصف المراجعة AI بأنه واعد كأداة مساعدة، لكنها تؤكد الحاجة إلى دراسات prospective وexternal validation قبل التطبيق الروتيني.",
+          "explanation_en": "The review describes AI as a promising adjunct but calls for prospective studies and external validation before routine implementation."
+        }
+      ]
+    },
+    {
+      "pmid": "43187953",
+      "title_ar": "Postoperative Complications after Facial Reconstruction Following Mohs Surgery in Patients with Chronic Kidney Disease, Liver Disease, and Systemic Immunosuppression: A Propensity-matched Cohort Study.",
+      "title_en": "Postoperative Complications after Facial Reconstruction Following Mohs Surgery in Patients with Chronic Kidney Disease, Liver Disease, and Systemic Immunosuppression: A Propensity-matched Cohort Study.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-14",
+      "doi": "10.1055/a-3014-3356",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43187953/",
+      "pdf_url": null,
+      "study_design": "Retrospective propensity-matched cohort study using TriNetX; sample size not reported in abstract",
+      "summary_ar": "قارنت هذه الدراسة retrospective cohort نتائج reconstruction بعد Mohs surgery لدى مرضى chronic kidney disease (CKD) أو liver disease أو systemic immunosuppression مع controls مطابقين باستخدام propensity matching. زاد CKD خطر infection عند شهر وشهرين؟ لا؛ عند 1 و6 أشهر كانت قيم RR 1.32 و1.66 على التوالي، كما زاد dehiscence وoverall complications. ارتبط liver disease بزيادة infection عند 1 و6 أشهر (RR 1.36 و1.41) وبزيادة overall complications. ارتبط systemic immunosuppression بزيادة infection (RR 1.47 و1.59) وoverall complications (RR 1.47 و1.35) في الفترتين. النتائج تشير إلى أن هذه الحالات الطبية قد تساعد في تحديد المرضى الأعلى خطراً بعد reconstruction. لا يذكر abstract حجم العينة أو تفاصيل نوع reconstruction أو ضبط العوامل المتبقية، لذلك ينبغي تفسير الارتباطات بحذر.",
+      "summary_en": "This retrospective propensity-matched cohort study compared outcomes after facial reconstruction following Mohs surgery in patients with CKD, liver disease, or systemic immunosuppression against matched controls.\nAt 1 and 6 months, CKD was associated with higher infection risk (RR 1.32 and 1.66), dehiscence, and overall complications.\nLiver disease was associated with higher infection risk (RR 1.36 and 1.41) and overall complications at both time points.\nSystemic immunosuppression was associated with increased infection (RR 1.47 and 1.59) and overall complications (RR 1.47 and 1.35).\nThese conditions may help identify patients at elevated risk after reconstruction, but the abstract does not report sample size or detailed reconstruction types.",
+      "practice_change_ar": "لا تفرض النتائج تغييراً فورياً في التقنية الجراحية، لكنها تدعم أخذ CKD وliver disease وsystemic immunosuppression في الحسبان عند تقييم المخاطر والتخطيط للمتابعة بعد reconstruction.",
+      "practice_change_en": "The findings do not mandate an immediate change in surgical technique, but support considering CKD, liver disease, and systemic immunosuppression in risk assessment and postoperative follow-up planning.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية أكثر تفصيلاً على تطوير تقدير فردي للمخاطر وتحديد استراتيجيات متابعة أو وقاية مناسبة لهذه الفئات.",
+      "future_impact_en": "More detailed future studies may enable individualized risk estimates and identify appropriate follow-up or prevention strategies for these patient groups.",
+      "why_important_ar": "توضح الدراسة أن بعض الأمراض الجهازية ترتبط بزيادة complications بعد facial reconstruction عقب Mohs surgery، وهي معلومة مفيدة للمشورة والتخطيط السريري.",
+      "why_important_en": "The study links several systemic conditions with more complications after facial reconstruction following Mohs surgery, informing counseling and clinical planning.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة propensity-matched خاصة بمرضى CKD وliver disease وsystemic immunosuppression، لكنها لا تثبت أن تغيير التدبير يقلل complications.",
+      "vs_previous_en": "The study adds propensity-matched comparisons focused on CKD, liver disease, and systemic immunosuppression, but does not establish that management changes reduce complications.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective propensity-matched ذات صلة مباشرة بـ facial plastics وتقدم تقديرات للمخاطر، لكن غياب حجم العينة والتفاصيل في abstract، والطبيعة الرصدية، تحد من قوة الاستنتاج؛ لذا تستحق 3/5.",
+      "stars_reason_en": "This clinically relevant retrospective propensity-matched study provides risk estimates, but the abstract omits sample size and key details, and the observational design limits causal inference; 3/5.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club discussion of propensity matching, database limitations, and whether these associations should influence follow-up or prevention decisions.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "ينبغي إجراء دراسات مستقبلية مع أحجام عينات واضحة وتفاصيل عن نوع reconstruction وشدة الأمراض والأدوية لتحديد عوامل الخطر القابلة للتعديل.",
+      "research_gap_en": "Future studies should report sample sizes and characterize reconstruction type, disease severity, and medications to identify modifiable risk factors.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة عن complications بعد facial reconstruction following Mohs surgery لدى مرضى لديهم chronic kidney disease، أو liver disease، أو systemic immunosuppression. استخدم الباحثون بيانات TriNetX في retrospective propensity-matched cohort، وقارنوا كل مجموعة بcontrols مطابقين، مع تقييم النتائج عند شهر واحد وستة أشهر.\n\nكانت أبرز النتائج زيادة infection لدى المجموعات الثلاث. ففي مرضى CKD بلغ relative risk للعدوى 1.32 عند شهر و1.66 عند ستة أشهر. كما ارتفع dehiscence وoverall complications لديهم. أما liver disease فارتبطت بزيادة infection، مع RR قدره 1.36 ثم 1.41، وكذلك بزيادة overall complications. وارتبط systemic immunosuppression بزيادة infection، RR 1.47 ثم 1.59، وبزيادة overall complications في كلا التوقيتين.\n\nما الذي تعنيه هذه النتائج عملياً؟ لا تثبت الدراسة أن هذه الحالات تسبب complications، ولا تختبر تدخلاً وقائياً بعينه. لكنها تدعم إدراج هذه الأمراض ضمن تقييم المخاطر قبل reconstruction، ومناقشة الاحتمالات مع المريض، والتخطيط لمتابعة مناسبة بحسب الحالة السريرية. لا ينبغي اعتبارها سبباً تلقائياً لتأجيل الجراحة أو تغيير التقنية.\n\nقوة الدراسة أنها تركز على عوامل جهازية ذات أهمية عملية وتستخدم propensity matching. لكن abstract لا يذكر حجم العينة أو تفاصيل أنواع reconstruction أو كيفية قياس النتائج، كما تبقى احتمالات confounding قائمة في البيانات الرصدية. لذلك مستوى الثقة متوسط، والنتائج تستحق المعرفة لكنها لا تغيّر الممارسة وحدها.\n\nالخلاصة: CKD وliver disease وsystemic immunosuppression ارتبطت بارتفاع بعض complications بعد facial reconstruction following Mohs surgery. نحتاج دراسات مستقبلية توضح حجم المخاطر بحسب نوع الإجراء وشدة المرض والأدوية، وتختبر ما إذا كانت استراتيجيات متابعة أو وقاية محددة تقلل هذه النتائج.",
+      "audio_script_en": "Today’s article examines complications after facial reconstruction following Mohs surgery in patients with chronic kidney disease, liver disease, or systemic immunosuppression. The authors used TriNetX for a retrospective propensity-matched cohort study, comparing affected patients with matched controls and assessing outcomes at one and six months.\n\nInfection risk was higher in all three groups. For CKD, the reported relative risk was 1.32 at one month and 1.66 at six months; dehiscence and overall complications were also increased. Liver disease was associated with infection risk ratios of 1.36 and 1.41, along with higher overall complications. Systemic immunosuppression was associated with infection risk ratios of 1.47 and 1.59, and increased overall complications at both time points.\n\nHow should clinicians use these findings? The study does not show that these conditions directly cause complications, nor does it test a preventive intervention. It does support including these comorbidities in preoperative risk assessment, discussing risk with patients, and considering appropriate postoperative follow-up based on the individual clinical situation. These results alone do not justify automatically delaying surgery or changing the reconstructive technique.\n\nStrengths include the practical clinical question and the use of propensity matching. However, the abstract does not provide the sample size or details about reconstruction types and outcome ascertainment. Residual confounding is also possible in an observational database study. Confidence is therefore moderate: this is useful information, but it is not sufficient by itself to change practice.\n\nIn summary, CKD, liver disease, and systemic immunosuppression were associated with increased complications after facial reconstruction following Mohs surgery. Further studies should clarify risks by procedure type, disease severity, and medication exposure, and test whether specific follow-up or prevention strategies can reduce complications.",
+      "mcq": [
+        {
+          "q_ar": "ما التصميم البحثي المستخدم في هذه الدراسة؟",
+          "q_en": "What study design was used?",
+          "options_ar": [
+            "أ) RCT متعدد المراكز",
+            "ب) Retrospective propensity-matched cohort",
+            "ج) Prospective case series",
+            "د) Systematic review"
+          ],
+          "options_en": [
+            "A) Multicenter RCT",
+            "B) Retrospective propensity-matched cohort",
+            "C) Prospective case series",
+            "D) Systematic review"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدمت الدراسة بيانات TriNetX في retrospective cohort مع propensity-matched controls.",
+          "explanation_en": "The study used TriNetX data in a retrospective cohort with propensity-matched controls."
+        },
+        {
+          "q_ar": "أي نتيجة ارتبطت بالمجموعات الثلاث جميعها؟",
+          "q_en": "Which outcome was associated with all three patient groups?",
+          "options_ar": [
+            "أ) Dehiscence",
+            "ب) Hematoma",
+            "ج) Infection",
+            "د) Necrosis"
+          ],
+          "options_en": [
+            "A) Dehiscence",
+            "B) Hematoma",
+            "C) Infection",
+            "D) Necrosis"
+          ],
+          "answer": 2,
+          "explanation_ar": "أظهرت النتائج ارتفاع infection لدى مرضى CKD وliver disease وsystemic immunosuppression.",
+          "explanation_en": "The results showed increased infection in patients with CKD, liver disease, and systemic immunosuppression."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر الدراسة على الممارسة؟",
+          "q_en": "What is the most appropriate conclusion about the study’s practice impact?",
+          "options_ar": [
+            "أ) تثبت ضرورة إلغاء reconstruction لدى هؤلاء المرضى",
+            "ب) تثبت أن antibiotic prophylaxis يمنع complications",
+            "ج) تدعم تقييم المخاطر والمتابعة، لكنها لا تثبت تدخلاً علاجياً محدداً",
+            "د) لا تقدم معلومات سريرية ذات صلة"
+          ],
+          "options_en": [
+            "A) It proves reconstruction should be avoided in these patients",
+            "B) It proves antibiotic prophylaxis prevents complications",
+            "C) It supports risk assessment and follow-up but does not establish a specific intervention",
+            "D) It provides no clinically relevant information"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة رصدية وتبين ارتباطات، ولا تختبر تأجيل الجراحة أو antibiotic prophylaxis أو أي تدخل محدد.",
+          "explanation_en": "The observational study reports associations and does not test surgical delay, antibiotic prophylaxis, or another specific intervention."
+        }
+      ]
+    },
+    {
+      "pmid": "43187365",
+      "title_ar": "Laryngeal Inflammatory Myofibroblastic Tumor: A Case Report and Systematic Review.",
+      "title_en": "Laryngeal Inflammatory Myofibroblastic Tumor: A Case Report and Systematic Review.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-15",
+      "doi": "10.1016/j.jvoice.2026.11.058",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43187365/",
+      "pdf_url": null,
+      "study_design": "Case report with systematic review of 69 cases",
+      "summary_ar": "يعرض المقال حالة امرأة بعمر 51 عامًا لديها dysphonia لمدة شهرين، وأظهر الفحص smooth vascularized lesion على left vocal fold. أُجري microlaryngoscopic excision، وأكدت histopathology وجود spindle-cell proliferation مع immunohistochemical positivity لـ actin وALK، بما يتفق مع IMT. شمل systematic review عدد 69 حالة من laryngeal IMT؛ وكان متوسط العمر 40.4 سنة، مع predominance للذكور بنسبة 58.0%، وكانت glottis الموقع الأكثر شيوعًا بنسبة 62.3%. عولج 87.0% من الحالات بـ monotherapy، وخضع 57 مريضًا للجراحة، معظمها endoscopic. بعد استبعاد الحالات التي لا تتوفر لها بيانات follow-up أو لديها residual/persistent disease، سُجل recurrence في 12 من 61 حالة (19.7%)، ولم تُوثق malignant transformation. انتهت الحالة الحالية بزوال الأعراض وعدم recurrence خلال 24 شهرًا، ويوصي المقال بـ complete surgical excision وclose clinical follow-up.",
+      "summary_en": "This article reports a 51-year-old woman with two months of dysphonia and a smooth, vascularized lesion on the left vocal fold. Microlaryngoscopic excision was performed, and histopathology showed spindle-cell proliferation with actin and ALK positivity, confirming IMT. The systematic review identified 69 cases of laryngeal IMT; mean age was 40.4 years, 58.0% were male, and the glottis was the most common site (62.3%). Monotherapy was used in 87.0% of cases, with surgery in 57 patients, predominantly by an endoscopic approach. After exclusions, recurrence was reported in 12 of 61 cases (19.7%); no malignant transformation was documented. The reported patient had symptom resolution and no recurrence at 24 months, supporting complete excision and close follow-up.",
+      "practice_change_ar": "لا يغيّر المقال التدبير المعتاد، لكنه يدعم إدراج laryngeal IMT ضمن differential diagnosis للآفات الحنجرية وإجراء complete excision مع متابعة قريبة.",
+      "practice_change_en": "This article does not change standard management, but supports including laryngeal IMT in the differential diagnosis of laryngeal lesions and using complete excision with close follow-up.",
+      "future_impact_ar": "قد تساعد دراسات أكبر ذات follow-up موحد على تحديد عوامل recurrence ومدة المتابعة المثلى بعد excision.",
+      "future_impact_en": "Larger studies with standardized follow-up may clarify recurrence risk factors and the optimal duration of surveillance after excision.",
+      "why_important_ar": "تجمع المراجعة حالات نادرة وتبرز أن recurrence ممكن رغم غياب تقارير عن malignant transformation.",
+      "why_important_en": "The review consolidates information on a rare tumor and highlights that recurrence can occur despite no reported malignant transformation.",
+      "vs_previous_ar": "يضيف المقال تجميعًا لـ 69 حالة، لكنه يعزز المعرفة السابقة بأن الجراحة هي العلاج الأساسي وأن recurrence يستدعي المتابعة.",
+      "vs_previous_en": "The article adds a synthesis of 69 cases while reinforcing prior knowledge that surgery is the main treatment and recurrence warrants follow-up.",
+      "stars": 3,
+      "stars_reason_ar": "تتضمن الدراسة systematic review مفيدة لحالة نادرة، لكن الأدلة مستمدة من تقارير حالات غير متجانسة ولا تغيّر الممارسة الحالية؛ لذلك تستحق 3/5.",
+      "stars_reason_en": "The systematic review provides useful information on a rare condition, but the evidence comes from heterogeneous case reports and does not change current practice; therefore, 3/5.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of a rare laryngeal lesion and the limitations of estimating recurrence from a review of case reports.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "توجد حاجة إلى سجلات متعددة المراكز بمتابعة طويلة وموحدة لتقدير recurrence وتحديد عوامل الخطورة.",
+      "research_gap_en": "Multicenter registries with standardized long-term follow-up are needed to estimate recurrence and identify risk factors.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "يناقش هذا المقال laryngeal inflammatory myofibroblastic tumor، أو IMT، وهو ورم ميزنشيمي نادر ذو سلوك بيولوجي متوسط وقدرة على recurrence موضعي. يعرض المؤلفون حالة امرأة عمرها 51 عامًا راجعت بسبب dysphonia استمرت شهرين. أظهر flexible laryngoscopy وvideostroboscopy آفة ملساء وعائية على left vocal fold. أُجري microlaryngoscopic excision، وأظهرت histopathology تكاثرًا من spindle cells مع إيجابية actin وALK، مؤكدة التشخيص. تحسنت الأعراض بالكامل ولم تظهر علامات recurrence خلال 24 شهرًا.\n\nتضمنت systematic review عدد 69 حالة منشورة. كان متوسط العمر 40.4 سنة، وكان 58% من المرضى ذكورًا. ظهرت غالبية الأورام في glottis، بنسبة 62.3%. تلقى 87% علاجًا أحاديًا، وكانت الجراحة مستخدمة في 57 حالة، وغالبًا عبر endoscopic approach. وبعد استبعاد الحالات التي لم تتوفر لها معلومات متابعة أو كان لديها residual أو persistent disease، ظهر recurrence لدى 12 من 61 حالة، أي 19.7%. لم تسجل المراجعة أي حالة malignant transformation.\n\nالرسالة العملية هي التفكير في IMT عند تقييم آفة حنجرية تبدو حميدة، مع اعتماد histopathology وimmunohistochemistry لتأكيد التشخيص. يظل complete surgical excision هو العلاج المفضل، وتدعم نسبة recurrence المبلغ عنها أهمية close clinical follow-up. لا يغير هذا المقال الممارسة الحالية، لكنه يجمع معلومات مفيدة عن ورم نادر. ينبغي تفسير نسبة recurrence بحذر، لأن النتائج مبنية على تقارير حالات وقد تختلف مدة المتابعة واكتمالها. وتبقى الحاجة قائمة إلى دراسات متعددة المراكز بمتابعة موحدة لتحديد عوامل recurrence ومدة surveillance المناسبة.",
+      "audio_script_en": "This article reviews laryngeal inflammatory myofibroblastic tumor, or IMT, a rare mesenchymal tumor with intermediate biologic behavior and potential for local recurrence. The authors describe a 51-year-old woman who presented with two months of dysphonia. Flexible laryngoscopy and videostroboscopy showed a smooth, vascularized lesion on the left vocal fold. The lesion was removed by microlaryngoscopic excision. Histopathology demonstrated spindle-cell proliferation with actin and ALK positivity, confirming IMT. Her symptoms resolved, and there was no evidence of recurrence at 24 months.\n\nThe systematic review identified 69 published cases. Mean age at presentation was 40.4 years, and 58 percent of patients were male. The glottis was the most common site, accounting for 62.3 percent of cases. Monotherapy was used in 87 percent, and 57 patients underwent surgery, most often through an endoscopic approach. After excluding cases without follow-up and those with residual or persistent disease, recurrence was reported in 12 of 61 cases, or 19.7 percent. No malignant transformation was documented.\n\nFor clinicians, the key point is to include IMT in the differential diagnosis of a laryngeal lesion that may appear benign. Histopathology and immunohistochemistry establish the diagnosis. Complete surgical excision remains the preferred treatment, and the reported recurrence rate supports close clinical follow-up. This review does not change current management, but it provides a useful summary of a rare condition. The recurrence estimate should be interpreted cautiously because the evidence consists largely of case reports with variable follow-up. Multicenter studies with standardized, long-term surveillance are needed to define recurrence predictors and the appropriate duration of follow-up.",
+      "mcq": [
+        {
+          "q_ar": "ما الموقع الأكثر شيوعًا لـ laryngeal IMT في systematic review؟",
+          "q_en": "What was the most common site of laryngeal IMT in the systematic review?",
+          "options_ar": [
+            "أ) supraglottis",
+            "ب) glottis",
+            "ج) subglottis",
+            "د) hypopharynx"
+          ],
+          "options_en": [
+            "A) Supraglottis",
+            "B) Glottis",
+            "C) Subglottis",
+            "D) Hypopharynx"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت glottis الموقع الأكثر شيوعًا، وشكلت 62.3% من الحالات.",
+          "explanation_en": "The glottis was the most common site, accounting for 62.3% of cases."
+        },
+        {
+          "q_ar": "ما معدل recurrence المبلغ عنه بعد استبعاد الحالات المحددة في المراجعة؟",
+          "q_en": "What recurrence rate was reported after the specified exclusions?",
+          "options_ar": [
+            "أ) 5.0%",
+            "ب) 12.0%",
+            "ج) 19.7%",
+            "د) 40.4%"
+          ],
+          "options_en": [
+            "A) 5.0%",
+            "B) 12.0%",
+            "C) 19.7%",
+            "D) 40.4%"
+          ],
+          "answer": 2,
+          "explanation_ar": "حدث recurrence في 12 من أصل 61 حالة مؤهلة، أي 19.7%.",
+          "explanation_en": "Recurrence occurred in 12 of 61 eligible cases, or 19.7%."
+        },
+        {
+          "q_ar": "ما التدبير الذي خلص المقال إلى تفضيله لـ laryngeal IMT؟",
+          "q_en": "Which management approach did the article favor for laryngeal IMT?",
+          "options_ar": [
+            "أ) المراقبة دون علاج في جميع الحالات",
+            "ب) chemotherapy كعلاج أولي",
+            "ج) complete surgical excision مع close follow-up",
+            "د) radiotherapy روتينيًا بعد التشخيص"
+          ],
+          "options_en": [
+            "A) Observation without treatment in all cases",
+            "B) Chemotherapy as first-line treatment",
+            "C) Complete surgical excision with close follow-up",
+            "D) Routine radiotherapy after diagnosis"
+          ],
+          "answer": 2,
+          "explanation_ar": "يوصي المقال بـ complete surgical excision، مع close clinical follow-up بسبب احتمال recurrence.",
+          "explanation_en": "The article recommends complete surgical excision with close clinical follow-up because recurrence is possible."
+        }
+      ]
+    },
+    {
+      "pmid": "43194588",
+      "title_ar": "Nasal cell-free DNA and radiological disease extent in strict noneosinophilic chronic rhinosinusitis: a pilot study.",
+      "title_en": "Nasal cell-free DNA and radiological disease extent in strict noneosinophilic chronic rhinosinusitis: a pilot study.",
+      "journal": "Rhinology",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.4193/Rhin26.426",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43194588/",
+      "pdf_url": null,
+      "study_design": "Retrospective single-centre study; 65 patients with CRS and 25 septoplasty controls",
+      "summary_ar": "قيّمت هذه الدراسة retrospective مستويات cfDNA في nasal lavage fluid لدى مرضى CRS، مع التركيز على strict non-ECRS. شملت العينة 65 مريضًا خضعوا لـ endoscopic sinus surgery و25 control خضعوا لـ septoplasty، وصُنّف المرضى إلى 21 حالة strict non-ECRS و44 حالة ECRS. كانت مستويات ssDNA وdsDNA أعلى لدى مرضى CRS مقارنةً بـ controls، وارتبط النوعان بقوة ببعضهما. ارتبط dsDNA بـ IL-1β وIL-18، بينما لم يرتبط cf-mtDNA بهما. في مجموعة strict non-ECRS، ارتبط ssDNA وdsDNA إيجابيًا بـ Lund-Mackay CT score، لكن هذا الارتباط لم يظهر في مجموعة ECRS. ظل اختلاف الارتباط بين endotypes قائمًا بعد adjustment للعمر وفي نماذج interaction، ما يدعم احتمال أن يكون cfDNA مؤشرًا مرتبطًا بامتداد المرض في non-ECRS، لكنه لا يثبت فائدة سريرية مباشرة.",
+      "summary_en": "This retrospective single-centre pilot study assessed nasal lavage fluid cfDNA in CRS, with a focus on strict non-ECRS. It included 65 patients undergoing endoscopic sinus surgery and 25 septoplasty controls; the CRS groups comprised 21 strict non-ECRS and 44 ECRS patients. NLF ssDNA and dsDNA were higher in CRS than in controls and were strongly co-regulated. dsDNA, but not cf-mtDNA, was associated with IL-1β and IL-18. ssDNA and dsDNA correlated positively with Lund-Mackay CT score in strict non-ECRS, but not in ECRS. The endotype contrast persisted after age adjustment and interaction modeling, suggesting cfDNA may be an endotype-dependent correlate of radiological extent rather than an established clinical biomarker.",
+      "practice_change_ar": "لا يغيّر هذا pilot study الممارسة الحالية؛ فلا ينبغي استخدام nasal cfDNA لتوجيه العلاج أو تقدير امتداد CRS خارج سياق البحث.",
+      "practice_change_en": "This pilot study does not change current practice; nasal cfDNA should not yet guide treatment or estimate CRS extent outside research.",
+      "future_impact_ar": "قد تُمكّن دراسات prospective أكبر من التحقق مما إذا كان nasal cfDNA اختبارًا غير باضع لتقدير عبء المرض في strict non-ECRS.",
+      "future_impact_en": "Larger prospective studies may determine whether nasal cfDNA can serve as a non-invasive measure of disease burden in strict non-ECRS.",
+      "why_important_ar": "تلفت الدراسة الانتباه إلى احتمال اختلاف قيمة biomarkers بين endotypes، وهو ما قد يساعد مستقبلًا على تحسين phenotyping في CRS.",
+      "why_important_en": "The study highlights that biomarker associations may differ by endotype, potentially informing future CRS phenotyping.",
+      "vs_previous_ar": "تضيف الدراسة ارتباطًا محتملًا بين nasal ssDNA وdsDNA وCT extent تحديدًا في strict non-ECRS، بدل افتراض أن cfDNA يعكس المرض بالطريقة نفسها عبر جميع endotypes.",
+      "vs_previous_en": "It adds a possible association between nasal ssDNA and dsDNA and CT extent specifically in strict non-ECRS, rather than assuming cfDNA reflects disease similarly across endotypes.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective أحادية المركز وبحجم محدود، لكنها تقدم نتيجة endotype-specific جديدة وذات صلة بـ rhinology؛ تبقى النتائج استكشافية ولا تغيّر الممارسة.",
+      "stars_reason_en": "A small, single-centre retrospective study with a novel, rhinology-relevant endotype-specific finding; the results remain exploratory and do not change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Worth discussing to examine the strict non-ECRS definition, limitations of the retrospective analysis, and clinical applicability of the cfDNA–CT extent association.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا تطوير nasal cfDNA assays بوصفها تقنية biomarkers محتملة لتقدير عبء CRS بحسب endotype، مع انتظار التحقق prospective.",
+      "watch_detail_en": "Track development of nasal cfDNA assays as potential endotype-specific CRS burden biomarkers, pending prospective validation.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسة prospective متعددة المراكز لتأكيد الارتباط، وتحديد أداء الاختبار وقيمته الإضافية مقارنةً بالتقييم السريري وCT.",
+      "research_gap_en": "A prospective multicentre study is needed to validate the association and establish assay performance and added value over clinical assessment and CT.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم pilot study عن nasal cell-free DNA، أو cfDNA، وعلاقته بامتداد المرض على CT لدى مرضى chronic rhinosinusitis أو CRS، مع اهتمام خاص بالحالات strict noneosinophilic. الدراسة retrospective وأُجريت في مركز واحد، وشملت 65 مريضًا خضعوا لـ endoscopic sinus surgery، إضافة إلى 25 control خضعوا لـ septoplasty. صُنّف مرضى CRS باستخدام JESREC score، وعدد eosinophil، وhistopathology؛ وكان هناك 21 مريضًا ضمن strict non-ECRS و44 ضمن ECRS.\n\nقاس الباحثون ssDNA وdsDNA وcf-mtDNA، إلى جانب IL-1β وIL-18 في nasal lavage fluid، ثم درسوا ارتباطها بـ Lund-Mackay CT score. كانت مستويات ssDNA وdsDNA أعلى لدى مرضى CRS مقارنةً بالـ controls، وكان هناك ترابط قوي بينهما. ارتبط dsDNA بـ IL-1β وIL-18، لكن cf-mtDNA لم يُظهر هذا الارتباط. النتيجة الأبرز أن ssDNA وdsDNA ارتبطا بامتداد المرض على CT في مجموعة strict non-ECRS، لا في مجموعة ECRS. وبقي هذا الاختلاف بعد adjustment للعمر وفي نماذج interaction.\n\nما أهمية ذلك؟ تشير النتائج إلى أن قيمة biomarker قد تعتمد على endotype، وأن nasal cfDNA قد يعكس radiological disease burden في non-ECRS. لكن هذه دراسة صغيرة retrospective، والارتباط لا يثبت السببية أو فائدة الاختبار في اتخاذ القرار. لذلك لا ينبغي حاليًا طلب cfDNA روتينيًا أو استخدامه لتوجيه العلاج. عمليًا، لا تتغير الممارسة اليوم، لكن الدراسة تطرح فرضية مناسبة للاختبار في prospective multicentre cohorts، مع مقارنة الأداء بـ CT والتقييم السريري. تستحق الورقة النقاش في journal club بسبب تصنيف endotypes والنتيجة المختلفة بين المجموعتين، كما يجدر متابعة تطور nasal cfDNA assays كـ technology بحثية محتملة.",
+      "audio_script_en": "Today we review a pilot study of nasal cell-free DNA, or cfDNA, and its relationship to radiological disease extent in chronic rhinosinusitis, with a particular focus on strict noneosinophilic disease. This was a retrospective, single-centre study of 65 patients undergoing endoscopic sinus surgery and 25 septoplasty controls. Patients with CRS were classified using the JESREC score, eosinophil counts, and histopathology; 21 were categorized as strict non-ECRS and 44 as ECRS.\n\nThe investigators measured ssDNA, dsDNA, cf-mtDNA, IL-1β, and IL-18 in nasal lavage fluid and assessed associations with the Lund-Mackay CT score. ssDNA and dsDNA levels were higher in CRS than in controls and were strongly co-regulated. dsDNA was associated with IL-1β and IL-18, whereas cf-mtDNA was not. The key finding was that ssDNA and dsDNA correlated with CT disease extent in the strict non-ECRS group, but not in the ECRS group. This endotype contrast persisted after age adjustment and in interaction models.\n\nWhy does this matter? It suggests that the relevance of a biomarker may depend on CRS endotype, and that nasal cfDNA could reflect radiological disease burden in non-ECRS. However, the study is small and retrospective, and an association does not establish causality or clinical utility. The findings do not justify routine cfDNA testing or changes to treatment decisions today. The next step is prospective, preferably multicentre, validation that compares assay performance with CT and clinical assessment. This is a useful journal-club paper because of its endotype-specific analysis and contrasting group results. Nasal cfDNA assays are worth tracking as an emerging research technology, but they are not yet ready for routine clinical use.",
+      "mcq": [
+        {
+          "q_ar": "في أي مجموعة ارتبط ssDNA وdsDNA بـ Lund-Mackay CT score؟",
+          "q_en": "In which group did ssDNA and dsDNA correlate with the Lund-Mackay CT score?",
+          "options_ar": [
+            "أ) مجموعة strict non-ECRS",
+            "ب) مجموعة ECRS فقط",
+            "ج) كلتا مجموعتي CRS",
+            "د) مجموعة controls فقط"
+          ],
+          "options_en": [
+            "A) The strict non-ECRS group",
+            "B) The ECRS group only",
+            "C) Both CRS groups",
+            "D) The control group only"
+          ],
+          "answer": 0,
+          "explanation_ar": "ظهر ارتباط ssDNA وdsDNA بـ Lund-Mackay CT score في مجموعة strict non-ECRS، ولم يظهر في ECRS.",
+          "explanation_en": "ssDNA and dsDNA correlated with the Lund-Mackay CT score in strict non-ECRS, but not in ECRS."
+        },
+        {
+          "q_ar": "أي من النتائج التالية وُجدت لدى مرضى CRS مقارنةً بالـ controls؟",
+          "q_en": "Which finding was observed in patients with CRS compared with controls?",
+          "options_ar": [
+            "أ) انخفاض ssDNA وdsDNA",
+            "ب) ارتفاع ssDNA وdsDNA",
+            "ج) ارتفاع cf-mtDNA فقط",
+            "د) عدم وجود اختلاف في أي من القياسات"
+          ],
+          "options_en": [
+            "A) Lower ssDNA and dsDNA",
+            "B) Higher ssDNA and dsDNA",
+            "C) Higher cf-mtDNA only",
+            "D) No differences in any measurements"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت مستويات NLF ssDNA وdsDNA أعلى في CRS مقارنةً بالـ controls.",
+          "explanation_en": "NLF ssDNA and dsDNA levels were higher in CRS than in controls."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق هذه النتائج في الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about applying these findings in current practice?",
+          "options_ar": [
+            "أ) اعتماد cfDNA روتينيًا لتحديد الحاجة إلى الجراحة",
+            "ب) استخدام cfDNA بدل CT لتقييم امتداد المرض",
+            "ج) النتائج استكشافية وتحتاج إلى validation prospective قبل الاستخدام السريري",
+            "د) إيقاف تقييم endotypes في CRS"
+          ],
+          "options_en": [
+            "A) Routinely use cfDNA to determine the need for surgery",
+            "B) Use cfDNA instead of CT to assess disease extent",
+            "C) Findings are exploratory and require prospective validation before clinical use",
+            "D) Stop assessing CRS endotypes"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة pilot وretrospective؛ لذلك لا تثبت الفائدة السريرية، وتحتاج النتائج إلى validation prospective.",
+          "explanation_en": "This is a retrospective pilot study and does not establish clinical utility; prospective validation is needed."
+        }
+      ]
+    },
+    {
+      "pmid": "43182733",
+      "title_ar": "Impact of Sinus Surgery on Psychiatric Morbidity in Patients with Chronic Rhinosinusitis.",
+      "title_en": "Impact of Sinus Surgery on Psychiatric Morbidity in Patients with Chronic Rhinosinusitis.",
+      "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+      "pub_date": "2026-Dec-14",
+      "doi": "10.1002/ohn.70553",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43182733/",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ohn.70553",
+      "study_design": "Retrospective matched cohort study, n=172,618",
+      "summary_ar": "قيّمت هذه الدراسة retrospective cohort association بين endoscopic sinus surgery (ESS) وحدوث الاضطرابات النفسية لدى بالغين مصابين بـ chronic rhinosinusitis (CRS)، باستخدام بيانات TriNetX ومتابعة لمدة 4 سنوات. بعد propensity score matching، شملت كل مجموعة 86,309 مريضًا. سُجلت الاضطرابات النفسية المجمعة لدى 24.9% من مجموعة ESS مقابل 30.4% من مجموعة الضبط (OR 0.76، 95% CI 0.74-0.78؛ P<.001). ارتبطت ESS أيضًا بانخفاض anxiety disorders وdepressive episodes وmajor depressive disorder، وبانخفاض وصف antidepressants. كان الفرق المطلق في الاضطرابات النفسية أكبر لدى مرضى chronic rhinosinusitis without nasal polyps (CRSsNP) مقارنة بمرضى chronic rhinosinusitis with nasal polyps (CRSwNP). تشير النتائج إلى association مفيدة سريريًا، لكنها لا تثبت أن الجراحة سببت انخفاض morbidity بسبب الطبيعة الرصدية للدراسة واحتمال وجود confounding متبقٍ.",
+      "summary_en": "This retrospective matched cohort study evaluated the association between endoscopic sinus surgery (ESS) and psychiatric morbidity in adults with chronic rhinosinusitis (CRS). TriNetX data were used to compare 86,309 ESS patients with 86,309 matched controls over four years. Aggregated psychiatric disorders occurred in 24.9% of the ESS group and 30.4% of controls (OR 0.76, 95% CI 0.74-0.78; P<.001). ESS was also associated with lower rates of anxiety disorders, depressive episodes, major depressive disorder, and antidepressant prescriptions. The absolute reduction in psychiatric disorders was larger in patients with chronic rhinosinusitis without nasal polyps (CRSsNP) than in those with chronic rhinosinusitis with nasal polyps (CRSwNP). These observational findings demonstrate an association, not proof that surgery caused the reduction.",
+      "practice_change_ar": "لا تبرر هذه النتائج تغيير مؤشرات ESS اليوم، لكنها تدعم الانتباه إلى عبء الصحة النفسية لدى مرضى CRS ومناقشة التوقعات دون الادعاء بأن الجراحة علاج نفسي.",
+      "practice_change_en": "These findings do not change ESS indications today, but support awareness of mental health burden in CRS and careful counseling without presenting surgery as psychiatric treatment.",
+      "future_impact_ar": "قد تساعد دراسات prospective على تحديد ما إذا كان تحسن أعراض CRS بعد ESS يؤدي سببيًا إلى تحسن الصحة النفسية، ولمن يكون الأثر أكبر.",
+      "future_impact_en": "Prospective studies may determine whether improvement in CRS symptoms after ESS causally improves mental health and which patients benefit most.",
+      "why_important_ar": "تربط الدراسة بين علاج جراحي شائع ونتائج نفسية مهمة في عينة كبيرة من مرضى CRS.",
+      "why_important_en": "The study links a common surgical treatment with important psychiatric outcomes in a very large CRS cohort.",
+      "vs_previous_ar": "تضيف هذه الدراسة بيانات واسعة عن association بين ESS والاضطرابات النفسية، لكنها لا تغيّر الإرشادات أو تثبت أثرًا سببيًا.",
+      "vs_previous_en": "This study adds large-scale data on the association between ESS and psychiatric disorders, but does not change guidelines or establish causation.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective matched cohort ضخمة في مجلة رفيعة المستوى، وتقدم معلومة مفيدة عن association غير مؤكدة سببيًا؛ لذا تستحق اهتمامًا دون تغيير الممارسة.",
+      "stars_reason_en": "A very large retrospective matched cohort in a high-tier journal provides useful but non-causal association data, meriting attention without changing practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The large sample, propensity score matching, and differing results by polyp status provide useful discussion of confounding and interpretation of observational findings.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات prospective تقيس شدة أعراض CRS والصحة النفسية قبل ESS وبعدها، مع ضبط عوامل الالتباس وتقييم النتائج بحسب وجود nasal polyps.",
+      "research_gap_en": "Prospective studies should measure CRS symptom severity and mental health before and after ESS, control for confounders, and assess outcomes by nasal polyp status.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Impact of Sinus Surgery on Psychiatric Morbidity in Patients with Chronic Rhinosinusitis، نُشرت في Otolaryngology–Head and Neck Surgery. بحثت الدراسة ما إذا كانت endoscopic sinus surgery، أو ESS، ترتبط بانخفاض الاضطرابات النفسية لدى البالغين المصابين بـ chronic rhinosinusitis، أو CRS.\n\nاستخدم الباحثون بيانات TriNetX في retrospective matched cohort. قارنوا 86,309 مريضًا خضعوا لـ ESS مع العدد نفسه من المرضى الذين لم يخضعوا للجراحة، بعد propensity score matching استند إلى الخصائص الديموغرافية والتاريخ النفسي واستخدام antidepressants. تمت متابعة النتائج لأربع سنوات. كان outcome الأساسي مجموعة من الاضطرابات شملت anxiety disorders وdepressive episodes وmajor depressive disorder.\n\nظهرت الاضطرابات النفسية المجمعة لدى 24.9% من مجموعة ESS مقابل 30.4% من مجموعة الضبط، مع OR قدره 0.76 و95% CI من 0.74 إلى 0.78. كما ارتبطت الجراحة بانخفاض معدلات anxiety disorders والاكتئاب ووصفات antidepressants. وكان الانخفاض المطلق أكبر لدى مرضى CRSsNP منه لدى مرضى CRSwNP.\n\nتكمن أهمية الدراسة في حجمها الكبير وربطها نتائج CRS بمخرجات الصحة النفسية التي تهم المرضى والأطباء. ومع ذلك، فهي دراسة retrospective وليست تجربة عشوائية؛ لذلك لا يمكن اعتبار association دليلًا على أن ESS سببت التحسن. قد تؤثر عوامل مثل اختلاف شدة المرض أو اختيار المرضى للجراحة أو الرعاية الصحية اللاحقة في النتائج، رغم المطابقة الإحصائية.\n\nعمليًا، لا تغيّر هذه النتائج مؤشرات ESS ولا تدعم تقديم الجراحة كعلاج للاضطرابات النفسية. لكنها تذكّر اختصاصيي rhinology بضرورة الانتباه إلى الصحة النفسية ومناقشة التوقعات الواقعية مع مرضى CRS. الخطوة البحثية التالية هي دراسات prospective تقيس الأعراض النفسية وأعراض CRS قبل الجراحة وبعدها، وتحدد ما إذا كان التحسن يختلف بحسب وجود nasal polyps. الخلاصة: نتيجة مهمة ومشجعة، لكنها association تستحق المتابعة ولا تكفي وحدها لتغيير الممارسة.",
+      "audio_script_en": "Today we review “Impact of Sinus Surgery on Psychiatric Morbidity in Patients with Chronic Rhinosinusitis,” published in Otolaryngology–Head and Neck Surgery. The study asked whether endoscopic sinus surgery, or ESS, is associated with fewer psychiatric disorders among adults with chronic rhinosinusitis, or CRS.\n\nThis was a retrospective matched cohort study using the TriNetX network. Investigators compared 86,309 adults who underwent ESS with 86,309 matched controls who did not. Propensity score matching included demographics, psychiatric history, and antidepressant use. Outcomes were assessed over four years, with aggregated psychiatric disorders—including anxiety disorders, depressive episodes, and major depressive disorder—as the primary outcome.\n\nAggregated psychiatric disorders were recorded in 24.9% of the ESS group versus 30.4% of controls, with an odds ratio of 0.76 and a 95% confidence interval of 0.74 to 0.78. ESS was also associated with lower rates of anxiety, depression, and antidepressant prescriptions. The absolute reduction was larger in patients with CRS without nasal polyps than in those with CRS with nasal polyps.\n\nThe study matters because it connects CRS treatment with mental health outcomes that are relevant to patients and clinicians, and it draws on a very large cohort. But it is retrospective, not randomized. The association cannot establish that ESS caused the reduction. Differences in disease severity, patient selection, or subsequent care may still influence the findings despite matching.\n\nFor practice, this does not change indications for ESS and does not justify presenting surgery as treatment for psychiatric disorders. It does support awareness of mental health concerns in patients with CRS and realistic counseling about what surgery can and cannot achieve. Prospective studies should measure CRS symptoms and mental health before and after surgery, account for confounders, and examine whether outcomes differ by polyp status. The bottom line: a clinically relevant association, but not yet evidence for a change in management.",
+      "mcq": [
+        {
+          "q_ar": "ما التصميم البحثي المستخدم في هذه الدراسة؟",
+          "q_en": "What study design was used?",
+          "options_ar": [
+            "أ) تجربة عشوائية محكومة",
+            "ب) دراسة cohort retrospective مع matching",
+            "ج) دراسة مقطعية",
+            "د) سلسلة حالات prospective"
+          ],
+          "options_en": [
+            "A) Randomized controlled trial",
+            "B) Retrospective matched cohort study",
+            "C) Cross-sectional study",
+            "D) Prospective case series"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدم الباحثون بيانات السجلات الصحية لمقارنة مجموعتين بعد propensity score matching، لذا كان التصميم retrospective matched cohort.",
+          "explanation_en": "The investigators compared health-record cohorts after propensity score matching, making this a retrospective matched cohort study."
+        },
+        {
+          "q_ar": "ما نسبة الاضطرابات النفسية المجمعة في مجموعة ESS مقارنة بالضبط؟",
+          "q_en": "What were the rates of aggregated psychiatric disorders in the ESS group versus controls?",
+          "options_ar": [
+            "أ) 24.9% مقابل 30.4%",
+            "ب) 30.4% مقابل 24.9%",
+            "ج) 19.3% مقابل 23.2%",
+            "د) 13.7% مقابل 15.2%"
+          ],
+          "options_en": [
+            "A) 24.9% versus 30.4%",
+            "B) 30.4% versus 24.9%",
+            "C) 19.3% versus 23.2%",
+            "D) 13.7% versus 15.2%"
+          ],
+          "answer": 0,
+          "explanation_ar": "سُجلت الاضطرابات النفسية المجمعة لدى 24.9% من مجموعة ESS و30.4% من مجموعة الضبط.",
+          "explanation_en": "Aggregated psychiatric disorders were recorded in 24.9% of the ESS group and 30.4% of controls."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن نتائج الدراسة؟",
+          "q_en": "What is the most appropriate interpretation of the study findings?",
+          "options_ar": [
+            "أ) تثبت أن ESS تعالج الاضطرابات النفسية",
+            "ب) تثبت أن ESS تمنع كل حالات الاكتئاب",
+            "ج) تُظهر association لا تثبت السببية",
+            "د) لا توجد أي association بين ESS والصحة النفسية"
+          ],
+          "options_en": [
+            "A) They prove ESS treats psychiatric disorders",
+            "B) They prove ESS prevents all depression",
+            "C) They show an association but do not establish causation",
+            "D) They show no association between ESS and mental health"
+          ],
+          "answer": 2,
+          "explanation_ar": "لأنها دراسة retrospective رصدية، فالنتائج تدل على association ولا تثبت أن ESS سببت انخفاض الاضطرابات النفسية.",
+          "explanation_en": "As a retrospective observational study, it identifies an association but cannot establish that ESS caused fewer psychiatric disorders."
+        }
+      ]
+    },
+    {
+      "pmid": "43191314",
+      "title_ar": "Biomarker Profiles of Oral-Sequential-Nasal-Corticosteroid Therapy in Patients With Severe Chronic Rhinosinusitis With Nasal Polyps.",
+      "title_en": "Biomarker Profiles of Oral-Sequential-Nasal-Corticosteroid Therapy in Patients With Severe Chronic Rhinosinusitis With Nasal Polyps.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-15",
+      "doi": "10.1002/alr.70287",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43191314/",
+      "pdf_url": null,
+      "study_design": "Prospective cohort n=28",
+      "summary_ar": "تابعت هذه الدراسة 28 مريضًا لديهم severe CRSwNP تلقوا 3 أسابيع من oral methylprednisolone تلتها 9 أسابيع من budesonide nasal spray. قِيست 57 biomarker في polyp tissue عند البداية وبعد 3 أسابيع من OCS therapy، ثم صُنّف المرضى حسب مستوى disease control عند الأسبوع 12. انخفضت biomarkers المرتبطة بـ type 2 inflammation وPD-L1 بعد OCS therapy، بينما ارتفعت مستويات تسعة biomarkers مرتبطة بـ neutrophils. ارتبطت biomarkers الخاصة بـ type 2 inflammation وPD-L1 بشدة المرض، في حين ارتبطت biomarkers neutrophil بعلاقة عكسية مع الشدة. أظهرت مجموعة partly controlled تغيرات أكبر في biomarkers المرتبطة بـ corticosteroid مقارنة بمجموعة uncontrolled. تنبأت مستويات أعلى من eotaxin وبعض inflammatory biomarkers عند البداية أو بعد 3 أسابيع بخطر uncontrolled disease أو nonresponse عند الأسبوع 12، مع AUCs بين 0.73 و0.92. تدعم النتائج أهمية إجراء دراسات مستقبلية للتحقق من استخدام هذه biomarkers في early risk stratification، لكنها لا تثبت بعد فائدتها في توجيه العلاج سريريًا.",
+      "summary_en": "This prospective cohort included 28 patients with severe CRSwNP treated with 3 weeks of oral methylprednisolone followed by 9 weeks of budesonide nasal spray.\nThe investigators measured 57 nasal polyp tissue biomarkers at baseline and after 3 weeks of OCS therapy.\nType 2 inflammatory biomarkers and PD-L1 decreased after OCS treatment and were associated with greater disease severity.\nNine neutrophil-associated biomarkers increased and were inversely associated with disease severity.\nPatients who were partly controlled at week 12 had greater corticosteroid-associated biomarker changes than those who remained uncontrolled.\nHigher baseline or week-3 eotaxin and selected inflammatory biomarkers were associated with uncontrolled disease or nonresponse at week 12, with AUCs of 0.73–0.92.\nThe findings suggest possible early risk-stratification markers, but require prospective validation before clinical use.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة الحالية؛ استمر في علاج severe CRSwNP وفق المعايير السريرية المعتادة، ولا تستخدم tissue biomarkers لتوجيه العلاج خارج الدراسات.",
+      "practice_change_en": "These findings do not change current practice; continue to manage severe CRSwNP using established clinical criteria and do not use tissue biomarkers to guide treatment outside research.",
+      "future_impact_ar": "إذا جرى التحقق منها في cohorts أكبر، فقد تساعد biomarkers مثل eotaxin على تحديد المرضى المعرضين لضعف الاستجابة مبكرًا وتوجيه خيارات العلاج اللاحقة.",
+      "future_impact_en": "If validated in larger cohorts, biomarkers such as eotaxin could help identify patients at risk of poor response early and inform subsequent treatment choices.",
+      "why_important_ar": "توضح الدراسة أن أنماط biomarkers تتغير خلال corticosteroid therapy وقد ترتبط بالسيطرة السريرية اللاحقة لدى مرضى severe CRSwNP.",
+      "why_important_en": "The study shows that biomarker profiles change during corticosteroid therapy and may be associated with subsequent disease control in severe CRSwNP.",
+      "vs_previous_ar": "تضيف الدراسة بيانات طولية عن تغير 57 tissue biomarkers أثناء sequential OCS ثم INCS therapy، بينما لا تزال القيمة التنبؤية لهذه المؤشرات غير محسومة سريريًا.",
+      "vs_previous_en": "The study adds longitudinal data on 57 tissue biomarkers during sequential OCS and INCS therapy, while the clinical predictive value of these markers remains unestablished.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective cohort صغيرة شملت 28 مريضًا، وتقدم نتائج biomarkers مثيرة للاهتمام لكنها لا تغيّر الممارسة وتحتاج إلى validation مستقل؛ لذلك تستحق 3 من 5 نجوم.",
+      "stars_reason_en": "This small prospective cohort of 28 patients offers interesting biomarker findings but does not change practice and requires independent validation; therefore, it merits 3 out of 5 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for discussion of biomarker selection, the limitations of prediction estimates in a small cohort, and the validation required before clinical implementation.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء prospective multicenter studies أكبر للتحقق من biomarkers التنبؤية وتحديد ما إذا كان استخدامها يحسن قرارات العلاج والنتائج لدى مرضى severe CRSwNP.",
+      "research_gap_en": "Larger prospective multicenter studies are needed to validate predictive biomarkers and determine whether their use improves treatment decisions and outcomes in severe CRSwNP.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نراجع اليوم دراسة عن biomarker profiles خلال علاج sequential corticosteroid لدى مرضى severe chronic rhinosinusitis with nasal polyps، أو severe CRSwNP. شملت الدراسة 28 مريضًا تلقوا oral methylprednisolone لمدة ثلاثة أسابيع، ثم budesonide nasal spray لمدة تسعة أسابيع. قاس الباحثون 57 biomarker في nasal polyp tissue عند البداية وبعد الأسابيع الثلاثة الأولى، وصنفوا المرضى عند الأسبوع 12 إلى partly controlled أو uncontrolled.\n\nبعد OCS therapy، انخفضت biomarkers المرتبطة بـ type 2 inflammation وكذلك PD-L1. في المقابل، ارتفعت تسعة biomarkers مرتبطة بـ neutrophils. ارتبطت مؤشرات type 2 inflammation وPD-L1 بشدة أكبر للمرض، بينما ارتبطت مؤشرات neutrophil بعلاقة عكسية مع شدة المرض. كما ظهرت تغيرات أكبر مرتبطة بـ corticosteroid في مجموعة partly controlled مقارنة بمجموعة uncontrolled.\n\nكانت النتيجة التنبؤية اللافتة أن ارتفاع eotaxin وبعض inflammatory biomarkers عند البداية أو بعد ثلاثة أسابيع ارتبط باحتمال أكبر لوجود uncontrolled disease أو عدم الاستجابة عند الأسبوع 12. تراوحت AUCs بين 0.73 و0.92، لكن هذه التقديرات صادرة عن عينة صغيرة ولا تثبت أن قياس هذه المؤشرات يحسن القرارات العلاجية.\n\nسريريًا، لا ينبغي تغيير الممارسة أو طلب tissue biomarker testing روتينيًا بناءً على هذه الدراسة وحدها. تظل النتائج مفيدة لتوليد فرضيات حول early risk stratification، لكنها تحتاج إلى prospective validation في مجموعات أكبر ومستقلة، ويفضل أن تكون متعددة المراكز. أهمية الدراسة أنها تصف التغيرات البيولوجية خلال sequential OCS ثم INCS therapy وتربطها بالسيطرة اللاحقة، مع إظهار احتمال وجود مرضى أكثر عرضة لضعف الاستجابة. تختلف عن المعرفة العامة بتقديم بيانات طولية عن 57 marker، لكنها لا تقدم بعد أداة سريرية معتمدة. من نقاط النقاش في journal club حجم العينة، وقياس biomarkers في tissue، واختيار outcome عند الأسبوع 12، ومدى قابلية تعميم النتائج. الخلاصة: دراسة واعدة وتستحق المتابعة، لكنها لا تغيّر علاج severe CRSwNP اليوم.",
+      "audio_script_en": "Today’s review examines biomarker profiles during sequential corticosteroid therapy in patients with severe chronic rhinosinusitis with nasal polyps, or severe CRSwNP. This prospective cohort included 28 patients treated with oral methylprednisolone for three weeks, followed by budesonide nasal spray for nine weeks. The investigators measured 57 biomarkers in nasal polyp tissue at baseline and after the first three weeks, then classified patients at week 12 as partly controlled or uncontrolled.\n\nAfter OCS therapy, type 2 inflammatory biomarkers and PD-L1 decreased. In contrast, nine neutrophil-associated biomarkers increased. Type 2 markers and PD-L1 were associated with greater disease severity, whereas neutrophil-associated markers showed an inverse association with severity. The partly controlled group also demonstrated greater corticosteroid-associated biomarker changes than the uncontrolled group.\n\nA notable predictive finding was that higher baseline or week-three eotaxin and selected inflammatory biomarkers were associated with uncontrolled disease or nonresponse at week 12. The reported AUCs ranged from 0.73 to 0.92. However, these estimates come from a small cohort and do not establish that measuring these markers improves treatment decisions.\n\nFor current practice, this study does not justify changing treatment or routinely ordering tissue biomarker testing. The results are useful for generating hypotheses about early risk stratification, but require validation in larger, independent, preferably multicenter prospective cohorts. The study matters because it describes longitudinal biological changes during sequential OCS and INCS therapy and relates them to subsequent control, raising the possibility of identifying patients at risk of poor response. Compared with existing knowledge, it provides data on 57 tissue markers over time, but does not establish a clinically validated tool. Journal club discussion could focus on sample size, tissue-based measurements, the week-12 outcome, and generalizability. In short, this is a worthwhile exploratory study, but it does not change the management of severe CRSwNP today.",
+      "mcq": [
+        {
+          "q_ar": "ما نظام العلاج الذي تلقاه المشاركون في الدراسة؟",
+          "q_en": "Which treatment regimen did participants receive?",
+          "options_ar": [
+            "أ) 3 أسابيع من oral methylprednisolone تلتها 9 أسابيع من budesonide nasal spray",
+            "ب) 12 أسبوعًا من budesonide nasal spray فقط",
+            "ج) 9 أسابيع من oral methylprednisolone تلتها 3 أسابيع من biologic therapy",
+            "د) 3 أسابيع من antibiotics تلتها 9 أسابيع من oral corticosteroid"
+          ],
+          "options_en": [
+            "A) Three weeks of oral methylprednisolone followed by nine weeks of budesonide nasal spray",
+            "B) Twelve weeks of budesonide nasal spray alone",
+            "C) Nine weeks of oral methylprednisolone followed by three weeks of biologic therapy",
+            "D) Three weeks of antibiotics followed by nine weeks of oral corticosteroid"
+          ],
+          "answer": 0,
+          "explanation_ar": "تلقى المرضى 3 أسابيع من oral methylprednisolone ثم 9 أسابيع من budesonide nasal spray.",
+          "explanation_en": "Patients received 3 weeks of oral methylprednisolone followed by 9 weeks of budesonide nasal spray."
+        },
+        {
+          "q_ar": "أي biomarker ارتبط بزيادة خطر uncontrolled disease أو nonresponse عند الأسبوع 12؟",
+          "q_en": "Which biomarker was associated with increased risk of uncontrolled disease or nonresponse at week 12?",
+          "options_ar": [
+            "أ) Eotaxin",
+            "ب) PD-L1 فقط بعد العلاج",
+            "ج) جميع biomarkers المرتبطة بـ neutrophils",
+            "د) لا يوجد أي biomarker"
+          ],
+          "options_en": [
+            "A) Eotaxin",
+            "B) PD-L1 only after treatment",
+            "C) All neutrophil-associated biomarkers",
+            "D) No biomarkers"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط ارتفاع eotaxin عند البداية أو بعد 3 أسابيع بزيادة خطر uncontrolled disease أو nonresponse.",
+          "explanation_en": "Higher baseline or week-three eotaxin was associated with increased risk of uncontrolled disease or nonresponse."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق نتائج الدراسة سريريًا الآن؟",
+          "q_en": "What is the most appropriate conclusion about clinical implementation of these findings now?",
+          "options_ar": [
+            "أ) اعتماد eotaxin لاتخاذ قرارات العلاج روتينيًا",
+            "ب) إيقاف corticosteroid therapy لدى جميع المرضى ذوي type 2 biomarkers المرتفعة",
+            "ج) اعتبار النتائج استكشافية وتأكيدها في prospective cohorts أكبر قبل استخدامها سريريًا",
+            "د) استبدال tissue biomarkers بالتقييم السريري في كل الحالات"
+          ],
+          "options_en": [
+            "A) Routinely use eotaxin to make treatment decisions",
+            "B) Stop corticosteroid therapy in all patients with elevated type 2 biomarkers",
+            "C) Treat the findings as exploratory and validate them in larger prospective cohorts before clinical use",
+            "D) Replace clinical assessment with tissue biomarkers in all cases"
+          ],
+          "answer": 2,
+          "explanation_ar": "صغر cohort وغياب validation مستقل يعنيان أن النتائج لا تدعم تغيير الممارسة قبل إجراء دراسات أكبر.",
+          "explanation_en": "The small cohort and lack of independent validation mean the findings do not support practice change before larger studies are performed."
+        }
+      ]
+    },
+    {
+      "pmid": "42390991",
+      "title_ar": "Functional Assessment of Dysphagia and Dysphonia Following C3-C4 Anterior Spine Surgery: A Prospective Comparison Between Simplified Retropharyngeal and Anterolateral Approaches.",
+      "title_en": "Functional Assessment of Dysphagia and Dysphonia Following C3-C4 Anterior Spine Surgery: A Prospective Comparison Between Simplified Retropharyngeal and Anterolateral Approaches.",
+      "journal": "Spine",
+      "pub_date": "2026-Dec-15",
+      "doi": "10.1097/BRS.0000000000005781",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42390991/",
+      "pdf_url": null,
+      "study_design": "Prospective matched cohort study n=75",
+      "summary_ar": "قارنت هذه الدراسة المستقبلية نتائج البلع والصوت بعد primary C3-C4 ACDF باستخدام simplified retropharyngeal (SR) أو anterolateral (AL) approach لدى 75 مريضًا. جُمعت patient-reported outcomes باستخدام DHI وVHI، إلى جانب clinician-rated outcomes باستخدام DOSS وGRBAS Grade، قبل الجراحة وفي مواعيد متابعة متعددة حتى 180 يومًا. كانت أعراض البلع والصوت التي أبلغ عنها المرضى شائعة خلال الفترة المبكرة بعد الجراحة، مع تقارب متوسط DHI بين المجموعتين عند 24 ساعة أو أقل. تحسنت الأعراض تدريجيًا إلى مستويات شبه معدومة بحلول 90 يومًا، واختفت بحلول 180 يومًا. كان impairment حسب تقييم الأطباء قليل الحدوث وعاد إلى المستوى الطبيعي بحلول 30 يومًا. لم تكشف adjusted models عن فروق ذات دلالة إحصائية بين SR وAL في أي من النتائج المقاسة.",
+      "summary_en": "This prospective matched cohort compared swallowing and voice outcomes after primary C3-C4 ACDF using the simplified retropharyngeal (SR) or anterolateral (AL) approach in 75 patients. Patient-reported outcomes were measured with DHI and VHI, while clinician-rated outcomes used DOSS and GRBAS Grade, from baseline through 180 days. Early postoperative symptoms were common, with similar mean DHI scores between groups at 24 hours or less. Symptoms improved to near-zero by 90 days and had resolved by 180 days. Clinician-rated impairment was uncommon and returned to normal by 30 days. Adjusted models showed no significant differences between approaches on any measured outcome.",
+      "practice_change_ar": "لا تدعم النتائج تفضيل SR على AL أو العكس لتقليل dysphagia أو dysphonia بعد C3-C4 ACDF.",
+      "practice_change_en": "These findings do not support preferring SR over AL, or vice versa, to reduce dysphagia or dysphonia after C3-C4 ACDF.",
+      "future_impact_ar": "قد تساعد دراسات أكبر ومتعددة المراكز على تحديد ما إذا كانت هناك فروق صغيرة بين النهجين أو عوامل تتنبأ باستمرار الأعراض.",
+      "future_impact_en": "Larger multicenter studies may determine whether small differences exist between approaches or identify factors predicting persistent symptoms.",
+      "why_important_ar": "تقدم الدراسة مقارنة مستقبلية مباشرة لأعراض البلع والصوت عند C3-C4، وهو مستوى قريب من pharyngolaryngeal complex.",
+      "why_important_en": "The study provides a direct prospective comparison of swallowing and voice symptoms at C3-C4, a level adjacent to the pharyngolaryngeal complex.",
+      "vs_previous_ar": "على خلاف الأدلة المحدودة السابقة التي لم تقارن النهجين مستقبلًا، لم تجد هذه الدراسة فرقًا وظيفيًا مهمًا بينهما مع تحسن الأعراض بمرور الوقت.",
+      "vs_previous_en": "Unlike the limited prior evidence without a prospective comparison of these approaches, this study found no meaningful functional difference and documented symptom improvement over time.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective matched cohort جيدة التصميم نسبيًا، وتتناول سؤالًا سريريًا مهمًا، لكنها لم تُظهر فرقًا يغير الممارسة أو أفضلية لأحد النهجين؛ لذلك تستحق المعرفة دون أن تكون ممارسةً مغيرة.",
+      "stars_reason_en": "This is a reasonably designed prospective matched cohort addressing a clinically relevant question, but it found no practice-changing difference or preferred approach; it is useful to know rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It supports discussion of approach selection at C3-C4, patient-reported versus clinician-rated outcomes, and the limits of inference from a small single-center cohort.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء prospective multicenter studies أكبر مع متابعة أطول لتقييم الأعراض المستمرة وتحديد عوامل الخطر والفروق الصغيرة المحتملة بين النهجين.",
+      "research_gap_en": "Larger prospective multicenter studies with longer follow-up are needed to assess persistent symptoms and identify risk factors or small potential differences between approaches.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نتناول اليوم دراسة مستقبلية قارنت أعراض البلع والصوت بعد جراحة ACDF عند مستوى C3-C4. شملت الدراسة 75 مريضًا خضعوا للجراحة باستخدام أحد نهجين: simplified retropharyngeal، واختصاره SR، أو anterolateral، واختصاره AL. وتكمن أهمية هذا المستوى في قربه من pharyngolaryngeal complex، ما يجعل أثر الجراحة والشد على البلع والصوت ذا أهمية سريرية.\n\nتابع الباحثون المرضى قبل الجراحة وفي نقاط زمنية متعددة حتى 180 يومًا. استخدموا DHI وVHI لقياس الأعراض التي يبلغ عنها المرضى، وDOSS وGRBAS Grade للتقييم السريري. ظهرت أعراض البلع والصوت التي أبلغ عنها المرضى بكثرة في الفترة المبكرة؛ وكان متوسط DHI عند 24 ساعة أو أقل متقاربًا بين المجموعتين، 9.1 مع SR و8.9 مع AL. ثم تحسنت الأعراض إلى مستويات شبه معدومة بحلول 90 يومًا، واختفت بحلول 180 يومًا. أما impairment الذي قيّمه الأطباء فكان غير شائع وعاد إلى المستوى الطبيعي بحلول 30 يومًا.\n\nلم تجد adjusted models فروقًا ذات دلالة إحصائية بين النهجين في DHI أو VHI، كما لم يظهر فرق مهم في clinician-rated outcomes. لذلك لا تقدم النتائج سببًا لاختيار أحد النهجين تحديدًا بهدف تقليل dysphagia أو dysphonia. عمليًا، يمكن توضيح أن الأعراض المبكرة شائعة لكنها تتحسن غالبًا مع الوقت، مع مراعاة الحالة الفردية للمريض.\n\nتتميز الدراسة بالمقارنة المستقبلية المباشرة، لكنها أحادية المركز وتشمل 75 مريضًا فقط، لذا قد لا تكشف فروقًا صغيرة أو عوامل خطر نادرة. تستحق الدراسة النقاش في journal club بسبب أهمية السؤال والمنهجية، لكنها لا تغير الممارسة الحالية. وتبقى الحاجة إلى دراسات prospective متعددة المراكز وأكبر حجمًا، مع متابعة أطول، لتحديد من قد يستمر لديه impairment وما إذا كانت هناك فروق سريرية دقيقة بين النهجين.",
+      "audio_script_en": "Today’s study prospectively compares swallowing and voice symptoms after ACDF at C3-C4. It included 75 patients treated through either the simplified retropharyngeal, or SR, approach, or the anterolateral, or AL, approach. This level is close to the pharyngolaryngeal complex, making postoperative swallowing and voice function clinically relevant.\n\nPatients were assessed before surgery and at multiple postoperative time points through 180 days. Patient-reported outcomes included DHI and VHI; clinician-rated outcomes included DOSS and GRBAS Grade. Early patient-reported symptoms were common. At 24 hours or less, mean DHI was similar between groups: 9.1 with SR and 8.9 with AL. Symptoms improved to near-zero by 90 days and had resolved by 180 days. Clinician-rated impairment was uncommon and returned to normal by 30 days.\n\nAdjusted models detected no statistically significant differences between approaches in DHI or VHI, and there was no significant difference in clinician-rated outcomes. The findings therefore do not provide a reason to choose one approach over the other specifically to reduce dysphagia or dysphonia. In practice, clinicians can counsel patients that early symptoms are common but generally improve over time, while individual risks and clinical circumstances still matter.\n\nThe study’s strength is its prospective, direct comparison. However, it is a single-center cohort of only 75 patients, which limits its ability to detect small differences or uncommon risk factors. It is suitable for journal club discussion because of the clinical question and outcome measures, but it does not change current practice. Larger prospective multicenter studies with longer follow-up are needed to clarify who is at risk for persistent impairment and whether subtle clinically meaningful differences exist between the approaches.",
+      "mcq": [
+        {
+          "q_ar": "ما النهجان اللذان قارنت بينهما الدراسة في C3-C4 ACDF؟",
+          "q_en": "Which two approaches did the study compare for C3-C4 ACDF?",
+          "options_ar": [
+            "أ) SR وAL",
+            "ب) endoscopic وtransoral",
+            "ج) posterior وtransnasal",
+            "د) robotic وlaser"
+          ],
+          "options_en": [
+            "A) SR and AL",
+            "B) Endoscopic and transoral",
+            "C) Posterior and transnasal",
+            "D) Robotic and laser"
+          ],
+          "answer": 0,
+          "explanation_ar": "قارنت الدراسة simplified retropharyngeal (SR) مع anterolateral (AL) approach.",
+          "explanation_en": "The study compared the simplified retropharyngeal (SR) and anterolateral (AL) approaches."
+        },
+        {
+          "q_ar": "ما نمط تحسن الأعراض التي أبلغ عنها المرضى؟",
+          "q_en": "What was the pattern of improvement in patient-reported symptoms?",
+          "options_ar": [
+            "أ) استمرت دون تحسن حتى 180 يومًا",
+            "ب) تحسنت إلى مستويات شبه معدومة بحلول 90 يومًا واختفت بحلول 180 يومًا",
+            "ج) اختفت خلال 24 ساعة",
+            "د) ازدادت فقط لدى مجموعة SR"
+          ],
+          "options_en": [
+            "A) They persisted without improvement through 180 days",
+            "B) They improved to near-zero by 90 days and resolved by 180 days",
+            "C) They resolved within 24 hours",
+            "D) They increased only in the SR group"
+          ],
+          "answer": 1,
+          "explanation_ar": "تحسنت patient-reported symptoms بمرور الوقت، ووصلت إلى مستويات شبه معدومة عند 90 يومًا ثم اختفت عند 180 يومًا.",
+          "explanation_en": "Patient-reported symptoms improved over time, reaching near-zero levels by 90 days and resolving by 180 days."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأهم بشأن الفرق بين النهجين؟",
+          "q_en": "What is the main conclusion regarding differences between the approaches?",
+          "options_ar": [
+            "أ) SR خفّض dysphagia بوضوح",
+            "ب) AL خفّض dysphonia بوضوح",
+            "ج) لم تُكتشف فروق ذات دلالة إحصائية في النتائج المقاسة",
+            "د) تعذر تقييم النتائج الوظيفية"
+          ],
+          "options_en": [
+            "A) SR clearly reduced dysphagia",
+            "B) AL clearly reduced dysphonia",
+            "C) No statistically significant differences were detected in measured outcomes",
+            "D) Functional outcomes could not be assessed"
+          ],
+          "answer": 2,
+          "explanation_ar": "لم تجد adjusted models فروقًا ذات دلالة إحصائية بين SR وAL في DHI أو VHI أو التقييمات السريرية.",
+          "explanation_en": "Adjusted models found no statistically significant differences between SR and AL in DHI, VHI, or clinician-rated outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43097854",
+      "title_ar": "Immunometabolic dysregulation in allergic rhinitis: mechanisms and clinical translation.",
+      "title_en": "Immunometabolic dysregulation in allergic rhinitis: mechanisms and clinical translation.",
+      "journal": "International immunopharmacology",
+      "pub_date": "2026-Dec-15",
+      "doi": "10.1016/j.intimp.2026.117669",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43097854/",
+      "pdf_url": null,
+      "study_design": "Narrative review of 132 studies",
+      "summary_ar": "تراجع هذه المقالة الأدلة على تداخل regulation المناعي مع metabolism في allergic rhinitis (AR)، وهي chronic mucosal inflammatory disease يغلب عليها type 2 immune response. وتلخص التغيرات الأيضية المرصودة في nasal mucosa وperipheral circulation وgut، وتقترح أنها قد تسهم في تطور المرض لا أن تكون مجرد نتيجة للالتهاب. كما تناقش ارتباط glycolysis وlipid metabolism وamino acid metabolism وgut microbiota بتنظيم المناعة. وتستعرض metabolic heterogeneity المرتبطة بـ metabolic وallergic comorbidities، وما قد تعنيه لاختلاف phenotypes واستجابات العلاج. وتقترح إطارًا متعدد الأبعاد قد يساعد مستقبلًا في patient stratification والتنبؤ بالاستجابة للعلاج واستكشاف metabolism-targeted therapy. اعتمدت المراجعة narrative synthesis لـ132 دراسة، من دون meta-analysis أو formal quality assessment، لذا تبقى الاستنتاجات فرضيات مفيدة وليست توصيات علاجية مثبتة.",
+      "summary_en": "This narrative review examines how immune regulation and metabolism interact in allergic rhinitis (AR), a chronic mucosal inflammatory disease dominated by type 2 immune responses.\nIt summarizes metabolic alterations reported in the nasal mucosa, peripheral circulation, and gut, which may contribute to disease rather than simply accompany inflammation.\nThe review discusses links between glycolysis, lipid and amino acid metabolism, gut microbiota, and immune regulation.\nIt also considers metabolic heterogeneity associated with metabolic and allergic comorbidities and its possible relationship to disease phenotypes and treatment responses.\nThe authors propose a multidimensional framework that could inform patient stratification, response prediction, and metabolism-targeted therapies.\nEvidence was narratively synthesized from 132 studies, without meta-analysis or formal quality assessment; the proposed clinical applications therefore remain exploratory.",
+      "practice_change_ar": "لا تبرر هذه المراجعة تغييرًا في تدبير AR اليوم، لكنها تلفت إلى metabolism بوصفه مجالًا بحثيًا واعدًا.",
+      "practice_change_en": "This review does not justify changing AR management today, but highlights metabolism as a promising research area.",
+      "future_impact_ar": "قد تتيح الأبحاث المستقبلية استخدام metabolic biomarkers لتقسيم مرضى AR وتوجيه علاجات أكثر تخصيصًا.",
+      "future_impact_en": "Future research may use metabolic biomarkers to stratify patients with AR and guide more personalized therapies.",
+      "why_important_ar": "تجمع المقالة أدلة تربط nasal، gut، وsystemic metabolism بتنظيم المناعة في AR، وتقترح مسارات جديدة للبحث السريري.",
+      "why_important_en": "The article integrates evidence linking nasal, gut, and systemic metabolism with immune regulation in AR and outlines new directions for clinical research.",
+      "vs_previous_ar": "بدل التركيز على type 2 inflammation وحده، توسع المراجعة النموذج التفسيري ليشمل التفاعل بين metabolic states والمناعة عبر أنسجة متعددة.",
+      "vs_previous_en": "Rather than focusing on type 2 inflammation alone, the review expands the framework to include interactions between metabolic states and immunity across multiple compartments.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة سردية واسعة لـ132 دراسة تقدم إطارًا مفيدًا، لكن غياب meta-analysis والتقييم الرسمي لجودة الدراسات، مع عدم إثبات أثر علاجي يغير الممارسة، يحد من قوة الدليل.",
+      "stars_reason_en": "This broad narrative review of 132 studies offers a useful framework, but the lack of meta-analysis and formal quality assessment, along with no demonstrated practice-changing treatment effect, limits evidence strength.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion for linking multiple metabolic domains to AR and raising testable questions about biomarkers and patient stratification, while its narrative-review limitations should be considered.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات prospective ذات معايير موحدة للتحقق من metabolic biomarkers وتحديد ما إذا كانت التدخلات الموجهة للمسارات الأيضية تحسن نتائج AR.",
+      "research_gap_en": "Prospective studies using standardized methods are needed to validate metabolic biomarkers and determine whether interventions targeting metabolic pathways improve AR outcomes.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نناقش اليوم مراجعة بعنوان «Immunometabolic dysregulation in allergic rhinitis: mechanisms and clinical translation»، منشورة في International Immunopharmacology. تتناول المقالة allergic rhinitis، أو AR، باعتباره chronic mucosal inflammatory disease يرتبط غالبًا بـtype 2 immune response، لكنها توسع النقاش لتسأل كيف يؤثر metabolism في وظيفة المناعة، وليس فقط كيف يتغير metabolism نتيجة الالتهاب.\n\nجمع المؤلفون أدلة من 132 دراسة، وبحثوا التغيرات الأيضية في nasal mucosa وperipheral circulation وgut. وتغطي المراجعة glycolysis وlipid metabolism وamino acid metabolism، إضافة إلى دور gut microbiota في تنظيم المناعة. ومن الأفكار الأساسية أن هذه التغيرات قد تسهم في disease development وprogression، وأن اختلافها بين المرضى قد يرتبط بـmetabolic وallergic comorbidities، وباختلاف phenotypes أو الاستجابة للعلاج.\n\nتقترح المراجعة إطارًا متعدد الأبعاد يجمع metabolic alterations على مستوى الأنسجة، والحالة الأيضية العامة، وإعادة برمجة metabolism داخل immune cells. وقد يساعد هذا الإطار مستقبلًا على تحديد patient subgroups، واستخدام biomarkers للتنبؤ بالاستجابة، وتطوير metabolism-targeted therapy. لكن هذه تطبيقات محتملة وليست أدوات سريرية مثبتة حاليًا.\n\nمن المهم تفسير قوة الدليل بحذر: العمل narrative review، وقد استخدم narrative synthesis بسبب التباين بين الدراسات، ولم يجرِ meta-analysis أو formal quality assessment. لذلك لا يمكن استنتاج علاقة سببية مؤكدة أو توصية علاجية مباشرة من هذا العمل وحده. ولا يقدم المقال علاجًا بعينه أو يغير تدبير AR اليوم؛ قيمته الأساسية أنه ينظم مجالًا بحثيًا ناشئًا ويحدد أسئلة تستحق الدراسة.\n\nالخلاصة للأطباء: المقال مفيد لفهم اتساع البحث في AR beyond type 2 inflammation، لكنه لا يدعم حاليًا طلب metabolic tests بشكل روتيني أو تغيير العلاج. الخطوة التالية هي دراسات prospective بمعايير موحدة للتحقق من biomarkers، ثم اختبار ما إذا كان تعديل المسارات الأيضية يحسن نتائج المرضى. تقييمنا العام ثلاث نجوم، والثقة متوسطة: worth knowing، لا practice-changing.",
+      "audio_script_en": "Today we are reviewing “Immunometabolic dysregulation in allergic rhinitis: mechanisms and clinical translation,” published in International Immunopharmacology. The article considers allergic rhinitis, or AR, a chronic mucosal inflammatory disease commonly associated with type 2 immune responses. It broadens the usual discussion by asking how metabolism may shape immune function, rather than treating metabolic changes only as consequences of inflammation.\n\nThe authors synthesize evidence from 132 studies describing metabolic changes in the nasal mucosa, peripheral circulation, and gut. Topics include glycolysis, lipid metabolism, amino acid metabolism, and possible effects of the gut microbiota on immune regulation. A central proposal is that these changes may contribute to disease development and progression. Metabolic differences between patients, including those associated with metabolic and allergic comorbidities, may also relate to distinct phenotypes or treatment responses.\n\nThe review proposes a multidimensional framework that combines tissue-level metabolic alterations, systemic metabolic states, and metabolic reprogramming within immune cells. In the future, this framework might support patient stratification, biomarker-based prediction of treatment response, and metabolism-targeted therapies. These are potential applications, however, and not validated clinical tools at present.\n\nThe evidence needs cautious interpretation. This is a narrative review; the authors used narrative synthesis because the included studies differed substantially, and they performed neither a meta-analysis nor a formal quality assessment. The review therefore cannot establish causality or, by itself, support a specific treatment recommendation. It does not identify a particular therapy that should change AR management today. Its main value is organizing an emerging field and highlighting research questions.\n\nFor clinicians, the takeaway is that immunometabolism may eventually add to our understanding of AR beyond type 2 inflammation, but the article does not support routine metabolic testing or a change in current treatment. Prospective studies with standardized methods are needed to validate biomarkers, followed by trials testing whether targeting metabolic pathways improves patient outcomes. Overall, this is a three-star, worth-knowing review: useful for research context, but not practice-changing.",
+      "mcq": [
+        {
+          "q_ar": "ما نوع الدراسة التي تمثلها هذه المقالة؟",
+          "q_en": "What type of article is this?",
+          "options_ar": [
+            "أ) Randomized controlled trial",
+            "ب) Narrative review",
+            "ج) Prospective cohort study",
+            "د) Case series"
+          ],
+          "options_en": [
+            "A) Randomized controlled trial",
+            "B) Narrative review",
+            "C) Prospective cohort study",
+            "D) Case series"
+          ],
+          "answer": 1,
+          "explanation_ar": "تصف المقالة مراجعة سردية لـ132 دراسة، دون meta-analysis أو formal quality assessment.",
+          "explanation_en": "The article describes a narrative synthesis of 132 studies, without meta-analysis or formal quality assessment."
+        },
+        {
+          "q_ar": "أي مجموعة من المواقع الأيضية تناقشها المراجعة في سياق AR؟",
+          "q_en": "Which set of metabolic compartments does the review discuss in AR?",
+          "options_ar": [
+            "أ) Nasal mucosa وperipheral circulation وgut",
+            "ب) Skin وbone marrow وkidney فقط",
+            "ج) Liver وpancreas فقط",
+            "د) Middle ear وcochlea وvestibular system"
+          ],
+          "options_en": [
+            "A) Nasal mucosa, peripheral circulation, and gut",
+            "B) Skin, bone marrow, and kidney only",
+            "C) Liver and pancreas only",
+            "D) Middle ear, cochlea, and vestibular system"
+          ],
+          "answer": 0,
+          "explanation_ar": "تلخص المراجعة تغيرات metabolism في nasal mucosa وperipheral circulation وgut.",
+          "explanation_en": "The review summarizes metabolic alterations in the nasal mucosa, peripheral circulation, and gut."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق نتائج المراجعة في الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about applying this review to current practice?",
+          "options_ar": [
+            "أ) ينبغي بدء metabolism-targeted therapy لكل مرضى AR",
+            "ب) تدعم النتائج إجراء metabolic testing روتينيًا الآن",
+            "ج) لا تثبت المراجعة تدخلًا علاجيًا يغير الممارسة حاليًا",
+            "د) تثبت meta-analysis أن metabolic biomarkers تتنبأ بالاستجابة"
+          ],
+          "options_en": [
+            "A) Metabolism-targeted therapy should be started for all patients with AR",
+            "B) The findings support routine metabolic testing now",
+            "C) The review does not establish a treatment that changes practice today",
+            "D) A meta-analysis proves metabolic biomarkers predict response"
+          ],
+          "answer": 2,
+          "explanation_ar": "المراجعة تولد فرضيات حول biomarkers والعلاج الموجه للأيض، لكنها لم تقدم تحققًا سريريًا أو توصية علاجية مثبتة.",
+          "explanation_en": "The review raises hypotheses about biomarkers and metabolism-targeted therapy, but provides no clinical validation or established treatment recommendation."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026121601",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة في الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-16",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز تعاوناً يركز على حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ويشير عنوان الخبر إلى جهد مشترك لدمج منتجات الشركتين أو تنسيقها، لكن المعلومات المتاحة لا تحدد المنتجات أو موعد طرحها أو الشروط التجارية. ولا يتضمن الخبر المقدم إعلاناً عن استحواذ أو قرار تنظيمي أو أثر مالي.",
+      "summary_en": "Medtronic and Karl Storz announced a collaboration focused on integrated surgical solutions for ear, nose and throat care. The headline indicates a joint effort to combine or coordinate their offerings, but the provided news item does not specify the products, launch timeline, or commercial terms. No acquisition, regulatory decision, or financial impact is reported in the supplied information.",
+      "practice_change_ar": "ينبغي لجراحي الأنف والأذن والحنجرة انتظار تفاصيل إضافية عن الأجهزة وسير العمل التي سيجري دمجها قبل توقع أي تغيير في تجهيزات غرف العمليات.",
+      "practice_change_en": "ENT surgeons should look for further details on which devices and workflows will be integrated before anticipating changes to their operating-room setup.",
+      "future_impact_ar": "قد يشير التعاون إلى توجه أوسع نحو حلول مترابطة لغرف عمليات الأنف والأذن والحنجرة، وسيتوقف أثره العملي على المنتجات والأدلة التي ستظهر لاحقاً.",
+      "future_impact_en": "The collaboration may signal a broader push toward interoperable ENT operating-room solutions, with its practical impact depending on the products and evidence that follow.",
+      "why_important_ar": "قد تسهم الأنظمة الجراحية الأكثر تكاملاً في تسهيل استخدام الأجهزة وسير العمل، لكن المعلومات المتاحة لا تؤكد فوائد سريرية محددة.",
+      "why_important_en": "Better-integrated surgical systems could simplify equipment use and workflow, although no specific clinical benefits are confirmed in the available information.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يهمّ اختيار التجهيزات، لكن التفاصيل والأثر السريري غير واضحين.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم قطاع جراحة الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز عن تعاون لتطوير حلول جراحية متكاملة. قد يهدف هذا التعاون إلى تنسيق الأجهزة والأنظمة التي تُستخدم في غرف العمليات، لكن الخبر المتاح لا يوضح المنتجات التي ستشملها الشراكة أو موعد طرحها. كما لا توجد معلومات عن نتائج سريرية أو تغييرات تنظيمية أو شروط تجارية. بالنسبة للجراحين، من المبكر توقع تغيير مباشر في الممارسة؛ والأهم هو متابعة التفاصيل المتعلقة بتوافق الأجهزة، وسير العمل، وأي بيانات تثبت فائدة سريرية. سنترقب ما إذا كان التعاون سيؤدي إلى حلول متاحة عملياً تحسن كفاءة تجهيزات غرف العمليات أو تجربة الفرق الجراحية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121602",
+      "title_ar": "شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-16",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider مقالاً بعنوان «شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية». لا يتضمن الخبر المقدم نص المقال أو تفاصيل عن شركات أو منتجات أو عمليات استحواذ أو تطورات مالية أو قرارات تنظيمية محددة. لذلك، لا يمكن التحقق من وقوع حدث تجاري بعينه أو تطور تقني محدد استناداً إلى المعلومات المتاحة.",
+      "summary_en": "SNS Insider published an article titled “Leading ENT Companies Driving Medical Technology Innovation.” The supplied news item provides no article text or details about specific companies, products, acquisitions, financial developments, or regulatory decisions. Therefore, no particular business event or technology advancement can be verified from the information provided.",
+      "practice_change_ar": "لا يمكن استنتاج أي تغيير فوري في الممارسة السريرية من دون تفاصيل عن التقنيات أو الشركات التي تناولها المقال.",
+      "practice_change_en": "No immediate change to clinical practice can be inferred without details about the technologies or companies discussed.",
+      "future_impact_ar": "تظل التداعيات المحددة على مستقبل تقنيات الأنف والأذن والحنجرة غير واضحة إلى أن تُعرف الشركات والابتكارات التي يتناولها المقال.",
+      "future_impact_en": "Specific implications for the future of ENT technology remain unclear until the article's companies and innovations are identified.",
+      "why_important_ar": "يشير العنوان إلى الابتكار في القطاع، لكن الخبر المقدم لا يحدد أثراً سريرياً يهم جراحي الأنف والأذن والحنجرة.",
+      "why_important_en": "The headline points to industry innovation, but the supplied item does not identify a clinical impact relevant to ENT surgeons.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "أهمية محدودة لغياب تفاصيل قابلة للتحقق عن حدث تجاري أو تقنية محددة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "نشرت منصة SNS Insider مقالاً بعنوان «شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية». لكن الخبر المتاح هنا يقتصر على العنوان ورابط المقال، ولا يورد أسماء الشركات أو التقنيات، ولا يذكر صفقة استحواذ أو قراراً تنظيمياً أو تطوراً مالياً محدداً. لذلك لا يمكن تقييم أثر الخبر على خيارات العلاج أو الممارسة اليومية لجراحي الأنف والأذن والحنجرة. ينبغي الاطلاع على نص المقال ومصادره الأصلية قبل استخلاص أي استنتاجات عن الابتكارات أو أثرها السريري.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121603",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها ونموها حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-16",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت Fortune Business Insights تقريراً عن سوق أجهزة الأنف والأذن والحنجرة، يتناول حجم السوق وحصته ونموه حتى عام 2034. ولا يتضمن الخبر المتاح سوى عنوان التقرير والجهة الناشرة، من دون تقديرات للسوق أو معدلات نمو أو نتائج إقليمية أو تطورات تخص شركات بعينها. كما لا يذكر استحواذاً أو دعوى قضائية أو تحركاً في الأسهم أو قراراً تنظيمياً.",
+      "summary_en": "Fortune Business Insights has published a report on the ENT devices market, covering market size, share and growth through 2034. The supplied news item provides only the report title and publisher; it does not include market estimates, growth rates, regional findings or company-specific developments. No acquisition, lawsuit, stock move or regulatory decision is described.",
+      "practice_change_ar": "لا يقدم الإعلان وحده أدلة تستدعي تغيير اختيار الجراحين للأجهزة أو ممارساتهم السريرية.",
+      "practice_change_en": "The announcement alone does not provide evidence that should change surgeons’ device selection or clinical practice.",
+      "future_impact_ar": "تبقى الآثار المحتملة على الاستثمار في تقنيات الأنف والأذن والحنجرة أو توافرها غير واضحة إلى حين مراجعة بيانات التقرير وتوقعاته.",
+      "future_impact_en": "Any implications for ENT technology investment or availability remain unclear until the report’s data and forecasts are reviewed.",
+      "why_important_ar": "قد يقدم التقرير سياقاً تجارياً لقطاع أجهزة الأنف والأذن والحنجرة، لكن الخبر المتاح لا يتضمن نتائج محددة ذات أثر سريري أو عملي مباشر.",
+      "why_important_en": "The report may offer business context for the ENT device sector, but the available item contains no specific findings with direct clinical or practice implications.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة للأطباء؛ فالخبر يعلن عن تقرير سوقي من دون عرض بيانات أو نتائج محددة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت شركة Fortune Business Insights عن تقرير يتناول حجم سوق أجهزة الأنف والأذن والحنجرة وحصته وتوقعات نموه حتى عام 2034. لكن الخبر المتاح لا يعرض الأرقام أو المنهجية أو التوقعات الواردة في التقرير، ولا يحدد الأجهزة أو المناطق أو الشركات التي شملها التحليل. لذلك لا يمكن استخلاص اتجاهات سوقية مؤكدة أو آثار مباشرة على قرارات شراء الأجهزة والممارسة السريرية. بالنسبة إلى أطباء الأنف والأذن والحنجرة، تظل أهمية الخبر محدودة إلى أن تتاح تفاصيل التقرير وبياناته. ولا يرد في الإعلان أي تطور تنظيمي أو سريري أو تجاري محدد مثل استحواذ أو موافقة من إدارة الغذاء والدواء الأميركية.",
+      "mcq": []
+    }
+  ]
+}
