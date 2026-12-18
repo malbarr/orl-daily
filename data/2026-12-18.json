@@ -1,0 +1,1188 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:31:30Z",
+  "articles": [
+    {
+      "pmid": "43205924",
+      "title_ar": "Real-Time Detection of Vocal Fold Lesions During Flexible Laryngoscopy Using Artificial Intelligence.",
+      "title_en": "Real-Time Detection of Vocal Fold Lesions During Flexible Laryngoscopy Using Artificial Intelligence.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1002/lary.71114",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43205924/",
+      "pdf_url": null,
+      "study_design": "Prospective dual-center diagnostic cohort, 207 patients and 257 lesions",
+      "summary_ar": "قيّمت هذه الدراسة متعددة المراكز أداء خوارزمية deep learning تعمل في الوقت الفعلي لاكتشاف vocal fold lesions أثناء flexible laryngoscopy، وقارنته بأداء clinicians. شملت الدراسة 207 مرضى لديهم 257 lesion، وحُللت مقاطع الفيديو بالتزامن مع الفحص السريري. كان lesion detection rate للخوارزمية أقل من clinicians، إذ بلغ 92.9% مقابل 99.2% (p-value=0.003). بالنسبة إلى تصنيف lesions على أنها (pre)malignant، بلغت sensitivity للخوارزمية 95.4% مقابل 91.7% لدى clinicians، لكن الفرق لم يكن ذا دلالة إحصائية. في المقابل، كانت specificity أقل للخوارزمية، 51.7% مقابل 74.5% (p-value<0.001)، مع اتفاق fair to moderate بين الخوارزمية وclinicians (κ=0.41). تدعم النتائج احتمال استخدام AI كقارئ ثانٍ مساعد، لكنها لا تبرر اعتماده منفردًا بسبب زيادة false positives والحاجة إلى تحسين النموذج.",
+      "summary_en": "This dual-center study evaluated a real-time deep learning algorithm for detecting vocal fold lesions during flexible laryngoscopy and compared it with clinicians. It included 207 patients with 257 lesions, with algorithm analysis occurring concurrently with clinical examination. The algorithm’s lesion detection rate was lower than that of clinicians: 92.9% versus 99.2% (p=0.003). For identifying (pre)malignant lesions, algorithm sensitivity was 95.4%, compared with 91.7% for clinicians; this difference was not statistically significant. Algorithm specificity was lower at 51.7%, versus 74.5% for clinicians (p<0.001), and agreement was fair to moderate (κ=0.41). The findings support potential use as an adjunctive second reader, but not standalone clinical use given the false-positive burden and need for refinement.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة اليوم؛ ينبغي أن يظل AI أداة مساعدة قيد التقييم لا بديلًا عن تقييم clinician أثناء flexible laryngoscopy.",
+      "practice_change_en": "These findings do not change practice today; AI should remain an investigational adjunct rather than a replacement for clinician assessment during flexible laryngoscopy.",
+      "future_impact_ar": "قد يساعد تحسين specificity والتحقق من الأداء في cohorts أوسع على تطوير AI كقارئ ثانٍ يدعم اكتشاف vocal fold lesions.",
+      "future_impact_en": "Improved specificity and validation in broader cohorts could establish AI as a second reader to support vocal fold lesion detection.",
+      "why_important_ar": "تختبر الدراسة أداء AI في الوقت الفعلي ضمن الفحص السريري، وتُظهر أن sensitivity المرتفعة قد تأتي مع زيادة false positives.",
+      "why_important_en": "The study tests real-time AI during clinical examination and shows that high sensitivity may come with more false positives.",
+      "vs_previous_ar": "تضيف هذه الدراسة مقارنة prospective متعددة المراكز بين خوارزمية real-time وclinicians، مع إبراز مفاضلة sensitivity وspecificity بدل الاكتفاء بنتائج تقنية منفردة.",
+      "vs_previous_en": "This study adds a prospective multicenter comparison of real-time AI with clinicians and highlights the sensitivity-specificity trade-off beyond standalone technical performance.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة diagnostic prospective متعددة المراكز في مجلة رفيعة، وتقيّم تقنية جديدة؛ لكن انخفاض specificity وعدم إثبات تغيير الممارسة يحدان من أثرها السريري الحالي.",
+      "stars_reason_en": "A prospective multicenter diagnostic study in a leading journal evaluating a novel technology; however, low specificity and no demonstrated practice change limit its current clinical impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تقدم مقارنة سريرية مباشرة لأداة AI واعدة، مع نتائج متباينة تطرح أسئلة عن عتبة الإحالة والـfalse positives والتحقق الخارجي.",
+      "jc_reason_en": "Suitable for journal club because it directly compares a promising AI tool with clinicians and raises questions about thresholds, false positives, and external validation.",
+      "watch": true,
+      "watch_detail_ar": "يجدر متابعة خوارزمية deep learning الخاصة بتحليل flexible laryngoscopy، خصوصًا ما إذا كانت الإصدارات اللاحقة تحسن specificity وتُثبت فائدتها في الممارسة الواقعية.",
+      "watch_detail_en": "Track the deep learning tool for flexible laryngoscopy, particularly whether later versions improve specificity and demonstrate real-world clinical utility.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء validation prospective أوسع يشمل مواقع ومستخدمين متنوعين، مع قياس أثر الخوارزمية على القرارات السريرية والنتائج وتقليل false positives.",
+      "research_gap_en": "Broader prospective validation across diverse sites and users is needed, including assessment of effects on clinical decisions, outcomes, and false-positive burden.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة استخدام artificial intelligence لاكتشاف vocal fold lesions في الوقت الفعلي أثناء flexible laryngoscopy. أُجريت الدراسة في مركزين، وشملت 207 مرضى لديهم 257 lesion. قارن الباحثون خوارزمية deep learning بأداء clinicians، مع تحليل الفيديو بالتزامن مع الفحص.\n\nكانت الخوارزمية أقل من clinicians في تحديد موقع lesion: بلغ lesion detection rate نحو 92.9% للخوارزمية، مقابل 99.2% للأطباء، وكان الفرق ذا دلالة إحصائية. أما عند تصنيف lesions على أنها (pre)malignant، فكانت sensitivity للخوارزمية 95.4%، مقابل 91.7% لدى clinicians، لكن هذا الفرق لم يكن ذا دلالة إحصائية. النقطة الأهم هي specificity: كانت 51.7% للخوارزمية مقابل 74.5% لدى clinicians، ما يعني احتمالًا أكبر لنتائج إيجابية كاذبة. كما كان الاتفاق بين الخوارزمية والأطباء fair to moderate، مع kappa بلغ 0.41.\n\nما معنى ذلك للممارسة؟ لا تدعم النتائج استبدال تقييم الطبيب بالخوارزمية، ولا تبرر اعتمادها كأداة تشخيص مستقلة. لكنها تشير إلى إمكانية استخدامها مستقبلًا كقارئ ثانٍ مساعد، شريطة تحسين specificity وتأكيد الأداء في مجموعات أوسع. من نقاط قوة الدراسة أنها اختبرت الأداة أثناء الفحص السريري وفي مركزين، وليس على صور منفصلة فقط. ومن حدودها أن انخفاض specificity قد يؤدي إلى قلق أو فحوص إضافية، وأن النتائج لا تثبت تحسن قرارات العلاج أو نتائج المرضى.\n\nالخلاصة: هذه تقنية تستحق المتابعة، لكنها لا تغيّر الممارسة اليوم. الأولوية البحثية هي التحقق الخارجي prospective وقياس أثر AI على قرارات الإحالة والتقييم، مع تقليل false positives.",
+      "audio_script_en": "This study evaluates artificial intelligence for real-time detection of vocal fold lesions during flexible laryngoscopy. It was conducted at two centers and included 207 patients with 257 lesions. The investigators compared a deep learning algorithm with clinicians while the algorithm analyzed videos concurrently with the examination.\n\nThe algorithm was less successful at locating lesions: its lesion detection rate was 92.9%, compared with 99.2% for clinicians, a statistically significant difference. For classification of lesions as (pre)malignant, algorithm sensitivity was 95.4%, versus 91.7% for clinicians. That difference was not statistically significant. The key limitation was specificity: 51.7% for the algorithm compared with 74.5% for clinicians, indicating a greater false-positive burden. Agreement between the algorithm and clinicians was fair to moderate, with a kappa of 0.41.\n\nWhat does this mean for practice? The findings do not support replacing clinician assessment or using the algorithm as a standalone diagnostic tool. They do support further evaluation of AI as a potential second reader, provided specificity improves and performance is confirmed in broader populations. A strength is that the technology was assessed during real-time clinical examination at two centers, rather than only on isolated images. A limitation is that low specificity could prompt unnecessary concern or additional evaluation, and the study did not show that AI improves management decisions or patient outcomes.\n\nThe take-home message is that this technology is worth tracking, but it does not change practice today. Future work should include external prospective validation and assess effects on referral and diagnostic decisions while reducing false positives.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة lesion detection rate للخوارزمية مقارنةً بـclinicians؟",
+          "q_en": "What was the algorithm’s lesion detection rate compared with clinicians?",
+          "options_ar": [
+            "أ) 92.9% مقابل 99.2%",
+            "ب) 99.2% مقابل 92.9%",
+            "ج) 95.4% مقابل 91.7%",
+            "د) 51.7% مقابل 74.5%"
+          ],
+          "options_en": [
+            "A) 92.9% versus 99.2%",
+            "B) 99.2% versus 92.9%",
+            "C) 95.4% versus 91.7%",
+            "D) 51.7% versus 74.5%"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان lesion detection rate للخوارزمية 92.9%، وهو أقل من 99.2% لدى clinicians.",
+          "explanation_en": "The algorithm’s lesion detection rate was 92.9%, lower than the 99.2% rate for clinicians."
+        },
+        {
+          "q_ar": "ما أبرز نقطة ضعف للخوارزمية عند تصنيف (pre)malignant lesions؟",
+          "q_en": "What was the algorithm’s main weakness when classifying (pre)malignant lesions?",
+          "options_ar": [
+            "أ) Sensitivity أقل بكثير من clinicians",
+            "ب) Specificity أقل وزيادة false positives",
+            "ج) عدم قدرتها على تحليل الفيديو في الوقت الفعلي",
+            "د) اتفاق تام مع clinicians"
+          ],
+          "options_en": [
+            "A) Much lower sensitivity than clinicians",
+            "B) Lower specificity and more false positives",
+            "C) Inability to analyze video in real time",
+            "D) Perfect agreement with clinicians"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت specificity للخوارزمية 51.7% مقابل 74.5% لدى clinicians، ما يشير إلى false positives أكثر.",
+          "explanation_en": "Algorithm specificity was 51.7%, compared with 74.5% for clinicians, indicating more false positives."
+        },
+        {
+          "q_ar": "ما الاستخدام السريري الذي تدعمه الدراسة حاليًا بصورة محتملة؟",
+          "q_en": "What potential clinical role does the study support?",
+          "options_ar": [
+            "أ) استبدال clinician في تشخيص lesions",
+            "ب) استخدام الخوارزمية كأداة مستقلة لاتخاذ القرار",
+            "ج) تقييمها كقارئ ثانٍ مساعد بعد تحسينها والتحقق منها",
+            "د) إلغاء flexible laryngoscopy"
+          ],
+          "options_en": [
+            "A) Replacing clinicians in lesion diagnosis",
+            "B) Using the algorithm as an independent decision-maker",
+            "C) Evaluating it as an adjunctive second reader after refinement and validation",
+            "D) Eliminating flexible laryngoscopy"
+          ],
+          "answer": 2,
+          "explanation_ar": "تدعم النتائج احتمال دور مساعد كقارئ ثانٍ، لكنها لا تبرر الاستخدام المستقل بسبب انخفاض specificity.",
+          "explanation_en": "The results support a possible adjunctive second-reader role, but not standalone use because specificity is low."
+        }
+      ]
+    },
+    {
+      "pmid": "43194588",
+      "title_ar": "Nasal cell-free DNA and radiological disease extent in strict noneosinophilic chronic rhinosinusitis: a pilot study.",
+      "title_en": "Nasal cell-free DNA and radiological disease extent in strict noneosinophilic chronic rhinosinusitis: a pilot study.",
+      "journal": "Rhinology",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.4193/Rhin26.426",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43194588/",
+      "pdf_url": null,
+      "study_design": "Retrospective single-centre pilot study: 65 patients with CRS and 25 septoplasty controls",
+      "summary_ar": "قيّمت هذه الدراسة retrospective مستويات cfDNA في nasal lavage fluid لدى 65 مريضًا خضعوا لـ endoscopic sinus surgery، مقارنةً بـ25 control خضعوا لـ septoplasty. صُنّف المرضى إلى strict non-ECRS (n=21) وECRS (n=44) باستخدام JESREC score وeosinophil count وhistopathology. كانت مستويات ssDNA وdsDNA أعلى لدى مرضى CRS من controls، وكان الارتباط بينهما قويًا. ارتبط dsDNA، بخلاف cf-mtDNA، إيجابيًا بمستويات IL-1β وIL-18. في مجموعة strict non-ECRS ارتبط ssDNA وdsDNA بـ Lund-Mackay CT score، بينما لم يظهر هذا الارتباط في مجموعة ECRS؛ واستمر الفرق بعد age adjustment وفي نماذج marker×endotype interaction. تشير النتائج إلى أن nasal cfDNA قد يكون مؤشرًا مرتبطًا بمدى المرض radiologically في non-ECRS، لكنها نتائج pilot retrospective لا تثبت السببية أو الفائدة السريرية.",
+      "summary_en": "This retrospective single-centre pilot study measured nasal lavage fluid cfDNA in 65 patients undergoing endoscopic sinus surgery and compared them with 25 septoplasty controls. Patients were classified as strict non-ECRS (n=21) or ECRS (n=44) using JESREC score, eosinophil count, and histopathology. ssDNA and dsDNA levels were higher in CRS than in controls and were strongly correlated with each other. dsDNA, but not cf-mtDNA, was positively associated with IL-1β and IL-18. ssDNA and dsDNA correlated with Lund-Mackay CT score in strict non-ECRS, but not ECRS; this contrast persisted after age adjustment and interaction modeling. The findings suggest cfDNA may correlate with radiological disease extent in non-ECRS, but do not establish causality or clinical utility.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة اليوم؛ فلا ينبغي استخدام nasal cfDNA حاليًا لتوجيه تشخيص CRS أو علاجه.",
+      "practice_change_en": "These findings do not change practice today; nasal cfDNA should not currently guide CRS diagnosis or treatment.",
+      "future_impact_ar": "إذا تأكدت النتائج في دراسات prospective متعددة المراكز، فقد يساعد nasal cfDNA مستقبلًا في قياس عبء المرض لدى مرضى non-ECRS.",
+      "future_impact_en": "If confirmed in prospective multicentre studies, nasal cfDNA may help quantify disease burden in non-ECRS in the future.",
+      "why_important_ar": "تُبرز الدراسة احتمال اختلاف قيمة cfDNA كعلامة حيوية بحسب endotype، وهي مسألة مهمة مع محدودية biomarkers المتاحة لـ non-ECRS.",
+      "why_important_en": "The study highlights that cfDNA may have endotype-dependent biomarker value, an important question given the limited biomarkers available for non-ECRS.",
+      "vs_previous_ar": "على خلاف الأدلة التي تتناول CRS إجمالًا، تُظهر هذه الدراسة أن ارتباط cfDNA بمدى المرض radiologically قد يتركز في strict non-ECRS لا في ECRS.",
+      "vs_previous_en": "Unlike evidence treating CRS as a single group, this study suggests cfDNA association with radiological extent may be specific to strict non-ECRS rather than ECRS.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة pilot retrospective مفيدة لاستكشاف biomarker بحسب endotype، مع نتيجة جديدة محتملة؛ لكن حجم العينة المحدود والتصميم أحادي المركز وعدم إثبات المنفعة السريرية تمنع تقييمًا أعلى.",
+      "stars_reason_en": "This retrospective pilot offers useful endotype-specific biomarker exploration and a potentially novel finding, but its limited sample, single-centre design, and lack of demonstrated clinical utility preclude a higher rating.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The study merits discussion because it tests whether a biomarker’s association with CRS extent differs by endotype, while raising methodological questions about strict non-ECRS classification and the need for prospective validation.",
+      "watch": true,
+      "watch_detail_ar": "يستحق nasal cfDNA المتابعة بوصفه biomarker ناشئًا قد يقدّر عبء المرض radiologically في non-ECRS إذا تأكدت نتائجه سريريًا.",
+      "watch_detail_en": "Nasal cfDNA is worth tracking as an emerging biomarker that may estimate radiological disease burden in non-ECRS if its clinical relevance is validated.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات prospective متعددة المراكز لتأكيد الارتباط، وتحديد أداء cfDNA التشخيصي والتنبؤي، وبيان ما إذا كان يضيف قيمة إلى التقييم السريري وCT المعتاد.",
+      "research_gap_en": "Prospective multicentre studies are needed to confirm the association, establish cfDNA’s diagnostic and prognostic performance, and determine whether it adds value beyond routine clinical and CT assessment.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة pilot من مجلة Rhinology تبحث في nasal cell-free DNA وعلاقته بمدى المرض radiologically لدى مرضى chronic rhinosinusitis، مع اهتمام خاص بـ strict non-eosinophilic CRS، أو non-ECRS. السؤال مهم لأن biomarkers الموثوقة لهذا النمط من المرض محدودة، ولأن مؤشرات الالتهاب قد تختلف بين endotypes.\n\nكانت الدراسة retrospective وأُجريت في مركز واحد. شملت 65 مريضًا خضعوا لـ endoscopic sinus surgery، و25 control خضعوا لـ septoplasty. قُسّم المرضى إلى strict non-ECRS، وعددهم 21، وECRS، وعددهم 44، بالاستناد إلى JESREC score وeosinophil count وhistopathology. قاس الباحثون ssDNA وdsDNA وcf-mtDNA، إضافةً إلى IL-1β وIL-18 في nasal lavage fluid، ثم فحصوا ارتباط هذه القياسات بـ Lund-Mackay CT score.\n\nكانت مستويات ssDNA وdsDNA أعلى لدى مرضى CRS مقارنةً بالـ controls، وكان هذان المؤشران مترابطين بقوة. ارتبط dsDNA إيجابيًا بـ IL-1β وIL-18، لكن cf-mtDNA لم يُظهر هذا الارتباط. النتيجة الأبرز هي أن ssDNA وdsDNA ارتبطا بـ Lund-Mackay score في مجموعة strict non-ECRS، ولم يظهر الارتباط نفسه في ECRS. بقي هذا الاختلاف بعد age adjustment وفي نماذج تفاعل marker مع endotype.\n\nما الذي تعنيه النتائج عمليًا؟ لا تغيّر هذه الدراسة الممارسة الحالية، ولا تبرر طلب nasal cfDNA أو استخدامه لاختيار العلاج. فهي دراسة pilot صغيرة نسبيًا، retrospective، ومن مركز واحد، كما أنها لا تثبت أن cfDNA يسبب شدة المرض أو أنه يضيف فائدة إلى CT والتقييم السريري. لكنها تقدم ملاحظة جديدة تستحق المتابعة: قد تكون علاقة cfDNA بمدى المرض مرتبطة بـ endotype، وقد تكون أوضح في non-ECRS.\n\nلذلك تُقيّم الدراسة بثلاث نجوم وثقة متوسطة، وتناسب نقاش journal club بسبب تحليلها بحسب endotype والحاجة إلى التحقق من تصنيف المرضى والنتيجة في مجموعات مستقلة. الخطوة البحثية التالية هي دراسة prospective متعددة المراكز تحدد قابلية تكرار القياس، وأداء cfDNA التشخيصي أو التنبؤي، وما إذا كان يضيف معلومات مفيدة إلى Lund-Mackay CT score. الخلاصة: nasal cfDNA biomarker واعد للاستكشاف في non-ECRS، لكنه ليس أداة سريرية جاهزة.",
+      "audio_script_en": "Today we review a pilot study in Rhinology examining nasal cell-free DNA and radiological disease extent in chronic rhinosinusitis, with a focus on strict non-eosinophilic CRS, or non-ECRS. The question is relevant because reliable biomarkers for this disease pattern remain limited, and inflammatory measures may behave differently across endotypes.\n\nThis was a retrospective, single-centre study. It included 65 patients undergoing endoscopic sinus surgery and 25 septoplasty controls. Patients were classified as strict non-ECRS, with 21 patients, or ECRS, with 44, using JESREC score, eosinophil count, and histopathology. Investigators measured ssDNA, dsDNA, cf-mtDNA, IL-1β, and IL-18 in nasal lavage fluid, then assessed their associations with Lund-Mackay CT score.\n\nssDNA and dsDNA levels were higher in CRS patients than in controls, and the two measures were strongly correlated. dsDNA, but not cf-mtDNA, was positively associated with IL-1β and IL-18. The key finding was that ssDNA and dsDNA correlated with Lund-Mackay score in strict non-ECRS, but not in ECRS. This difference persisted after age adjustment and in marker-by-endotype interaction models.\n\nWhat does this mean for clinical care? The study does not change practice today and does not justify ordering nasal cfDNA or using it to select treatment. It is a relatively small, retrospective, single-centre pilot, and it cannot show that cfDNA causes disease severity or adds value to CT and clinical assessment. However, it offers a finding worth following: the relationship between cfDNA and disease extent may depend on endotype and may be more evident in non-ECRS.\n\nThe study receives three stars with moderate confidence and is suitable for journal club because of its endotype-specific analysis and the need to examine classification and replication. The next step is prospective, multicentre validation to establish reproducibility, diagnostic or prognostic performance, and whether cfDNA adds useful information beyond the Lund-Mackay CT score. In short, nasal cfDNA is a candidate biomarker for further study in non-ECRS, not a ready-to-use clinical tool.",
+      "mcq": [
+        {
+          "q_ar": "في أي مجموعة ظهر ارتباط ssDNA وdsDNA بـ Lund-Mackay CT score؟",
+          "q_en": "In which group did ssDNA and dsDNA correlate with Lund-Mackay CT score?",
+          "options_ar": [
+            "أ) مجموعة strict non-ECRS فقط",
+            "ب) مجموعة ECRS فقط",
+            "ج) المجموعتان بالدرجة نفسها",
+            "د) مجموعة controls فقط"
+          ],
+          "options_en": [
+            "A) Strict non-ECRS only",
+            "B) ECRS only",
+            "C) Both groups equally",
+            "D) Controls only"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط ssDNA وdsDNA بـ Lund-Mackay score في مجموعة strict non-ECRS، ولم يظهر الارتباط في ECRS.",
+          "explanation_en": "ssDNA and dsDNA correlated with Lund-Mackay score in strict non-ECRS, but not in ECRS."
+        },
+        {
+          "q_ar": "أي من القياسات ارتبط إيجابيًا بـ IL-1β وIL-18؟",
+          "q_en": "Which measure was positively associated with IL-1β and IL-18?",
+          "options_ar": [
+            "أ) cf-mtDNA",
+            "ب) dsDNA",
+            "ج) Lund-Mackay CT score",
+            "د) JESREC score"
+          ],
+          "options_en": [
+            "A) cf-mtDNA",
+            "B) dsDNA",
+            "C) Lund-Mackay CT score",
+            "D) JESREC score"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط dsDNA إيجابيًا بـ IL-1β وIL-18، بينما لم يرتبط cf-mtDNA بهما.",
+          "explanation_en": "dsDNA was positively associated with IL-1β and IL-18, whereas cf-mtDNA was not."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن التطبيق السريري الحالي؟",
+          "q_en": "What is the most appropriate conclusion about current clinical use?",
+          "options_ar": [
+            "أ) ينبغي استخدام cfDNA لاختيار علاج CRS الآن",
+            "ب) يثبت cfDNA سبب شدة المرض في non-ECRS",
+            "ج) لا تغيّر النتائج الممارسة، ويلزم التحقق prospective",
+            "د) يَستبعد cfDNA الحاجة إلى CT"
+          ],
+          "options_en": [
+            "A) cfDNA should now be used to select CRS treatment",
+            "B) cfDNA proves the cause of disease severity in non-ECRS",
+            "C) The findings do not change practice; prospective validation is needed",
+            "D) cfDNA eliminates the need for CT"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة retrospective وpilot، ولا تثبت المنفعة السريرية أو السببية؛ لذا يلزم التحقق prospectively قبل اعتماد الاختبار.",
+          "explanation_en": "This retrospective pilot does not establish causality or clinical utility; prospective validation is needed before adopting the test."
+        }
+      ]
+    },
+    {
+      "pmid": "43202450",
+      "title_ar": "Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.",
+      "title_en": "Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.",
+      "journal": "The Journal of craniofacial surgery",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1097/SCS.0000000000013688",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43202450/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis; 25 studies",
+      "summary_ar": "قدّمت هذه systematic review وmeta-analysis تقديرًا لمعدل إجراء secondary nasal surgery بعد closed nasal reduction (CNR) لكسور الأنف. شملت المراجعة 25 دراسة، وكان التحليل الأساسي لـ21 دراسة تضم 23,124 مريضًا و513 عملية لاحقة. بلغ المعدل المجمّع للعمليات المنفذة 5.6% (95% confidence interval: 3.9%-7.9%)، مع تباين مرتفع بين الدراسات (I²=94.5%). وعند إضافة المرضى الذين أوصي لهم بالجراحة دون احتساب العمليات المنفذة، ارتفع المعدل إلى 6.6%. أشارت دراسات فردية إلى أن إصابة septum، وairway obstruction، وإجراء CNR تحت local anesthesia، وتأخر التدخل قد ترتبط بزيادة الحاجة إلى جراحة لاحقة. تدعم النتائج استخدام CNR كخيار أول لمعظم nasal fractures، لكنها تؤكد أهمية شرح تفاوت النتائج ومحدودية الأدلة على عوامل الخطر للمريض.",
+      "summary_en": "This systematic review and meta-analysis estimated the rate of secondary nasal surgery after closed nasal reduction (CNR) for nasal fractures.\nIt included 25 studies; the primary analysis covered 21 studies with 23,124 patients and 513 subsequent operations.\nThe pooled incidence of completed secondary surgery was 5.6% (95% confidence interval, 3.9%-7.9%), with substantial heterogeneity (I²=94.5%).\nIncluding patients recommended for surgery, rather than only those who underwent it, increased the pooled estimate to 6.6%.\nIndividual studies suggested possible associations with septal involvement, airway obstruction, CNR under local anesthesia, and delayed intervention.\nThe findings support CNR as first-line management for most nasal fractures, while highlighting uncertainty around risk factors and variation across studies.",
+      "practice_change_ar": "لا تغيّر النتائج اختيار CNR كخيار أول، لكنها تدعم إبلاغ المرضى بأن نحو 1 من كل 18 قد يحتاج إلى secondary nasal surgery مع توضيح تفاوت التقديرات.",
+      "practice_change_en": "The findings do not change CNR as first-line management, but support counseling patients that about 1 in 18 may undergo secondary nasal surgery, while explaining the variability in estimates.",
+      "future_impact_ar": "ينبغي أن تقيس الدراسات المستقبلية prospective عوامل الخطر ونتائج المرضى باستخدام تعريفات موحدة للجراحة اللاحقة وفترات متابعة واضحة.",
+      "future_impact_en": "Future prospective studies should assess risk factors and patient outcomes using standardized definitions of secondary surgery and clearly specified follow-up.",
+      "why_important_ar": "يوفر هذا التحليل تقديرًا مجمّعًا مفيدًا للمشورة حول احتمال الجراحة اللاحقة بعد CNR رغم التباين الكبير بين الدراسات.",
+      "why_important_en": "This analysis provides a useful pooled estimate for counseling about subsequent surgery after CNR despite substantial between-study variation.",
+      "vs_previous_ar": "بدل الاعتماد على معدلات متباينة من دراسات منفردة، يجمع المقال الأدلة ويقدّر معدلًا مجمّعًا، مع فصل العمليات المنفذة عن التوصية بها.",
+      "vs_previous_en": "Rather than relying on widely varying individual-study rates, this article pools the evidence and distinguishes completed operations from recommendations for surgery.",
+      "stars": 4,
+      "stars_reason_ar": "تستند المقالة إلى systematic review وmeta-analysis، ما يمنحها أساسًا قويًا، وتقدم رقمًا مفيدًا للمشورة؛ لكن التباين المرتفع ومحدودية بيانات عوامل الخطر لا يبرران تغيير الممارسة.",
+      "stars_reason_en": "The systematic review and meta-analysis provide a strong evidence base and a useful counseling estimate, but substantial heterogeneity and limited risk-factor data do not justify a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق المناقشة بسبب التباين المرتفع بين الدراسات، واختلاف تعريف secondary surgery، وأهمية النتائج للمشورة بعد CNR.",
+      "jc_reason_en": "It merits discussion because of the substantial heterogeneity, differing definitions of secondary surgery, and relevance to counseling after CNR.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات prospective تستخدم تعريفات موحدة وتقيّم بصورة منهجية أثر septal involvement، ونوع anesthesia، وتوقيت CNR في النتائج اللاحقة.",
+      "research_gap_en": "Prospective studies with standardized outcome definitions are needed to systematically assess the effects of septal involvement, anesthesia type, and CNR timing on subsequent outcomes.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نراجع اليوم مقالًا بعنوان Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis، وهو systematic review وmeta-analysis عن الحاجة إلى جراحة أنفية لاحقة بعد closed nasal reduction، أو CNR، لعلاج nasal fractures.\n\nشملت المراجعة 25 دراسة. وفي التحليل الأساسي، أبلغت 21 دراسة عن العمليات المنفذة: 513 عملية بين 23,124 مريضًا. كان المعدل المجمّع 5.6%، مع 95% confidence interval من 3.9% إلى 7.9%. وعندما شمل التعريف أيضًا المرضى الذين أوصي لهم بالجراحة، حتى إن لم يخضعوا لها، ارتفع التقدير إلى 6.6%.\n\nالرسالة السريرية الأساسية أن نحو مريض واحد من كل 18 قد يخضع لجراحة لاحقة، ما يدعم CNR كخيار أول لمعظم كسور الأنف، مع ضرورة مناقشة احتمال الحاجة إلى تدخل إضافي. لكن ينبغي تفسير الرقم بحذر؛ إذ كان التباين بين الدراسات مرتفعًا جدًا، وبلغ I² 94.5%، كما تفاوتت المعدلات المنشورة.\n\nذكرت دراسات منفردة أن septal involvement، وairway obstruction، وإجراء CNR تحت local anesthesia، وتأخر التدخل قد ترتبط بزيادة احتمال الجراحة اللاحقة. هذه مؤشرات محتملة وليست عوامل خطر مثبتة بصورة قاطعة، لذلك لا ينبغي تقديمها للمريض كقواعد تنبؤية مؤكدة.\n\nلا تغيّر هذه النتائج الممارسة الحالية أو مكانة CNR كعلاج أولي، لكنها تقدم رقمًا مجمّعًا مفيدًا للمشورة وتبرز الحاجة إلى توثيق واضح للنتائج. للدراسات القادمة، هناك حاجة إلى تصميم prospective، وتعريف موحد للجراحة اللاحقة، وفصل توصية الجراحة عن إجرائها فعليًا، مع متابعة محددة وتقييم منهجي لعوامل الخطر. المقال مناسب لنقاش journal club بسبب قوة تصميمه التجميعي من جهة، والتباين الكبير وحدود البيانات من جهة أخرى.",
+      "audio_script_en": "Today’s article is titled “Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.” It examines how often patients undergo subsequent nasal surgery after closed nasal reduction, or CNR, for nasal fractures.\n\nThe review included 25 studies. Its primary analysis covered 21 studies reporting completed operations: 513 procedures among 23,124 patients. The pooled incidence was 5.6%, with a 95% confidence interval from 3.9% to 7.9%. When the analysis also counted patients recommended for surgery, whether or not they underwent it, the estimate rose to 6.6%.\n\nThe practical takeaway is that approximately 1 in 18 patients undergoes secondary surgery. This supports CNR as first-line management for most nasal fractures, while providing a useful figure for counseling patients about the possibility of further intervention. The estimate requires caution: between-study heterogeneity was substantial, with I-squared of 94.5%, and reported rates varied widely.\n\nIndividual studies identified septal involvement, airway obstruction, CNR performed under local anesthesia, and delayed intervention as possible risk factors. These are signals rather than conclusively established predictors, so they should not be presented as definitive rules for individual patients.\n\nThe findings do not change current practice or the role of CNR as an initial treatment. Their value is chiefly in giving clinicians a pooled estimate and emphasizing the need for transparent outcome reporting. Future prospective studies should use consistent definitions, distinguish recommendations for surgery from completed operations, specify follow-up, and systematically assess possible risk factors. This paper is well suited to journal club discussion because its evidence synthesis is useful, but its substantial heterogeneity and limitations leave important questions unresolved.",
+      "mcq": [
+        {
+          "q_ar": "ما معدل secondary nasal surgery المجمّع في التحليل الأساسي الذي احتسب العمليات المنفذة؟",
+          "q_en": "What was the pooled incidence of secondary nasal surgery in the primary analysis of completed operations?",
+          "options_ar": [
+            "أ) 1.1%",
+            "ب) 5.6%",
+            "ج) 6.6%",
+            "د) 21.1%"
+          ],
+          "options_en": [
+            "A) 1.1%",
+            "B) 5.6%",
+            "C) 6.6%",
+            "D) 21.1%"
+          ],
+          "answer": 1,
+          "explanation_ar": "بلغ المعدل المجمّع للعمليات المنفذة 5.6%؛ أما 6.6% فكان التقدير الأوسع الذي أضاف من أوصي لهم بالجراحة.",
+          "explanation_en": "The pooled rate of completed operations was 5.6%; 6.6% was the broader estimate that also included patients recommended for surgery."
+        },
+        {
+          "q_ar": "أي عبارة تصف بصورة أدق أثر النتائج على الممارسة الحالية؟",
+          "q_en": "Which statement best describes the effect of these findings on current practice?",
+          "options_ar": [
+            "أ) تثبت أن CNR يجب إيقافه لصالح الجراحة الأولية",
+            "ب) تدعم CNR كخيار أول مع تحسين مشورة المرضى حول احتمال الجراحة اللاحقة",
+            "ج) تثبت أن local anesthesia يسبب الجراحة اللاحقة",
+            "د) توصي بإجراء secondary surgery لكل المرضى"
+          ],
+          "options_en": [
+            "A) They establish that CNR should be abandoned in favor of primary surgery",
+            "B) They support CNR as first-line management while improving counseling about possible subsequent surgery",
+            "C) They prove that local anesthesia causes subsequent surgery",
+            "D) They recommend secondary surgery for every patient"
+          ],
+          "answer": 1,
+          "explanation_ar": "خلصت المراجعة إلى أن CNR يظل علاجًا أوليًا فعالًا لمعظم المرضى؛ وتفيد النتائج في تقدير احتمال الجراحة اللاحقة للمشورة.",
+          "explanation_en": "The review supports CNR as effective first-line management for most patients; its estimate is useful for counseling about subsequent surgery."
+        },
+        {
+          "q_ar": "ما القيد المنهجي الأبرز الذي ينبغي مراعاته عند تفسير التقدير المجمّع؟",
+          "q_en": "What is the main methodological limitation to consider when interpreting the pooled estimate?",
+          "options_ar": [
+            "أ) غياب أي دراسات سريرية",
+            "ب) اقتصار المراجعة على animal studies",
+            "ج) التباين المرتفع بين الدراسات",
+            "د) عدم الإبلاغ عن أي معدل للجراحة"
+          ],
+          "options_en": [
+            "A) The absence of any clinical studies",
+            "B) The review included only animal studies",
+            "C) Substantial heterogeneity between studies",
+            "D) No surgery rates were reported"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان التباين مرتفعًا (I²=94.5%)، ما يستدعي الحذر عند تعميم المعدل المجمّع على كل المجموعات السريرية.",
+          "explanation_en": "Heterogeneity was high (I²=94.5%), warranting caution when generalizing the pooled estimate across clinical populations."
+        }
+      ]
+    },
+    {
+      "pmid": "41805590",
+      "title_ar": "Quality of Life and Potential Biomarkers in Different Phenotypes of Chronic Rhinosinusitis With Nasal Polyps (CRSwNP).",
+      "title_en": "Quality of Life and Potential Biomarkers in Different Phenotypes of Chronic Rhinosinusitis With Nasal Polyps (CRSwNP).",
+      "journal": "Journal of investigational allergology & clinical immunology",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.18176/jiaci.1132",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41805590/",
+      "pdf_url": "https://www.jiaci.org/revistas/doi10.18176_jiaci.1132.pdf",
+      "study_design": "Cross-sectional study n=117",
+      "summary_ar": "قيّمت هذه الدراسة المقطعية عبء CRSwNP لدى 117 مشاركًا، مع مقارنة مرضى CRSwNP وحده، وCRSwNP المصحوب بـasthma، وN-ERD. استُخدم SNOT-22 إلى جانب VAS وLund-Mackay score وnasal polyp score، وقِيست مستويات 17 cytokines وchemokines في serum. سجّل مرضى N-ERD درجات أسوأ في SNOT-22 وLund-Mackay score وnasal polyp score، وكان عبء الأعراض الأنفية أعلى لديهم. ارتبط nasal polyp score إيجابيًا بإجمالي SNOT-22 لدى مجموعة N-ERD، وكان nasal obstruction وloss of smell من أبرز المشكلات المبلغ عنها. كما رُصدت مستويات أعلى من VEGF-A وTARC وTSLP في serum لدى هذه المجموعة، ما يدعم احتمال اختلاف inflammatory profile بين phenotypes.",
+      "summary_en": "This cross-sectional study compared disease burden in 117 participants with CRSwNP alone, CRSwNP with asthma, or N-ERD. The researchers assessed SNOT-22, VAS, Lund-Mackay score, and nasal polyp score, and measured 17 serum cytokines and chemokines. The N-ERD group had worse SNOT-22, Lund-Mackay, and nasal polyp scores, as well as greater sinonasal symptom burden. Nasal polyp score correlated positively with total SNOT-22 in the N-ERD group; nasal obstruction and loss of smell were prominent symptoms. Serum VEGF-A, TARC, and TSLP levels were also higher in N-ERD, suggesting a distinct inflammatory profile.",
+      "practice_change_ar": "لا تغيّر النتائج التدبير الحالي، لكنها تدعم استخدام SNOT-22 لتقييم عبء المرض ومقارنة phenotypes لدى مرضى CRSwNP.",
+      "practice_change_en": "These findings do not change current management, but support using SNOT-22 to assess disease burden across CRSwNP phenotypes.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية أكبر وطولية في تحديد ما إذا كانت VEGF-A وTARC وTSLP تفيد في تصنيف N-ERD أو توجيه العلاج.",
+      "future_impact_en": "Larger longitudinal studies may determine whether VEGF-A, TARC, and TSLP can help classify N-ERD or guide treatment.",
+      "why_important_ar": "تُبرز الدراسة أن مرضى N-ERD قد يعانون عبئًا أعلى من CRSwNP، مع اختلافات محتملة في biomarkers الالتهابية.",
+      "why_important_en": "The study highlights the greater burden of CRSwNP in N-ERD and a potentially distinct inflammatory biomarker profile.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة مباشرة بين phenotypes وربطًا استكشافيًا بين شدة الأعراض وبعض serum biomarkers، دون إثبات فائدة سريرية لهذه المؤشرات.",
+      "vs_previous_en": "It adds a direct comparison across phenotypes and an exploratory link to serum biomarkers, without establishing their clinical utility.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقطعية تضم 117 مشاركًا تقدم معرفة مفيدة عن عبء N-ERD وbiomarkers محتملة، لكن تصميمها لا يثبت السببية ولا يغيّر الممارسة حاليًا.",
+      "stars_reason_en": "This cross-sectional study of 117 participants offers useful information on N-ERD burden and potential biomarkers, but cannot establish causality or change practice today.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for journal club because it compares phenotypes using patient-reported outcomes and serum biomarkers, while offering an opportunity to discuss the limitations of its cross-sectional design and sample size.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات طولية متعددة المراكز للتحقق من reproducibility لهذه biomarkers وتحديد ما إذا كانت تتنبأ بشدة المرض أو الاستجابة للعلاج.",
+      "research_gap_en": "Multicenter longitudinal studies are needed to validate these biomarkers and determine whether they predict disease severity or treatment response.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن جودة الحياة وbiomarkers محتملة لدى مرضى chronic rhinosinusitis with nasal polyps، أو CRSwNP. شملت الدراسة المقطعية 117 مشاركًا، وقارنت ثلاث مجموعات: CRSwNP وحده، وCRSwNP مع asthma، وN-ERD. استخدم الباحثون SNOT-22 لقياس جودة الحياة، إلى جانب VAS وLund-Mackay score وnasal polyp score، كما قاسوا 17 cytokines وchemokines في serum.\n\nكانت مجموعة N-ERD الأكثر تأثرًا، مع درجات أسوأ في SNOT-22 وLund-Mackay score وnasal polyp score، وعبء أعلى للأعراض الأنفية. برز nasal obstruction ضمن مجالات SNOT-22 الأكثر تأثرًا، بينما كان loss of smell من أبرز الأعراض. وفي هذه المجموعة، ارتبط nasal polyp score إيجابيًا بإجمالي SNOT-22. كذلك وُجدت مستويات أعلى من VEGF-A وTARC وTSLP في serum مقارنة بالphenotypes الأخرى، ما يشير إلى inflammatory profile قد يكون مميزًا لـN-ERD.\n\nما أهمية ذلك سريريًا؟ تدعم النتائج استخدام SNOT-22 لتقدير عبء المرض ومقارنته بين phenotypes، وتؤكد أن مرضى N-ERD قد يحتاجون إلى اهتمام خاص عند تقييم شدة الأعراض. لكن الدراسة لا تثبت أن biomarkers المذكورة تشخّص المرض أو تتنبأ بالاستجابة للعلاج، ولا تبرر تغيير التدبير الحالي. فهي دراسة مقطعية، والارتباط لا يثبت السببية.\n\nالخلاصة: هذه إضافة مفيدة لفهم اختلاف عبء CRSwNP والالتهاب المحتمل بين phenotypes، وليست دراسة تغيّر الممارسة اليوم. الخطوة التالية هي دراسات طولية وأكبر للتحقق من biomarkers، ومعرفة ما إذا كانت ترتبط بمآلات المرض أو الاستجابة للعلاج.",
+      "audio_script_en": "Today we review a study of quality of life and potential biomarkers across phenotypes of chronic rhinosinusitis with nasal polyps, or CRSwNP. This cross-sectional study included 117 participants and compared CRSwNP alone, CRSwNP with asthma, and N-ERD. The investigators assessed SNOT-22, VAS, Lund-Mackay score, and nasal polyp score, and measured 17 serum cytokines and chemokines.\n\nThe N-ERD group had the greatest reported burden, with worse SNOT-22, Lund-Mackay, and nasal polyp scores, and more severe sinonasal symptoms. Nasal obstruction was among the most affected SNOT-22 domains, while loss of smell was a prominent symptom. In the N-ERD group, nasal polyp score correlated positively with total SNOT-22. Serum levels of VEGF-A, TARC, and TSLP were also higher, suggesting a potentially distinct inflammatory profile in this phenotype.\n\nWhy does this matter clinically? The findings support SNOT-22 as a useful way to assess and compare the burden of disease across CRSwNP phenotypes. They also highlight that patients with N-ERD may have more severe disease burden and merit careful assessment. However, the study does not show that these biomarkers can diagnose N-ERD or predict treatment response, and it does not justify a change in current management. The cross-sectional design also means that associations cannot establish causality.\n\nIn summary, this is useful evidence about differences in patient-reported burden and a possible inflammatory signature across CRSwNP phenotypes, but it is not practice-changing. Larger longitudinal studies are needed to validate the biomarkers and determine whether they predict disease outcomes or treatment response.",
+      "mcq": [
+        {
+          "q_ar": "أي phenotype أظهر أعلى عبء للمرض في هذه الدراسة؟",
+          "q_en": "Which phenotype showed the greatest disease burden in this study?",
+          "options_ar": [
+            "أ) CRSwNP وحده",
+            "ب) CRSwNP مع asthma",
+            "ج) N-ERD",
+            "د) لم توجد فروق بين المجموعات"
+          ],
+          "options_en": [
+            "A) CRSwNP alone",
+            "B) CRSwNP with asthma",
+            "C) N-ERD",
+            "D) There were no differences between groups"
+          ],
+          "answer": 2,
+          "explanation_ar": "سجلت مجموعة N-ERD درجات أسوأ في SNOT-22 وLund-Mackay score وnasal polyp score، مع عبء أعلى للأعراض الأنفية.",
+          "explanation_en": "The N-ERD group had worse SNOT-22, Lund-Mackay, and nasal polyp scores, along with greater sinonasal symptom burden."
+        },
+        {
+          "q_ar": "ما serum biomarkers التي كانت أعلى في مجموعة N-ERD؟",
+          "q_en": "Which serum biomarkers were higher in the N-ERD group?",
+          "options_ar": [
+            "أ) VEGF-A وTARC وTSLP",
+            "ب) IgE وIL-5 وeosinophil",
+            "ج) TNF وCRP وIL-1",
+            "د) لم تُقَس serum biomarkers"
+          ],
+          "options_en": [
+            "A) VEGF-A, TARC, and TSLP",
+            "B) IgE, IL-5, and eosinophil",
+            "C) TNF, CRP, and IL-1",
+            "D) Serum biomarkers were not measured"
+          ],
+          "answer": 0,
+          "explanation_ar": "أظهرت النتائج ارتفاع مستويات VEGF-A وTARC وTSLP في serum لدى مجموعة N-ERD.",
+          "explanation_en": "The study found higher serum levels of VEGF-A, TARC, and TSLP in the N-ERD group."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر هذه النتائج على الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about the effect of these findings on current practice?",
+          "options_ar": [
+            "أ) يجب اعتماد VEGF-A لتحديد العلاج فورًا",
+            "ب) النتائج تدعم تقييم عبء المرض بـSNOT-22، لكنها لا تثبت فائدة سريرية للbiomarkers",
+            "ج) ينبغي إيقاف استخدام SNOT-22",
+            "د) تثبت الدراسة أن N-ERD يسبب ارتفاع nasal polyp score"
+          ],
+          "options_en": [
+            "A) VEGF-A should immediately determine treatment",
+            "B) The findings support SNOT-22 burden assessment but do not establish clinical utility for the biomarkers",
+            "C) SNOT-22 should no longer be used",
+            "D) The study proves that N-ERD causes a higher nasal polyp score"
+          ],
+          "answer": 1,
+          "explanation_ar": "تدعم الدراسة استخدام SNOT-22 لتقييم العبء، لكنها مقطعية واستكشافية ولا تثبت أن biomarkers توجه العلاج أو أن الارتباط سببي.",
+          "explanation_en": "The study supports SNOT-22 for burden assessment, but its cross-sectional exploratory design does not establish biomarker-guided treatment or causality."
+        }
+      ]
+    },
+    {
+      "pmid": "43206278",
+      "title_ar": "Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy: A SWIM systematic review.",
+      "title_en": "Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy: A SWIM systematic review.",
+      "journal": "European annals of otorhinolaryngology, head and neck diseases",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1016/j.anorl.2026.12.002",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43206278/",
+      "pdf_url": null,
+      "study_design": "Systematic review (SWiM) of 21 clinical studies",
+      "summary_ar": "قيّمت هذه systematic review نتائج turbinoplasty طويلة الأمد لدى البالغين المصابين بـ inferior turbinate hypertrophy، وشملت 21 دراسة منشورة بين 2005 و2024. اشترطت الدراسات متابعة لا تقل عن 6 أشهر وتقييمًا وظيفيًا للتنفس، وكان التحسن الذاتي في nasal obstruction على VAS هو النتيجة الأساسية. شملت التقنيات radiofrequency وcoblation وlaser وmicrodebrider وelectrocautery. أظهرت جميع التقنيات تحسنًا في الأعراض والقياسات الموضوعية، ومنها nasal resistance وnasal airflow وnasal volume. بدا أن تحسن radiofrequency يتراجع بمرور الوقت، بينما كانت البيانات طويلة الأمد عن بعض التقنيات الأخرى محدودة. خلصت المراجعة إلى وجود فائدة مستدامة إجمالًا، مع الحاجة إلى دراسات إضافية لتأكيد الفروق في durability.",
+      "summary_en": "This SWiM systematic review assessed long-term outcomes after inferior turbinate surgery in adults with inferior turbinate hypertrophy, including 21 studies published from 2005 to 2024.\nStudies required at least six months of follow-up and respiratory functional evaluation; subjective nasal obstruction on VAS was the primary outcome.\nThe techniques included radiofrequency, coblation, laser, microdebrider, and electrocautery.\nAll techniques were associated with improvement in symptoms and objective measures, including nasal resistance, nasal airflow, and nasal volume.\nRadiofrequency appeared to have decreasing effectiveness over time, while long-term data for several other techniques were more limited.\nOverall, the review found sustained benefit but noted that further studies are needed to confirm differences in durability.",
+      "practice_change_ar": "لا تبرر النتائج تغيير الممارسة الحالية، لكنها تدعم مناقشة turbinoplasty كخيار ذي فائدة طويلة الأمد بعد فشل العلاج الطبي مع توضيح عدم اليقين حول دوام بعض التقنيات.",
+      "practice_change_en": "The findings do not warrant an immediate change in practice, but support discussing turbinoplasty as a potentially durable option after medical treatment fails while explaining uncertainty about technique-specific durability.",
+      "future_impact_ar": "قد تساعد دراسات مقارنة مستقبلية ذات متابعة موحدة على تحديد التقنية الأكثر دوامًا وتوجيه اختيار الإجراء لكل مريض.",
+      "future_impact_en": "Future comparative studies with standardized follow-up may clarify which technique is most durable and guide procedure selection for individual patients.",
+      "why_important_ar": "تلخص المراجعة الأدلة طويلة الأمد حول إجراءات شائعة لعلاج nasal obstruction، وهي أدلة كانت متباينة وغير متجانسة.",
+      "why_important_en": "The review synthesizes heterogeneous long-term evidence on commonly used procedures for nasal obstruction.",
+      "vs_previous_ar": "بخلاف الأدلة التي تركز غالبًا على التحسن قصير الأمد، تفحص هذه المراجعة دوام النتائج بعد ستة أشهر أو أكثر، لكنها لا تثبت تفوق تقنية بعينها.",
+      "vs_previous_en": "Unlike evidence focused largely on short-term improvement, this review examines outcomes at six months or longer, but does not establish the superiority of any one technique.",
+      "stars": 3,
+      "stars_reason_ar": "هذه systematic review قوية من حيث التصميم وتشمل 21 دراسة، لكن تباين الدراسات ومحدودية المقارنات والبيانات طويلة الأمد تمنع استنتاج تفوق واضح أو تغيير الممارسة؛ لذلك تستحق 3 نجوم.",
+      "stars_reason_en": "This systematic review has a strong design and includes 21 studies, but heterogeneity and limited long-term comparative data prevent firm conclusions about superiority or a practice change; therefore, it merits 3 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club because it compares the durability of common turbinoplasty techniques and highlights evidence gaps relevant to procedure selection.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مقارنة مستقبلية تستخدم مقاييس موحدة للأعراض والوظيفة، ومتابعة طويلة الأمد، لتحديد الفروق الحقيقية في دوام كل تقنية.",
+      "research_gap_en": "Prospective comparative studies using standardized symptom and functional measures with long-term follow-up are needed to establish true differences in durability among techniques.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم systematic review بعنوان «Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy». تتناول الدراسة مشكلة شائعة في rhinology، وهي inferior turbinate hypertrophy المسببة لـ chronic nasal obstruction، خصوصًا عندما لا يكفي العلاج الطبي. أجرى الباحثون مراجعة وفق إرشادات SWiM، وشملت 21 دراسة سريرية منشورة بين 2005 و2024. اشترطوا أن تكون مدة المتابعة ستة أشهر على الأقل، وأن يتضمن التقييم قياسًا وظيفيًا للتنفس. كانت النتيجة الأساسية التحسن الذاتي في nasal obstruction باستخدام VAS، وشملت النتائج الثانوية nasal resistance وnasal airflow وnasal volume.\n\nشملت التقنيات radiofrequency وcoblation وlaser وmicrodebrider وelectrocautery. أظهرت جميعها تحسنًا في الأعراض والقياسات الموضوعية. لكن radiofrequency بدا أقل دوامًا، إذ تراجع التحسن بمرور الوقت. يجب تفسير ذلك بحذر، لأن المراجعة وجدت أن البيانات الخاصة بـ laser وmicrodebrider وelectrocautery كانت محدودة، كما أن اختلاف الدراسات يجعل المقارنة المباشرة صعبة.\n\nما الذي يعنيه هذا سريريًا؟ لا تدعم النتائج تغييرًا فوريًا في اختيار التقنية، ولا تثبت أن إجراءً واحدًا أفضل من الآخر. لكنها تعزز أن turbinoplasty قد يوفر تحسنًا مستمرًا لدى مرضى مختارين بعد فشل العلاج الطبي. عند مناقشة الخيارات، ينبغي شرح أن الفائدة طويلة الأمد تبدو موجودة إجمالًا، لكن مدى دوامها قد يختلف، وما زالت المقارنات غير حاسمة.\n\nنمنح المقال ثلاث نجوم وثقة متوسطة: تصميم systematic review مفيد، لكن التباين ومحدودية البيانات المقارنة يقللان قوة الاستنتاج. وهو مناسب لنقاش journal club لأنه يوضح فجوة عملية مهمة. الخطوة البحثية التالية هي دراسات مقارنة مستقبلية بمقاييس موحدة ومتابعة طويلة الأمد لتحديد التقنية الأكثر دوامًا.",
+      "audio_script_en": "Today we review “Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy.” The article addresses a common rhinology problem: inferior turbinate hypertrophy causing chronic nasal obstruction, particularly when medical treatment is insufficient. The authors conducted a systematic review using SWiM guidance and included 21 clinical studies published between 2005 and 2024. Eligible studies followed adults for at least six months and included respiratory functional assessment. The primary outcome was subjective nasal obstruction measured with VAS; secondary outcomes included nasal resistance, nasal airflow, and nasal volume.\n\nThe procedures studied were radiofrequency, coblation, laser, microdebrider, and electrocautery. All were associated with improvement in symptoms and objective measurements. Radiofrequency appeared to be less durable, with effectiveness decreasing over time. That finding should be interpreted cautiously: evidence for laser, microdebrider, and electrocautery was limited, and variation across studies makes direct comparisons difficult.\n\nWhat does this mean for practice? The review does not support an immediate change in technique selection and does not establish that one procedure is superior. It does support turbinoplasty as a potentially sustained option for appropriately selected patients after medical treatment fails. When discussing procedures, clinicians can explain that long-term benefit appears to occur overall, although durability may differ and comparative evidence remains inconclusive.\n\nWe assign three stars and moderate confidence. The systematic review design is useful, but heterogeneity and limited comparative data constrain the conclusions. This paper is appropriate for journal club because it highlights a practical evidence gap. Future prospective comparative studies should use standardized symptom and functional outcomes with longer follow-up to determine which techniques provide the most durable benefit.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة الأساسية التي قيّمتها المراجعة؟",
+          "q_en": "What was the review’s primary outcome?",
+          "options_ar": [
+            "أ) التحسن الذاتي في nasal obstruction باستخدام VAS",
+            "ب) معدل النزف أثناء الجراحة",
+            "ج) معدل العدوى بعد العملية",
+            "د) مدة الإقامة في المستشفى"
+          ],
+          "options_en": [
+            "A) Subjective improvement in nasal obstruction measured by VAS",
+            "B) Intraoperative bleeding rate",
+            "C) Postoperative infection rate",
+            "D) Length of hospital stay"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان التحسن الذاتي في nasal obstruction على VAS هو النتيجة الأساسية، بينما شملت النتائج الثانوية مقاييس وظيفية مثل nasal resistance وnasal airflow وnasal volume.",
+          "explanation_en": "Subjective improvement in nasal obstruction on VAS was the primary outcome; secondary outcomes included nasal resistance, nasal airflow, and nasal volume."
+        },
+        {
+          "q_ar": "ما الملاحظة المتعلقة بـ radiofrequency؟",
+          "q_en": "What did the review note about radiofrequency?",
+          "options_ar": [
+            "أ) لم يُظهر أي تحسن أولي",
+            "ب) بدا أن فعاليته تتراجع بمرور الوقت",
+            "ج) ثبت تفوقه على جميع التقنيات الأخرى",
+            "د) لم يُستخدم في الدراسات المشمولة"
+          ],
+          "options_en": [
+            "A) It showed no initial improvement",
+            "B) Its effectiveness appeared to decrease over time",
+            "C) It was proven superior to all other techniques",
+            "D) It was not used in the included studies"
+          ],
+          "answer": 1,
+          "explanation_ar": "أظهر radiofrequency تحسنًا أوليًا مهمًا، لكن فعاليته بدت أقل دوامًا مع مرور الوقت؛ وتحتاج هذه الملاحظة إلى تأكيد.",
+          "explanation_en": "Radiofrequency provided significant initial improvement, but its effectiveness appeared to decline over time; this trend requires confirmation."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب لتطبيق النتائج على الممارسة؟",
+          "q_en": "What is the most appropriate practice implication?",
+          "options_ar": [
+            "أ) يجب إيقاف جميع تقنيات turbinoplasty",
+            "ب) ثبت أن electrocautery أفضل تقنية",
+            "ج) تدعم النتائج وجود فائدة إجمالية، لكنها لا تثبت تفوق تقنية محددة",
+            "د) لا توجد فائدة موضوعية لأي تقنية"
+          ],
+          "options_en": [
+            "A) All turbinoplasty techniques should be discontinued",
+            "B) Electrocautery was proven to be the best technique",
+            "C) Overall benefit is supported, but no specific technique is established as superior",
+            "D) No technique provides objective benefit"
+          ],
+          "answer": 2,
+          "explanation_ar": "تحسنت النتائج الذاتية والموضوعية عبر التقنيات المدروسة، لكن محدودية المقارنات وتباين الأدلة لا يسمحان بتحديد تقنية متفوقة أو تغيير الممارسة بصورة حاسمة.",
+          "explanation_en": "Subjective and objective outcomes improved across the techniques studied, but limited comparisons and heterogeneous evidence do not establish a superior technique or justify a definitive practice change."
+        }
+      ]
+    },
+    {
+      "pmid": "43072744",
+      "title_ar": "The Future of AI-Based Outcomes Tracking in Facial Plastic and Reconstructive Surgery",
+      "title_en": "The Future of AI-Based Outcomes Tracking in Facial Plastic and Reconstructive Surgery",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.1055/a-3009-9215",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43072744/",
+      "pdf_url": null,
+      "study_design": "Narrative review",
+      "summary_ar": "تستعرض هذه narrative review تطور تقييم النتائج في facial plastic surgery من الفحص الذاتي وmanual anthropometry إلى 2D و3D imaging وmachine learning وcomputer vision. تستطيع هذه التقنيات قياس facial morphology وasymmetry وperceived age وdynamic movement بدقة تقنية متزايدة. لكن عدداً قليلاً من الدراسات قارن هذه المقاييس مباشرةً مع validated patient-reported outcome measures (PROMs). وتُظهر الأدلة في facial rejuvenation وrhinoplasty وblepharoplasty وfacial paralysis ارتباطات متفاوتة بين المقاييس التقنية ونتائج المرضى المُبلّغ عنها. لا تدعم المراجعة حالياً الاستخدام الروتيني لهذه الأدوات لتتبع النتائج، وتوصي بدراسات longitudinal تربط التغيرات لدى كل مريض بـPROMs وتحدد عتبات التغير ذي الأهمية السريرية.",
+      "summary_en": [
+        "This narrative review describes the evolution of facial plastic surgery outcomes assessment, from subjective inspection and manual anthropometry to 2D and 3D imaging, machine learning, and computer vision.",
+        "These technologies can quantify facial morphology, asymmetry, perceived age, and dynamic movement with increasing technical accuracy.",
+        "Few studies have directly compared these measurements with validated patient-reported outcome measures (PROMs).",
+        "Across facial rejuvenation, rhinoplasty, blepharoplasty, and facial paralysis, associations between technical metrics and patient-reported outcomes are variable.",
+        "The review concludes that routine clinical use for outcomes tracking is premature and calls for longitudinal validation alongside PROMs, including thresholds for clinically meaningful change."
+      ],
+      "practice_change_ar": "لا يغيّر هذا المقال الممارسة الحالية؛ إذ لا تزال مقاييس AI بحاجة إلى validation مقابل PROMs قبل اعتمادها لتتبع النتائج روتينياً.",
+      "practice_change_en": "This article does not change current practice; AI metrics still require validation against PROMs before routine outcomes tracking.",
+      "future_impact_ar": "قد تتيح الدراسات longitudinal التي تربط المقاييس الآلية بـPROMs تطوير أدوات أكثر موثوقية وعتبات للتغير السريري المهم.",
+      "future_impact_en": "Longitudinal studies linking automated metrics with PROMs may establish more reliable tools and thresholds for clinically meaningful change.",
+      "why_important_ar": "يوضح المقال أن الدقة التقنية في قياس تغيرات الوجه لا تثبت وحدها أن القياسات تعكس النتائج التي يقدّرها المرضى.",
+      "why_important_en": "The review highlights that technical accuracy in measuring facial change does not by itself establish that metrics reflect outcomes valued by patients.",
+      "vs_previous_ar": "على خلاف التقييم البصري وطرق القياس التقليدية، يناقش المقال إمكانات machine learning وcomputer vision، مع إبراز أن ارتباطها بـPROMs ما زال محدوداً وغير متسق.",
+      "vs_previous_en": "Unlike traditional visual assessment and measurement, the review considers machine learning and computer vision while emphasizing that their relationships with PROMs remain limited and inconsistent.",
+      "stars": 3,
+      "stars_reason_ar": "هذه narrative review وليست دراسة مقارنة أو systematic review؛ تقدم معرفة مفيدة حول إمكانات AI وحدودها، لكن الأدلة الحالية لا تغيّر الممارسة ولا تثبت ارتباطاً ثابتاً بـPROMs.",
+      "stars_reason_en": "This is a narrative review, not a comparative study or systematic review. It offers useful insight into AI's potential and limitations, but current evidence neither changes practice nor establishes consistent associations with PROMs.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This is suitable for discussion of the difference between technical accuracy and patient-centered validity, and of the evidence needed before incorporating AI into clinical follow-up.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا تطور machine learning وcomputer vision في تحليل الصور والحركة الوجهية، مع التركيز على التحقق من علاقتها بـPROMs.",
+      "watch_detail_en": "Track machine learning and computer vision for facial image and movement analysis, particularly validation against PROMs.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات longitudinal تقيس التغيرات داخل المريض وتربطها بـvalidated PROMs لتحديد الارتباط وعتبات clinically meaningful change.",
+      "research_gap_en": "Longitudinal studies should measure within-patient change alongside validated PROMs to establish associations and thresholds for clinically meaningful change.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نتناول اليوم مراجعة عن مستقبل تتبع النتائج باستخدام الذكاء الاصطناعي في facial plastic and reconstructive surgery. تطور تقييم النتائج من الانطباع البصري والقياسات اليدوية إلى التصوير ثنائي وثلاثي الأبعاد، ثم automated landmark detection وتقنيات machine learning وcomputer vision. تستطيع هذه الأدوات قياس facial morphology وasymmetry وperceived age والحركة الديناميكية بدقة تقنية متزايدة.\n\nلكن السؤال السريري الأهم ليس فقط: هل تستطيع الأداة قياس التغير؟ بل: هل يعكس هذا التغير ما يشعر به المريض ويعدّه مهماً؟ هنا تكمن الفجوة. فالمراجعة تشير إلى أن عدداً قليلاً من الدراسات قارن المقاييس الآلية مباشرةً مع validated patient-reported outcome measures، أو PROMs. وفي مجالات facial rejuvenation وrhinoplasty وblepharoplasty وfacial paralysis، كانت الارتباطات بين القياسات التقنية ونتائج المرضى متفاوتة.\n\nلذلك لا توصي المراجعة باعتماد هذه التقنيات روتينياً لتتبع النتائج في الوقت الحالي. الدقة التقنية وحدها لا تثبت صلاحية المقياس كبديل عن تقييم المريض. عملياً، لا يتغير تدبيرنا اليوم؛ تظل PROMs والتقييم السريري ضروريين، ويمكن اعتبار أدوات AI مكملة أو قيد الدراسة، لا بديلاً مثبتاً.\n\nالخطوة البحثية التالية هي دراسات longitudinal تتابع التغير داخل كل مريض، وتقارن القياسات الآلية بـPROMs المناسبة، ثم تحدد مقدار التغير الذي يُعد clinically meaningful. تستحق هذه المراجعة النقاش في journal club لأنها تضع معياراً مهماً لتقييم التقنيات الناشئة: يجب أن تكون القياسات دقيقة، وأن ترتبط أيضاً بنتائج تهم المرضى. الخلاصة: computer vision وmachine learning واعدان، لكن يلزم التحقق السريري قبل الاستخدام الروتيني.",
+      "audio_script_en": "Today we are reviewing the future of AI-based outcomes tracking in facial plastic and reconstructive surgery. Outcomes assessment has progressed from subjective visual inspection and manual anthropometry to 2D and 3D imaging, automated landmark detection, machine learning, and computer vision. These methods can quantify facial morphology, asymmetry, perceived age, and dynamic movement with increasing technical accuracy.\n\nBut the key clinical question is not simply whether a tool can measure change. It is whether that change reflects what patients experience and value. The review identifies an important gap: few studies have directly compared automated metrics with validated patient-reported outcome measures, or PROMs. Across facial rejuvenation, rhinoplasty, blepharoplasty, and facial paralysis, associations between technical measurements and patient-reported outcomes have been variable.\n\nConsequently, the review does not support routine adoption of these tools for outcomes tracking at present. Technical accuracy alone does not establish that a metric is a valid substitute for patient assessment. There is no immediate change to clinical practice: clinicians should continue to use clinical assessment and appropriate PROMs. AI tools may be promising complements, but they are not yet validated replacements.\n\nThe next step is longitudinal research that follows change within individual patients, pairs automated measurements with relevant validated PROMs, and establishes thresholds for clinically meaningful change. This review is useful for journal club because it offers a practical standard for evaluating emerging technology: measurements should not only be accurate, but should also relate to outcomes that matter to patients. In short, machine learning and computer vision are promising, but further clinical validation is needed before routine use.",
+      "mcq": [
+        {
+          "q_ar": "ما الفجوة الرئيسية التي تحد من الاستخدام الروتيني لمقاييس machine learning وcomputer vision في facial plastic surgery؟",
+          "q_en": "What is the main gap limiting routine use of machine learning and computer vision metrics in facial plastic surgery?",
+          "options_ar": [
+            "أ) عدم القدرة على تحليل صور الوجه",
+            "ب) قلة المقارنات المباشرة مع validated PROMs",
+            "ج) عدم وجود أي تقنيات تصوير ثلاثية الأبعاد",
+            "د) اقتصار استخدامها على الدراسات الحيوانية"
+          ],
+          "options_en": [
+            "A) Inability to analyze facial images",
+            "B) Few direct comparisons with validated PROMs",
+            "C) Lack of any three-dimensional imaging technologies",
+            "D) Use restricted to animal studies"
+          ],
+          "answer": 1,
+          "explanation_ar": "توضح المراجعة أن القياسات قد تكون دقيقة تقنياً، لكن دراسات قليلة اختبرت ارتباطها مباشرةً بـvalidated PROMs.",
+          "explanation_en": "The review notes that metrics may be technically accurate, but few studies have directly tested their association with validated PROMs."
+        },
+        {
+          "q_ar": "ما الاستنتاج العملي للمراجعة بشأن استخدام هذه الأدوات حالياً؟",
+          "q_en": "What is the review's practical conclusion about using these tools today?",
+          "options_ar": [
+            "أ) استبدال PROMs بها فوراً",
+            "ب) اعتمادها معياراً إلزامياً بعد كل عملية",
+            "ج) عدم اعتمادها روتينياً قبل مزيد من validation",
+            "د) استخدامها فقط في facial paralysis"
+          ],
+          "options_en": [
+            "A) Replace PROMs with them immediately",
+            "B) Make them mandatory after every operation",
+            "C) Do not adopt them routinely before further validation",
+            "D) Use them only for facial paralysis"
+          ],
+          "answer": 2,
+          "explanation_ar": "تخلص المراجعة إلى أن validation إضافياً مطلوب قبل الاستخدام الروتيني، ولا تقترح استبدال تقييم المريض.",
+          "explanation_en": "The review concludes that further validation is needed before routine use and does not propose replacing patient assessment."
+        },
+        {
+          "q_ar": "ما التصميم البحثي الذي توصي به المراجعة لتحديد clinically meaningful change؟",
+          "q_en": "What research approach does the review recommend to establish clinically meaningful change?",
+          "options_ar": [
+            "أ) دراسات longitudinal تربط التغير داخل المريض بـPROMs",
+            "ب) دراسات مقطعية للصور دون قياس نتائج المرضى",
+            "ج) تجارب مخبرية على خوارزميات الصور فقط",
+            "د) تقارير حالات منفردة دون متابعة"
+          ],
+          "options_en": [
+            "A) Longitudinal studies linking within-patient change to PROMs",
+            "B) Cross-sectional image studies without patient outcomes",
+            "C) Laboratory testing of image algorithms alone",
+            "D) Single case reports without follow-up"
+          ],
+          "answer": 0,
+          "explanation_ar": "توصي المراجعة بمتابعة longitudinal للمقاييس والـPROMs معاً لتقييم الارتباط وتحديد عتبات التغير المهم سريرياً.",
+          "explanation_en": "The review recommends longitudinal assessment of metrics alongside PROMs to evaluate associations and define clinically meaningful thresholds."
+        }
+      ]
+    },
+    {
+      "pmid": "43113170",
+      "title_ar": "The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery.",
+      "title_en": "The Evolution of Virtual Surgical Planning in Facial Plastic and Reconstructive Surgery.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.1055/a-3012-8993",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43113170/",
+      "pdf_url": null,
+      "study_design": "Narrative review",
+      "summary_ar": "تستعرض هذه narrative review تطور Virtual Surgical Planning (VSP) في facial plastic and reconstructive surgery، من التخطيط ثنائي الأبعاد إلى workflows رقمية تشمل 3D imaging وCAD/CAM. وتلخص استخداماته في orthognathic surgery، وإعادة بناء mandible وmidface، وmaxillofacial trauma، وauricular reconstruction، وrhinoplasty، وfacial gender-affirming surgery. يرتبط VSP بانخفاض operative time في fibula free flap mandibular reconstruction، كما يحسن بعض مقاييس الدقة في orthognathic وorbital surgery. لكن تطابق الخطة مع النتيجة أقل في rhinoplasty، ما يوضح تفاوت الفائدة بحسب الإجراء. قد تسرّع AI عمليات التخطيط، إلا أن محدودية external validation والمخاوف الأخلاقية تعيقان انتشارها الواسع حاليًا. وتؤكد المراجعة الحاجة إلى comparative trials خاصة بكل إجراء، ومقاييس موحدة للنتائج، وأطر تنظيمية لتصنيع الأجهزة عند نقطة الرعاية.",
+      "summary_en": "This narrative review traces virtual surgical planning (VSP) from two-dimensional cephalometric planning to workflows using 3D imaging, CAD/CAM, and in-house manufacturing. It reviews applications in orthognathic surgery, mandibular and midfacial reconstruction, maxillofacial trauma, auricular reconstruction, rhinoplasty, and facial gender-affirming surgery. VSP is associated with reduced operative time in fibula free flap mandibular reconstruction. It improves selected accuracy measures in orthognathic and orbital surgery, while plan-to-result conformity is less reliable in rhinoplasty. AI may streamline planning, but limited external validation and ethical concerns remain important barriers. The authors call for procedure-specific comparative trials, standardized outcome reporting, external validation, and regulatory frameworks for point-of-care manufacturing.",
+      "practice_change_ar": "لا تدعم هذه المراجعة تغييرًا عامًا في الممارسة اليوم، وينبغي اختيار VSP بحسب الإجراء واحتياجات المريض والإمكانات المحلية.",
+      "practice_change_en": "This review does not support a general change in practice today; VSP should be selected according to the procedure, patient needs, and local resources.",
+      "future_impact_ar": "قد توسع AI والتصنيع عند نقطة الرعاية إمكانات VSP مستقبلًا إذا دعمتها دراسات مقارنة والتحقق الخارجي وأطر تنظيمية واضحة.",
+      "future_impact_en": "AI and point-of-care manufacturing may broaden VSP’s future role if supported by comparative studies, external validation, and clear regulatory frameworks.",
+      "why_important_ar": "تلخص المقالة أين قد يحسن VSP كفاءة التخطيط والدقة في facial reconstruction، وأين لا تزال النتائج غير متوقعة بما يكفي لتعميمه.",
+      "why_important_en": "The article summarizes where VSP may improve planning efficiency and accuracy in facial reconstruction, and where outcomes remain too variable for broad assumptions.",
+      "vs_previous_ar": "على خلاف النظرة إلى VSP كأداة موحدة الفائدة، تبرز المراجعة أن أثره يختلف بين الإجراءات وأن الأدلة الحالية لا تبرر تعميمه.",
+      "vs_previous_en": "Rather than treating VSP as uniformly beneficial, the review emphasizes procedure-specific differences and evidence that does not yet justify universal adoption.",
+      "stars": 3,
+      "stars_reason_ar": "هذه narrative review وليست دراسة مقارنة أولية؛ تقدم معرفة سريرية مفيدة عن تطبيقات VSP وحدودها، لكن تفاوت الأدلة وعدم وجود نتائج جديدة مباشرة يحدان من قوة الاستنتاجات.",
+      "stars_reason_en": "This is a narrative review rather than a primary comparative study. It provides useful clinical context on VSP applications and limitations, but variable evidence and no new direct results limit the strength of its conclusions.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of which patients and procedures may benefit from VSP, and how to weigh potential gains against cost, evidence gaps, and limited AI validation.",
+      "watch": true,
+      "watch_detail_ar": "تستحق متابعة VSP وCAD/CAM وAI والتصنيع عند نقطة الرعاية لأنها قد تغير تخطيط وإنتاج guides وimplants المخصصة في facial reconstruction.",
+      "watch_detail_en": "Track VSP, CAD/CAM, AI, and point-of-care manufacturing because they may change planning and production of patient-specific guides and implants in facial reconstruction.",
+      "watch_type": "technology",
+      "research_gap_ar": "هناك حاجة إلى comparative trials خاصة بكل إجراء، ومقاييس نتائج موحدة، وexternal validation لأدوات AI، ودراسات للتكلفة والتنظيم.",
+      "research_gap_en": "Research should prioritize procedure-specific comparative trials, standardized outcomes, external validation of AI tools, and evaluation of costs and regulation.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نتناول اليوم مراجعة عن تطور Virtual Surgical Planning، أو VSP، في facial plastic and reconstructive surgery. الفكرة هي استخدام 3D imaging لبناء خطة جراحية رقمية، ثم تحويلها إلى patient-specific guides أو implants من خلال CAD/CAM. انتقل هذا المجال من التخطيط ثنائي الأبعاد إلى النمذجة الرقمية وإعادة البناء الموجهة، وصولًا إلى استخدام AI وaugmented reality وvirtual reality والتصنيع داخل المؤسسة.\n\nتغطي المراجعة تطبيقات واسعة، منها orthognathic surgery، وإعادة بناء mandible وmidface، وmaxillofacial trauma، وauricular reconstruction، وrhinoplasty، وfacial gender-affirming surgery. من أبرز الفوائد المذكورة ارتباط VSP بانخفاض operative time في fibula free flap mandibular reconstruction. كما تحسن بعض مقاييس الدقة في orthognathic وorbital surgery. لكن النتائج ليست متساوية في كل المجالات؛ فتطابق الخطة مع النتيجة يكون أقل في rhinoplasty.\n\nقد تسهل AI التخطيط، لكن محدودية external validation والمخاوف الأخلاقية تمنعان اعتمادها الواسع في الوقت الراهن. وبما أن المقالة narrative review وليست comparative trial، فهي تلخص الأدلة ولا تثبت أن VSP ينبغي أن يستخدم في كل حالة. لذلك لا يوجد تغيير عام في الممارسة اليوم؛ الأفضل اختيار التقنية بحسب الإجراء، والمريض، والموارد المتاحة.\n\nللنقاش في journal club، يمكن بحث كيفية قياس الفائدة العملية، بما يشمل الدقة وoperative time والتكلفة والنتائج التي تهم المريض. وتدعو المراجعة إلى comparative trials خاصة بكل إجراء، ومقاييس موحدة، والتحقق الخارجي من AI، وأطر تنظيمية للتصنيع عند نقطة الرعاية. باختصار، VSP تقنية جديرة بالمتابعة، لكن قيمتها السريرية تعتمد على الإجراء، وما زالت تحتاج إلى أدلة أقوى قبل تعميمها.",
+      "audio_script_en": "Today’s review examines the evolution of virtual surgical planning, or VSP, in facial plastic and reconstructive surgery. VSP uses three-dimensional imaging to create a digital surgical plan and translate it into patient-specific guides or implants through CAD/CAM. The field has moved from two-dimensional planning to digital modeling and guided reconstruction, and more recently toward AI, augmented and virtual reality, and in-house manufacturing.\n\nThe review covers orthognathic surgery, mandibular and midfacial reconstruction, maxillofacial trauma, auricular reconstruction, rhinoplasty, and facial gender-affirming surgery. One notable finding is that VSP is associated with reduced operative time in fibula free flap mandibular reconstruction. It also improves selected accuracy measures in orthognathic and orbital surgery. Benefits are not consistent across procedures, however: plan-to-result conformity is lower in rhinoplasty.\n\nAI may streamline planning, but limited external validation and ethical concerns remain barriers to widespread use. Because this is a narrative review rather than a comparative trial, it summarizes the available evidence but does not establish that VSP should be used in every case. There is no general practice change today; clinicians should consider the procedure, patient, and local resources when deciding whether to use it.\n\nFor journal club, discussion could focus on how to measure meaningful benefit, including accuracy, operative time, cost, and patient-reported outcomes. The authors call for procedure-specific comparative trials, standardized outcome reporting, external validation of AI tools, and regulatory frameworks for point-of-care manufacturing. In short, VSP is a technology worth tracking, but its clinical value varies by procedure and requires stronger evidence before broad adoption.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة المرتبطة بـVSP في fibula free flap mandibular reconstruction؟",
+          "q_en": "What outcome is associated with VSP in fibula free flap mandibular reconstruction?",
+          "options_ar": [
+            "أ) زيادة operative time",
+            "ب) انخفاض operative time",
+            "ج) إلغاء الحاجة إلى imaging",
+            "د) تحسن مؤكد في rhinoplasty"
+          ],
+          "options_en": [
+            "A) Increased operative time",
+            "B) Reduced operative time",
+            "C) Elimination of the need for imaging",
+            "D) Confirmed improvement in rhinoplasty"
+          ],
+          "answer": 1,
+          "explanation_ar": "تذكر المراجعة أن VSP يرتبط بانخفاض operative time في fibula free flap mandibular reconstruction.",
+          "explanation_en": "The review reports an association between VSP and reduced operative time in fibula free flap mandibular reconstruction."
+        },
+        {
+          "q_ar": "في أي مجال تشير المراجعة إلى أن plan-to-result conformity أقل؟",
+          "q_en": "In which area does the review indicate lower plan-to-result conformity?",
+          "options_ar": [
+            "أ) Orthognathic surgery",
+            "ب) Orbital surgery",
+            "ج) Rhinoplasty",
+            "د) Mandibular reconstruction"
+          ],
+          "options_en": [
+            "A) Orthognathic surgery",
+            "B) Orbital surgery",
+            "C) Rhinoplasty",
+            "D) Mandibular reconstruction"
+          ],
+          "answer": 2,
+          "explanation_ar": "تشير المراجعة إلى أن تطابق الخطة مع النتيجة يتراجع في rhinoplasty مقارنة ببعض التطبيقات الأخرى.",
+          "explanation_en": "The review notes that plan-to-result conformity declines in rhinoplasty compared with some other applications."
+        },
+        {
+          "q_ar": "ما العائق المذكور أمام الاستخدام الواسع لـAI في VSP؟",
+          "q_en": "What barrier to widespread AI use in VSP is identified?",
+          "options_ar": [
+            "أ) غياب أي تطبيقات جراحية محتملة",
+            "ب) محدودية external validation ومخاوف أخلاقية",
+            "ج) عدم إمكانية استخدام 3D imaging",
+            "د) ثبوت عدم فائدتها في جميع الإجراءات"
+          ],
+          "options_en": [
+            "A) No potential surgical applications",
+            "B) Limited external validation and ethical concerns",
+            "C) Inability to use 3D imaging",
+            "D) Proven lack of benefit in every procedure"
+          ],
+          "answer": 1,
+          "explanation_ar": "تذكر المراجعة محدودية external validation والمخاوف الأخلاقية بوصفهما عائقين أمام انتشار AI.",
+          "explanation_en": "The review identifies limited external validation and ethical concerns as barriers to broader AI adoption."
+        }
+      ]
+    },
+    {
+      "pmid": "43199629",
+      "title_ar": "Long-Term Transcolumellar Scar Outcomes After Open Rhinoplasty: Suture Material and Photograph-Based Nasal Skin Thickness Classification.",
+      "title_en": "Long-Term Transcolumellar Scar Outcomes After Open Rhinoplasty: Suture Material and Photograph-Based Nasal Skin Thickness Classification.",
+      "journal": "Aesthetic plastic surgery",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.1007/s00266-026-06500-z",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43199629/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort n=71",
+      "summary_ar": "قيّمت هذه الدراسة retrospective outcomes لندبات transcolumellar بعد open rhinoplasty لدى 71 مريضًا مع متابعة لا تقل عن 12 شهرًا. قورنت خيوط polypropylene غير القابلة للامتصاص مع polyglactin 910 سريعة الامتصاص باستخدام صور موحدة ومقياس scar rating من أربعة مكونات، إضافة إلى تقييم global noticeability. لم تظهر فروق ذات دلالة إحصائية بين نوعي suture في total scar score أو scar noticeability عند 12 شهرًا. كذلك لم يرتبط نوع suture بصورة مستقلة بأي من النتيجتين في multivariable ordinal logistic regression. ارتبط تصنيف thin-skin بانخفاض odds الحصول على scar noticeability مواتية مقارنة بتصنيف thick-skin (OR=0.11، p=0.013). كانت intra-rater reliability متوسطة للدرجة المركبة وجيدة لـ noticeability، مع الاعتماد على observer واحد. تشير النتائج إلى أهمية خصائص الجلد المحتملة، لكنها استكشافية وتحتاج إلى تحقق باستخدام قياسات مباشرة أو موضوعية لسماكة الجلد.",
+      "summary_en": "This retrospective study assessed transcolumellar scar outcomes in 71 patients at least 12 months after open rhinoplasty.\nIt compared nonabsorbable polypropylene with rapidly absorbable polyglactin 910 using standardized photographs and scar ratings.\nThere was no significant difference between suture materials in total scar score or scar noticeability.\nSuture material was also not independently associated with either outcome in multivariable analysis.\nPhotographically classified thin skin was associated with lower odds of favorable scar noticeability than thick skin (OR=0.11, p=0.013).\nRatings came from one observer; reliability was moderate for the composite score and good for noticeability.\nThe findings are exploratory and require prospective validation with direct or objective skin-thickness measurements.",
+      "practice_change_ar": "لا تدعم هذه الدراسة تغيير اختيار suture في transcolumellar incision، ولا تبرر تعديل الممارسة الحالية اعتمادًا على تصنيف سماكة الجلد بالصور وحده.",
+      "practice_change_en": "This study does not support changing suture choice for a transcolumellar incision or altering practice based on photograph-based skin classification alone.",
+      "future_impact_ar": "قد تساعد دراسات prospective بقياسات موضوعية لسماكة الجلد وتقييمات متعددة المقيمين على تحديد المرضى الأكثر عرضة لندبات ملحوظة.",
+      "future_impact_en": "Prospective studies using objective skin-thickness measurements and multiple raters may identify patients at greater risk of noticeable scars.",
+      "why_important_ar": "تضيف الدراسة بيانات متابعة طويلة نسبيًا عن ندبات transcolumellar وتفحص علاقة نوع suture وسماكة الجلد بالنتائج المرئية.",
+      "why_important_en": "The study adds longer-term data on transcolumellar scars and examines how suture material and skin thickness relate to visible outcomes.",
+      "vs_previous_ar": "بدل افتراض أفضلية مادة suture بعينها، لم تجد الدراسة فرقًا بين المادتين ولفتت إلى ارتباط محتمل بين thin skin وnoticeability.",
+      "vs_previous_en": "Rather than identifying a preferred suture, the study found no difference between the two materials and suggested a possible association between thin skin and noticeability.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective صغيرة نسبيًا (n=71) وذات صلة مباشرة بـ facial plastics؛ تقدم معلومة مفيدة عن عدم ظهور فرق بين الخيوط وارتباط محتمل بسماكة الجلد، لكن تقييم observer واحد والتصنيف المعتمد على الصور يحدان من قوة الاستنتاج.",
+      "stars_reason_en": "This relatively small retrospective study (n=71) is directly relevant to facial plastics. It offers useful evidence of no apparent difference between suture materials and a possible skin-thickness association, but single-observer assessment and photograph-based classification limit confidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of photograph-based scar-rating reliability, the limitations of a single observer, and whether the findings are sufficient to guide suture selection.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء prospective study أكبر تستخدم قياسات مباشرة لسماكة nasal skin ومقيمين متعددين مع تقييم scar outcomes موضوعيًا.",
+      "research_gap_en": "A larger prospective study should use direct nasal skin-thickness measurements, multiple raters, and objective scar-outcome assessments.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة عن نتائج ندبة transcolumellar على المدى الطويل بعد open rhinoplasty، مع التركيز على مادة الخياطة وسماكة جلد الأنف. شملت الدراسة retrospective 71 مريضًا لديهم متابعة لا تقل عن 12 شهرًا. قارن الباحثون خيوط polypropylene غير القابلة للامتصاص مع polyglactin 910 سريعة الامتصاص، واعتمدوا على صور basal وlateral موحدة لتقييم الندبة باستخدام مقياس يتناول pigmentation وnotching وlevel difference والمظهر العام، إضافة إلى global scar noticeability.\n\nلم تظهر فروق ذات دلالة إحصائية بين مادتي الخياطة في total scar score أو noticeability عند 12 شهرًا، ولم يكن نوع الخيط مرتبطًا بصورة مستقلة بالنتائج في multivariable analysis. في المقابل، ارتبط تصنيف thin-skin باحتمالات أقل للحصول على noticeability مواتية مقارنة بتصنيف thick-skin؛ وكانت قيمة OR تساوي 0.11 مع p=0.013.\n\nينبغي تفسير ذلك بحذر. فقد استخدم التقييم observer واحدًا، وكانت intra-rater reliability متوسطة للدرجة المركبة وجيدة لتقييم noticeability. كما أن سماكة الجلد صنفت من الصور بدل قياسها مباشرة، والدراسة retrospective ولا تثبت السببية. لذلك لا تقدم النتائج سببًا كافيًا لتغيير اختيار suture أو لتعديل الرعاية اعتمادًا على تصنيف الصور وحده.\n\nأهمية الدراسة أنها تضيف متابعة عند 12 شهرًا وتقترح أن خصائص جلد المريض قد تكون ذات صلة بمظهر الندبة، مع عدم رصد أفضلية واضحة لإحدى مادتي الخياطة. عمليًا، يمكن اعتبار هذه نتيجة تستحق المعرفة ومناقشة الاستشارة قبل العملية، وليست توصية جديدة. الخطوة التالية هي prospective study أكبر، بقياسات موضوعية لسماكة الجلد، وعدة مقيمين، ومقاييس scar outcomes أكثر موضوعية. الخلاصة: لا فرق مثبتًا بين الخيطين، والارتباط المحتمل بين thin skin وندبة أكثر وضوحًا يحتاج إلى تحقق.",
+      "audio_script_en": "Today’s article examines long-term transcolumellar scar outcomes after open rhinoplasty, focusing on suture material and nasal skin thickness. This retrospective study included 71 patients with at least 12 months of follow-up. The investigators compared nonabsorbable polypropylene with rapidly absorbable polyglactin 910. Standardized basal and lateral photographs were assessed using a four-component scar scale covering pigmentation, notching, level difference, and overall appearance, as well as a global scar-noticeability rating.\n\nAt 12 months, the study found no statistically significant difference between suture materials in total scar score or scar noticeability. Suture material was also not independently associated with either outcome in multivariable analysis. In contrast, the photograph-based thin-skin category was associated with lower odds of favorable scar noticeability than the thick-skin category, with an odds ratio of 0.11 and a p-value of 0.013.\n\nThese findings need cautious interpretation. Ratings were made by a single observer. Intra-rater reliability was moderate for the composite score and good for noticeability. Skin thickness was classified from photographs rather than measured directly, and the retrospective design cannot establish causation. The results therefore do not justify changing suture choice or relying on photograph-based skin classification to guide care.\n\nThe article is useful because it provides 12-month scar data and raises the possibility that patient skin characteristics may relate to scar visibility, while finding no clear advantage for either suture material. For clinical practice, this is worth knowing but is not a new recommendation. Further work should use larger prospective cohorts, direct or objective skin-thickness measurements, multiple raters, and objective scar assessments. The take-home message is that neither suture showed a demonstrated advantage, and the possible association between thin skin and scar noticeability remains to be validated.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة الرئيسية للمقارنة بين مادتي suture في هذه الدراسة؟",
+          "q_en": "What was the main finding in the comparison of the two suture materials?",
+          "options_ar": [
+            "أ) تفوق polypropylene في جميع مقاييس الندبة",
+            "ب) تفوق polyglactin 910 في noticeability",
+            "ج) لم يظهر فرق ذو دلالة إحصائية في نتائج الندبة عند 12 شهرًا",
+            "د) تعذر تقييم أي من المادتين"
+          ],
+          "options_en": [
+            "A) Polypropylene was superior on all scar measures",
+            "B) Polyglactin 910 was superior for noticeability",
+            "C) No statistically significant difference in scar outcomes was found at 12 months",
+            "D) Neither material could be assessed"
+          ],
+          "answer": 2,
+          "explanation_ar": "لم توجد فروق ذات دلالة إحصائية بين المادتين في total scar score أو scar noticeability.",
+          "explanation_en": "There were no statistically significant differences between materials in total scar score or scar noticeability."
+        },
+        {
+          "q_ar": "ما العامل المرتبط بانخفاض odds الحصول على scar noticeability مواتية؟",
+          "q_en": "Which factor was associated with lower odds of favorable scar noticeability?",
+          "options_ar": [
+            "أ) استخدام polypropylene",
+            "ب) تصنيف thin-skin مقارنة بـ thick-skin",
+            "ج) استخدام polyglactin 910",
+            "د) المتابعة لمدة 12 شهرًا"
+          ],
+          "options_en": [
+            "A) Use of polypropylene",
+            "B) Thin-skin classification compared with thick-skin classification",
+            "C) Use of polyglactin 910",
+            "D) Twelve-month follow-up"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط تصنيف thin-skin بانخفاض odds الحصول على noticeability مواتية (OR=0.11، p=0.013).",
+          "explanation_en": "Thin-skin classification was associated with lower odds of favorable noticeability (OR=0.11, p=0.013)."
+        },
+        {
+          "q_ar": "ما أحد القيود الرئيسية التي تستدعي الحذر في تفسير النتائج؟",
+          "q_en": "What is one key limitation that warrants caution when interpreting the findings?",
+          "options_ar": [
+            "أ) لم تتضمن الدراسة متابعة بعد الجراحة",
+            "ب) اقتصرت الدراسة على animal models",
+            "ج) اعتمد تقييم الصور على observer واحد وتصنيف سماكة الجلد من الصور",
+            "د) لم تُقارن أي مواد للخياطة"
+          ],
+          "options_en": [
+            "A) The study had no postoperative follow-up",
+            "B) The study was limited to animal models",
+            "C) Photograph ratings used one observer and skin thickness was classified from photographs",
+            "D) No suture materials were compared"
+          ],
+          "answer": 2,
+          "explanation_ar": "استخدمت الدراسة observer واحدًا وصنفت سماكة الجلد بالصور بدل قياسها مباشرة، ما يحد من قوة الاستنتاج.",
+          "explanation_en": "The study used one observer and classified skin thickness from photographs rather than measuring it directly, limiting the strength of the conclusions."
+        }
+      ]
+    },
+    {
+      "pmid": "43198575",
+      "title_ar": "Verekitug for the treatment of chronic rhinosinusitis with nasal polyps (VIBRANT): a double-blind, randomised, placebo-controlled, phase 2 trial.",
+      "title_en": "Verekitug for the treatment of chronic rhinosinusitis with nasal polyps (VIBRANT): a double-blind, randomised, placebo-controlled, phase 2 trial.",
+      "journal": "The Lancet. Respiratory medicine",
+      "pub_date": "2026-Dec-16",
+      "doi": "10.1016/S2213-2600(26)00317-6",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43198575/",
+      "pdf_url": null,
+      "study_design": "Double-blind, randomised, placebo-controlled phase 2 trial; n=81",
+      "summary_ar": "قيّمت هذه الدراسة فعالية وسلامة verekitug، وهو monoclonal antibody يستهدف TSLP receptor، لدى مرضى severe, uncontrolled CRSwNP. شملت الدراسة 81 مشاركًا عُيّنوا عشوائيًا لتلقي verekitug 100 mg أو placebo تحت الجلد كل 12 أسبوعًا، إضافة إلى standard of care. عند week 24، كان انخفاض endoscopic nasal polyp score أكبر مع verekitug، بفارق LSM قدره -1.77 (95% CI -2.51 إلى -1.03؛ p<0.0001). حدثت treatment-emergent adverse events لدى 68% من مجموعة verekitug و65% من مجموعة placebo. لم تُسجّل serious adverse events، وكان العلاج عمومًا جيد التحمل خلال فترة الدراسة. تدعم النتائج فائدة سريرية محتملة، لكنها تظل دليلًا من phase 2 ولا تكفي وحدها لتغيير الممارسة أو تحديد الأمان والفعالية على المدى الطويل.",
+      "summary_en": "VIBRANT was a double-blind, randomised, placebo-controlled phase 2 trial of verekitug, a TSLP receptor antibody, in severe, uncontrolled CRSwNP. Eighty-one participants received verekitug 100 mg or placebo subcutaneously every 12 weeks alongside standard of care. At week 24, nasal polyp score decreased more with verekitug, with an LSM difference of -1.77 versus placebo (95% CI -2.51 to -1.03; p<0.0001). Treatment-emergent adverse events occurred in 68% of verekitug recipients and 65% of placebo recipients. No serious adverse events were reported, and treatment was generally well tolerated. These phase 2 results are promising but do not establish long-term safety or justify routine practice change.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة اليوم؛ ينبغي استخدام verekitug ضمن التجارب أو انتظار أدلة phase 3 قبل اعتماده علاجًا روتينيًا.",
+      "practice_change_en": "These findings do not change practice today; verekitug should remain within clinical trials or await phase 3 evidence before routine use.",
+      "future_impact_ar": "إذا أكدت phase 3 هذه الفعالية والسلامة، فقد يوفّر verekitug خيارًا biologic طويل الفاصل بين الجرعات لمرضى CRSwNP غير المسيطر عليه.",
+      "future_impact_en": "If confirmed in phase 3, verekitug could offer a biologic option with widely spaced dosing for inadequately controlled CRSwNP.",
+      "why_important_ar": "تُظهر الدراسة إشارة فعالية واضحة لعلاج يستهدف TSLP receptor مع جرعات كل 12 أسبوعًا لدى مرضى CRSwNP شديد.",
+      "why_important_en": "The trial shows a clear efficacy signal for a TSLP receptor-targeting treatment dosed every 12 weeks in severe CRSwNP.",
+      "vs_previous_ar": "على خلاف العلاجات biologic المستهدفة الأخرى المستخدمة أو المدروسة في CRSwNP، تختبر هذه الدراسة استهداف TSLP receptor مباشرةً، لكن المقارنة كانت مع placebo لا مع علاج فعال آخر.",
+      "vs_previous_en": "Unlike other biologics used or studied in CRSwNP, this trial directly evaluates TSLP receptor targeting, but compares it with placebo rather than an active treatment.",
+      "stars": 4,
+      "stars_reason_ar": "تجربة RCT عشوائية من phase 2 في مجلة Lancet مع دواء جديد ونتيجة فعالية قوية، لكن العينة صغيرة والمتابعة قصيرة، لذا لا تثبت تغيير الممارسة بعد.",
+      "stars_reason_en": "A randomised phase 2 RCT in The Lancet with a novel drug and a strong efficacy result; however, the sample is small and follow-up is short, so practice change is not yet established.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق الدراسة النقاش لأنها تقدم علاجًا biologic جديدًا بآلية وجرعات مختلفة، مع ضرورة تقييم حجم الأثر، محدودية العينة، وقابلية تعميم النتائج.",
+      "jc_reason_en": "This merits discussion because it evaluates a novel biologic with a distinct target and dosing interval, while raising questions about effect size, sample size, and generalisability.",
+      "watch": true,
+      "watch_detail_ar": "يستحق verekitug المتابعة بوصفه monoclonal antibody يستهدف TSLP receptor ويُعطى كل 12 أسبوعًا، بانتظار نتائج phase 3 وبيانات السلامة الأطول أمدًا.",
+      "watch_detail_en": "Track verekitug, a TSLP receptor monoclonal antibody dosed every 12 weeks, pending phase 3 efficacy and longer-term safety data.",
+      "watch_type": "drug",
+      "research_gap_ar": "تلزم تجارب phase 3 أكبر وأطول لتأكيد الفعالية والسلامة، وتحديد أثر العلاج في الأعراض وجودة الحياة والحاجة إلى systemic corticosteroids أو الجراحة.",
+      "research_gap_en": "Larger, longer phase 3 trials are needed to confirm efficacy and safety and assess symptoms, quality of life, and the need for systemic corticosteroids or surgery.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نراجع اليوم تجربة VIBRANT، وهي تجربة عشوائية مزدوجة التعمية من phase 2 تبحث في verekitug لعلاج chronic rhinosinusitis with nasal polyps، أو CRSwNP. يستهدف هذا العلاج TSLP receptor، وهو مسار مرتبط بالالتهاب من النوع الثاني، ويُعطى تحت الجلد كل 12 أسبوعًا.\n\nشملت الدراسة 81 بالغًا لديهم مرض شديد وغير مسيطر عليه رغم الرعاية المعتادة. وُزّع المشاركون بين verekitug بجرعة 100 mg وplacebo، مع استمرار standard of care. كانت النتيجة الأساسية التغير في endoscopic nasal polyp score عند week 24. انخفضت الدرجة بمقدار 2.05 نقطة في مجموعة verekitug، مقارنة بانخفاض 0.28 نقطة مع placebo. وكان فارق المتوسطات -1.77، مع 95% CI من -2.51 إلى -1.03 وp<0.0001؛ وهذا يدعم وجود تأثير على حجم polyps خلال فترة الدراسة.\n\nمن ناحية السلامة، سُجلت treatment-emergent adverse events لدى 68% ممن تلقوا verekitug و65% ممن تلقوا placebo. لم تُذكر serious adverse events، ووُصف العلاج بأنه جيد التحمل عمومًا. مع ذلك، فإن 81 مشاركًا وفترة متابعة قصيرة لا يكفيان لتوصيف المخاطر النادرة أو الأمان طويل الأمد.\n\nأهمية الدراسة أنها تقدم إشارة فعالية لعلاج biologic جديد يستهدف TSLP receptor، مع فاصل جرعات يبلغ 12 أسبوعًا. لكنها لا تقارن العلاج مباشرةً بـ biologic آخر، ولا تثبت تحسنًا مستدامًا في الأعراض أو تجنب الجراحة. لذلك، لا تغيّر هذه النتائج الممارسة السريرية اليوم؛ فهي لا تزال تجربة phase 2. تستحق الورقة النقاش في journal club، ويستحق الدواء المتابعة، خصوصًا عند ظهور نتائج phase 3 وبيانات تتناول جودة الحياة، الأعراض، الحاجة إلى systemic corticosteroids، والنتائج طويلة الأمد. الخلاصة: verekitug واعد، لكن القرار العلاجي الروتيني يحتاج إلى أدلة أكبر وأطول.",
+      "audio_script_en": "Today we review VIBRANT, a double-blind, randomised phase 2 trial of verekitug for chronic rhinosinusitis with nasal polyps, or CRSwNP. Verekitug is a monoclonal antibody that targets the TSLP receptor, a pathway associated with type 2 inflammation. It is administered subcutaneously every 12 weeks.\n\nThe study enrolled 81 adults with severe, uncontrolled disease despite standard care. Participants received verekitug 100 mg or matching placebo, alongside standard of care. The primary endpoint was change in endoscopic nasal polyp score at week 24. The score fell by 2.05 points with verekitug and by 0.28 points with placebo. The least-squares mean difference was -1.77, with a 95% confidence interval from -2.51 to -1.03 and a p-value below 0.0001. This supports an effect on polyp burden over the trial period.\n\nFor safety, treatment-emergent adverse events occurred in 68% of verekitug recipients and 65% of placebo recipients. No serious adverse events were reported, and the treatment was generally well tolerated. However, a trial of 81 participants with limited follow-up cannot adequately characterise rare risks or long-term safety.\n\nThe study is important because it provides an efficacy signal for a novel biologic targeting the TSLP receptor, with a 12-week dosing interval. It does not directly compare verekitug with another biologic, and it does not establish sustained improvement in symptoms or avoidance of surgery. Therefore, these findings do not change clinical practice today: this is still phase 2 evidence. The paper is suitable for journal club, and verekitug is worth tracking as phase 3 results emerge. Future studies should assess longer-term safety, quality of life, symptoms, systemic corticosteroid use, and surgical outcomes. In short, verekitug is promising, but routine treatment decisions require larger and longer trials.",
+      "mcq": [
+        {
+          "q_ar": "ما الآلية المستهدفة بواسطة verekitug؟",
+          "q_en": "What target does verekitug act on?",
+          "options_ar": [
+            "أ) TSLP receptor",
+            "ب) IgE",
+            "ج) IL-4 receptor",
+            "د) TNF receptor"
+          ],
+          "options_en": [
+            "A) TSLP receptor",
+            "B) IgE",
+            "C) IL-4 receptor",
+            "D) TNF receptor"
+          ],
+          "answer": 0,
+          "explanation_ar": "vere﻿kitug هو monoclonal antibody يستهدف TSLP receptor.",
+          "explanation_en": "Verekitug is a monoclonal antibody that targets the TSLP receptor."
+        },
+        {
+          "q_ar": "ما فارق LSM بين verekitug وplacebo في تغير nasal polyp score عند week 24؟",
+          "q_en": "What was the LSM difference between verekitug and placebo in nasal polyp score change at week 24?",
+          "options_ar": [
+            "أ) -0.28",
+            "ب) -1.77",
+            "ج) +1.77",
+            "د) -2.05"
+          ],
+          "options_en": [
+            "A) -0.28",
+            "B) -1.77",
+            "C) +1.77",
+            "D) -2.05"
+          ],
+          "answer": 1,
+          "explanation_ar": "بلغ فارق LSM بين المجموعتين -1.77، مع 95% CI من -2.51 إلى -1.03.",
+          "explanation_en": "The LSM difference between groups was -1.77, with a 95% CI of -2.51 to -1.03."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق نتائج هذه التجربة؟",
+          "q_en": "What is the most appropriate conclusion about applying these trial results?",
+          "options_ar": [
+            "أ) تثبت أن verekitug يجب أن يحل محل جميع biologics فورًا",
+            "ب) تبرر استخدامه روتينيًا لدى جميع مرضى CRSwNP",
+            "ج) تقدم إشارة واعدة، لكنها تحتاج إلى دراسات أكبر وأطول قبل تغيير الممارسة",
+            "د) تثبت عدم فعالية استهداف type 2 inflammation"
+          ],
+          "options_en": [
+            "A) They prove verekitug should immediately replace all biologics",
+            "B) They justify routine use in every patient with CRSwNP",
+            "C) They provide a promising signal but require larger, longer studies before changing practice",
+            "D) They prove that targeting type 2 inflammation is ineffective"
+          ],
+          "answer": 2,
+          "explanation_ar": "هذه تجربة phase 2 صغيرة نسبيًا وقصيرة المتابعة؛ لذلك تدعم المزيد من البحث ولا تثبت بعد مكانًا روتينيًا للعلاج.",
+          "explanation_en": "This is a relatively small phase 2 trial with limited follow-up; it supports further study but does not establish routine use."
+        }
+      ]
+    },
+    {
+      "pmid": "43206360",
+      "title_ar": "Evaluation of Chronic Rhinosinusitis With Nasal Polyposis Prior to Biologic Initiation: A Population Study.",
+      "title_en": "Evaluation of Chronic Rhinosinusitis With Nasal Polyposis Prior to Biologic Initiation: A Population Study.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1002/alr.70325",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43206360/",
+      "pdf_url": null,
+      "study_design": "Retrospective claims-based population study, n=6,929",
+      "summary_ar": "حللت هذه الدراسة بأثر رجعي بيانات مطالبات صحية لـ6,929 مريضًا مشخصين بـCRSwNP ووُصفت لهم أدوية dupilumab أو mepolizumab أو omalizumab بين 2017 و2022. ارتفعت وصفات biologic لكل 30 يومًا بنسبة 95.2% بعد موافقات FDA لعلاج CRSwNP. زادت نسبة المرضى الذين خضعوا لـnasal endoscopy قبل العلاج من 43.9% إلى 62.1%، لكن 37.9% لم يخضعوا لهذا الإجراء بعد الموافقات. كما ارتفعت نسبة تقييم otolaryngologist من 50.7% إلى 60.5%، ومع ذلك لم يتلقَّ 49.5% من مرضى الفترة اللاحقة تقييمًا من otolaryngology. كانت آفات sinonasal غير المرتبطة بـpolyp نادرة، إذ سُجلت لدى 0.7% بعد الموافقات، وشملت ثلاث حالات خبيثة. تشير النتائج إلى وجود فجوات في تقييم المرضى قبل بدء biologic، لكن تصميم claims-based لا يثبت سبب هذه الفجوات أو أثرها على النتائج السريرية.",
+      "summary_en": "This retrospective claims-based study examined 6,929 patients with CRSwNP prescribed dupilumab, mepolizumab, or omalizumab from 2017 through 2022.\nBiologic prescriptions per 30 days increased by 95.2% after FDA approvals for CRSwNP.\nPre-treatment nasal endoscopy increased from 43.9% to 62.1%, but 37.9% of patients still had no recorded endoscopy after approval.\nOtolaryngologist evaluation increased from 50.7% to 60.5%; 49.5% of post-approval patients had no recorded otolaryngology evaluation.\nNon-polyp sinonasal lesions were uncommon, occurring in 0.7% of post-approval patients, with three malignancies reported.\nThe findings highlight gaps in pre-biologic assessment, although claims data cannot establish why evaluations were absent or their clinical consequences.",
+      "practice_change_ar": "قبل بدء biologic لـCRSwNP، ينبغي التأكد من توثيق التشخيص بتقييم مناسب، بما في ذلك nasal endoscopy عند الاقتضاء، والنظر في تقييم otolaryngologist.",
+      "practice_change_en": "Before initiating a biologic for CRSwNP, ensure the diagnosis is appropriately documented, including nasal endoscopy when indicated, and consider otolaryngology evaluation.",
+      "future_impact_ar": "قد تدعم هذه النتائج وضع مسارات متعددة التخصصات ومعايير موحدة لتقييم CRSwNP قبل وصف biologic.",
+      "future_impact_en": "These findings may support multidisciplinary pathways and standardized assessment criteria before biologic prescribing for CRSwNP.",
+      "why_important_ar": "تُظهر الدراسة أن عددًا كبيرًا من المرضى يبدأ biologic دون تقييم موثق بـnasal endoscopy أو otolaryngology رغم احتمال وجود تشخيص بديل نادر.",
+      "why_important_en": "The study shows that many patients start biologics without recorded nasal endoscopy or otolaryngology evaluation, despite the rare possibility of an alternative diagnosis.",
+      "vs_previous_ar": "بدل التركيز على فعالية biologics، تقيس هذه الدراسة على مستوى السكان مدى استكمال التقييم التشخيصي قبل بدء العلاج بعد موافقات FDA.",
+      "vs_previous_en": "Rather than assessing biologic efficacy, this population study measures completion of diagnostic evaluation before treatment following FDA approvals.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة استعادية claims-based كبيرة تضم 6,929 مريضًا، وتقدم معلومات مفيدة عن فجوات التقييم قبل biologic، لكنها لا تثبت السببية ولا تقيس أثر هذه الفجوات على النتائج؛ لذا فهي مهمة للانتباه ولا تغير الممارسة وحدها.",
+      "stars_reason_en": "This large retrospective claims-based study of 6,929 patients provides useful information about pre-biologic assessment gaps, but it cannot establish causality or measure their effect on outcomes; it warrants attention but does not independently change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The study merits discussion because it identifies a gap between increased biologic prescribing and rates of objective evaluation, while raising important questions about claims-data limitations and diagnostic misclassification.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا استخدام dupilumab وmepolizumab وomalizumab في CRSwNP، مع التأكيد على ضرورة التقييم التشخيصي المناسب قبل بدء هذه العلاجات.",
+      "watch_detail_en": "Track the use of dupilumab, mepolizumab, and omalizumab for CRSwNP, while emphasizing appropriate diagnostic assessment before treatment initiation.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية تربط التقييم قبل biologic بالتشخيصات البديلة والنتائج السريرية، وتحدد أسباب غياب nasal endoscopy أو تقييم otolaryngology.",
+      "research_gap_en": "Prospective studies should link pre-biologic assessment to alternative diagnoses and clinical outcomes, and determine why nasal endoscopy or otolaryngology evaluation is absent.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه الدراسة سؤالًا عمليًا في rhinology: هل يخضع مرضى chronic rhinosinusitis with nasal polyposis، أو CRSwNP، لتقييم تشخيصي كافٍ قبل بدء biologic؟ استخدم الباحثون بيانات مطالبات صحية من MarketScan Commercial Database وMedicaid Administrative Database، وشمل التحليل 6,929 مريضًا وُصفت لهم أدوية dupilumab أو mepolizumab أو omalizumab خلال الفترة من 2017 إلى 2022. هذا تصميم استعادي قائم على المطالبات، ولذلك فهو يصف أنماط الرعاية المسجلة ولا يثبت السببية.\nبعد موافقات FDA لهذه الأدوية لعلاج CRSwNP، ارتفعت وصفات biologic لكل 30 يومًا بنسبة 95.2%. تحسنت معدلات nasal endoscopy قبل العلاج من 43.9% إلى 62.1%، لكنها بقيت غائبة لدى 37.9% من المرضى في الفترة اللاحقة. كذلك ارتفع تقييم otolaryngologist من 50.7% إلى 60.5%، ومع ذلك لم يكن هناك تقييم موثق من otolaryngology لدى 49.5% من هؤلاء المرضى. سُجلت آفات sinonasal غير مرتبطة بـpolyp لدى 0.7% بعد الموافقات، وشملت ثلاث حالات خبيثة؛ أي إن هذه الآفات نادرة، لكنها تذكّر بأهمية التحقق من التشخيص.\nالرسالة السريرية ليست أن كل مريض يحتاج إلى إجراء موحد بصرف النظر عن حالته، ولا أن بيانات المطالبات تثبت غياب الرعاية؛ فقد لا تسجل جميع الخدمات. لكن قبل بدء biologic، ينبغي التأكد من أن تشخيص CRSwNP موثق بصورة مناسبة، وأن يُجرى nasal endoscopy أو تقييم otolaryngologist عند الاقتضاء. توصي الدراسة بنهج متعدد التخصصات لتقليل الاستخدام غير الملائم وتحسين سلامة المرضى. قوتها في حجم العينة وإظهارها فجوة في الممارسة الواقعية، أما حدودها فتشمل التصميم الاستعادي وعدم القدرة على معرفة سبب غياب الإجراء أو أثره على النتائج. التقييم العام: دراسة مفيدة للنقاش السريري وتدعم مراجعة مسارات العمل، لكنها لا تقدم دليلًا كافيًا وحدها لتغيير إرشادات العلاج.",
+      "audio_script_en": "This study addresses a practical rhinology question: are patients with chronic rhinosinusitis with nasal polyposis, or CRSwNP, adequately evaluated before starting a biologic? The investigators used claims from the MarketScan Commercial Database and Medicaid Administrative Database. They included 6,929 patients prescribed dupilumab, mepolizumab, or omalizumab between 2017 and 2022. This is a retrospective claims-based study, so it describes recorded care patterns but cannot establish cause and effect.\nAfter FDA approvals of these drugs for CRSwNP, biologic prescriptions per 30 days increased by 95.2%. Pre-treatment nasal endoscopy increased from 43.9% to 62.1%, but 37.9% of patients in the post-approval period still had no recorded endoscopy. Otolaryngologist evaluation also increased, from 50.7% to 60.5%; nevertheless, 49.5% of post-approval patients had no recorded otolaryngology evaluation. Non-polyp sinonasal lesions were rare, occurring in 0.7% of post-approval patients, and three were malignant. These events were uncommon, but they reinforce the importance of confirming the diagnosis.\nThe clinical message is not that every patient requires an identical procedure regardless of circumstances, nor that claims data prove care was absent; not every service may appear in claims. Before starting a biologic, clinicians should ensure CRSwNP is appropriately documented and arrange nasal endoscopy or otolaryngology evaluation when indicated. The authors recommend a multidisciplinary approach to improve safety and limit inappropriate prescribing. The study’s strengths include its large sample and its description of real-world assessment gaps. Its limitations include retrospective design and inability to determine why an evaluation was not recorded or whether that affected outcomes. Overall, this is useful for clinical discussion and for reviewing care pathways, but it does not, by itself, provide sufficient evidence to change treatment guidelines.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة المرضى في فترة ما بعد موافقات FDA الذين لم يكن لديهم nasal endoscopy موثق قبل biologic؟",
+          "q_en": "What proportion of post-FDA-approval patients had no recorded pre-treatment nasal endoscopy?",
+          "options_ar": [
+            "أ) 18.2%",
+            "ب) 37.9%",
+            "ج) 49.5%",
+            "د) 62.1%"
+          ],
+          "options_en": [
+            "A) 18.2%",
+            "B) 37.9%",
+            "C) 49.5%",
+            "D) 62.1%"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتفعت نسبة nasal endoscopy إلى 62.1% بعد الموافقات، ما يعني أن 37.9% لم يكن لديهم إجراء موثق.",
+          "explanation_en": "Nasal endoscopy increased to 62.1% after approval, meaning 37.9% had no recorded procedure."
+        },
+        {
+          "q_ar": "ما التصميم البحثي المستخدم في هذه الدراسة؟",
+          "q_en": "What study design did the investigators use?",
+          "options_ar": [
+            "أ) RCT متعدد المراكز",
+            "ب) دراسة مستقبلية مضبوطة",
+            "ج) دراسة استعادية قائمة على مطالبات صحية",
+            "د) سلسلة حالات جراحية"
+          ],
+          "options_en": [
+            "A) Multicenter RCT",
+            "B) Prospective controlled study",
+            "C) Retrospective claims-based study",
+            "D) Surgical case series"
+          ],
+          "answer": 2,
+          "explanation_ar": "حللت الدراسة بيانات مطالبات صحية استعادية من قواعد بيانات تجارية وMedicaid.",
+          "explanation_en": "The study retrospectively analyzed claims from commercial and Medicaid databases."
+        },
+        {
+          "q_ar": "أي استنتاج سريري يتماشى بصورة أفضل مع نتائج الدراسة؟",
+          "q_en": "Which clinical conclusion best aligns with the study findings?",
+          "options_ar": [
+            "أ) تثبت الدراسة أن biologics تسبب آفات sinonasal خبيثة.",
+            "ب) ينبغي التأكد من توثيق تشخيص CRSwNP وإجراء التقييم المناسب قبل biologic.",
+            "ج) يجب إجراء nasal endoscopy لجميع المرضى دون استثناء.",
+            "د) لا توجد حاجة لتقييم otolaryngology قبل biologic."
+          ],
+          "options_en": [
+            "A) The study proves biologics cause malignant sinonasal lesions.",
+            "B) Confirm CRSwNP documentation and appropriate assessment before biologic treatment.",
+            "C) Nasal endoscopy is mandatory for every patient without exception.",
+            "D) Otolaryngology evaluation is unnecessary before biologic treatment."
+          ],
+          "answer": 1,
+          "explanation_ar": "تشير النتائج إلى فجوات في التقييم وتدعم التحقق المناسب من التشخيص، لكنها لا تثبت السببية ولا تفرض إجراءً موحدًا لكل مريض.",
+          "explanation_en": "The findings identify assessment gaps and support appropriate diagnostic confirmation, but they neither prove causality nor mandate one identical procedure for every patient."
+        }
+      ]
+    },
+    {
+      "pmid": "43202421",
+      "title_ar": "Olfactory Cleft Polyp Score for Monitoring Olfactory Response to Dupilumab in Chronic Rhinosinusitis.",
+      "title_en": "Olfactory Cleft Polyp Score for Monitoring Olfactory Response to Dupilumab in Chronic Rhinosinusitis.",
+      "journal": "American journal of rhinology & allergy",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1177/19458924261515422",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43202421/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort n=64",
+      "summary_ar": "طوّرت هذه الدراسة retrospective cohort مقياس OPS من 0 إلى 4 لتقييم انسداد olfactory cleft لدى مرضى CRSwNP الذين بدأوا dupilumab. شملت الدراسة 64 مريضًا مع تقييمات متسلسلة حتى 36 أسبوعًا، وقارنت OPS مع NPS وOVAS وSNOT-22. أظهر OPS ارتباطًا داخل المريض أقوى مع OVAS وملاءمة أفضل للنموذج مقارنةً بـ NPS. عند إدخال المقياسين معًا، ظل OPS مرتبطًا بصورة مستقلة بـ OVAS، بينما لم يظهر NPS ارتباطًا مستقلًا. ارتبط OPS الأساسي بأداء YOF في مكونات threshold وdiscrimination وidentification، على عكس NPS. تحسن OPS سريعًا بعد بدء dupilumab واستمر التحسن حتى 36 أسبوعًا، لكن التصميم retrospective ولا يثبت أن استخدام OPS يحسن النتائج السريرية.",
+      "summary_en": "This retrospective cohort developed the 0–4 OPS to assess olfactory cleft obstruction in patients with CRSwNP starting dupilumab. The 64 patients had serial assessments for up to 36 weeks, comparing OPS with NPS, OVAS, and SNOT-22. OPS had a stronger within-patient association with OVAS and better model fit than NPS. When both scores were modeled together, OPS remained independently associated with OVAS, while NPS did not. Baseline OPS, unlike NPS, was associated with YOF threshold, discrimination, and identification performance. OPS improved rapidly after dupilumab initiation and remained improved through week 36, although the retrospective design cannot establish that using OPS improves clinical outcomes.",
+      "practice_change_ar": "لا يبرر هذا الدليل تغيير الممارسة بعد، لكن يمكن للأطباء استخدام OPS كمقياس مكمل لـ NPS عند متابعة olfactory response لدى مرضى CRSwNP الذين يتلقون dupilumab.",
+      "practice_change_en": "This evidence does not yet justify a change in practice, but clinicians may use OPS as a complement to NPS when monitoring olfactory response in patients with CRSwNP receiving dupilumab.",
+      "future_impact_ar": "إذا تأكدت النتائج في دراسات prospective متعددة المراكز، فقد يصبح OPS أداة معيارية لمتابعة olfactory cleft obstruction والاستجابة العلاجية.",
+      "future_impact_en": "If confirmed in prospective multicenter studies, OPS could become a standardized tool for tracking olfactory cleft obstruction and treatment response.",
+      "why_important_ar": "توضح الدراسة أن التقييم العام للـ polyps قد لا يعكس بدقة حالة olfactory cleft أو التغير في حاسة الشم.",
+      "why_important_en": "The study shows that global polyp grading may not accurately reflect olfactory cleft status or changes in smell.",
+      "vs_previous_ar": "بخلاف NPS الذي يقيس امتداد polyps بصورة عامة، يركز OPS على انسداد olfactory cleft ويرتبط بصورة أوثق بمقاييس الشم في هذه العينة.",
+      "vs_previous_en": "Unlike NPS, which grades overall polyp extent, OPS focuses on olfactory cleft obstruction and was more closely associated with olfactory measures in this cohort.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective cohort بحجم 64 مريضًا تقدم مقياسًا جديدًا ذا صلة سريرية، لكن غياب مجموعة مقارنة وتصميمها retrospective يحدان من قوة الدليل ولا يغيران الممارسة حاليًا.",
+      "stars_reason_en": "This retrospective cohort of 64 patients presents a novel, clinically relevant score, but the lack of a comparator group and retrospective design limit the evidence and do not support an immediate practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion because it proposes an olfaction-focused score and compares its monitoring and association with olfactory outcomes against NPS, while raising important methodological limitations.",
+      "watch": true,
+      "watch_detail_ar": "ينبغي متابعة dupilumab في CRSwNP، إذ تقيس الدراسة تحسن OPS على مدى 36 أسبوعًا لكنها لا تثبت تفوقه على علاجات أخرى.",
+      "watch_detail_en": "Dupilumab in CRSwNP is worth tracking; this study documents OPS improvement over 36 weeks but does not establish superiority over other treatments.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم إجراء دراسة prospective متعددة المراكز مع تقييم olfactory function موضوعي متكرر ومقارنة مباشرة لتحديد موثوقية OPS وقيمته الإضافية.",
+      "research_gap_en": "A prospective multicenter study with repeated objective olfactory testing and direct comparison is needed to establish OPS reliability and incremental value.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نناقش اليوم دراسة عن مقياس جديد لمتابعة حاسة الشم لدى مرضى CRSwNP الذين يتلقون dupilumab. المشكلة التي تستهدفها الدراسة هي أن NPS يقيس الامتداد العام للـ polyps، ولا يصف تحديدًا مقدار الانسداد في olfactory cleft. لذلك طوّر الباحثون OPS، وهو مقياس endoscopic من صفر إلى أربعة يركز على هذا الموضع.\n\nكانت الدراسة retrospective cohort وشملت 64 مريضًا، مع تقييمات متسلسلة لمدة تصل إلى 36 أسبوعًا بعد بدء dupilumab. قارن الباحثون OPS وNPS مع OVAS وSNOT-22، كما قيّموا olfactory function موضوعيًا باستخدام YOF عند baseline. ارتبط OPS بـ OVAS بصورة أقوى من NPS، وقدم model fit أفضل. وعند إدخال المقياسين في النموذج نفسه، ظل OPS مرتبطًا بصورة مستقلة بـ OVAS، بينما لم يظهر NPS ارتباطًا مستقلًا. كذلك ارتبط OPS عند baseline بمكونات threshold وdiscrimination وidentification في YOF، في حين لم يرتبط NPS بها. تحسن OPS سريعًا بعد بدء dupilumab واستمر التحسن حتى الأسبوع السادس والثلاثين.\n\nما الذي تعنيه النتائج للممارسة؟ لا تثبت الدراسة أن استخدام OPS يحسن النتائج، ولا تكفي لتغيير بروتوكولات المتابعة. لكنها تشير إلى أن فحص olfactory cleft قد يضيف معلومات لا يوفرها التقييم العام للـ polyps، ويمكن استخدام OPS مبدئيًا كمقياس مكمل لـ NPS عند متابعة olfactory response. من نقاط القوة الربط بين القياس endoscopic ومقاييس الأعراض والاختبار الموضوعي عند baseline. أما القيود فتشمل التصميم retrospective، وحجم العينة المحدود، وعدم وجود مجموعة مقارنة، وغياب القياسات الموضوعية المتكررة لـ olfactory function بحسب الملخص.\n\nالخلاصة: OPS أداة واعدة، لكنه يحتاج إلى تحقق prospective متعدد المراكز، مع اختبار موثوقية المقيمين وتكرار قياس olfactory function، قبل اعتماده كمقياس معياري. ومن المفيد متابعة dupilumab ونتائج olfactory cleft خلال العلاج، مع تجنب اعتبار هذا الارتباط دليلًا على السببية أو التفوق العلاجي.",
+      "audio_script_en": "Today’s paper evaluates a new way to monitor smell-related outcomes in patients with CRSwNP receiving dupilumab. The motivation is that NPS grades overall polyp extension but does not specifically describe obstruction at the olfactory cleft. The authors therefore developed OPS, an endoscopic score from zero to four focused on obstruction in that region.\n\nThis was a retrospective cohort of 64 patients followed with serial assessments for up to 36 weeks after starting dupilumab. The investigators compared OPS and NPS with OVAS and SNOT-22, and measured objective olfactory function at baseline using YOF. OPS showed a stronger within-patient association with OVAS than NPS and provided better model fit. When both scores were included in the same model, OPS remained independently associated with OVAS, while NPS did not. Baseline OPS was also associated with YOF threshold, discrimination, and identification performance; NPS was not. OPS improved rapidly after dupilumab initiation and remained significantly improved through week 36.\n\nFor clinical practice, these findings do not prove that using OPS improves patient outcomes and are not sufficient to change monitoring protocols. They do suggest that examining the olfactory cleft may provide information not captured by global polyp grading. Clinicians could consider OPS as a complement to NPS when assessing olfactory response, while recognizing that it is not yet a validated standard. Strengths include comparison with symptom measures and an objective olfactory test at baseline. Important limitations are the retrospective design, modest sample size, lack of a comparator group, and absence, in the abstract, of repeated objective olfactory testing over follow-up.\n\nThe take-home message is that OPS is promising but requires prospective, multicenter validation, including assessment of inter-rater reliability and repeated objective olfactory testing. Dupilumab and olfactory cleft outcomes are worth tracking, but these associations should not be interpreted as proof of causality or comparative treatment benefit.",
+      "mcq": [
+        {
+          "q_ar": "ما الموضع الذي يركز عليه OPS؟",
+          "q_en": "Which anatomical region does OPS specifically assess?",
+          "options_ar": [
+            "أ) maxillary sinus",
+            "ب) olfactory cleft",
+            "ج) nasopharynx",
+            "د) sphenoid sinus"
+          ],
+          "options_en": [
+            "A) Maxillary sinus",
+            "B) Olfactory cleft",
+            "C) Nasopharynx",
+            "D) Sphenoid sinus"
+          ],
+          "answer": 1,
+          "explanation_ar": "OPS مقياس endoscopic من 0 إلى 4 صُمم لتقييم انسداد olfactory cleft، بخلاف NPS الذي يقيس امتداد polyps العام.",
+          "explanation_en": "OPS is a 0–4 endoscopic score designed to assess olfactory cleft obstruction, unlike NPS, which grades overall polyp extent."
+        },
+        {
+          "q_ar": "أي نتيجة تلخص المقارنة بين OPS وNPS في النموذج المشترك المرتبط بـ OVAS؟",
+          "q_en": "What best summarizes the comparison between OPS and NPS in the joint model for OVAS?",
+          "options_ar": [
+            "أ) ظل كلاهما مرتبطًا بصورة مستقلة",
+            "ب) ارتبط NPS وحده بصورة مستقلة",
+            "ج) ظل OPS مرتبطًا بصورة مستقلة، ولم يظهر NPS ارتباطًا مستقلًا",
+            "د) لم يرتبط أي منهما بـ OVAS"
+          ],
+          "options_en": [
+            "A) Both remained independently associated",
+            "B) Only NPS remained independently associated",
+            "C) OPS remained independently associated, while NPS did not",
+            "D) Neither was associated with OVAS"
+          ],
+          "answer": 2,
+          "explanation_ar": "عند إدخال المقياسين معًا، ظل OPS مرتبطًا بصورة مستقلة بـ OVAS، بينما لم يظهر NPS ارتباطًا مستقلًا.",
+          "explanation_en": "When both scores were included together, OPS remained independently associated with OVAS, whereas NPS did not."
+        },
+        {
+          "q_ar": "ما أهم قيد منهجي يحد من الاستنتاجات السريرية؟",
+          "q_en": "Which key methodological limitation constrains the clinical conclusions?",
+          "options_ar": [
+            "أ) الدراسة animal study",
+            "ب) الدراسة retrospective ولا تثبت أن استخدام OPS يحسن النتائج",
+            "ج) لم تشمل مرضى CRSwNP",
+            "د) لم تُجرَ أي متابعة بعد العلاج"
+          ],
+          "options_en": [
+            "A) It was an animal study",
+            "B) It was retrospective and cannot show that using OPS improves outcomes",
+            "C) It did not include patients with CRSwNP",
+            "D) No post-treatment follow-up was performed"
+          ],
+          "answer": 1,
+          "explanation_ar": "التصميم retrospective cohort يبين الارتباطات والتغيرات بمرور الوقت، لكنه لا يثبت أن استخدام OPS يسبب تحسنًا في النتائج السريرية.",
+          "explanation_en": "A retrospective cohort can describe associations and longitudinal changes, but it cannot establish that using OPS causes improved clinical outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43200848",
+      "title_ar": "Benchmarking Nasal Analyses by Artificial Intelligence: How Do Large Language Models Perform in Landmark Identification and Aesthetic Assessment?",
+      "title_en": "Benchmarking Nasal Analyses by Artificial Intelligence: How Do Large Language Models Perform in Landmark Identification and Aesthetic Assessment?",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1177/26893614261517078",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43200848/",
+      "pdf_url": null,
+      "study_design": "Comparative AI benchmarking study; image sample size not reported in abstract",
+      "summary_ar": "قارنت الدراسة أداء ChatGPT-5.3 وClaude Sonnet 4.6 وGemini 3 بأداء خبراء بشريين في تحديد nasal landmarks وتقييم nasal aesthetics من صور الوجه. استُخدمت صور أمامية لتحديد المعالم، وقُيّمت دقة النتائج بمقارنتها بتقييم الخبراء. كما حللت النماذج صورًا أمامية وجانبية باستخدام أداة من 16 بندًا، وقورنت مخرجاتها بمرجع توافقي. كان توافق النماذج مع الخبراء أعلى في nasal dorsum، إذ بلغ 64.0–88.0%، مقارنةً بـnasal tip ‏(52.0–64.0%) وala ‏(26.0–48.0%) وcolumella ‏(16.0–38.0%)، مع p < 0.05. أظهر تقييم dorsal symmetry وnasal length اتفاقًا جيدًا، بقيم κ تراوحت بين 0.67–0.74 و0.71–0.82 على التوالي. كان الاتفاق أضعف في nasal tip وsupratip وalar regions، ما يشير إلى تفاوت أداء النماذج بين الوحدات الأنفية.",
+      "summary_en": "The study compared ChatGPT-5.3, Claude Sonnet 4.6, and Gemini 3 with human experts for nasal landmark identification and aesthetic assessment on facial photographs.\nFrontal images were used for landmark labeling, and accuracy was evaluated against expert assessments.\nFor aesthetic analysis, models assessed frontal and lateral photographs using a 16-item instrument, with outputs compared against a consensus reference standard.\nLandmark concordance was highest for the nasal dorsum (64.0–88.0%) and lower for the nasal tip (52.0–64.0%), ala (26.0–48.0%), and columella (16.0–38.0%); p < 0.05.\nAgreement was good for dorsal symmetry (κ = 0.67–0.74) and nasal length (κ = 0.71–0.82).\nAgreement was poorer for the nasal tip, supratip, and alar regions, demonstrating variable performance across nasal subunits.",
+      "practice_change_ar": "لا ينبغي حاليًا الاعتماد على MLLMs بدلًا من تقييم جرّاحي rhinoplasty عند تحديد المعالم أو اتخاذ قرارات التخطيط الجراحي.",
+      "practice_change_en": "MLLMs should not currently replace rhinoplasty surgeons for landmark identification or surgical planning decisions.",
+      "future_impact_ar": "قد تسهم نماذج AI بعد التحقق السريري وتحسين أدائها في دعم التقييم المعياري لـnasal aesthetics.",
+      "future_impact_en": "After clinical validation and improved performance, AI models may support standardized nasal aesthetic assessment.",
+      "why_important_ar": "توضح الدراسة أن دقة AI تختلف بين وحدات الأنف، مع أداء أفضل في nasal dorsum وأضعف في عدة مناطق أخرى.",
+      "why_important_en": "The study shows that AI accuracy varies across nasal subunits, with stronger performance for the nasal dorsum than for several other regions.",
+      "vs_previous_ar": "تقدم الدراسة مقارنة مباشرة بين عدة MLLMs وخبراء rhinoplasty في landmark identification وaesthetic assessment، بدل افتراض موثوقية AI بصورة عامة.",
+      "vs_previous_en": "The study directly benchmarks several MLLMs against rhinoplasty experts for landmark identification and aesthetic assessment rather than assuming AI is uniformly reliable.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقارنة معيارية ذات novelty في تقييم MLLMs ضمن facial_plastics، لكنها لا تثبت تحسن النتائج السريرية ولا تغيّر الممارسة، كما أن حجم العينة غير مذكور في الملخص.",
+      "stars_reason_en": "This comparative benchmarking study offers novel information on MLLMs in facial_plastics, but it does not demonstrate improved clinical outcomes or change practice; the abstract does not report the sample size.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it benchmarks multiple AI tools against experts and identifies specific strengths and limitations relevant to nasal photo assessment.",
+      "watch": true,
+      "watch_detail_ar": "تابع تطور MLLMs في تحليل الصور الطبية، إذ قد تتحسن قدرتها على تحديد nasal landmarks وتوحيد تقييم nasal aesthetics بعد التحقق السريري.",
+      "watch_detail_en": "Track MLLMs for medical image analysis, as clinical validation and further development may improve nasal landmark identification and standardize aesthetic assessment.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج الأبحاث المستقبلية إلى عينات أكبر ومتنوعة، وقياس الأداء بين مجموعات المرضى والمقيّمين، والتحقق من أثر AI على القرارات والنتائج السريرية.",
+      "research_gap_en": "Future studies should use larger, diverse samples, assess performance across patient and evaluator groups, and test whether AI affects clinical decisions or outcomes.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "تتناول هذه الدراسة سؤالًا مهمًا لجراحة تجميل الوجه: إلى أي مدى تستطيع نماذج الذكاء الاصطناعي متعددة الوسائط تحليل صور الأنف مقارنةً بخبرة جرّاحي rhinoplasty؟ اختبر الباحثون ChatGPT-5.3 وClaude Sonnet 4.6 وGemini 3 في مهمتين: تحديد nasal landmarks على الصور الأمامية، ثم تقييم nasal aesthetics على الصور الأمامية والجانبية باستخدام أداة تضم 16 بندًا. قورنت النتائج بتقييم خبراء وبمرجع توافقي.\n\nكانت النتائج متفاوتة بحسب المنطقة التشريحية. حققت النماذج أفضل توافق في تحديد nasal dorsum، بنسبة تراوحت بين 64 و88 بالمئة. كان التوافق أقل في nasal tip، ثم ala، والأدنى في columella. وفي التقييم الجمالي، ظهر اتفاق جيد على dorsal symmetry وnasal length، مع قيم kappa وصلت إلى 0.74 و0.82. بالمقابل، كان الاتفاق ضعيفًا أو متغيرًا في nasal tip وsupratip وalar regions.\n\nما الذي تعنيه هذه النتائج للممارسة؟ لا تدعم الدراسة استبدال تقييم الجرّاح أو استخدام مخرجات هذه النماذج منفردة لاتخاذ قرارات التخطيط الجراحي. لكنها تقدم دليلًا مفيدًا على أن أداء AI ليس موحدًا: قد تكون النتائج أكثر اتساقًا في بعض السمات، مثل طول الأنف وتناسق ظهره، وأقل موثوقية في وحدات أخرى. لذلك ينبغي التعامل مع المخرجات بوصفها مساعدة محتملة، لا حكمًا سريريًا مستقلًا.\n\nتتميز الدراسة بمقارنة مباشرة لعدة أدوات AI مع خبراء في مجال facial_plastics، وهو موضوع سريع التطور ويستحق النقاش في journal club. ومن القيود التي ينبغي الانتباه إليها أن الملخص لا يذكر حجم العينة، كما لا يوضح مدى تمثيل الصور لمختلف الأعراق أو أنماط الأنف، ولا يبين أثر استخدام AI على قرارات العلاج أو النتائج. الخطوة التالية هي إجراء دراسات أكبر ومتنوعة، مع تقييم موثوقية النماذج عبر المستخدمين والصور، ثم اختبار ما إذا كانت تضيف قيمة فعلية إلى التخطيط والتواصل مع المرضى. الخلاصة: AI واعد كأداة مساندة لتحليل صور الأنف، لكن دقته الحالية متفاوتة، ولا يبرر الاعتماد عليه بدل الخبرة السريرية.",
+      "audio_script_en": "This study asks a timely question for facial plastic surgery: how well can multimodal AI models analyze nasal photographs compared with rhinoplasty experts? The investigators tested ChatGPT-5.3, Claude Sonnet 4.6, and Gemini 3 in two tasks. First, the models identified nasal landmarks on frontal photographs. Second, they assessed nasal aesthetics on frontal and lateral images using a 16-item instrument. Their outputs were compared with expert evaluations and a consensus reference standard.\n\nPerformance varied by nasal subunit. Landmark concordance was highest for the nasal dorsum, ranging from 64 to 88 percent. It was lower for the nasal tip, lower still for the ala, and lowest for the columella. For aesthetic assessment, agreement was good for dorsal symmetry and nasal length, with kappa values reaching 0.74 and 0.82, respectively. Agreement was poorer or more variable for the nasal tip, supratip, and alar regions.\n\nWhat does this mean for practice? The findings do not support replacing surgeon assessment or using these models alone for surgical planning. Instead, they show that AI performance is not uniform across nasal features. It may be more consistent for certain assessments, such as nasal length and dorsal symmetry, while remaining less dependable in other subunits. At present, these tools should be viewed as potential aids rather than independent clinical decision-makers.\n\nThe study is useful because it directly compares several AI tools with expert assessment in facial_plastics, an area of rapid technological development. Important limitations include the fact that the abstract does not report the sample size, describe the diversity of the photographs, or establish whether AI changes treatment decisions or patient outcomes. Future research should include larger and more representative image sets, test reproducibility across users and patient groups, and determine whether these tools add practical value to surgical planning or patient communication. The takeaway is that AI-based nasal analysis is promising, but performance remains uneven and does not yet justify replacing clinical expertise.",
+      "mcq": [
+        {
+          "q_ar": "في أي منطقة حققت نماذج MLLM أعلى توافق في تحديد nasal landmarks؟",
+          "q_en": "For which region did the MLLMs achieve the highest concordance in nasal landmark identification?",
+          "options_ar": [
+            "أ) nasal dorsum",
+            "ب) nasal tip",
+            "ج) ala",
+            "د) columella"
+          ],
+          "options_en": [
+            "A) Nasal dorsum",
+            "B) Nasal tip",
+            "C) Ala",
+            "D) Columella"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان التوافق الأعلى في nasal dorsum، بنسبة 64.0–88.0%.",
+          "explanation_en": "Concordance was highest for the nasal dorsum, at 64.0–88.0%."
+        },
+        {
+          "q_ar": "أي تقييم جمالي أظهر اتفاقًا جيدًا بين MLLMs والخبراء؟",
+          "q_en": "Which aesthetic assessments showed good agreement between MLLMs and experts?",
+          "options_ar": [
+            "أ) nasal tip وsupratip",
+            "ب) dorsal symmetry وnasal length",
+            "ج) alar regions وcolumella",
+            "د) supratip وnasal tip"
+          ],
+          "options_en": [
+            "A) Nasal tip and supratip",
+            "B) Dorsal symmetry and nasal length",
+            "C) Alar regions and columella",
+            "D) Supratip and nasal tip"
+          ],
+          "answer": 1,
+          "explanation_ar": "أظهر dorsal symmetry وnasal length اتفاقًا جيدًا، مع κ يصل إلى 0.74 و0.82 على التوالي.",
+          "explanation_en": "Dorsal symmetry and nasal length showed good agreement, with κ values up to 0.74 and 0.82, respectively."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب لتطبيق هذه النتائج في الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion for current clinical practice?",
+          "options_ar": [
+            "أ) يمكن أن تحل MLLMs محل تقييم جرّاح rhinoplasty",
+            "ب) يجب استخدام AI وحده في التخطيط الجراحي",
+            "ج) أداء MLLMs متفاوت، ولا ينبغي أن تحل محل التقييم السريري",
+            "د) لا يمكن استخدام الصور في تقييم nasal aesthetics"
+          ],
+          "options_en": [
+            "A) MLLMs can replace rhinoplasty surgeon assessment",
+            "B) AI should be used alone for surgical planning",
+            "C) MLLM performance varies and should not replace clinical assessment",
+            "D) Photographs cannot be used to assess nasal aesthetics"
+          ],
+          "answer": 2,
+          "explanation_ar": "أظهرت النتائج تفاوت الأداء بين وحدات الأنف؛ لذا لا تدعم الدراسة استبدال التقييم السريري أو الاعتماد على AI منفردًا.",
+          "explanation_en": "Performance varied across nasal subunits, so the study does not support replacing clinical assessment or relying on AI alone."
+        }
+      ]
+    }
+  ]
+}
