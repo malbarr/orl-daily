@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:11:08Z",
+  "articles": [
+    {
+      "pmid": "43202450",
+      "title_ar": "Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.",
+      "title_en": "Secondary Nasal Surgery Following Closed Nasal Reduction: A Systematic Review and Meta-Analysis.",
+      "journal": "The Journal of craniofacial surgery",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1097/SCS.0000000000013688",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43202450/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis of 25 studies",
+      "summary_ar": "راجعت هذه systematic review وmeta-analysis معدلات إجراء secondary nasal surgery بعد closed nasal reduction (CNR) لعلاج nasal fractures. شملت المراجعة 25 دراسة، وكان التحليل الأساسي لـ21 دراسة تضم 23,124 مريضًا و513 عملية ثانوية. بلغ المعدل المجمع للعمليات التي أُجريت فعليًا 5.6% (95% confidence interval، 3.9%-7.9%)، مع تباين مرتفع بين الدراسات (I2=94.5%). وعند إضافة المرضى الذين أوصي لهم بالجراحة، ارتفع التقدير إلى 6.6%. أشارت دراسات فردية إلى أن septal involvement وairway obstruction وCNR تحت local anesthesia وتأخر التدخل قد ترتبط بزيادة الحاجة إلى الجراحة الثانوية. تدعم النتائج CNR كخيار أول فعال لمعظم المرضى، لكنها تؤكد أهمية شرح احتمال الاختلاف في النتائج والمتابعة.",
+      "summary_en": "This systematic review and meta-analysis examined secondary nasal surgery after closed nasal reduction (CNR) for nasal fractures.\nIt included 25 studies; the primary analysis included 21 studies with 23,124 patients and 513 secondary operations.\nThe pooled incidence of completed secondary surgery was 5.6% (95% CI, 3.9%-7.9%), with substantial heterogeneity (I2=94.5%).\nIncluding patients recommended for surgery increased the pooled estimate to 6.6%.\nIndividual studies suggested possible associations with septal involvement, airway obstruction, local anesthesia, and delayed intervention.\nThe findings support CNR as first-line management for most patients while highlighting the need for careful counseling and standardized future research.",
+      "practice_change_ar": "لا تغيّر النتائج التدبير الحالي، لكنها تدعم إبلاغ المرضى بأن نحو 1 من كل 18 قد يحتاج إلى secondary nasal surgery بعد CNR.",
+      "practice_change_en": "The findings do not change current management, but support counseling patients that about 1 in 18 may undergo secondary nasal surgery after CNR.",
+      "future_impact_ar": "ينبغي أن تدرس أبحاث prospective مستقبلية موحدة دور septal involvement والتخدير وتوقيت التدخل في الحاجة إلى revision.",
+      "future_impact_en": "Future prospective studies with standardized outcomes should assess how septal involvement, anesthesia, and intervention timing affect revision risk.",
+      "why_important_ar": "توفر الدراسة تقديرًا مجمعًا مفيدًا لاحتمال الجراحة الثانوية وتساعد على وضع تفاوت النتائج الفردية في سياق واضح عند counseling المرضى.",
+      "why_important_en": "The review provides a pooled estimate of secondary surgery risk and puts the wide variation across individual studies into context for patient counseling.",
+      "vs_previous_ar": "بدل الاعتماد على معدلات متباينة من دراسات منفردة، تجمع هذه المراجعة الأدلة وتقدر معدلًا مجمعًا مع توضيح عدم التجانس بين الدراسات.",
+      "vs_previous_en": "Rather than relying on variable rates from individual studies, this review pools the evidence and quantifies the substantial heterogeneity.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل تلوي لتدخل سريري شائع، ويقدم تقديرًا عمليًا للمخاطر؛ لكنه لا يغيّر الممارسة، كما أن التباين المرتفع بين الدراسات يحد من اليقين.",
+      "stars_reason_en": "A meta-analysis of a common clinical intervention provides a useful risk estimate, but does not change practice, and substantial heterogeneity limits certainty.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسب للنقاش بسبب التباين المرتفع بين الدراسات، واختلاف تعريف secondary surgery، والحاجة إلى تقييم أثر عوامل مثل التخدير وتوقيت التدخل.",
+      "jc_reason_en": "Suitable for journal club because of substantial heterogeneity, variation in how secondary surgery was defined, and uncertainty about factors such as anesthesia and timing.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات prospective بمعايير موحدة لتعريف النتائج وتوثيق septal involvement والتخدير وتوقيت CNR والمتابعة طويلة الأمد.",
+      "research_gap_en": "Prospective studies should use standardized outcome definitions and document septal involvement, anesthesia, CNR timing, and long-term follow-up.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نتناول اليوم systematic review وmeta-analysis عن الحاجة إلى secondary nasal surgery بعد closed nasal reduction، أو CNR، لعلاج nasal fractures. السؤال السريري مهم لأن معدلات الجراحة اللاحقة المنشورة سابقًا كانت متفاوتة بشكل واسع، ما يصعّب تقديم تقدير واقعي للمرضى.\n\nشملت المراجعة 25 دراسة. أما التحليل الأساسي، الذي اقتصر على الدراسات التي أبلغت عن عمليات أُجريت فعليًا، فضم 21 دراسة و23,124 مريضًا، مع تسجيل 513 عملية ثانوية. كان المعدل المجمع 5.6%، أي قرابة مريض واحد من كل 18. وبلغ 95% confidence interval من 3.9% إلى 7.9%. لكن التباين بين الدراسات كان مرتفعًا جدًا، مع I2 يساوي 94.5%، ولذلك ينبغي عدم التعامل مع الرقم كتوقع دقيق لكل مجموعة أو مركز.\n\nعندما أضاف الباحثون المرضى الذين أوصي لهم بالجراحة، حتى إن لم تُجرَ لهم، ارتفع المعدل المجمع إلى 6.6%. أشارت دراسات منفردة إلى عوامل قد تزيد الحاجة إلى revision، ومنها septal involvement وairway obstruction، وإجراء CNR تحت local anesthesia، وتأخر التدخل. غير أن هذه عوامل محتملة وليست نتائج سببية مثبتة، ولا تسمح المراجعة بتحديد أثر مستقل موثوق لكل منها.\n\nالخلاصة العملية أن CNR يظل خيارًا أول فعالًا لمعظم nasal fractures، ولا تدعو هذه النتائج إلى تغيير الممارسة الحالية. لكنها تدعم counseling واضحًا حول احتمال الجراحة الثانوية، مع مراعاة اختلاف الحالات والنتائج بين الدراسات. أهمية المقال أنه يجمع الأدلة في تقدير واحد مفيد، مع إظهار حدود ذلك التقدير بوضوح. أما الخطوة البحثية التالية فهي إجراء دراسات prospective تستخدم تعريفات موحدة للنتائج، وتسجل septal involvement والتخدير وتوقيت التدخل، وتتابع المرضى على نحو كافٍ.",
+      "audio_script_en": "Today’s review examines secondary nasal surgery after closed nasal reduction, or CNR, for nasal fractures. This is a useful clinical question because published rates of subsequent surgery have varied widely, making it difficult to counsel patients using a consistent estimate.\n\nThe systematic review included 25 studies. Its primary analysis focused on completed operations and included 21 studies, 23,124 patients, and 513 secondary operations. The pooled incidence was 5.6%, or approximately one patient in 18, with a 95% confidence interval of 3.9% to 7.9%. However, heterogeneity was substantial: I-squared was 94.5%. The pooled figure should therefore be viewed as an overall estimate, not a precise prediction for every practice or patient group.\n\nWhen the analysis also counted patients who were recommended for surgery, whether or not they ultimately underwent it, the pooled estimate rose to 6.6%. Individual studies suggested that septal involvement, airway obstruction, CNR under local anesthesia, and delayed intervention might be associated with a greater likelihood of revision. These are plausible risk factors, but the review does not establish that they cause secondary surgery or provide a reliable independent estimate of their effects.\n\nThe practical takeaway is that CNR remains an effective first-line option for most nasal fractures, and these findings do not call for a change in routine management. They do support clear counseling that a minority of patients may undergo secondary surgery, while acknowledging that outcomes vary across studies. The article is valuable because it provides a pooled estimate and makes the uncertainty around that estimate explicit. Future prospective research should standardize outcome definitions, record septal involvement, anesthesia and timing of intervention, and ensure adequate follow-up.",
+      "mcq": [
+        {
+          "q_ar": "ما معدل secondary surgery المجمع بعد CNR في التحليل الأساسي؟",
+          "q_en": "What was the pooled incidence of secondary surgery after CNR in the primary analysis?",
+          "options_ar": [
+            "أ) 1.1%",
+            "ب) 5.6%",
+            "ج) 6.6%",
+            "د) 21.1%"
+          ],
+          "options_en": [
+            "A) 1.1%",
+            "B) 5.6%",
+            "C) 6.6%",
+            "D) 21.1%"
+          ],
+          "answer": 1,
+          "explanation_ar": "بلغ المعدل المجمع للعمليات الثانوية التي أُجريت فعليًا 5.6%؛ وارتفع إلى 6.6% عند احتساب المرضى الموصى لهم بالجراحة.",
+          "explanation_en": "The pooled incidence of completed secondary operations was 5.6%; it rose to 6.6% when patients recommended for surgery were also counted."
+        },
+        {
+          "q_ar": "ما أبرز قيد إحصائي في التحليل الأساسي؟",
+          "q_en": "What was a major statistical limitation of the primary analysis?",
+          "options_ar": [
+            "أ) عدم وجود أي دراسة سريرية",
+            "ب) حجم عينة أقل من 10 مرضى",
+            "ج) تباين مرتفع بين الدراسات، مع I2=94.5%",
+            "د) اقتصار النتائج على دراسات حيوانية"
+          ],
+          "options_en": [
+            "A) No clinical studies were included",
+            "B) The sample included fewer than 10 patients",
+            "C) Substantial heterogeneity, with I2=94.5%",
+            "D) Results were limited to animal studies"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان التباين بين الدراسات مرتفعًا جدًا، ما يحد من مدى إمكانية تعميم المعدل المجمع على جميع البيئات السريرية.",
+          "explanation_en": "Heterogeneity was very high, limiting how confidently the pooled estimate can be generalized to every clinical setting."
+        },
+        {
+          "q_ar": "أي عامل مما يلي ذُكر كعامل محتمل مرتبط بالحاجة إلى secondary surgery؟",
+          "q_en": "Which of the following was identified as a possible factor associated with the need for secondary surgery?",
+          "options_ar": [
+            "أ) تأخر التدخل",
+            "ب) استخدام nasal packing دائمًا",
+            "ج) إجراء septoplasty في كل الحالات",
+            "د) وجود cochlear implant"
+          ],
+          "options_en": [
+            "A) Delayed intervention",
+            "B) Routine use of permanent nasal packing",
+            "C) Septoplasty in every case",
+            "D) Presence of a cochlear implant"
+          ],
+          "answer": 0,
+          "explanation_ar": "أشارت دراسات فردية إلى أن تأخر التدخل قد يرتبط بزيادة الحاجة إلى الجراحة الثانوية، لكن ذلك لم يُثبت كعلاقة سببية.",
+          "explanation_en": "Individual studies suggested delayed intervention may be associated with secondary surgery, but a causal relationship was not established."
+        }
+      ]
+    },
+    {
+      "pmid": "43206278",
+      "title_ar": "Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy: A SWIM systematic review.",
+      "title_en": "Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy: A SWIM systematic review.",
+      "journal": "European annals of otorhinolaryngology, head and neck diseases",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1016/j.anorl.2026.12.002",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43206278/",
+      "pdf_url": null,
+      "study_design": "Systematic review (SWiM) of 21 studies",
+      "summary_ar": "تناولت هذه systematic review نتائج 21 دراسة عن الفعالية طويلة الأمد لجراحات inferior turbinate hypertrophy لدى البالغين، مع متابعة لا تقل عن 6 أشهر. شملت التقنيات radiofrequency وcoblation وlaser وmicrodebrider وelectrocautery. كان المخرج الأساسي التحسن الذاتي في nasal obstruction وفق Visual Analogue Scale، وشملت المخرجات الثانوية قياسات nasal resistance وnasal airflow وnasal volume. أظهرت جميع التقنيات تحسناً معنوياً في الأعراض والقياسات الموضوعية. بدا أن radiofrequency يحقق تحسناً أولياً يتناقص مع الوقت، بينما كانت البيانات طويلة الأمد للتقنيات الأخرى أقل وفرة. خلصت الدراسة إلى وجود تحسن مستمر عموماً، مع حاجة إلى دراسات إضافية لتأكيد اختلاف ديمومة الفعالية بين التقنيات.",
+      "summary_en": "This SWiM systematic review included 21 studies of long-term outcomes after surgery for inferior turbinate hypertrophy in adults, with follow-up of at least six months. Techniques included radiofrequency, coblation, laser, microdebrider, and electrocautery. The primary outcome was subjective nasal obstruction measured by Visual Analogue Scale; secondary outcomes included nasal resistance, nasal airflow, and nasal volume. All techniques were associated with significant improvement in subjective symptoms and objective measures. Radiofrequency showed initial improvement that appeared to diminish over time. Evidence for long-term outcomes with laser, microdebrider, and electrocautery was more limited. Overall, benefits appeared sustained, but further studies are needed to establish whether durability differs among techniques.",
+      "practice_change_ar": "لا تدعم النتائج تغيير اختيار التقنية الجراحية اليوم، لكنها تؤكد أن عدة تقنيات قد تحسن أعراض ITH مع ضرورة مناقشة عدم اليقين حول ديمومة الفائدة.",
+      "practice_change_en": "The findings do not support changing technique selection today, but confirm that several approaches may improve ITH symptoms and that durability remains uncertain.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية موحدة وطويلة المتابعة في تحديد التقنية الأكثر ديمومة وتوجيه اختيار العلاج.",
+      "future_impact_en": "Future studies with standardized methods and longer follow-up may identify the most durable technique and better guide treatment selection.",
+      "why_important_ar": "تلخص الدراسة أدلة طويلة الأمد مهمة سريرياً في مجال تتسم فيه نتائج المتابعة بتباين واضح.",
+      "why_important_en": "The review summarizes clinically relevant long-term evidence in an area where follow-up findings are heterogeneous.",
+      "vs_previous_ar": "تضيف هذه المراجعة مقارنة مركزة للنتائج طويلة الأمد، لكنها لا تثبت تفوق تقنية بعينها بسبب محدودية البيانات وتباينها.",
+      "vs_previous_en": "This review focuses on long-term outcomes but does not establish superiority of any technique because evidence is limited and heterogeneous.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة منهجية لـ21 دراسة تمنح قاعدة تصميم قوية، لكن تباين الدراسات ومحدودية المقارنات المباشرة وعدم وضوح تفوق تقنية بعينها تجعلها مفيدة للمعرفة أكثر من كونها مغيرة للممارسة.",
+      "stars_reason_en": "A systematic review of 21 studies provides a strong design base, but heterogeneity, limited direct comparisons, and no clear technique superiority make it useful rather than practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it synthesizes long-term evidence for common techniques and highlights gaps in comparative evidence and durability.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مقارنة مستقبلية ذات مقاييس موحدة ومتابعة طويلة لتحديد ديمومة النتائج والفروق بين التقنيات.",
+      "research_gap_en": "Prospective comparative studies using standardized outcomes and long follow-up are needed to establish durability and differences among techniques.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم مراجعة منهجية بعنوان «Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy». بحثت الدراسة في PubMed وCochrane عن دراسات منشورة بين عامي 2005 و2024، وأدرجت 21 دراسة سريرية لدى البالغين، مع متابعة لا تقل عن ستة أشهر. استخدم الباحثون إطار SWiM، أي synthesis without meta-analysis، لذلك لم تُجمع النتائج في تقدير كمي موحد.\n\nشملت التقنيات radiofrequency وcoblation وlaser وmicrodebrider وelectrocautery. كان المخرج الأساسي هو التحسن الذاتي في nasal obstruction باستخدام Visual Analogue Scale. كما شملت النتائج الموضوعية nasal resistance وnasal airflow وnasal volume. أظهرت جميع التقنيات تحسناً معنوياً في الأعراض والوظيفة الأنفية. لكن radiofrequency بدا أقل ديمومة؛ إذ تحسن المرضى في البداية ثم تراجعت الفعالية مع الوقت. أما الأدلة المتعلقة بالنتائج طويلة الأمد لـlaser وmicrodebrider وelectrocautery فكانت أقل وفرة.\n\nالأهمية العملية هي أن المراجعة تدعم استمرار استخدام عدة خيارات جراحية بعد فشل العلاج الطبي، لكنها لا تبرر حالياً تفضيل تقنية محددة على غيرها. ينبغي توضيح أن الأدلة طويلة الأمد غير متجانسة، وأن ملاحظة تراجع فعالية radiofrequency تحتاج إلى تأكيد. لهذا نقيّمها بثلاث نجوم وثقة متوسطة: تصميم المراجعة قوي نسبياً، لكن النتائج لا تحسم اختيار التقنية ولا تغيّر الممارسة الحالية.\n\nالفجوة البحثية الأساسية هي غياب دراسات مقارنة مستقبلية تستخدم مقاييس موحدة وفترات متابعة طويلة. مثل هذه الدراسات قد توضح أي التقنيات تحقق تحسناً أكثر ديمومة، وتساعد على مواءمة القرار الجراحي مع توقعات المريض.",
+      "audio_script_en": "Today’s review is titled “Long-term efficacy of turbinoplasty techniques for inferior turbinate hypertrophy.” The authors searched PubMed and Cochrane for studies published from 2005 through 2024 and included 21 clinical studies in adults with at least six months of follow-up. They used the SWiM framework, or synthesis without meta-analysis, so results were not combined into a single pooled estimate.\n\nThe techniques included radiofrequency, coblation, laser, microdebrider, and electrocautery. The primary outcome was subjective nasal obstruction measured with a Visual Analogue Scale. Objective outcomes included nasal resistance, nasal airflow, and nasal volume. All techniques were associated with significant improvement in symptoms and nasal function. Radiofrequency appeared to provide an initial benefit that diminished over time. Long-term evidence for laser, microdebrider, and electrocautery was more limited.\n\nThe practical message is that several surgical options remain reasonable after medical treatment fails, but this review does not justify selecting one technique over the others today. Clinicians should explain that long-term evidence is heterogeneous and that the apparent reduction in radiofrequency effectiveness needs confirmation. We rate this three stars with moderate confidence: the review design is useful, but it does not settle technique selection or change current practice.\n\nThe key research gap is the lack of prospective comparative studies with standardized outcome measures and long follow-up. Such studies could clarify which approaches provide the most durable improvement and help align surgical decisions with patient expectations.",
+      "mcq": [
+        {
+          "q_ar": "ما المخرج الأساسي في هذه المراجعة؟",
+          "q_en": "What was the primary outcome in this review?",
+          "options_ar": [
+            "أ) Nasal resistance",
+            "ب) التحسن الذاتي في nasal obstruction وفق Visual Analogue Scale",
+            "ج) Nasal volume",
+            "د) معدل المضاعفات بعد الجراحة"
+          ],
+          "options_en": [
+            "A) Nasal resistance",
+            "B) Subjective improvement in nasal obstruction on Visual Analogue Scale",
+            "C) Nasal volume",
+            "D) Postoperative complication rate"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان المخرج الأساسي هو التحسن الذاتي في nasal obstruction المقاس باستخدام Visual Analogue Scale.",
+          "explanation_en": "The primary outcome was subjective improvement in nasal obstruction measured using the Visual Analogue Scale."
+        },
+        {
+          "q_ar": "ما النمط الذي أُبلغ عنه بشأن radiofrequency؟",
+          "q_en": "What pattern was reported for radiofrequency?",
+          "options_ar": [
+            "أ) لم يُظهر أي تحسن أولي",
+            "ب) كان التحسن الأولي أقل ثم ازداد بمرور الوقت",
+            "ج) أظهر تحسناً أولياً بدا أنه يتراجع بمرور الوقت",
+            "د) تفوق بوضوح على جميع التقنيات الأخرى"
+          ],
+          "options_en": [
+            "A) It showed no initial improvement",
+            "B) Initial improvement was limited and increased over time",
+            "C) It showed initial improvement that appeared to decrease over time",
+            "D) It clearly outperformed all other techniques"
+          ],
+          "answer": 2,
+          "explanation_ar": "أشارت النتائج إلى تحسن أولي مع radiofrequency، لكن فعاليته بدت أقل ديمومة مع مرور الوقت؛ وما زال ذلك بحاجة إلى تأكيد.",
+          "explanation_en": "The findings suggested initial improvement with radiofrequency, but less durable efficacy over time; this trend requires confirmation."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب لتطبيق النتائج سريرياً؟",
+          "q_en": "What is the most appropriate clinical interpretation?",
+          "options_ar": [
+            "أ) يجب اعتماد radiofrequency لجميع المرضى",
+            "ب) لا توجد فائدة لأي تقنية جراحية",
+            "ج) يمكن أن تحسن عدة تقنيات النتائج، لكن الأدلة لا تحسم تفوق تقنية محددة",
+            "د) يجب إيقاف العلاج الطبي قبل تقييم المريض"
+          ],
+          "options_en": [
+            "A) Radiofrequency should be used for all patients",
+            "B) No surgical technique provides benefit",
+            "C) Several techniques may improve outcomes, but evidence does not establish one as superior",
+            "D) Medical treatment should be stopped before patient assessment"
+          ],
+          "answer": 2,
+          "explanation_ar": "وجدت المراجعة تحسناً مع جميع التقنيات المشمولة، لكن تباين الأدلة ومحدوديتها لا يسمحان بتحديد تقنية متفوقة.",
+          "explanation_en": "The review found improvement with all included techniques, but limitations and heterogeneity prevent identification of a superior approach."
+        }
+      ]
+    },
+    {
+      "pmid": "43206360",
+      "title_ar": "Evaluation of Chronic Rhinosinusitis With Nasal Polyposis Prior to Biologic Initiation: A Population Study.",
+      "title_en": "Evaluation of Chronic Rhinosinusitis With Nasal Polyposis Prior to Biologic Initiation: A Population Study.",
+      "journal": "International forum of allergy & rhinology",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1002/alr.70325",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43206360/",
+      "pdf_url": null,
+      "study_design": "Retrospective claims-based population study, n=6,929",
+      "summary_ar": "حللت هذه الدراسة retrospective claims-based بيانات 6,929 مريضًا لديهم CRSwNP وتلقوا dupilumab أو mepolizumab أو omalizumab بين 2017 و2022. بعد موافقة FDA على هذه biologics لعلاج CRSwNP، ارتفعت الوصفات لكل 30 يومًا بنسبة 95.2%. ارتفعت نسبة إجراء nasal endoscopy قبل بدء العلاج من 43.9% إلى 62.1%، لكن 37.9% من المرضى بعد الموافقة لم يخضعوا لهذا الفحص. كما ارتفعت نسبة تقييم otolaryngologist من 50.7% إلى 60.5%، مع عدم تلقي 49.5% من المرضى تقييمًا من otolaryngology بعد الموافقة. كانت non-polyp sinonasal lesions نادرة، إذ سُجلت لدى 0.7% بعد الموافقة مقابل 1.4% قبلها، وشملت ثلاث حالات malignancy. تشير النتائج إلى فجوة مستمرة في التقييم قبل بدء biologic، وتدعم نهجًا multidisciplinary لتحسين سلامة اختيار المرضى.",
+      "summary_en": "This retrospective claims-based study included 6,929 patients with CRSwNP prescribed dupilumab, mepolizumab, or omalizumab between 2017 and 2022.\nPer-30-day biologic prescriptions increased 95.2% after FDA approvals for CRSwNP.\nPre-treatment nasal endoscopy increased from 43.9% to 62.1%, yet 37.9% of post-approval patients had no recorded endoscopy.\nOtolaryngologist evaluation rose from 50.7% to 60.5%, while 49.5% of post-approval patients had no recorded otolaryngology evaluation.\nNon-polyp sinonasal lesions were uncommon, occurring in 0.7% post-approval versus 1.4% pre-approval; three lesions were malignant.\nThe findings highlight gaps in pre-biologic assessment and support multidisciplinary patient selection.",
+      "practice_change_ar": "قبل بدء biologic لعلاج CRSwNP، ينبغي التأكد من وجود تشخيص موثق عبر nasal endoscopy وتقييم مناسب من otolaryngologist متى أمكن.",
+      "practice_change_en": "Before initiating a biologic for CRSwNP, clinicians should ensure the diagnosis is appropriately confirmed, including nasal endoscopy and otolaryngology evaluation when feasible.",
+      "future_impact_ar": "قد تدعم هذه النتائج تطوير مسارات رعاية multidisciplinary ومعايير موحدة لتقييم المرضى ومراقبة ملاءمة وصف biologics.",
+      "future_impact_en": "These findings may support multidisciplinary care pathways and standardized criteria for patient assessment and appropriate biologic prescribing.",
+      "why_important_ar": "تُظهر الدراسة أن عددًا كبيرًا من المرضى يبدأ biologic دون توثيق nasal endoscopy أو تقييم otolaryngology، ما قد يترك حالات تشخيصية بديلة دون اكتشاف.",
+      "why_important_en": "The study shows that many patients start biologics without recorded nasal endoscopy or otolaryngology evaluation, potentially leaving alternative diagnoses unidentified.",
+      "vs_previous_ar": "بدلًا من التركيز على فعالية biologics، تقيس هذه الدراسة على مستوى السكان مدى الالتزام بالتقييم التشخيصي قبل بدء العلاج بعد توسع الموافقات التنظيمية.",
+      "vs_previous_en": "Rather than focusing on biologic efficacy, this population study measures pre-treatment diagnostic evaluation after regulatory approvals expanded biologic use.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة claims-based retrospective كبيرة ومهمة سريريًا، لكنها لا تثبت السببية ولا تقيس دقة التشخيص أو نتائج العلاج؛ لذا تقدم معرفة مفيدة دون تغيير مباشر للممارسة.",
+      "stars_reason_en": "This large retrospective claims-based study addresses a clinically relevant safety gap, but it cannot establish causality or measure diagnostic accuracy or treatment outcomes; it is useful knowledge rather than practice-changing evidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The article merits discussion because it identifies a gap between rising biologic use and documented diagnostic assessment, while inviting consideration of claims-data limitations and local care pathways.",
+      "watch": true,
+      "watch_detail_ar": "تستحق biologics مثل dupilumab وmepolizumab وomalizumab المتابعة مع توسع استخدامها في CRSwNP، بالتوازي مع ضمان التقييم التشخيصي المناسب قبل وصفها.",
+      "watch_detail_en": "Track biologics such as dupilumab, mepolizumab, and omalizumab as their use in CRSwNP expands, alongside efforts to ensure appropriate diagnostic assessment before prescribing.",
+      "watch_type": "drug",
+      "research_gap_ar": "تلزم دراسات prospective لتحديد أثر بروتوكولات التقييم قبل biologic في دقة التشخيص، وكشف الآفات البديلة، والنتائج السريرية والتكلفة.",
+      "research_gap_en": "Prospective studies are needed to determine how pre-biologic assessment protocols affect diagnostic accuracy, detection of alternative lesions, clinical outcomes, and costs.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نناقش اليوم دراسة سكانية بعنوان «Evaluation of Chronic Rhinosinusitis With Nasal Polyposis Prior to Biologic Initiation». تتناول الدراسة سؤالًا مهمًا في rhinology: هل يخضع المرضى لتقييم تشخيصي مناسب قبل بدء biologic لعلاج CRSwNP؟\n\nاستخدم الباحثون بيانات مطالبات تأمينية أمريكية شملت 6,929 مريضًا وُصف لهم dupilumab أو mepolizumab أو omalizumab بين عامي 2017 و2022. بعد موافقة FDA على هذه الأدوية لعلاج CRSwNP، زادت الوصفات لكل 30 يومًا بنسبة 95.2%، أي إنها قاربت الضعف.\n\nفي المقابل، لم تواكب إجراءات التقييم هذه الزيادة بالكامل. ارتفعت نسبة المرضى الذين خضعوا إلى nasal endoscopy من 43.9% قبل الموافقات إلى 62.1% بعدها، لكن 37.9% من المرضى بعد الموافقة لم يكن لديهم endoscopy موثق. كذلك ارتفعت نسبة تقييم otolaryngologist من 50.7% إلى 60.5%، إلا أن 49.5% لم يكن لديهم تقييم موثق من otolaryngology.\n\nكانت non-polyp sinonasal lesions نادرة: 0.7% بعد الموافقة مقابل 1.4% قبلها، وشملت ثلاث حالات malignancy. لذلك لا ينبغي المبالغة في تقدير معدل هذه الحالات، لكن وجودها يوضح أن احتمال التشخيص البديل ليس معدومًا.\n\nهذه دراسة retrospective قائمة على claims، ولذلك فإن غياب الإجراء في السجلات لا يثبت بالضرورة أنه لم يحدث، كما أنها لا تقيس مباشرة دقة التشخيص أو نتائج المرضى. مع ذلك، حجم العينة ورسالة السلامة يجعلانها جديرة بالنقاش. عمليًا، تدعم الدراسة التأكد من التشخيص قبل وصف biologic، مع nasal endoscopy وتقييم otolaryngology عند الإمكان، والعمل ضمن نهج multidisciplinary. وهي لا تثبت أن مسارًا معينًا يحسن النتائج؛ لذا نحتاج إلى دراسات prospective تقيس أثر بروتوكولات التقييم في التشخيص والنتائج والتكلفة.",
+      "audio_script_en": "Today’s article is “Evaluation of Chronic Rhinosinusitis With Nasal Polyposis Prior to Biologic Initiation.” It addresses an important rhinology question: are patients appropriately evaluated before starting a biologic for CRSwNP?\n\nThe investigators used US insurance claims data for 6,929 patients prescribed dupilumab, mepolizumab, or omalizumab between 2017 and 2022. After FDA approval of these agents for CRSwNP, prescriptions per 30 days increased by 95.2%, nearly doubling.\n\nDocumented assessment did not rise as much as prescribing. Nasal endoscopy increased from 43.9% before approval to 62.1% afterward, meaning 37.9% of post-approval patients had no recorded endoscopy. Otolaryngologist evaluation increased from 50.7% to 60.5%, yet 49.5% had no recorded otolaryngology evaluation.\n\nNon-polyp sinonasal lesions were uncommon: 0.7% after approval compared with 1.4% before approval. Three lesions were malignant. These findings do not suggest that alternative lesions are common, but they demonstrate that the possibility of a different diagnosis is not zero.\n\nThis is a retrospective claims-based study. A missing claim does not necessarily mean that an examination never occurred, and the study does not directly measure diagnostic accuracy or patient outcomes. Still, the large cohort and safety implications make it worthwhile for journal club. In practice, the findings support confirming CRSwNP before prescribing a biologic, including nasal endoscopy and otolaryngology evaluation when feasible, within a multidisciplinary approach. The study does not prove that a particular pathway improves outcomes, so prospective work should evaluate the effects of standardized assessment on diagnosis, outcomes, and costs.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة مرضى ما بعد موافقة FDA الذين لم يكن لديهم nasal endoscopy موثق قبل biologic؟",
+          "q_en": "What proportion of post-FDA-approval patients had no documented nasal endoscopy before biologic treatment?",
+          "options_ar": [
+            "أ) 18.2%",
+            "ب) 37.9%",
+            "ج) 49.5%",
+            "د) 62.1%"
+          ],
+          "options_en": [
+            "A) 18.2%",
+            "B) 37.9%",
+            "C) 49.5%",
+            "D) 62.1%"
+          ],
+          "answer": 1,
+          "explanation_ar": "أُجري nasal endoscopy لدى 62.1% بعد الموافقة؛ وبالتالي لم يكن موثقًا لدى 37.9%.",
+          "explanation_en": "Nasal endoscopy was documented in 62.1% after approval, leaving 37.9% without a recorded examination."
+        },
+        {
+          "q_ar": "ما التصميم البحثي لهذه الدراسة؟",
+          "q_en": "What was the study design?",
+          "options_ar": [
+            "أ) RCT متعدد المراكز",
+            "ب) Prospective cohort",
+            "ج) Retrospective claims-based population study",
+            "د) Systematic review"
+          ],
+          "options_en": [
+            "A) Multicenter RCT",
+            "B) Prospective cohort",
+            "C) Retrospective claims-based population study",
+            "D) Systematic review"
+          ],
+          "answer": 2,
+          "explanation_ar": "حللت الدراسة بيانات مطالبات تأمينية بأثر رجعي لدى مجموعة سكانية كبيرة.",
+          "explanation_en": "The study retrospectively analyzed insurance claims in a large population."
+        },
+        {
+          "q_ar": "أي استنتاج بشأن non-polyp sinonasal lesions هو الأدق؟",
+          "q_en": "Which conclusion about non-polyp sinonasal lesions is most accurate?",
+          "options_ar": [
+            "أ) كانت شائعة لدى معظم المرضى بعد الموافقة",
+            "ب) لم تُسجل أي حالات malignancy",
+            "ج) كانت نادرة، وسُجلت ثلاث حالات malignancy",
+            "د) زادت نسبتها بعد الموافقة"
+          ],
+          "options_en": [
+            "A) They were common in most patients after approval",
+            "B) No malignancies were recorded",
+            "C) They were uncommon, and three malignancies were recorded",
+            "D) Their proportion increased after approval"
+          ],
+          "answer": 2,
+          "explanation_ar": "سُجلت lesions لدى 0.7% بعد الموافقة مقابل 1.4% قبلها، وشملت ثلاث حالات malignancy.",
+          "explanation_en": "Lesions were recorded in 0.7% after approval versus 1.4% before approval, including three malignancies."
+        }
+      ]
+    },
+    {
+      "pmid": "43202421",
+      "title_ar": "Olfactory Cleft Polyp Score for Monitoring Olfactory Response to Dupilumab in Chronic Rhinosinusitis.",
+      "title_en": "Olfactory Cleft Polyp Score for Monitoring Olfactory Response to Dupilumab in Chronic Rhinosinusitis.",
+      "journal": "American journal of rhinology & allergy",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1177/19458924261515422",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43202421/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort n=64",
+      "summary_ar": "قيّمت هذه الدراسة retrospective cohort مكوّنة من 64 مريضًا لديهم CRSwNP، أداة OPS جديدة بدرجة من 0 إلى 4 لقياس انسداد olfactory cleft أثناء العلاج بـ dupilumab لمدة تصل إلى 36 أسبوعًا. جرى تسجيل OPS وNPS وOVAS وSNOT-22 بصورة متسلسلة، بينما قُيّمت حاسة الشم الموضوعية عند baseline باستخدام YOF. ارتبط OPS بدرجة أقوى داخل المريض مع OVAS مقارنةً بـ NPS، كما حسّن ملاءمة النموذج. عند إدراج OPS وNPS معًا في النموذج، ظل OPS مرتبطًا بصورة مستقلة بـ OVAS، بينما لم يبقَ NPS كذلك. ارتبط baseline OPS، بخلاف NPS، بمكونات threshold وdiscrimination وidentification في YOF، وكان ارتباطه الأقوى ببند sense of smell/taste في SNOT-22. تحسّن OPS سريعًا بعد بدء dupilumab واستمر التحسن بصورة دالة حتى الأسبوع 36.",
+      "summary_en": "This retrospective cohort of 64 patients with CRSwNP evaluated a new 0–4 endoscopic Olfactory Cleft Polyp Score (OPS) during up to 36 weeks of dupilumab treatment. OPS, NPS, OVAS, and SNOT-22 were recorded longitudinally, and objective olfaction was assessed at baseline with the YOF test. OPS had a stronger within-patient association with OVAS than NPS and improved model fit. In a model including both scores, OPS remained independently associated with OVAS while NPS did not. Baseline OPS, unlike NPS, was associated with YOF threshold, discrimination, and identification components, and most strongly with the SNOT-22 smell/taste item. OPS improved rapidly after dupilumab initiation and remained significantly improved through week 36.",
+      "practice_change_ar": "يمكن استخدام OPS إلى جانب NPS لمتابعة انسداد olfactory cleft والاستجابة المتعلقة بحاسة الشم، لكنه لا يبرر حتى الآن استبدال التقييمات المعتادة.",
+      "practice_change_en": "OPS can be used alongside NPS to monitor olfactory cleft obstruction and smell-related response, but the evidence does not yet justify replacing routine assessments.",
+      "future_impact_ar": "إذا تأكدت النتائج في دراسات prospective متعددة المراكز، فقد يصبح OPS مقياسًا معياريًا لتوجيه ومتابعة العلاج الموجّه لتحسين الشم.",
+      "future_impact_en": "If confirmed in prospective multicenter studies, OPS could become a standardized measure for guiding and tracking treatment aimed at improving olfaction.",
+      "why_important_ar": "تُظهر الدراسة أن التقييم العام لحجم nasal polyps قد لا يعكس بدقة التغيرات المرتبطة بحاسة الشم.",
+      "why_important_en": "The study suggests that global nasal polyp grading may not accurately reflect changes related to olfaction.",
+      "vs_previous_ar": "على خلاف NPS التقليدي الذي يقيّم امتداد nasal polyps عمومًا، يركّز OPS على انسداد olfactory cleft ويرتبط بصورة أوثق بمقاييس الشم في هذه العينة.",
+      "vs_previous_en": "Unlike conventional NPS, which grades global polyp extension, OPS focuses on olfactory cleft obstruction and was more closely associated with olfactory measures in this cohort.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective cohort متوسطة الحجم قدّمت مقياسًا جديدًا ونتائج ذات صلة سريرية، لكن تصميمها غير العشوائي وعدم إثبات تأثيره على القرارات العلاجية يحدّان من قوة الدليل.",
+      "stars_reason_en": "This moderate-sized retrospective cohort introduces a novel score with clinically relevant findings, but its nonrandomized design and lack of demonstrated impact on treatment decisions limit the evidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This study merits discussion because it proposes a site-specific measure that may capture olfactory response not reflected by NPS, while requiring validation of reliability and generalizability.",
+      "watch": true,
+      "watch_detail_ar": "تجدر متابعة dupilumab بوصفه علاجًا بيولوجيًا ارتبط بتحسن مستمر في OPS، مع الانتباه إلى أن الدراسة لا تثبت أن OPS يوجّه اختيار العلاج.",
+      "watch_detail_en": "Track dupilumab as a biologic associated with sustained OPS improvement, while noting that this study does not establish OPS-guided treatment selection.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم إجراء دراسة prospective متعددة المراكز للتحقق من موثوقية OPS بين المقيمين، وتحديد عتباته، وربط تغيره بنتائج شمية موضوعية وقرارات علاجية.",
+      "research_gap_en": "A prospective multicenter study should validate inter-rater reliability and thresholds for OPS and relate score changes to objective olfactory outcomes and treatment decisions.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن مقياس جديد لمتابعة حاسة الشم لدى مرضى CRSwNP الذين يتلقون dupilumab. شملت الدراسة retrospective cohort عددها 64 مريضًا، وتابعتهم لمدة تصل إلى 36 أسبوعًا. الفكرة الأساسية هي أن NPS يصف امتداد nasal polyps بصورة عامة، لكنه لا يركز تحديدًا على olfactory cleft، وهي منطقة مهمة لوظيفة الشم.\n\nلذلك طوّر الباحثون OPS، وهو مقياس endoscopic من صفر إلى أربعة لدرجة انسداد olfactory cleft. سجلوا OPS وNPS وOVAS وSNOT-22 عبر الزمن، كما قاسوا الشم موضوعيًا عند baseline باستخدام YOF. ارتبط OPS بدرجة أقوى مع OVAS من NPS، وقدم ملاءمة أفضل للنموذج. وعندما أُدخل المقياسان معًا، ظل OPS مرتبطًا بصورة مستقلة بـ OVAS بينما لم يبقَ NPS كذلك. كذلك ارتبط baseline OPS بمكونات threshold وdiscrimination وidentification في YOF، وكان الارتباط الأوضح مع بند sense of smell/taste في SNOT-22.\n\nتحسّن OPS سريعًا بعد بدء dupilumab، واستمر التحسن حتى الأسبوع 36. وهذا يدعم أن OPS قد يضيف معلومات مرتبطة بالشم لا يوفرها التقييم العام للـ polyps. لكن ينبغي تفسير النتائج بحذر: الدراسة retrospective، وعدد المشاركين محدود نسبيًا، ولم تختبر ما إذا كان استخدام OPS يغيّر اختيار العلاج أو يحسّن النتائج السريرية مقارنةً بالتقييم المعتاد.\n\nعمليًا، يمكن التفكير في OPS كأداة مكملة لـ NPS عند متابعة olfactory cleft والاستجابة الشمية، لا كبديل مثبت لمقاييس المتابعة الأخرى. قيمة الدراسة أنها تطرح طريقة أكثر تخصّصًا لقياس جانب مهم من عبء CRSwNP. الخطوة التالية هي دراسة prospective متعددة المراكز لتقييم موثوقية القياس بين الأطباء، وتحديد العتبات المهمة سريريًا، وربط تغير OPS باختبارات الشم الموضوعية وبقرارات العلاج. الخلاصة: نتيجة واعدة وجديرة بالمعرفة، لكنها لا تغيّر الممارسة وحدها في الوقت الحالي.",
+      "audio_script_en": "Today we’re reviewing a study of a new way to monitor olfaction in patients with CRSwNP receiving dupilumab. This retrospective cohort included 64 patients followed for up to 36 weeks. The central concern is that NPS grades overall nasal polyp extension, but does not specifically describe obstruction of the olfactory cleft, an area directly relevant to smell.\n\nThe authors developed OPS, a 0–4 endoscopic score for olfactory cleft obstruction. They recorded OPS, NPS, OVAS, and SNOT-22 longitudinally, and assessed objective olfactory function at baseline using the YOF test. OPS showed a stronger within-patient association with OVAS than NPS and provided better model fit. When both scores were included in the same model, OPS remained independently associated with OVAS while NPS did not. Baseline OPS was also associated with the threshold, discrimination, and identification components of YOF, and its strongest SNOT-22 association was with the sense of smell/taste item.\n\nOPS improved rapidly after dupilumab was started, with significant improvement maintained through week 36. These findings suggest that OPS may capture olfaction-related information that global polyp grading misses. However, the results need cautious interpretation: the study was retrospective and relatively small, and it did not test whether using OPS changes treatment selection or improves outcomes compared with routine assessment.\n\nIn practice, OPS may be considered as a complement to NPS when monitoring olfactory cleft obstruction and smell-related response, but not as a proven replacement for other assessments. The study’s value is its proposal of a more targeted measure of an important component of CRSwNP burden. Next steps include prospective multicenter validation of inter-rater reliability, clinically meaningful thresholds, and relationships between OPS changes, objective smell testing, and treatment decisions. The bottom line: this is a promising and useful development to know about, but it does not by itself change current practice.",
+      "mcq": [
+        {
+          "q_ar": "ما الذي يقيسه OPS تحديدًا؟",
+          "q_en": "What does OPS specifically measure?",
+          "options_ar": [
+            "أ) الامتداد العام لـ nasal polyps",
+            "ب) انسداد olfactory cleft",
+            "ج) شدة التهاب الأذن الوسطى",
+            "د) وظيفة الأنف التنفسية وحدها"
+          ],
+          "options_en": [
+            "A) Global extension of nasal polyps",
+            "B) Olfactory cleft obstruction",
+            "C) Severity of otitis media",
+            "D) Nasal breathing function alone"
+          ],
+          "answer": 1,
+          "explanation_ar": "OPS هو مقياس endoscopic من 0 إلى 4 مصمم لتقييم انسداد olfactory cleft.",
+          "explanation_en": "OPS is a 0–4 endoscopic measure designed to assess olfactory cleft obstruction."
+        },
+        {
+          "q_ar": "ما النتيجة الرئيسية عند مقارنة OPS بـ NPS؟",
+          "q_en": "What was the main finding when OPS was compared with NPS?",
+          "options_ar": [
+            "أ) ارتبط NPS بصورة أقوى بـ OVAS",
+            "ب) لم يرتبط أي منهما بالشم",
+            "ج) ارتبط OPS بصورة أقوى بـ OVAS وظل مستقلًا في النموذج المشترك",
+            "د) تنبأ NPS وحده بنتائج YOF"
+          ],
+          "options_en": [
+            "A) NPS was more strongly associated with OVAS",
+            "B) Neither score was associated with olfaction",
+            "C) OPS was more strongly associated with OVAS and remained independent in the joint model",
+            "D) Only NPS predicted YOF results"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان ارتباط OPS بـ OVAS أقوى، وظل مرتبطًا بصورة مستقلة عند إدراج OPS وNPS معًا.",
+          "explanation_en": "OPS had the stronger association with OVAS and remained independently associated when both scores were included."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق OPS حاليًا؟",
+          "q_en": "What is the most appropriate conclusion about using OPS now?",
+          "options_ar": [
+            "أ) يجب أن يحل محل جميع تقييمات CRSwNP",
+            "ب) يمكن أن يكمل NPS، لكن يلزم التحقق prospective قبل اعتماده لتوجيه العلاج",
+            "ج) لا توجد صلة له بوظيفة الشم",
+            "د) ثبت أنه يحدد المرضى الذين يجب أن يتلقوا dupilumab"
+          ],
+          "options_en": [
+            "A) It should replace all CRSwNP assessments",
+            "B) It may complement NPS, but prospective validation is needed before using it to guide treatment",
+            "C) It is unrelated to olfactory function",
+            "D) It has been proven to identify which patients should receive dupilumab"
+          ],
+          "answer": 1,
+          "explanation_ar": "تشير النتائج إلى فائدة محتملة للمراقبة، لكن الدراسة retrospective ولم تثبت أن OPS يوجّه اختيار العلاج أو يغيّر النتائج.",
+          "explanation_en": "The findings suggest potential monitoring value, but the retrospective study did not establish that OPS guides treatment selection or improves outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43200848",
+      "title_ar": "Benchmarking Nasal Analyses by Artificial Intelligence: How Do Large Language Models Perform in Landmark Identification and Aesthetic Assessment?",
+      "title_en": "Benchmarking Nasal Analyses by Artificial Intelligence: How Do Large Language Models Perform in Landmark Identification and Aesthetic Assessment?",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "pub_date": "2026-Dec-17",
+      "doi": "10.1177/26893614261517078",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43200848/",
+      "pdf_url": null,
+      "study_design": "Comparative AI performance study; sample size not stated in abstract",
+      "summary_ar": "قارنت الدراسة أداء ChatGPT-5.3 وClaude Sonnet 4.6 وGemini 3 مع تقييم الخبراء في تحديد nasal landmarks وتحليل aesthetics باستخدام صور الوجه. جرى فحص landmarks على صور أمامية، بينما استُخدمت صور أمامية وجانبية لتقييم aesthetics عبر أداة من 16 بندًا. كان التوافق مع الخبراء أعلى في تحديد nasal dorsum، إذ تراوح بين 64.0% و88.0%. كان التوافق أقل في nasal tip وala وcolumella، وتراوحت النسب بين 52.0% و64.0% و26.0% و48.0% و16.0% و38.0% على التوالي. أظهر تقييم dorsal symmetry وnasal length اتفاقًا جيدًا مع الخبراء، بقيم κ بلغت 0.67–0.74 و0.71–0.82. كان الاتفاق أضعف في nasal tip وsupratip وalar regions، ما يشير إلى تفاوت أداء MLLMs بين nasal subunits.",
+      "summary_en": "This study compared ChatGPT-5.3, Claude Sonnet 4.6, and Gemini 3 with expert assessment of nasal landmarks and aesthetics in facial photographs.\nLandmarks were assessed on frontal images; aesthetic evaluations used frontal and lateral views and a 16-item instrument.\nAgreement with experts was highest for the nasal dorsum, ranging from 64.0% to 88.0%.\nAgreement was lower for the nasal tip (52.0%–64.0%), ala (26.0%–48.0%), and columella (16.0%–38.0%).\nModels showed good agreement for dorsal symmetry and nasal length (κ = 0.67–0.74 and 0.71–0.82, respectively).\nAgreement was weaker for the nasal tip, supratip, and alar regions, indicating variable performance across nasal subunits.",
+      "practice_change_ar": "لا تدعم النتائج استخدام MLLMs كبديل عن تقييم الجراحين، لكنها قد تساعد بصورة محدودة في تحليل nasal dorsum وnasal length.",
+      "practice_change_en": "These findings do not support replacing surgeon assessment with MLLMs, although they may have a limited adjunctive role in analyzing the nasal dorsum and nasal length.",
+      "future_impact_ar": "قد يؤدي تحسين النماذج والتحقق منها على مجموعات متنوعة من الصور إلى أدوات مساعدة أكثر موثوقية لتقييم nasal aesthetics.",
+      "future_impact_en": "Improved models validated on diverse image sets may eventually provide more reliable adjuncts for nasal aesthetic assessment.",
+      "why_important_ar": "توضح الدراسة أن أداء AI في تحليل صور الأنف يختلف باختلاف المنطقة التشريحية، وهو أمر مهم قبل الاعتماد السريري عليه.",
+      "why_important_en": "The study shows that AI performance in nasal image analysis varies by anatomical subunit, an important limitation to recognize before clinical use.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة مباشرة بين عدة MLLMs وتقييم الخبراء، وتبين أن الدقة الأفضل في nasal dorsum لا تنطبق على بقية nasal subunits.",
+      "vs_previous_en": "Unlike general expectations of uniform AI image analysis, this comparison with expert assessment shows that stronger performance on the nasal dorsum does not extend to other nasal subunits.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقارنة لأداء AI ذات قيمة استكشافية وابتكار تقني، لكن حجم العينة غير مذكور في الملخص ولا تغيّر الممارسة الحالية؛ كما أن المجلة ليست ضمن قائمة المجلات الأعلى تصنيفًا المحددة.",
+      "stars_reason_en": "This comparative AI performance study offers useful exploratory evidence and technological novelty, but the abstract does not state the sample size and the findings do not change current practice; the journal is not among the specified top-tier journals.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This timely topic supports discussion of MLLM limitations in facial plastic surgery imaging and planning, while the sample size and methodological details are not available in the abstract.",
+      "watch": true,
+      "watch_detail_ar": "تستحق MLLMs متابعة تطورها كأدوات لتحليل صور الأنف، لكن النتائج الحالية تشير إلى تفاوت الدقة بحسب nasal subunit.",
+      "watch_detail_en": "MLLMs merit continued monitoring as nasal image-analysis tools, although these results show accuracy varies by nasal subunit.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية على مجموعات أكبر ومتنوعة مع توحيد الصور والتحقق من تكرارية التقييم وأثره على القرارات السريرية.",
+      "research_gap_en": "Future studies should use larger, diverse cohorts, standardized images, and assess reproducibility and effects on clinical decision-making.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة تقارن أداء نماذج الذكاء الاصطناعي متعددة الوسائط في تحليل الأنف مع تقييم الخبراء. شملت النماذج ChatGPT-5.3 وClaude Sonnet 4.6 وGemini 3. طُلب منها تحديد nasal landmarks على صور أمامية، ثم تقييم nasal aesthetics باستخدام صور أمامية وجانبية وأداة تتضمن 16 بندًا. قورنت المخرجات بتقييم الخبراء وبمعيار مرجعي توافقي.\n\nأبرز النتائج أن أداء النماذج كان أفضل عند تحديد nasal dorsum، حيث تراوح التوافق بين 64 و88 بالمئة. بالمقابل، تراوح التوافق في nasal tip بين 52 و64 بالمئة، وفي ala بين 26 و48 بالمئة، وفي columella بين 16 و38 بالمئة. كذلك وُجد اتفاق جيد في تقييم dorsal symmetry وnasal length، بقيم kappa بين 0.67 و0.74، وبين 0.71 و0.82 على التوالي. لكن الاتفاق كان أضعف في nasal tip وsupratip وalar regions.\n\nما الذي يعنيه ذلك للممارسة؟ لا ينبغي اعتبار هذه النماذج بديلًا عن تقييم جراح facial plastic surgery، ولا تكفي هذه النتائج لتبرير استخدامها لاتخاذ قرارات علاجية. قد تكون مفيدة مستقبلًا كأداة مساعدة في بعض جوانب تحليل الصور، خصوصًا nasal dorsum وnasal length، لكن الأداء غير متجانس ويحتاج إلى تحقق إضافي.\n\nتتميز الدراسة بأنها تقيس أداء عدة تقنيات MLLM في مهمة سريرية مرتبطة بتحليل الصور، لكنها دراسة مقارنة لا تثبت تحسن النتائج أو القرارات السريرية. كما أن الملخص لا يذكر حجم العينة، ما يحد من تقييم قوة الأدلة. من الأسئلة المهمة للأبحاث القادمة: هل تتكرر النتائج على صور من مجموعات سكانية متنوعة؟ وهل يمكن توحيد التصوير وتحسين الدقة في المناطق التي كان الاتفاق فيها ضعيفًا؟ وهل يضيف استخدام AI قيمة فعلية إلى تقييم الجراح؟ الخلاصة: التقنية جديرة بالمتابعة، لكن الاستخدام السريري يجب أن يبقى حذرًا وتحت إشراف الخبراء.",
+      "audio_script_en": "Today we review a study comparing multimodal large language models with expert assessment for nasal analysis. The models were ChatGPT-5.3, Claude Sonnet 4.6, and Gemini 3. They were asked to identify nasal landmarks on frontal facial photographs and assess nasal aesthetics using frontal and lateral images and a 16-item instrument. Outputs were compared with expert assessments and a consensus reference standard.\n\nThe models performed best when identifying the nasal dorsum, with concordance ranging from 64% to 88%. Performance was less consistent for other landmarks: 52% to 64% for the nasal tip, 26% to 48% for the ala, and 16% to 38% for the columella. Agreement was good for dorsal symmetry and nasal length, with kappa values of 0.67 to 0.74 and 0.71 to 0.82, respectively. Agreement was weaker for the nasal tip, supratip, and alar regions.\n\nFor current practice, these findings do not justify replacing assessment by a facial plastic surgeon or using MLLMs as the basis for treatment decisions. The models may eventually provide an adjunct for selected aspects of image analysis, particularly the nasal dorsum and nasal length, but their performance is not uniform and requires further validation.\n\nThe study is useful because it evaluates several current MLLMs on a clinically relevant image-analysis task. However, it is a comparative performance study and does not show that AI improves clinical decisions or patient outcomes. The abstract also does not report the sample size, limiting assessment of the evidence. Future research should test performance across larger and more diverse image sets, standardize photography, and determine whether AI adds value to expert assessment. The take-home message is that this technology is worth watching, but clinical use should remain cautious and expert-supervised.",
+      "mcq": [
+        {
+          "q_ar": "في أي منطقة كان توافق MLLMs مع الخبراء الأعلى في تحديد nasal landmarks؟",
+          "q_en": "For which region was MLLM agreement with experts highest in nasal landmark identification?",
+          "options_ar": [
+            "أ) nasal dorsum",
+            "ب) nasal tip",
+            "ج) ala",
+            "د) columella"
+          ],
+          "options_en": [
+            "A) Nasal dorsum",
+            "B) Nasal tip",
+            "C) Ala",
+            "D) Columella"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان التوافق الأعلى في nasal dorsum، وتراوح بين 64.0% و88.0%.",
+          "explanation_en": "Agreement was highest for the nasal dorsum, ranging from 64.0% to 88.0%."
+        },
+        {
+          "q_ar": "ما التقييمان اللذان أظهرا اتفاقًا جيدًا بين MLLMs والخبراء؟",
+          "q_en": "Which two assessments showed good agreement between MLLMs and experts?",
+          "options_ar": [
+            "أ) nasal tip وsupratip",
+            "ب) dorsal symmetry وnasal length",
+            "ج) ala وcolumella",
+            "د) supratip وalar region"
+          ],
+          "options_en": [
+            "A) Nasal tip and supratip",
+            "B) Dorsal symmetry and nasal length",
+            "C) Ala and columella",
+            "D) Supratip and alar region"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان الاتفاق جيدًا في dorsal symmetry وnasal length، بقيم κ بلغت 0.67–0.74 و0.71–0.82.",
+          "explanation_en": "Agreement was good for dorsal symmetry and nasal length, with κ values of 0.67–0.74 and 0.71–0.82."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب للاستخدام السريري الحالي لهذه النماذج؟",
+          "q_en": "What is the most appropriate conclusion about current clinical use of these models?",
+          "options_ar": [
+            "أ) يمكنها استبدال تقييم الجراح في جميع nasal subunits",
+            "ب) يمكن استخدامها منفردة لاتخاذ قرارات علاجية",
+            "ج) أداؤها متغير ولا تدعم النتائج استبدال تقييم الخبراء",
+            "د) لا تستطيع تحليل أي landmark أنفي"
+          ],
+          "options_en": [
+            "A) They can replace surgeon assessment across all nasal subunits",
+            "B) They can be used alone to make treatment decisions",
+            "C) Their performance varies, and the findings do not support replacing expert assessment",
+            "D) They cannot analyze any nasal landmarks"
+          ],
+          "answer": 2,
+          "explanation_ar": "تباين الأداء بين المناطق، وكان أضعف في عدة nasal subunits؛ لذلك لا تدعم النتائج استبدال تقييم الخبراء.",
+          "explanation_en": "Performance varied across regions and was weaker in several nasal subunits, so the findings do not support replacing expert assessment."
+        }
+      ]
+    },
+    {
+      "pmid": "43207563",
+      "title_ar": "Efficacy of neuromuscular electrical stimulation for predominantly neurogenic oropharyngeal dysphagia: a meta-analysis of randomised controlled trials.",
+      "title_en": "Efficacy of neuromuscular electrical stimulation for predominantly neurogenic oropharyngeal dysphagia: a meta-analysis of randomised controlled trials.",
+      "journal": "Journal of global health",
+      "pub_date": "2026-Dec-18",
+      "doi": "10.7189/jogh.16.04400",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43207563/",
+      "pdf_url": "https://doi.org/10.7189/jogh.16.04400",
+      "study_design": "Meta-analysis of 25 RCTs, n=1464",
+      "summary_ar": "جمعت هذه meta-analysis نتائج 25 RCT شملت 1464 مريضًا يعانون من oropharyngeal dysphagia، وكان لدى 21 دراسة مشاركون يعانون من أسباب neurogenic. ارتبط NMES بتحسن كبير في global swallowing function وtotal transit time، وتحسن متوسط في oral intake وQoL، وتحسن صغير في airway safety بعد العلاج. واستمرت آثار المتابعة على airway safety وoral intake وQoL لمدة 8–24 أسبوعًا. كانت النتائج عمومًا أفضل في neurogenic dysphagia وعند إضافة NMES إلى active swallowing rehabilitation بدل استخدامه منفردًا. كما ارتبطت بعض النتائج بتعرض تراكمي أكبر، مثل مدة لا تقل عن 5 أسابيع أو 15 جلسة. لكن heterogeneity كانت ملحوظة، وتراوحت certainty بين very low وmoderate، مع محدودية الأدلة على structural dysphagia؛ لذلك لا تدعم النتائج توصية روتينية حاسمة.",
+      "summary_en": "This meta-analysis included 25 RCTs with 1,464 participants; 21 trials enrolled people with neurogenic dysphagia. NMES was associated with large improvements in global swallowing function and total transit time, moderate improvements in oral intake and QoL, and a small improvement in airway safety at posttest. Follow-up benefits for airway safety, oral intake, and QoL were reported at 8–24 weeks. Effects were generally larger in neurogenic dysphagia and when NMES was combined with active swallowing rehabilitation rather than used alone. Some outcomes also appeared to improve with greater cumulative exposure, including at least five weeks or 15 sessions. However, heterogeneity was substantial, evidence certainty ranged from very low to moderate, and evidence for structural dysphagia was limited, so the findings do not establish a definitive basis for routine implementation.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة الروتينية حاليًا، لكنها تدعم بحث NMES كعلاج مساعد مع swallowing rehabilitation، خصوصًا في neurogenic dysphagia.",
+      "practice_change_en": "These findings do not change routine practice today, but support considering NMES as an adjunct to swallowing rehabilitation, particularly for neurogenic dysphagia.",
+      "future_impact_ar": "قد تدعم دراسات RCT أكبر وموحدة البروتوكول تحديد المرضى والجرعة المثلى لـ NMES واستدامة الفائدة.",
+      "future_impact_en": "Larger RCTs using standardized protocols may clarify which patients benefit from NMES, the optimal dose, and the durability of benefit.",
+      "why_important_ar": "تقدم الدراسة تجميعًا واسعًا للأدلة على نتائج وظيفية مهمة، مع إبراز استمرار بعض الفوائد بعد انتهاء العلاج.",
+      "why_important_en": "The study synthesizes evidence across clinically relevant swallowing outcomes and highlights persistence of some benefits after treatment.",
+      "vs_previous_ar": "على خلاف الأدلة السابقة التي ركزت غالبًا على post-stroke dysphagia، تتناول هذه الدراسة أسبابًا متعددة وتقيّم oral intake وQoL والمتابعة، لكنها تؤكد استمرار عدم اليقين.",
+      "vs_previous_en": "Unlike evidence focused largely on post-stroke dysphagia, this analysis examines broader aetiologies, oral intake, QoL, and follow-up, while underscoring continued uncertainty.",
+      "stars": 4,
+      "stars_reason_ar": "هذه meta-analysis قوية التصميم وتضم 25 RCT ونتائج سريرية متعددة، لكن heterogeneity وcertainty المنخفضة إلى المتوسطة وعدم كفاية أدلة structural dysphagia تمنعان منحها تقييمًا أعلى أو تغيير الممارسة.",
+      "stars_reason_en": "This is a substantial meta-analysis of 25 RCTs with multiple clinical outcomes, but heterogeneity, low-to-moderate certainty, and limited evidence for structural dysphagia preclude a higher score or a practice-changing recommendation.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق المناقشة بسبب حجم الأدلة، وتعدد النتائج، واختلاف البروتوكولات، والتباين بين الدلالة الإحصائية واليقين الذي يسمح بتوصية سريرية.",
+      "jc_reason_en": "This merits discussion because of its evidence base, multiple outcomes, variable protocols, and the gap between pooled statistical benefits and certainty sufficient for clinical recommendations.",
+      "watch": true,
+      "watch_detail_ar": "تابع تطور NMES كجهاز مساعد في swallowing rehabilitation، مع الحاجة إلى بروتوكولات موحدة وتحديد الجرعة والفئات الأكثر استفادة.",
+      "watch_detail_en": "Track NMES as an adjunctive device in swallowing rehabilitation, particularly as protocols, dosing, and patient selection are refined.",
+      "watch_type": "device",
+      "research_gap_ar": "هناك حاجة إلى RCT أكبر ذات بروتوكولات NMES موحدة ومتابعة أطول، مع تمثيل أفضل لحالات structural dysphagia وقياس نتائج سريرية متسقة.",
+      "research_gap_en": "Larger RCTs with standardized NMES protocols, longer follow-up, better representation of structural dysphagia, and consistent clinical outcomes are needed.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نناقش اليوم meta-analysis حول فعالية neuromuscular electrical stimulation، أو NMES، لدى المصابين بـ oropharyngeal dysphagia. شملت الدراسة 25 RCT بإجمالي 1464 مشاركًا، وكان لدى 21 دراسة مرضى يعانون من neurogenic dysphagia، بينما كانت الأدلة على structural dysphagia محدودة.\n\nبعد العلاج، ارتبط NMES بتحسن كبير في global swallowing function وtotal transit time، وتحسن متوسط في oral intake وQoL، وتحسن صغير في airway safety. كما ظهرت فوائد مستمرة في airway safety وoral intake وQoL خلال متابعة امتدت من 8 إلى 24 أسبوعًا. وكانت التأثيرات عمومًا أكبر لدى مرضى neurogenic dysphagia، وعندما استُخدم NMES مع active swallowing rehabilitation بدلًا من استخدامه منفردًا. أشارت تحليلات بعض النتائج أيضًا إلى فائدة محتملة من التعرض التراكمي الأكبر، مثل خمسة أسابيع أو 15 جلسة على الأقل.\n\nلكن ينبغي تفسير النتائج بحذر. فقد كان هناك heterogeneity بين الدراسات، وتراوحت certainty of evidence من very low إلى moderate. كما اختلفت البروتوكولات والمقارنات، ولا تكفي هذه النتائج وحدها لوضع توصية روتينية حاسمة. لذلك، لا تغيّر الدراسة الممارسة اليوم، لكنها تدعم النظر في NMES كعلاج مساعد، خصوصًا في neurogenic dysphagia، مع rehabilitation نشطة.\n\nالخلاصة: هذه دراسة مهمة لتوجيه البحث والنقاش السريري، لا لإعلان NMES علاجًا قياسيًا لكل مريض. نحتاج إلى RCT أكبر ببروتوكولات موحدة، ومتابعة أطول، وتقييم أوضح للجرعة المثلى وللفائدة في structural dysphagia. ينبغي متابعة NMES كجهاز واعد، مع انتظار دليل أكثر يقينًا قبل تعميم استخدامه.",
+      "audio_script_en": "Today we are reviewing a meta-analysis of neuromuscular electrical stimulation, or NMES, for oropharyngeal dysphagia. It included 25 RCTs and 1,464 participants. Twenty-one trials enrolled people with neurogenic dysphagia, while evidence for structural dysphagia was limited.\n\nAt posttest, NMES was associated with large effects on global swallowing function and total transit time, moderate effects on oral intake and QoL, and a small effect on airway safety. Benefits for airway safety, oral intake, and QoL were also reported at follow-up between 8 and 24 weeks. Effects were generally larger in neurogenic dysphagia and when NMES was combined with active swallowing rehabilitation rather than used alone. For selected outcomes, greater cumulative exposure—such as at least five weeks or 15 sessions—was also associated with larger effects.\n\nThese results need cautious interpretation. Heterogeneity was substantial, and certainty of evidence ranged from very low to moderate. Protocols and comparators varied, and the findings do not justify a definitive recommendation for routine implementation. The study therefore does not change practice today, but supports considering NMES as an adjunct to active rehabilitation, particularly for neurogenic dysphagia.\n\nThe key message is that this is useful evidence for clinical discussion and future research, not proof that NMES should become standard treatment for every patient. Larger RCTs with standardized stimulation protocols, longer follow-up, clearer dose comparisons, and stronger representation of structural dysphagia are needed. NMES is a device worth tracking, but broader adoption should await more certain evidence.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد RCT والمشاركين الذين شملتهم meta-analysis؟",
+          "q_en": "How many RCTs and participants were included in the meta-analysis?",
+          "options_ar": [
+            "أ) 10 دراسات و500 مشارك",
+            "ب) 25 دراسة و1464 مشاركًا",
+            "ج) 40 دراسة و2000 مشارك",
+            "د) 21 دراسة و1464 مشاركًا"
+          ],
+          "options_en": [
+            "A) 10 trials and 500 participants",
+            "B) 25 trials and 1,464 participants",
+            "C) 40 trials and 2,000 participants",
+            "D) 21 trials and 1,464 participants"
+          ],
+          "answer": 1,
+          "explanation_ar": "شملت الدراسة 25 RCT بإجمالي 1464 مشاركًا؛ وكان 21 من هذه الدراسات قد ضم مرضى neurogenic dysphagia.",
+          "explanation_en": "The analysis included 25 RCTs and 1,464 participants; 21 of the trials enrolled people with neurogenic dysphagia."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن استخدام NMES في الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about NMES in current practice?",
+          "options_ar": [
+            "أ) يجب استخدامه روتينيًا لكل حالات dysphagia",
+            "ب) لا توجد أي فائدة محتملة له",
+            "ج) قد يكون علاجًا مساعدًا، لكن الأدلة لا تدعم توصية روتينية حاسمة",
+            "د) يقتصر استخدامه على structural dysphagia"
+          ],
+          "options_en": [
+            "A) It should be used routinely for all dysphagia",
+            "B) It has no potential benefit",
+            "C) It may be an adjunct, but evidence does not support a definitive routine recommendation",
+            "D) Its use should be limited to structural dysphagia"
+          ],
+          "answer": 2,
+          "explanation_ar": "أظهرت النتائج تحسنًا في عدة مخرجات، لكن heterogeneity وcertainty المنخفضة إلى المتوسطة لا تدعمان توصية روتينية حاسمة.",
+          "explanation_en": "Several outcomes improved, but heterogeneity and low-to-moderate certainty do not support a definitive recommendation for routine use."
+        },
+        {
+          "q_ar": "في أي سياق كانت آثار NMES عمومًا أكبر؟",
+          "q_en": "In which contexts were NMES effects generally larger?",
+          "options_ar": [
+            "أ) في structural dysphagia وعند استخدام NMES منفردًا",
+            "ب) في neurogenic dysphagia وعند دمجه مع active swallowing rehabilitation",
+            "ج) في جميع الحالات دون اختلاف",
+            "د) فقط بعد جلسة واحدة"
+          ],
+          "options_en": [
+            "A) In structural dysphagia and when NMES was used alone",
+            "B) In neurogenic dysphagia and when combined with active swallowing rehabilitation",
+            "C) Equally across all cases",
+            "D) Only after a single session"
+          ],
+          "answer": 1,
+          "explanation_ar": "أشارت moderator analyses إلى تأثيرات أكبر في neurogenic dysphagia وعند الجمع بين NMES وactive rehabilitation.",
+          "explanation_en": "Moderator analyses indicated larger effects in neurogenic dysphagia and when NMES was combined with active rehabilitation."
+        }
+      ]
+    },
+    {
+      "pmid": "43207291",
+      "title_ar": "Aroxybutynin/atomoxetine (AD109) for obstructive sleep apnea: pooled analysis of the phase 3 SynAIRgy and LunAIRo trials.",
+      "title_en": "Aroxybutynin/atomoxetine (AD109) for obstructive sleep apnea: pooled analysis of the phase 3 SynAIRgy and LunAIRo trials.",
+      "journal": "American journal of respiratory and critical care medicine",
+      "pub_date": "2026-Dec-18",
+      "doi": "10.1093/ajrccm/aamag651",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43207291/",
+      "pdf_url": "https://doi.org/10.1093/ajrccm/aamag651",
+      "study_design": "Pooled analysis of two phase 3 RCTs, n=1299",
+      "summary_ar": "حللت هذه الدراسة بيانات 1299 بالغًا لديهم mild-to-severe OSA، ممن لم يتحملوا أو رفضوا CPAP، ووزعتهم عشوائيًا لتلقي AD109 أو placebo في تجربتين من phase 3. يتكون AD109 من aroxybutynin 2.3 mg وatomoxetine 75 mg، ويستهدف الخلل العصبي العضلي المرتبط بانسداد upper airway أثناء النوم. عند week 26، كان فرق التغير في AHI بين AD109 وplacebo هو ‎-4.0 events/h (95% CI من ‎-5.6 إلى ‎-2.5؛ p<0.0001)، مع انخفاض مقدر في AHI بنسبة 39.3% مقابل 12.6%. حقق انخفاض AHI بنسبة 50% أو أكثر 30.2% من مجموعة AD109 مقابل 19.1% من مجموعة placebo، كما تحسنت hypoxic burden وODI، وانخفض fatigue لدى المشاركين الذين لديهم excessive daytime sleepiness عند baseline. كانت أبرز adverse events هي dry mouth وinsomnia وimpaired urinary outflow وnausea؛ وبلغ التوقف بسبب adverse events 25.0% مع AD109 مقابل 6.7% مع placebo. تشير النتائج إلى فاعلية دوائية محتملة لـ OSA، لكن حجم التحسن والتوقفات المرتفعة يستدعيان تقييمًا سريريًا إضافيًا قبل اعتبار العلاج خيارًا روتينيًا.",
+      "summary_en": "This pooled analysis included 1,299 adults with mild-to-severe OSA who were intolerant of or declined CPAP, randomized to AD109 or placebo in two phase 3 trials. AD109 combines aroxybutynin 2.3 mg and atomoxetine 75 mg to target sleep-related upper-airway neuromuscular dysfunction. At week 26, the between-group AHI change was -4.0 events/h (95% CI -5.6 to -2.5; p<0.0001), with model-estimated AHI reductions of 39.3% with AD109 and 12.6% with placebo. At least a 50% AHI reduction occurred in 30.2% versus 19.1%, respectively; hypoxic burden and ODI also improved. Fatigue decreased among participants with baseline excessive daytime sleepiness. Dry mouth, insomnia, impaired urinary outflow, and nausea were common adverse events, and adverse-event discontinuation was 25.0% with AD109 versus 6.7% with placebo.",
+      "practice_change_ar": "لا تغير النتائج الممارسة الحالية حتى الآن؛ ينبغي الاستمرار في خيارات OSA المعتمدة ومناقشة AD109 فقط في سياق توفره وموافقة الجهات التنظيمية.",
+      "practice_change_en": "These findings do not change current practice; continue established OSA treatments and consider AD109 only subject to availability and regulatory approval.",
+      "future_impact_ar": "إذا تأكدت الفاعلية والسلامة وحصل الدواء على الموافقة، فقد يضيف AD109 خيارًا دوائيًا للبالغين الذين لا يستخدمون CPAP.",
+      "future_impact_en": "If efficacy and safety are confirmed and the drug is approved, AD109 could add a pharmacologic option for adults who do not use CPAP.",
+      "why_important_ar": "تقدم الدراسة دليلًا من تجربتين كبيرتين من phase 3 على دواء يستهدف آلية neuromuscular في OSA، مع إظهار تحسن متواضع ومخاطر تحمل مهمة.",
+      "why_important_en": "The study provides large phase 3 evidence for a drug targeting neuromuscular dysfunction in OSA, while documenting modest benefit and meaningful tolerability concerns.",
+      "vs_previous_ar": "بخلاف العلاجات المعتادة التي تعتمد غالبًا على الأجهزة أو الإجراءات، يختبر هذا العمل علاجًا دوائيًا يستهدف upper-airway neuromuscular dysfunction، لكنه لا يثبت بعد تفوقًا سريريًا يغير التوصيات.",
+      "vs_previous_en": "Unlike established approaches that largely rely on devices or procedures, this study evaluates a drug targeting upper-airway neuromuscular dysfunction, but does not yet establish a practice-changing advantage.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل مجمع لتجربتين عشوائيتين من phase 3 مع 1299 مشاركًا يقدم دليلًا قويًا وابتكارًا دوائيًا مهمًا؛ خُفض التقييم لأن التحسن متوسط والتوقف بسبب adverse events مرتفع، ولا يغير النتائج الممارسة الحالية.",
+      "stars_reason_en": "A pooled analysis of two phase 3 RCTs involving 1,299 participants provides substantial evidence and evaluates a novel drug; the score is tempered by modest benefit, high adverse-event discontinuation, and no immediate practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق الدراسة النقاش بسبب حجم تجربتي phase 3، والآلية الدوائية الجديدة، والتوازن بين تحسن AHI ومعدل التوقف المرتفع بسبب adverse events.",
+      "jc_reason_en": "This merits journal club discussion because of the large phase 3 trials, novel pharmacologic mechanism, and the balance between AHI improvement and high adverse-event discontinuation.",
+      "watch": true,
+      "watch_detail_ar": "ينبغي متابعة AD109 بوصفه علاجًا دوائيًا ناشئًا لـ OSA، مع التركيز على الموافقة التنظيمية، والتحمل، ونتائج الاستخدام طويل الأمد.",
+      "watch_detail_en": "Track AD109 as an emerging pharmacologic treatment for OSA, especially for regulatory approval, tolerability, and long-term outcomes.",
+      "watch_type": "drug",
+      "research_gap_ar": "تلزم بيانات إضافية عن السلامة والفاعلية على المدى الطويل، ونتائج ذات أهمية للمريض، والفئات الأكثر استفادة، ومقارنة AD109 بالعلاجات المعتمدة.",
+      "research_gap_en": "Further evidence is needed on long-term safety and efficacy, patient-important outcomes, which subgroups benefit most, and comparisons with established treatments.",
+      "subspecialty": "sleep",
+      "audio_script_ar": "نراجع اليوم تحليلًا مجمعًا لتجربتي SynAIRgy وLunAIRo من phase 3 حول AD109 لعلاج obstructive sleep apnea، أو OSA. شملت الدراستان 1299 بالغًا لديهم OSA بدرجات mild إلى severe، وكانوا غير قادرين على تحمل CPAP أو رفضوه. وُزع المشاركون عشوائيًا لتلقي AD109 أو placebo. يتكون AD109 من aroxybutynin بجرعة 2.3 mg وatomoxetine بجرعة 75 mg، ويستهدف الخلل العصبي العضلي الذي يساهم في انسداد upper airway أثناء النوم.\n\nكانت النتيجة الأساسية التغير في AHI عند week 26. بلغ فرق العلاج بين AD109 وplacebo ناقص 4.0 events per hour، مع 95% confidence interval من ناقص 5.6 إلى ناقص 2.5، وp-value أقل من 0.0001. وقدر النموذج انخفاض AHI بنسبة 39.3% مع AD109 مقابل 12.6% مع placebo. وحقق انخفاض AHI بنسبة 50% أو أكثر 30.2% من المشاركين الذين تلقوا AD109 مقابل 19.1% مع placebo. كما تحسنت hypoxic burden وODI، وانخفض fatigue لدى المشاركين الذين كان لديهم excessive daytime sleepiness عند baseline.\n\nلكن التحسن يجب أن يُوازن مع التحمل: كانت adverse events الأشيع dry mouth وinsomnia وimpaired urinary outflow وnausea، وبلغ التوقف عن العلاج بسبب adverse events 25% مع AD109 مقابل 6.7% مع placebo. لم تُذكر serious treatment-related adverse events في الملخص، لكن معدل التوقف مهم عند تفسير المنفعة العملية.\n\nالخلاصة أن هذا دليل عشوائي كبير على نهج دوائي جديد يستهدف neuromuscular dysfunction، لكنه لا يغير الممارسة الحالية. ما زالت هناك حاجة إلى الموافقة التنظيمية، ومعلومات أطول أمدًا عن السلامة والفاعلية، ومعرفة من هم المرضى الأكثر استفادة ومقارنة الدواء بالعلاجات القائمة. لذلك تُصنف الدراسة على أنها مهمة للمتابعة والنقاش، لا كتوصية فورية لاستبدال CPAP أو خيارات العلاج المعتمدة.",
+      "audio_script_en": "Today we review the pooled analysis of the phase 3 SynAIRgy and LunAIRo trials evaluating AD109 for obstructive sleep apnea, or OSA. The trials randomized 1,299 adults with mild-to-severe OSA who were intolerant of or declined CPAP to AD109 or placebo. AD109 combines aroxybutynin 2.3 milligrams and atomoxetine 75 milligrams, targeting the neuromuscular dysfunction that contributes to upper-airway obstruction during sleep.\n\nThe primary endpoint was change in AHI at week 26. The treatment difference versus placebo was minus 4.0 events per hour, with a 95% confidence interval from minus 5.6 to minus 2.5 and a p-value below 0.0001. Model-estimated AHI reductions were 39.3% with AD109 and 12.6% with placebo. At least a 50% AHI reduction occurred in 30.2% of AD109 participants compared with 19.1% of placebo participants. Hypoxic burden and ODI also improved, and fatigue decreased among participants with excessive daytime sleepiness at baseline.\n\nThe benefit needs to be considered alongside tolerability. Common adverse events included dry mouth, insomnia, impaired urinary outflow, and nausea. Discontinuation because of adverse events was 25% with AD109 versus 6.7% with placebo. Although the abstract reports no serious treatment-related adverse events, this discontinuation difference is clinically relevant.\n\nOverall, these large randomized trials provide evidence for a novel pharmacologic approach targeting neuromuscular dysfunction, but they do not change clinical practice today. Regulatory status, longer-term safety and efficacy, identification of the patients most likely to benefit, and comparisons with established treatments remain important questions. This is a worthwhile study to discuss and watch, rather than a reason to replace CPAP or other established OSA treatments now.",
+      "mcq": [
+        {
+          "q_ar": "ما التركيب الدوائي لـ AD109 المذكور في الدراسة؟",
+          "q_en": "What is the drug combination in AD109 evaluated in the study?",
+          "options_ar": [
+            "أ) aroxybutynin 2.3 mg وatomoxetine 75 mg",
+            "ب) atomoxetine 2.3 mg وaroxybutynin 75 mg",
+            "ج) atomoxetine وحده بجرعة 75 mg",
+            "د) aroxybutynin وحده بجرعة 2.3 mg"
+          ],
+          "options_en": [
+            "A) Aroxybutynin 2.3 mg and atomoxetine 75 mg",
+            "B) Atomoxetine 2.3 mg and aroxybutynin 75 mg",
+            "C) Atomoxetine alone at 75 mg",
+            "D) Aroxybutynin alone at 2.3 mg"
+          ],
+          "answer": 0,
+          "explanation_ar": "يتكون AD109 من aroxybutynin 2.3 mg وatomoxetine 75 mg.",
+          "explanation_en": "AD109 combines aroxybutynin 2.3 mg with atomoxetine 75 mg."
+        },
+        {
+          "q_ar": "ما فرق التغير في AHI بين AD109 وplacebo عند week 26؟",
+          "q_en": "What was the between-group difference in AHI change at week 26?",
+          "options_ar": [
+            "أ) ‎-4.0 events/h لصالح AD109",
+            "ب) ‎+4.0 events/h لصالح placebo",
+            "ج) ‎-12.6 events/h لصالح AD109",
+            "د) لم يختلف AHI بين المجموعتين"
+          ],
+          "options_en": [
+            "A) -4.0 events/h in favor of AD109",
+            "B) +4.0 events/h in favor of placebo",
+            "C) -12.6 events/h in favor of AD109",
+            "D) AHI did not differ between groups"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان فرق العلاج في تغير AHI هو ‎-4.0 events/h، مع 95% CI من ‎-5.6 إلى ‎-2.5.",
+          "explanation_en": "The treatment difference in AHI change was -4.0 events/h, with a 95% CI of -5.6 to -2.5."
+        },
+        {
+          "q_ar": "أي عبارة تصف التوقف بسبب adverse events بصورة صحيحة؟",
+          "q_en": "Which statement correctly describes discontinuation due to adverse events?",
+          "options_ar": [
+            "أ) 25.0% مع AD109 مقابل 6.7% مع placebo",
+            "ب) 6.7% مع AD109 مقابل 25.0% مع placebo",
+            "ج) 19.1% مع AD109 مقابل 30.2% مع placebo",
+            "د) لم يحدث توقف بسبب adverse events"
+          ],
+          "options_en": [
+            "A) 25.0% with AD109 versus 6.7% with placebo",
+            "B) 6.7% with AD109 versus 25.0% with placebo",
+            "C) 19.1% with AD109 versus 30.2% with placebo",
+            "D) There were no discontinuations due to adverse events"
+          ],
+          "answer": 0,
+          "explanation_ar": "بلغت نسبة التوقف بسبب adverse events 25.0% في مجموعة AD109 و6.7% في مجموعة placebo، وهو عامل مهم عند تقدير التحمل.",
+          "explanation_en": "Discontinuation due to adverse events was 25.0% with AD109 and 6.7% with placebo, an important tolerability consideration."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026121901",
+      "title_ar": "تعاون بين ميدترونيك وكارل ستورز لتقديم حلول جراحية متكاملة في الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-19",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز تعاوناً يركز على حلول جراحية متكاملة في تخصص الأنف والأذن والحنجرة. ولا يوضح العنوان المنتجات أو التقنيات التي سيجري دمجها، أو ما إذا كان التعاون يشمل التطوير المشترك أو التسويق أو التوزيع. ولم ترد في المادة المقدمة تفاصيل عن الشروط المالية أو موعد الإطلاق أو التوافر. كما لم يُذكر صدور قرار تنظيمي أو تغيير في الإرشادات السريرية.",
+      "summary_en": "Medtronic and Karl Storz have announced a collaboration focused on integrated surgical solutions for ear, nose, and throat care. The headline does not specify which products or technologies will be integrated, or whether the collaboration includes joint development, marketing, or distribution. Financial terms, a launch timeline, and details about availability were not provided in the supplied item. No regulatory decision or change to clinical guidance was reported.",
+      "practice_change_ar": "ينبغي لجراحي الأنف والأذن والحنجرة انتظار مزيد من التفاصيل حول المنتجات ودمجها في سير العمل قبل التفكير في تغيير تجهيزاتهم أو ممارساتهم الحالية.",
+      "practice_change_en": "ENT surgeons should look for further details on the products and workflow integration before considering any change to their current equipment or practice.",
+      "future_impact_ar": "قد يشير هذا التعاون إلى استمرار اهتمام القطاع بمنصات جراحية مترابطة في تخصص الأنف والأذن والحنجرة، وستتوقف أهميته على المنتجات والأدلة والتوافر التي ستُعلن لاحقاً.",
+      "future_impact_en": "The collaboration may signal continued industry interest in connected ENT surgical platforms, with its significance depending on the products, evidence, and availability that follow.",
+      "why_important_ar": "قد تؤثر الأنظمة المتكاملة في سير العمل داخل غرف العمليات واختيار المعدات، لكن لا يمكن تقييم أثرها السريري من دون تفاصيل عن التقنيات المعنية.",
+      "why_important_en": "Integrated systems could affect operating-room workflows and equipment choices, but the clinical impact cannot be assessed without specifics on the technologies involved.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "خبر تجاري قد يهم قرارات شراء المعدات، لكن التفاصيل والأثر السريري غير واضحين حتى الآن.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم سوق تقنيات الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز التعاون على حلول جراحية متكاملة. لكن المعلومات المتاحة حالياً محدودة: لم يُكشف عن التقنيات أو المنتجات التي ستُدمج، ولا عن موعد الإطلاق أو شروط التعاون. لذلك لا يمكن بعد تحديد ما إذا كان هذا التعاون سيغيّر تجهيز غرف العمليات أو سير العمل الجراحي. بالنسبة للأطباء، من الأفضل انتظار تفاصيل المنتجات وبيانات الأداء والتوافر قبل اتخاذ قرارات شراء أو تعديل الممارسة. وقد يكون للخبر أهمية أكبر إذا تبعه طرح حلول محددة مدعومة بأدلة توضح أثرها على الكفاءة أو النتائج السريرية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121902",
+      "title_ar": "شركات رائدة في مجال الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Drive Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-19",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider مقالاً يسلط الضوء على شركات رائدة في قطاع الأنف والأذن والحنجرة ودورها في ابتكار التكنولوجيا الطبية. ولا يحدد الخبر المتاح أسماء شركات بعينها أو منتجات أو صفقات أو قرارات تنظيمية. كما لا يتضمن نتائج سريرية أو تفاصيل تتيح تقييم الادعاءات. ولا يصف تطوراً تجارياً أو تنظيمياً فورياً.",
+      "summary_en": "SNS Insider published an article highlighting leading companies in the ear, nose and throat (ENT) sector and their role in medical technology innovation. The news item provided here does not identify specific companies, products, transactions, or regulatory decisions. It also contains no reported clinical findings or details that would allow the claims to be assessed. No immediate business or regulatory development is described.",
+      "practice_change_ar": "لا يقدم العنوان وحده أدلة أو إرشادات جديدة تستدعي تغيير الممارسة السريرية الحالية لجراحي الأنف والأذن والحنجرة.",
+      "practice_change_en": "The headline alone provides no new evidence or guidance that should change ENT surgeons’ current clinical practice.",
+      "future_impact_ar": "قد يفضي الابتكار في هذا القطاع إلى أدوات جديدة بمرور الوقت، لكن تبعات ذلك ستعتمد على التقنيات المحددة والأدلة الداعمة لها.",
+      "future_impact_en": "The sector’s innovation may bring new tools over time, but any implications will depend on the specific technologies and supporting evidence.",
+      "why_important_ar": "قد يؤثر تطوير التكنولوجيا مستقبلاً في تشخيص أمراض الأنف والأذن والحنجرة وعلاجها، لكن هذا الخبر لا يقدم معلومات سريرية محددة لتوجيه القرارات.",
+      "why_important_en": "Technology development may eventually affect ENT diagnostics and treatment, but this item offers no specific clinical information to guide decisions.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة لأن الخبر لا يذكر شركات أو تقنيات أو نتائج سريرية محددة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول عنوان نشرته منصة SNS Insider دور الشركات الرائدة في مجال الأنف والأذن والحنجرة في دفع الابتكار في التكنولوجيا الطبية. لكن المعلومات المتاحة هنا تقتصر على العنوان، ولا تسمي الشركات أو الأجهزة أو التقنيات المقصودة. كذلك لا يورد الخبر تفاصيل عن صفقات استحواذ، أو تحركات أسهم، أو موافقات من إدارة الغذاء والدواء، ولا يعرض نتائج سريرية. لذلك لا توجد حالياً توصية جديدة يمكن أن تغيّر طريقة عمل جراحي الأنف والأذن والحنجرة. قد يكون الابتكار مهماً للقطاع على المدى الطويل، لكن تقييم أثره يتطلب معرفة المنتجات المحددة ومدى ثبوت فعاليتها وسلامتها. الخلاصة: الخبر عام، ولا يقدم في صيغته المتاحة معلومات عملية كافية للأطباء أو لتوجيه قرارات الممارسة.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026121903",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها ونموها حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-19",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت Fortune Business Insights تقريراً عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها وتوقعات نموها حتى عام 2034. ولا يتضمن الخبر المقدم تقديرات للسوق أو معدلات نمو أو تفاصيل عن فئات المنتجات أو نتائج أخرى للتقرير. كما لا يذكر استحواذاً محدداً أو قراراً تنظيمياً أو إعلاناً من شركة.",
+      "summary_en": "Fortune Business Insights has published a report on the size, share and projected growth of the ENT devices market through 2034. The supplied news item does not include market estimates, growth rates, product segments or other report findings. It also does not describe a specific acquisition, regulatory decision or company announcement.",
+      "practice_change_ar": "لا يشير العنوان وحده إلى أي تغيير فوري في الممارسة السريرية أو توافر الأجهزة أو قرارات الشراء.",
+      "practice_change_en": "The headline alone does not indicate any immediate change to clinical practice, device availability or purchasing decisions.",
+      "future_impact_ar": "قد يساعد التقرير في وضع تصور لتوقعات قطاع أجهزة الأنف والأذن والحنجرة، لكن لا يمكن تقييم دلالاته دون الاطلاع على النتائج والمنهجية.",
+      "future_impact_en": "The report may help frame expectations for the ENT device sector, but its implications cannot be assessed without the underlying findings and methodology.",
+      "why_important_ar": "قد توفر توقعات السوق سياقاً تجارياً، لكن الخبر لا يقدم أدلة أو أرقاماً محددة ذات صلة بالقرارات السريرية.",
+      "why_important_en": "Market forecasts may offer commercial context, but the item provides no specific evidence or figures relevant to clinical decision-making.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "أهمية سريرية مباشرة محدودة؛ فالخبر لا يعرض نتائج أو أرقاماً أو تغييرات تنظيمية.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "نشرت مؤسسة Fortune Business Insights تقريراً عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها وتوقعات نموها حتى عام 2034. لكن الخبر المتاح لا يورد أرقاماً عن حجم السوق أو معدل النمو، ولا يوضح الأجهزة أو المناطق التي يتناولها التقرير. كذلك لا يتضمن إعلاناً عن استحواذ أو قراراً من إدارة الغذاء والدواء أو تغييراً مباشراً في توافر الأجهزة. لذلك، لا يمكن استخلاص أثر فوري على قرارات العلاج أو الممارسة اليومية لأطباء الأنف والأذن والحنجرة من العنوان وحده. وقد يكون التقرير مفيداً لفهم الاتجاهات التجارية للقطاع، لكن تقييم أهميته يتطلب الاطلاع على تفاصيل النتائج ومصادر البيانات والمنهجية المستخدمة.",
+      "mcq": []
+    }
+  ]
+}
