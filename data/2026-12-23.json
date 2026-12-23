@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:52:58Z",
+  "articles": [
+    {
+      "pmid": "43063986",
+      "title_ar": "Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis.",
+      "title_en": "Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1055/a-3010-5633",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43063986/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis; 41 studies, 243,454 patients",
+      "summary_ar": "أجرى الباحثون systematic review وmeta-analysis لتقييم أثر antibiotic prophylaxis على surgical site infection (SSI) في جراحات facial plastic surgery. شمل التحليل 41 دراسة و243,454 مريضًا، مع تقييم خطر التحيز واليقين باستخدام RoB 2 وROBINS-I وGRADE. ارتبطت جرعة واحدة perioperative بانخفاض SSI مقارنة بعدم إعطاء antibiotic (OR 0.47، 95% CI 0.25–0.86)، كما انخفض SSI مع أي prophylaxis (OR 0.55، 95% CI 0.33–0.93). لم تُظهر الأنظمة extended-course فائدة إضافية مقارنة بجرعة واحدة (OR 0.92، 95% CI 0.63–1.34؛ I²=0%). ولم تختلف التأثيرات بشكل ملحوظ بحسب نوع الإجراء. تدعم النتائج جرعة perioperative واحدة كخيار افتراضي يوازن الوقاية مع antibiotic stewardship.",
+      "summary_en": "This systematic review and meta-analysis evaluated antibiotic prophylaxis for surgical site infection (SSI) across facial plastic surgery procedures.\nIt included 41 studies and 243,454 patients, assessing risk of bias and certainty with RoB 2, ROBINS-I, and GRADE.\nA single perioperative dose reduced SSI versus no antibiotic (OR 0.47, 95% CI 0.25–0.86).\nAny prophylaxis also reduced SSI versus none (OR 0.55, 95% CI 0.33–0.93).\nExtended-course regimens offered no added benefit over a single dose (OR 0.92, 95% CI 0.63–1.34; I²=0%).\nEffects did not differ significantly by procedure type, supporting a single perioperative dose as the stewardship-preferred default.",
+      "practice_change_ar": "استخدم جرعة واحدة من antibiotic perioperative كخيار افتراضي للوقاية في facial plastic surgery بدلًا من extended-course regimen، ما لم توجد ظروف سريرية تبرر خلاف ذلك.",
+      "practice_change_en": "Use a single perioperative antibiotic dose as the default prophylaxis in facial plastic surgery rather than an extended-course regimen, unless specific clinical circumstances warrant otherwise.",
+      "future_impact_ar": "قد تساعد هذه النتائج على توحيد بروتوكولات prophylaxis وتقليل التعرض غير الضروري لـantibiotics، مع الحاجة إلى دراسات تحدد أثرها بحسب الإجراء ومخاطر المريض.",
+      "future_impact_en": "These findings may help standardize prophylaxis protocols and reduce unnecessary antibiotic exposure, while further studies clarify effects by procedure and patient risk.",
+      "why_important_ar": "تجمع الدراسة قاعدة كبيرة من الأدلة لتوضح أن جرعة واحدة تقلل SSI وأن إطالة العلاج لا تقدم فائدة إضافية ظاهرة.",
+      "why_important_en": "This large evidence synthesis indicates that a single dose reduces SSI and that extending the regimen provides no apparent additional benefit.",
+      "vs_previous_ar": "بدلًا من توصيات متباينة بين الإجراءات، يقدم هذا التحليل نظرة شاملة تدعم جرعة واحدة وتجد عدم وجود فائدة إضافية للأنظمة الممتدة.",
+      "vs_previous_en": "Rather than relying on variable procedure-specific practices, this review provides a broad synthesis supporting one dose and finding no added benefit from extended regimens.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review وmeta-analysis كبيرة سريريًا، وتقدم نتيجة قابلة للتطبيق تدعم جرعة واحدة وتحد من الاستخدام غير الضروري؛ لم تحصل على 5 نجوم لعدم ظهور تفاصيل اليقين حسب النتائج ولأن المجلة ليست ضمن قائمة المجلات الأعلى تصنيفًا المحددة.",
+      "stars_reason_en": "This large, clinically relevant systematic review and meta-analysis supports an actionable single-dose approach and limits unnecessary antibiotic use; it does not receive five stars because outcome-specific certainty details are not provided and the journal is not among the specified top-tier titles.",
+      "confidence": "🟢",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق الدراسة النقاش بسبب حجم الأدلة الكبير، واختلاف الممارسات الحالي، وأثر نتائجها المحتمل على antibiotic stewardship.",
+      "jc_reason_en": "The review merits discussion because of its large evidence base, current practice variation, and potential implications for antibiotic stewardship.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات prospective عالية الجودة تحدد أثر prophylaxis بحسب نوع الإجراء ومخاطر المريض، وتقيس الأضرار ومقاومة antibiotics.",
+      "research_gap_en": "High-quality prospective studies should clarify prophylaxis effects by procedure and patient risk while measuring antibiotic harms and resistance.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis، وهي مراجعة منهجية وتحليل تلوي شمل 41 دراسة و243,454 مريضًا. هدفت الدراسة إلى تقييم ما إذا كانت antibiotics الوقائية تقلل surgical site infection، وإلى مقارنة جرعة perioperative واحدة بالأنظمة الممتدة. استخدم الباحثون نماذج random-effects، وقيّموا خطر التحيز بأدوات RoB 2 وROBINS-I، كما استخدموا GRADE لتقييم يقين الأدلة.\n\nالنتيجة الأبرز أن جرعة واحدة perioperative ارتبطت بانخفاض SSI مقارنة بعدم إعطاء antibiotic: كان OR يساوي 0.47، مع 95% confidence interval من 0.25 إلى 0.86. وعند تقييم أي prophylaxis مقارنة بعدمها، كان OR يساوي 0.55، مع 95% confidence interval من 0.33 إلى 0.93. في المقابل، لم تظهر الأنظمة الممتدة فائدة إضافية على جرعة واحدة؛ إذ بلغ OR 0.92، مع 95% confidence interval من 0.63 إلى 1.34، وكان I² يساوي صفرًا. كما لم يجد التحليل اختلافًا ذا دلالة في التأثير بحسب نوع الإجراء.\n\nالأثر العملي هو دعم جرعة واحدة perioperative كخيار افتراضي في facial plastic surgery، مع تجنب وصف extended-course antibiotics روتينيًا ما لم توجد مبررات سريرية خاصة. وهذا يتماشى مع antibiotic stewardship، إذ يحد من التعرض غير الضروري دون التخلي عن الوقاية من SSI. من نقاط القوة حجم العينة الكبير وشمول أنواع متعددة من الإجراءات. لكن ينبغي تذكر أن التحليل يجمع دراسات مختلفة، وأن الملخص لا يقدم تفاصيل كافية عن يقين الدليل لكل نتيجة أو عن موازنة المنافع بالأضرار ومقاومة antibiotics.\n\nتستحق الدراسة النقاش في journal club لأنها تتناول تفاوتًا شائعًا في الممارسة وتقدم خلاصة عملية. والخطوة البحثية التالية هي إجراء دراسات prospective عالية الجودة تحدد ما إذا كانت فئات محددة من المرضى أو إجراءات بعينها تحتاج إلى نهج مختلف، مع قياس SSI والآثار الضارة ومقاومة antibiotics.",
+      "audio_script_en": "Today we are reviewing “Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis.” This systematic review and meta-analysis included 41 studies and 243,454 patients. It evaluated whether antibiotic prophylaxis reduces surgical site infection, or SSI, and whether extended regimens offer an advantage over a single perioperative dose. The authors pooled odds ratios using random-effects models and assessed bias with RoB 2 and ROBINS-I, with certainty evaluated using GRADE.\n\nThe main finding was that a single perioperative dose was associated with fewer SSIs than no antibiotic: the odds ratio was 0.47, with a 95% confidence interval of 0.25 to 0.86. Any prophylaxis also reduced SSI compared with none, with an odds ratio of 0.55 and a 95% confidence interval of 0.33 to 0.93. In contrast, extended-course regimens did not improve outcomes over a single dose. The odds ratio was 0.92, with a 95% confidence interval of 0.63 to 1.34, and I-squared was zero percent. The reported effects did not differ significantly across procedure types.\n\nFor clinical practice, the results support a single perioperative dose as the default approach in facial plastic surgery, rather than routinely prescribing an extended course, unless specific clinical circumstances justify it. This approach aligns with antibiotic stewardship by avoiding unnecessary exposure while maintaining prophylaxis against SSI. Strengths include the very large patient population and the breadth of procedures considered. However, the abstract does not provide outcome-specific GRADE certainty or detailed information about antibiotic harms and resistance, and the pooled studies may differ in their populations and methods.\n\nThis article is well suited for journal club because it addresses substantial variation in practice and offers a clear, actionable conclusion. Future prospective research should determine whether selected procedures or higher-risk patients require a different strategy and should measure both infection outcomes and potential harms, including antibiotic resistance.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة الرئيسية لمقارنة جرعة perioperative واحدة بعدم إعطاء antibiotic؟",
+          "q_en": "What was the main finding when a single perioperative dose was compared with no antibiotic?",
+          "options_ar": [
+            "أ) زادت SSI بشكل ملحوظ",
+            "ب) انخفضت SSI؛ OR 0.47",
+            "ج) لم يتغير خطر SSI مطلقًا",
+            "د) لم تُقيّم SSI"
+          ],
+          "options_en": [
+            "A) SSI increased significantly",
+            "B) SSI decreased; OR 0.47",
+            "C) SSI risk did not change at all",
+            "D) SSI was not evaluated"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبطت جرعة واحدة perioperative بانخفاض SSI مقارنة بعدم إعطاء antibiotic، وكان OR يساوي 0.47.",
+          "explanation_en": "A single perioperative dose was associated with lower SSI than no antibiotic, with an OR of 0.47."
+        },
+        {
+          "q_ar": "ماذا أظهر التحليل عن extended-course regimens مقارنة بجرعة واحدة؟",
+          "q_en": "What did the analysis show about extended-course regimens compared with a single dose?",
+          "options_ar": [
+            "أ) فائدة إضافية مؤكدة",
+            "ب) زيادة مؤكدة في SSI",
+            "ج) لا فائدة إضافية ظاهرة",
+            "د) تفوق في جميع أنواع الإجراءات"
+          ],
+          "options_en": [
+            "A) A definite additional benefit",
+            "B) A definite increase in SSI",
+            "C) No apparent additional benefit",
+            "D) Superiority across all procedure types"
+          ],
+          "answer": 2,
+          "explanation_ar": "لم تُظهر الأنظمة الممتدة فائدة إضافية مقارنة بجرعة واحدة؛ وكان OR 0.92 و95% CI 0.63–1.34.",
+          "explanation_en": "Extended regimens showed no added benefit over one dose; the OR was 0.92 with a 95% CI of 0.63–1.34."
+        },
+        {
+          "q_ar": "ما النهج الافتراضي الذي تدعمه الدراسة في antibiotic prophylaxis؟",
+          "q_en": "What default approach to antibiotic prophylaxis does the study support?",
+          "options_ar": [
+            "أ) عدم استخدام prophylaxis في أي إجراء",
+            "ب) extended-course regimen لكل المرضى",
+            "ج) جرعة واحدة perioperative",
+            "د) اختيار regimen عشوائيًا بحسب نوع المجلة"
+          ],
+          "options_en": [
+            "A) No prophylaxis for any procedure",
+            "B) An extended-course regimen for every patient",
+            "C) A single perioperative dose",
+            "D) Select a regimen randomly based on the journal"
+          ],
+          "answer": 2,
+          "explanation_ar": "تدعم النتائج جرعة perioperative واحدة كخيار افتراضي يراعي الوقاية وantibiotic stewardship.",
+          "explanation_en": "The findings support one perioperative dose as a default that balances prophylaxis with antibiotic stewardship."
+        }
+      ]
+    },
+    {
+      "pmid": "43228192",
+      "title_ar": "Tissue MZB1 marks a Type 2-associated neutrophilic-remodeling phenotype in chronic rhinosinusitis with nasal polyps.",
+      "title_en": "Tissue MZB1 marks a Type 2-associated neutrophilic-remodeling phenotype in chronic rhinosinusitis with nasal polyps.",
+      "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1016/j.anai.2026.12.013",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43228192/",
+      "pdf_url": null,
+      "study_design": "Translational tissue and cellular study with clinical outcome evaluation",
+      "summary_ar": "بحثت الدراسة دور MZB1 في أنسجة CRSwNP باستخدام bulk وsingle-cell RNA sequencing، وتحليل مكاني، وتجارب على primary fibroblasts، وربطت النتائج بالمخرجات السريرية. كان MZB1 مرتفعًا في أنسجة Type 2 CRSwNP وارتبط بتواقيع neutrophil والـ remodeling، وكان هذا الارتباط خاصًا بسياق Type 2. تمركز MZB1 أساسًا في plasma cells ذات حالة secretory وER-stress، ولم تُتوقع منها إفراز chemokines الجاذبة للـ neutrophils مباشرة. بدلًا من ذلك، أشارت تحليلات التواصل إلى تنشيط برامج inflammatory-remodeling في fibroblasts، وأظهرت التجارب أن recombinant MZB1 ينشّط هذه المسارات في primary fibroblasts. أظهر التحليل المكاني تواجدًا إقليميًا مشتركًا لخلايا MZB1-positive والتهاب مرتبط بـ neutrophil elastase. ارتبط ارتفاع MZB1 بشدة CRSwNP وبزيادة خطر postoperative recurrence، لكن الدراسة لا تثبت وحدها أن MZB1 يسبب النكس أو تحدد علاجًا سريريًا جديدًا.",
+      "summary_en": "This translational study investigated tissue MZB1 in CRSwNP using bulk and single-cell RNA sequencing, spatial analyses, fibroblast assays, and clinical outcome evaluation.\nMZB1 was elevated in Type 2 CRSwNP and correlated with neutrophil and remodeling signatures, specifically in the Type 2 context.\nSingle-cell analysis localized MZB1 primarily to plasma cells with secretory and ER-stress features, rather than identifying them as direct sources of neutrophil chemoattractants.\nCell-communication analyses and recombinant MZB1 experiments implicated fibroblasts in inflammatory and matrix-remodeling responses.\nSpatial analysis showed regional co-enrichment of MZB1-positive cells and neutrophil elastase-associated inflammation.\nHigher tissue MZB1 independently predicted severe disease and greater postoperative recurrence risk, but causality and clinical utility require further validation.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة اليوم؛ فلا ينبغي استخدام tissue MZB1 حاليًا لتوجيه العلاج أو تقدير النكس خارج سياق البحث.",
+      "practice_change_en": "These findings do not change practice today; tissue MZB1 should not yet guide treatment or recurrence assessment outside research.",
+      "future_impact_ar": "قد يساعد التحقق المستقبلي من MZB1 في تطوير biomarker لتحديد CRSwNP الأشد أو الأكثر عرضة للنكس، وربما أهدافًا علاجية لمحور plasma cell-fibroblast.",
+      "future_impact_en": "Future validation could establish MZB1 as a biomarker for severe or recurrent CRSwNP and identify therapeutic targets in the plasma cell–fibroblast axis.",
+      "why_important_ar": "تقدم الدراسة تفسيرًا محتملًا لوجود neutrophilic inflammation وremodeling ضمن نمط Type 2 من CRSwNP، وتربط هذا المحور بنتائج ما بعد الجراحة.",
+      "why_important_en": "The study proposes a mechanism linking neutrophilic inflammation and remodeling to Type 2 CRSwNP and relates the tissue signature to postoperative outcomes.",
+      "vs_previous_ar": "بدل النظر إلى MZB1 كعلامة مرتبطة أساسًا بـ plasma cells وlocal immunoglobulin production، تقترح الدراسة ارتباطه بمحور تواصل بين plasma cells وfibroblasts.",
+      "vs_previous_en": "Rather than viewing MZB1 only as a plasma-cell marker associated with local immunoglobulin production, the study proposes a plasma cell–fibroblast remodeling axis.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة translational تجمع تحليلات أنسجة وخلايا وتجارب مخبرية وتقييمًا سريريًا، وتقدم آلية وbiomarker محتملين، لكن تفاصيل حجم العينة والتحقق الخارجي غير متاحة في الملخص ولا تثبت النتائج فائدة سريرية مباشرة.",
+      "stars_reason_en": "This translational study combines tissue and cellular analyses, laboratory assays, and clinical outcome evaluation, offering a plausible mechanism and candidate biomarker; however, sample-size and external-validation details are absent from the abstract, and direct clinical utility is unproven.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق المناقشة لأنها تقترح محورًا جديدًا بين plasma cells وfibroblasts وتربط biomarker نسيجيًا بخطر postoperative recurrence، مع ضرورة نقد قوة الاستدلال والجدوى السريرية.",
+      "jc_reason_en": "It merits discussion for proposing a plasma cell–fibroblast axis and linking a tissue biomarker to postoperative recurrence, while inviting scrutiny of the evidence and clinical utility.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية مستقلة ذات عينات أكبر لتأكيد القيمة التنبؤية لـ MZB1، وتحديد ما إذا كان تعديل هذا المحور يخفف neutrophilic inflammation أو postoperative recurrence.",
+      "research_gap_en": "Larger independent prospective cohorts should validate MZB1's predictive value and test whether modifying this axis reduces neutrophilic inflammation or postoperative recurrence.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "في هذا الملخص من ORL Daily، نراجع دراسة عن MZB1 في chronic rhinosinusitis with nasal polyps، أو CRSwNP. السؤال الأساسي هو ما إذا كان MZB1 مجرد علامة على plasma cells وإنتاج immunoglobulin المحلي، أم أنه يرتبط أيضًا بنمط التهاب وإعادة تشكيل نسيجي قد تكون له أهمية سريرية.\n\nاستخدم الباحثون bulk وsingle-cell RNA sequencing، وتحليلات مكانية وتواصل خلوي، إضافة إلى تجارب على primary fibroblasts وتقييم للمخرجات السريرية. وجدوا أن MZB1 مرتفع في أنسجة Type 2 CRSwNP، وأنه يرتبط بتواقيع neutrophil وremodeling؛ وكان ارتباطه بالـ neutrophils ظاهرًا في سياق Type 2 تحديدًا. حدد تحليل الخلايا مصدر MZB1 بصورة رئيسية في plasma cells ذات خصائص secretory وER-stress.\n\nتقترح الدراسة أن هذه الخلايا لا تجذب neutrophils مباشرة بإفراز ELR-positive CXC chemokines، بل قد تؤثر في fibroblasts وتدفع برامج inflammatory-remodeling. وتدعم ذلك تجارب أظهرت أن recombinant MZB1 ينشّط مسارات chemokine وإعادة تشكيل المصفوفة في primary fibroblasts. كما أظهر التحليل المكاني تقارب مناطق MZB1-positive cells مع الالتهاب المرتبط بـ neutrophil elastase.\n\nسريريًا، ارتبط ارتفاع MZB1 بشدة المرض وبزيادة خطر postoperative recurrence، مع الإبلاغ عن قيمة تنبؤية مستقلة. لكن هذا لا يثبت أن MZB1 يسبب النكس، ولا يثبت أن قياسه سيحسن اختيار العلاج أو المتابعة. كما أن الملخص لا يعرض حجم العينة أو تفاصيل التحقق الخارجي.\n\nالخلاصة: هذه دراسة translational مثيرة للاهتمام وتضيف فرضية عن محور plasma cell-fibroblast في CRSwNP، لكنها لا تغيّر الممارسة اليوم. يمكن أن يصبح MZB1 biomarker مفيدًا أو هدفًا علاجيًا مستقبلًا، إذا تأكدت النتائج في دراسات مستقبلية مستقلة وأثبت تعديل هذا المسار فائدة سريرية.",
+      "audio_script_en": "This ORL Daily review examines a study of MZB1 in chronic rhinosinusitis with nasal polyps, or CRSwNP. The authors asked whether MZB1 is only a marker of plasma cells and local immunoglobulin production, or whether it also identifies an inflammatory and remodeling phenotype with clinical relevance.\n\nThe investigators combined bulk and single-cell RNA sequencing, spatial tissue analyses, inferred cell communication, primary fibroblast experiments, and clinical outcome evaluation. MZB1 was increased in Type 2 CRSwNP tissue and correlated with neutrophil and remodeling signatures. The MZB1-neutrophil association was specific to the Type 2 context. Single-cell analysis placed MZB1 mainly in plasma cells with secretory and ER-stress features.\n\nThe proposed mechanism is not direct neutrophil recruitment by MZB1-high plasma cells through ELR-positive CXC chemokines. Instead, the analyses suggest that these cells influence fibroblast inflammatory and remodeling programs. In laboratory experiments, recombinant MZB1 activated chemokine and matrix-remodeling pathways in primary fibroblasts. Spatial analyses also found regional co-enrichment of MZB1-positive cells and neutrophil elastase-associated inflammation.\n\nClinically, higher MZB1 expression was associated with severe CRSwNP and independently predicted increased postoperative recurrence risk. These associations do not establish that MZB1 causes recurrence or that measuring it will improve treatment decisions. The abstract also does not provide sample-size details or external validation.\n\nThe take-home message is that this is an interesting translational study proposing a plasma cell–fibroblast axis in CRSwNP, but it does not change clinical practice today. MZB1 could become a useful biomarker or therapeutic target if prospective independent cohorts validate its predictive value and intervention studies demonstrate clinical benefit.",
+      "mcq": [
+        {
+          "q_ar": "أين تم تحديد التعبير الأساسي عن MZB1 في تحليل single-cell؟",
+          "q_en": "Where was MZB1 expression primarily localized in the single-cell analysis?",
+          "options_ar": [
+            "أ) Neutrophils",
+            "ب) Plasma cells ذات خصائص secretory وER-stress",
+            "ج) Epithelial cells",
+            "د) Endothelial cells"
+          ],
+          "options_en": [
+            "A) Neutrophils",
+            "B) Plasma cells with secretory and ER-stress features",
+            "C) Epithelial cells",
+            "D) Endothelial cells"
+          ],
+          "answer": 1,
+          "explanation_ar": "وجد تحليل single-cell أن MZB1 يتركز أساسًا في expanded plasma-cell population ذات خصائص secretory وER-stress.",
+          "explanation_en": "Single-cell analysis localized MZB1 primarily to an expanded plasma-cell population with secretory and ER-stress features."
+        },
+        {
+          "q_ar": "ما النمط الذي ارتبط به ارتفاع MZB1 في أنسجة CRSwNP؟",
+          "q_en": "What phenotype was associated with elevated tissue MZB1 in CRSwNP?",
+          "options_ar": [
+            "أ) Type 2-associated neutrophilic and remodeling phenotype",
+            "ب) Type 1-associated viral phenotype فقط",
+            "ج) نمط محصور في polyp-free CRS",
+            "د) نمط دون ارتباط بالـ fibroblasts"
+          ],
+          "options_en": [
+            "A) A Type 2-associated neutrophilic and remodeling phenotype",
+            "B) A Type 1-associated viral phenotype only",
+            "C) A phenotype limited to polyp-free CRS",
+            "D) A phenotype unrelated to fibroblasts"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط MZB1 بتواقيع neutrophil وremodeling ضمن Type 2 CRSwNP.",
+          "explanation_en": "MZB1 correlated with neutrophil and remodeling signatures in the Type 2 CRSwNP context."
+        },
+        {
+          "q_ar": "ما الاستنتاج السريري الأنسب لهذه النتائج حاليًا؟",
+          "q_en": "What is the most appropriate current clinical interpretation of these findings?",
+          "options_ar": [
+            "أ) يجب استخدام MZB1 روتينيًا لتحديد الجراحة",
+            "ب) يثبت MZB1 أنه سبب postoperative recurrence",
+            "ج) MZB1 biomarker واعد لكنه يحتاج إلى تحقق قبل توجيه الممارسة",
+            "د) تدعم النتائج بدء علاج يستهدف MZB1 لجميع المرضى"
+          ],
+          "options_en": [
+            "A) MZB1 should routinely determine surgical management",
+            "B) MZB1 is proven to cause postoperative recurrence",
+            "C) MZB1 is a promising biomarker that needs validation before guiding practice",
+            "D) The findings support starting MZB1-targeted treatment for all patients"
+          ],
+          "answer": 2,
+          "explanation_ar": "النتائج رصدية وآلية، ولا تثبت السببية أو المنفعة السريرية لقياس MZB1 أو استهدافه.",
+          "explanation_en": "The findings are associative and mechanistic; they do not establish causality or clinical benefit from measuring or targeting MZB1."
+        }
+      ]
+    },
+    {
+      "pmid": "43085747",
+      "title_ar": "Artificial Intelligence across the Perioperative Continuum in Facial Plastic and Microvascular Surgery: A State-of-the-Art Narrative Review.",
+      "title_en": "Artificial Intelligence across the Perioperative Continuum in Facial Plastic and Microvascular Surgery: A State-of-the-Art Narrative Review.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1055/a-3009-2757",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43085747/",
+      "pdf_url": null,
+      "study_design": "State-of-the-art narrative review of 66 studies",
+      "summary_ar": "راجعت هذه الدراسة استخدامات AI عبر مراحل الرعاية المحيطة بالجراحة في facial plastic surgery وmicrovascular head and neck surgery، مع بحث شمل PubMed (MEDLINE) وScopus وWeb of Science حتى 10 أغسطس 2026. من أصل 1,249 مقالًا جرى تحديدها، استوفى 66 مقالًا معايير الإدراج. تناولت 50% من الدراسات تطبيقات preoperative، مثل surgical planning وimage segmentation وrisk stratification، بينما تناولت 45% تطبيقات postoperative، بما فيها free flap monitoring وتقييم النتائج. لم تمثل تطبيقات intraoperative سوى 6% من الدراسات، وكانت deep learning وconvolutional neural networks أكثر الأساليب شيوعًا. كان التقييم prospective محدودًا، ما يجعل الأدلة غير كافية لتغيير الممارسة السريرية حاليًا. تبرز المراجعة إمكانات AI، لكنها تشدد على الحاجة إلى دراسات prospective لتقييم السلامة والفعالية، خصوصًا في الاستخدامات intraoperative.",
+      "summary_en": "This state-of-the-art narrative review assessed AI across perioperative care in facial plastic and microvascular head and neck surgery. The authors searched PubMed (MEDLINE), Scopus, and Web of Science through August 10, 2026; 66 of 1,249 identified articles met inclusion criteria. Preoperative applications comprised 50% of studies, including surgical planning, image segmentation, and risk stratification. Postoperative applications comprised 45%, including free flap monitoring and outcome assessment, while intraoperative applications accounted for only 6%. Deep learning and convolutional neural networks were the most common approaches, but prospective evaluation was uncommon. The review describes promising applications without evidence sufficient to support routine practice changes and calls for prospective clinical validation.",
+      "practice_change_ar": "لا تبرر هذه المراجعة تغيير الممارسة اليوم؛ ينبغي التعامل مع AI بوصفه أداة ناشئة لا بديلًا عن التقييم والخبرة السريرية.",
+      "practice_change_en": "This review does not justify changing practice today; AI should be regarded as an emerging aid, not a replacement for clinical assessment and expertise.",
+      "future_impact_ar": "قد تدعم دراسات prospective التحقق من AI وتحدد مدى أمان دمجه في surgical planning وfree flap monitoring والرعاية أثناء الجراحة.",
+      "future_impact_en": "Prospective studies may validate AI and establish whether it can be safely integrated into surgical planning, free flap monitoring, and intraoperative care.",
+      "why_important_ar": "تلخص المقالة اتساع استخدامات AI في facial reconstructive surgery وتكشف الفجوة بين سرعة التطور التقني ومحدودية التحقق السريري.",
+      "why_important_en": "The review maps expanding AI applications in facial reconstructive surgery and highlights the gap between rapid technological growth and limited clinical validation.",
+      "vs_previous_ar": "بدلًا من تقييم تدخل سريري واحد، تجمع هذه المراجعة تطبيقات AI عبر perioperative continuum وتُظهر أن الأدلة تتركز في preoperative وpostoperative care مع قلة التقييم prospective.",
+      "vs_previous_en": "Rather than evaluating a single clinical intervention, this review synthesizes AI applications across the perioperative continuum and shows that evidence is concentrated in preoperative and postoperative care, with little prospective evaluation.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة سردية لحالة الفن شملت 66 دراسة، وليست systematic review أو تجربة سريرية؛ تقدم خريطة مفيدة للمجال لكنها توثق محدودية التحقق prospective ولا تثبت فائدة سريرية تغير الممارسة، لذا تستحق 3/5 نجوم.",
+      "stars_reason_en": "This state-of-the-art narrative review included 66 studies but was not a systematic review or clinical trial. It provides a useful overview while documenting limited prospective validation and no established practice-changing benefit, meriting 3/5 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لنادي المجلة لمناقشة فرص AI في facial reconstruction، ومدى صلاحية الأدلة الحالية، وتصميم دراسات prospective لازمة قبل اعتماد الأدوات سريريًا.",
+      "jc_reason_en": "Suitable for journal club discussion of AI opportunities in facial reconstruction, the limitations of current evidence, and the prospective studies needed before clinical adoption.",
+      "watch": true,
+      "watch_detail_ar": "تابع أدوات AI وdeep learning، خصوصًا تطبيقات free flap monitoring وsurgical planning، مع انتظار تحقق prospective قبل اعتمادها.",
+      "watch_detail_en": "Track AI and deep learning tools, particularly for free flap monitoring and surgical planning, while awaiting prospective validation before adoption.",
+      "watch_type": "technology",
+      "research_gap_ar": "هناك حاجة إلى دراسات prospective سريرية تقيس سلامة AI ودقته وتأثيره في النتائج، ولا سيما في intraoperative applications وfree flap monitoring.",
+      "research_gap_en": "Prospective clinical studies are needed to assess AI safety, accuracy, and effects on outcomes, particularly for intraoperative applications and free flap monitoring.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "في هذا الملخص، نراجع مقالًا عن الذكاء الاصطناعي عبر perioperative continuum في facial plastic وmicrovascular surgery. هذه مراجعة سردية لحالة الفن، بحثت في PubMed وScopus وWeb of Science حتى 10 أغسطس 2026. من بين 1,249 مقالًا جرى تحديدها، أُدرجت 66 دراسة.\n\nتوزعت الاستخدامات على مراحل الرعاية: نصف الدراسات تقريبًا تناولت preoperative applications مثل surgical planning وimage segmentation وrisk stratification. وشملت 45% من الدراسات تطبيقات postoperative، ومنها free flap monitoring وتقييم النتائج. في المقابل، لم تمثل intraoperative applications سوى 6%. كانت deep learning وconvolutional neural networks أكثر التقنيات شيوعًا.\n\nالخلاصة السريرية هي أن AI يتوسع بسرعة في facial reconstructive surgery، لكن هذه المراجعة لا تثبت أن استخدامه يحسن النتائج أو يغير القرارات السريرية اليوم. فالتقييم prospective محدود، ولا سيما للتطبيقات أثناء الجراحة. لذلك ينبغي اعتبار هذه الأدوات واعدة، لا بديلًا عن judgment والخبرة السريرية.\n\nتستحق المقالة ثلاث نجوم من خمس: فهي تقدم خريطة مفيدة للمجال، لكنها مراجعة سردية وليست تجربة أو systematic review تثبت الفعالية. مستوى الثقة أصفر، أي إنها جديرة بالمعرفة دون أن تكون ممارسة مغيرة. وهي مناسبة لنادي المجلة لمناقشة كيفية التحقق من هذه الأدوات، مع متابعة AI في surgical planning وfree flap monitoring. الفجوة البحثية الأهم هي إجراء دراسات prospective تقيس السلامة والدقة وتأثير التقنية في النتائج، خصوصًا في intraoperative care.",
+      "audio_script_en": "This review examines artificial intelligence across the perioperative continuum in facial plastic and microvascular surgery. It is a state-of-the-art narrative review based on searches of PubMed, Scopus, and Web of Science through August 10, 2026. Of 1,249 articles identified, 66 met the inclusion criteria.\n\nApplications were distributed across care stages. About half of the studies addressed preoperative uses, including surgical planning, image segmentation, and risk stratification. Postoperative applications accounted for 45%, including free flap monitoring and outcome assessment. Intraoperative applications represented only 6%. Deep learning and convolutional neural networks were the most common approaches.\n\nThe clinical message is that AI is expanding rapidly in facial reconstructive surgery, but this review does not establish that it improves outcomes or should change clinical decisions today. Prospective evaluation remains limited, especially for intraoperative applications. These tools should therefore be viewed as promising aids, not substitutes for clinical judgment and expertise.\n\nThis article merits three out of five stars: it offers a useful map of the field, but it is a narrative review rather than a trial or systematic review demonstrating effectiveness. Confidence is yellow—worth knowing, but not practice-changing. It is appropriate for journal club discussion and for tracking AI in surgical planning and free flap monitoring. The key research gap is prospective evaluation of safety, accuracy, and impact on outcomes, particularly in intraoperative care.",
+      "mcq": [
+        {
+          "q_ar": "ما النسبة التقريبية للدراسات التي تناولت تطبيقات preoperative؟",
+          "q_en": "Approximately what proportion of studies addressed preoperative applications?",
+          "options_ar": [
+            "أ) 6%",
+            "ب) 25%",
+            "ج) 45%",
+            "د) 50%"
+          ],
+          "options_en": [
+            "A) 6%",
+            "B) 25%",
+            "C) 45%",
+            "D) 50%"
+          ],
+          "answer": 3,
+          "explanation_ar": "مثلت تطبيقات preoperative نصف الدراسات تقريبًا، وشملت surgical planning وimage segmentation وrisk stratification.",
+          "explanation_en": "Preoperative applications accounted for about half of the studies and included surgical planning, image segmentation, and risk stratification."
+        },
+        {
+          "q_ar": "أي مجال من perioperative care كان الأقل تمثيلًا في الدراسات؟",
+          "q_en": "Which perioperative care stage was least represented in the studies?",
+          "options_ar": [
+            "أ) Preoperative planning",
+            "ب) Postoperative monitoring",
+            "ج) Intraoperative applications",
+            "د) Outcome assessment"
+          ],
+          "options_en": [
+            "A) Preoperative planning",
+            "B) Postoperative monitoring",
+            "C) Intraoperative applications",
+            "D) Outcome assessment"
+          ],
+          "answer": 2,
+          "explanation_ar": "لم تمثل intraoperative applications سوى 6% من الدراسات، وهي أقل نسبة بين الفئات المذكورة.",
+          "explanation_en": "Intraoperative applications accounted for only 6% of studies, the smallest share among the reported categories."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن اعتماد AI سريريًا وفقًا للمراجعة؟",
+          "q_en": "What is the most appropriate conclusion about clinical adoption of AI based on this review?",
+          "options_ar": [
+            "أ) الأدلة تثبت أن AI يجب أن يحل محل الحكم السريري",
+            "ب) يمكن اعتماده روتينيًا في كل مراحل الجراحة",
+            "ج) التطبيقات واعدة، لكن التحقق prospective لا يزال محدودًا",
+            "د) لا توجد تطبيقات AI في facial reconstructive surgery"
+          ],
+          "options_en": [
+            "A) Evidence proves AI should replace clinical judgment",
+            "B) AI can be routinely adopted at every surgical stage",
+            "C) Applications are promising, but prospective validation remains limited",
+            "D) AI has no applications in facial reconstructive surgery"
+          ],
+          "answer": 2,
+          "explanation_ar": "تشير المراجعة إلى نمو الاستخدامات، لكنها تؤكد أن الدراسات prospective والتحقق السريري محدودان، لذلك لا تبرر تغيير الممارسة حاليًا.",
+          "explanation_en": "The review describes growing applications but emphasizes limited prospective studies and clinical validation, so it does not justify a practice change today."
+        }
+      ]
+    },
+    {
+      "pmid": "42415377",
+      "title_ar": "Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty.",
+      "title_en": "Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty.",
+      "journal": "Aesthetic surgery journal",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1093/asj/sjag145",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42415377/",
+      "pdf_url": null,
+      "study_design": "Clinical cohort; sample size and prospective/retrospective status not reported",
+      "summary_ar": "قيّمت الدراسة نتائج استخدام prophylactic autospreader flaps لدى مرضى خضعوا لـ primary cosmetic rhinoplasty، من حيث وظيفة الأنف وعرض dorsum. قورنت درجات NOSE وVAS قبل العملية وبعدها عند 1 و6 و12 شهرًا، كما قيس عرض الأنف من الصور في الفترات نفسها. انخفض العرض في منطقة keystone بشكل ملحوظ واستمر الانخفاض حتى سنة، بينما ظهر تورم عابر قرب upper and lower lateral cartilages زال بحلول السنة. كان عرض هذه المناطق عند السنة أعلى بنحو 1 mm من خط الأساس، لكن الفرق لم يكن ذا دلالة إحصائية. بلغت أعراض الانسداد ودرجات VAS ذروتها بعد شهر، ثم تحسنت لتعود إلى مستويات ما قبل العملية عند سنة. تشير النتائج إلى أن autospreader flaps قد تحافظ على الوظيفة دون زيادة ملحوظة في عرض dorsum، لكن غياب معلومات حجم العينة وتصميم الدراسة يحد من قوة الاستنتاج.",
+      "summary_en": "This study assessed nasal function and dorsal width after prophylactic autospreader flaps in primary cosmetic rhinoplasty. NOSE and VAS scores were compared before surgery and at 1, 6, and 12 months; nasal width was also measured from photographs at these time points. Width at the keystone area decreased significantly, with the change maintained through one year. Transient swelling near the upper and lower lateral cartilages was observed before returning to baseline by one year. The approximately 1-mm increase in width at one year was not statistically significant. Functional scores worsened at one month and improved to preoperative levels by one year. The findings are encouraging, but the abstract does not report sample size or study design details, limiting confidence.",
+      "practice_change_ar": "لا تبرر هذه النتائج تغيير الممارسة وحدها، لكنها تدعم اعتبار prophylactic autospreader flaps خيارًا عند إجراء cosmetic rhinoplasty مع مراعاة التقييم الفردي للأنف.",
+      "practice_change_en": "These findings alone do not warrant a practice change, but they support considering prophylactic autospreader flaps during cosmetic rhinoplasty when clinically appropriate.",
+      "future_impact_ar": "قد تساعد دراسات أكبر ذات متابعة أطول ومقاييس جمالية موحدة على تحديد المرضى الأكثر استفادة من autospreader flaps.",
+      "future_impact_en": "Larger studies with longer follow-up and standardized aesthetic measures may identify which patients benefit most from autospreader flaps.",
+      "why_important_ar": "تتناول الدراسة المفاضلة بين حماية nasal valve والمحافظة على عرض dorsum في cosmetic rhinoplasty.",
+      "why_important_en": "The study addresses the trade-off between protecting nasal valve function and preserving dorsal width in cosmetic rhinoplasty.",
+      "vs_previous_ar": "تضيف الدراسة قياسات متتابعة للعرض والوظيفة بعد prophylactic autospreader flaps، لكنها لا تثبت تفوقها على تقنيات بديلة لعدم ذكر مجموعة مقارنة.",
+      "vs_previous_en": "The study adds longitudinal width and functional measurements after prophylactic autospreader flaps, but does not establish superiority over alternatives because no comparison group is reported.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort سريرية من دون تفاصيل عن حجم العينة أو وجود مجموعة مقارنة؛ تقدم نتائج مفيدة عن الوظيفة والعرض، لكنها لا تكفي لتغيير الممارسة.",
+      "stars_reason_en": "This is a clinical cohort with no reported sample size or comparison group. It offers useful functional and width outcomes but is insufficient to change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of functional-aesthetic trade-offs and the limitations created by missing sample-size and design details.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة مقارنة أكبر مع وصف واضح للتصميم وحجم العينة، ومقاييس جمالية موحدة، ومتابعة تتجاوز سنة.",
+      "research_gap_en": "A larger comparative study with clearly reported design and sample size, standardized aesthetic measures, and follow-up beyond one year is needed.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نراجع اليوم دراسة بعنوان «Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty». تبحث الدراسة ما إذا كان استخدام prophylactic autospreader flaps في primary cosmetic rhinoplasty يحافظ على وظيفة الأنف من دون زيادة غير مرغوبة في عرض dorsum.\n\nقيّم الباحثون الوظيفة باستخدام NOSE وVAS، وقاسوا عرض الأنف من الصور قبل العملية وبعدها عند شهر وستة أشهر وسنة. لا يذكر الملخص حجم العينة، كما لا يوضح إن كان التصميم prospective أو retrospective، ولا يذكر وجود مجموعة مقارنة؛ لذلك ينبغي التعامل مع النتائج بحذر.\n\nكان هناك انخفاض ذو دلالة إحصائية في العرض عند منطقة keystone، واستمر حتى سنة. أما المناطق القريبة من upper and lower lateral cartilages فأظهرت تورمًا عابرًا في المتابعة المبكرة، ثم عاد العرض إلى مستواه الطبيعي عند سنة. سُجلت زيادة تقارب 1 mm مقارنة بما قبل العملية، لكنها لم تكن ذات دلالة إحصائية. وظيفيًا، ساءت درجات NOSE وVAS في الشهر الأول، ثم تحسنت وعادت إلى مستويات ما قبل العملية عند سنة.\n\nالخلاصة أن النتائج تدعم احتمال حفاظ autospreader flaps على وظيفة الأنف دون توسيع ملحوظ لـ dorsum، لكنها لا تثبت التفوق على البدائل ولا تكفي وحدها لتغيير الممارسة. أهمية الدراسة أنها تتناول التوازن بين حماية nasal valve والنتيجة التجميلية. ومن المهم إجراء دراسات أكبر، مع مجموعة مقارنة ومقاييس جمالية موحدة ومتابعة أطول، لتحديد المرضى الأكثر استفادة.",
+      "audio_script_en": "Today we review “Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty.” The study asks whether prophylactic autospreader flaps in primary cosmetic rhinoplasty can preserve nasal function without meaningfully increasing dorsal width.\n\nThe investigators assessed function using NOSE and VAS scores and measured nasal width from photographs before surgery and at one, six, and twelve months. The abstract does not report the sample size, clarify whether the study was prospective or retrospective, or describe a comparison group, so the findings should be interpreted cautiously.\n\nWidth at the keystone area decreased significantly, and that change persisted through one year. Near the upper and lower lateral cartilages, early postoperative swelling was transient and had resolved by one year. Width at one year was approximately 1 mm greater than baseline, but the difference was not statistically significant. Functionally, NOSE and VAS scores were worst at one month, then improved to preoperative levels by one year.\n\nOverall, the results suggest that autospreader flaps may preserve nasal function without substantially widening the dorsum. They do not establish superiority over alternative techniques and are not sufficient on their own to change practice. The paper is useful because it addresses the balance between nasal valve protection and aesthetic outcomes. Larger comparative studies with standardized aesthetic measures and longer follow-up are needed to clarify which patients benefit most.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة التي ظهرت عند منطقة keystone بعد استخدام autospreader flaps؟",
+          "q_en": "What happened to width at the keystone area after autospreader flaps?",
+          "options_ar": [
+            "أ) زاد بشكل ملحوظ واستمر حتى سنة",
+            "ب) انخفض بشكل ملحوظ واستمر حتى سنة",
+            "ج) لم يتغير في أي وقت",
+            "د) انخفض مؤقتًا ثم عاد إلى مستوى أعلى بكثير من خط الأساس"
+          ],
+          "options_en": [
+            "A) It increased significantly and remained increased through one year",
+            "B) It decreased significantly and the change persisted through one year",
+            "C) It did not change at any time point",
+            "D) It decreased temporarily, then rose substantially above baseline"
+          ],
+          "answer": 1,
+          "explanation_ar": "أفاد الملخص بانخفاض ذي دلالة إحصائية في عرض منطقة keystone، واستمر هذا التغير حتى سنة.",
+          "explanation_en": "The abstract reports a significant decrease in keystone-area width that persisted through one year."
+        },
+        {
+          "q_ar": "كيف تغيرت درجات NOSE وVAS خلال المتابعة؟",
+          "q_en": "How did NOSE and VAS scores change during follow-up?",
+          "options_ar": [
+            "أ) تحسنت مباشرة وبقيت أفضل من خط الأساس عند سنة",
+            "ب) ساءت عند شهر ثم عادت إلى مستويات ما قبل العملية عند سنة",
+            "ج) لم تتغير بعد العملية",
+            "د) ساءت باستمرار حتى نهاية السنة"
+          ],
+          "options_en": [
+            "A) They improved immediately and remained better than baseline at one year",
+            "B) They worsened at one month, then returned to preoperative levels by one year",
+            "C) They did not change after surgery",
+            "D) They worsened steadily through the end of the year"
+          ],
+          "answer": 1,
+          "explanation_ar": "بلغت درجات NOSE وVAS أسوأ مستوياتها عند شهر، ثم تحسنت وعادت إلى مستويات ما قبل العملية عند سنة.",
+          "explanation_en": "NOSE and VAS outcomes were worst at one month, then improved to preoperative levels by one year."
+        },
+        {
+          "q_ar": "ما القيد الرئيسي الذي يحد من قوة الاستنتاجات وفق الملخص؟",
+          "q_en": "What is the main limitation restricting the strength of the conclusions based on the abstract?",
+          "options_ar": [
+            "أ) عدم قياس الوظيفة الأنفية",
+            "ب) اقتصار المتابعة على شهر واحد",
+            "ج) عدم الإبلاغ عن حجم العينة أو تفاصيل التصميم ومجموعة مقارنة",
+            "د) إجراء الدراسة على حيوانات"
+          ],
+          "options_en": [
+            "A) Nasal function was not measured",
+            "B) Follow-up was limited to one month",
+            "C) Sample size, design details, and a comparison group are not reported",
+            "D) The study was conducted in animals"
+          ],
+          "answer": 2,
+          "explanation_ar": "لا يورد الملخص حجم العينة أو ما إذا كان التصميم prospective أو retrospective، ولا يصف مجموعة مقارنة، ما يحد من تقييم قوة الدليل.",
+          "explanation_en": "The abstract omits sample size and whether the study was prospective or retrospective, and does not describe a comparison group, limiting assessment of the evidence."
+        }
+      ]
+    },
+    {
+      "pmid": "43221686",
+      "title_ar": "Social Media Addiction in Patients Undergoing Closed Technique Rhinoplasty versus Septoplasty: A Prospective Comparative Study.",
+      "title_en": "Social Media Addiction in Patients Undergoing Closed Technique Rhinoplasty versus Septoplasty: A Prospective Comparative Study.",
+      "journal": "Turkish archives of otorhinolaryngology",
+      "pub_date": "2026-Dec-21",
+      "doi": "10.4274/tao.2026.2026-6-4",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43221686/",
+      "pdf_url": "https://turkarchotolaryngol.net/article/10.4274/tao.2026.2026-6-4.pdf",
+      "study_design": "Prospective comparative study, n=161",
+      "summary_ar": "قارنت هذه الدراسة prospective بين social media use لدى 81 مريضًا خضعوا لـ closed rhinoplasty و80 مريضًا خضعوا لـ septoplasty. أكمل المشاركون Turkish version of the Bergen Social Media Addiction Scale (BSMAS) قبل الجراحة وبعدها بثلاثة أشهر. كانت BSMAS scores متقاربة عند baseline، ثم ارتفعت بشكل significant في مجموعة rhinoplasty (p<0.001)، بينما لم يتغير score بشكل significant بعد septoplasty. بلغ الفرق بين المجموعتين في تغير score مقدار 2.15 نقطة (95% confidence interval 0.77–3.52؛ p=0.002)، وظل الفرق significant بعد adjustment. ظهر الارتفاع أساسًا لدى unmarried patients ولدى من كانت baseline BSMAS score لديهم أقل من 19. تشير النتائج إلى ارتباط قصير الأمد بين closed rhinoplasty وزيادة problematic social media use، لكنها لا تثبت علاقة سببية أو أثرًا مستمرًا.",
+      "summary_en": "This prospective comparative study assessed social media use in 81 patients undergoing closed rhinoplasty and 80 undergoing septoplasty. Participants completed the Turkish Bergen Social Media Addiction Scale (BSMAS) before surgery and at three months postoperatively. Baseline scores were similar, but BSMAS scores increased significantly after rhinoplasty (p<0.001), with no significant change after septoplasty. The between-group difference in score change was 2.15 points (95% confidence interval 0.77–3.52; p=0.002) and remained significant after adjustment. The increase was mainly observed in unmarried patients and those with baseline BSMAS scores below 19. The results suggest a short-term association between closed rhinoplasty and increased problematic social media use, but do not establish causality or long-term effects.",
+      "practice_change_ar": "لا تبرر هذه النتائج تغيير الرعاية المعتادة، لكنها تدعم سؤال مرشحي rhinoplasty عن problematic social media use ومناقشة توقعاتهم عند الحاجة.",
+      "practice_change_en": "These findings do not warrant changing routine care, but support asking rhinoplasty candidates about problematic social media use and discussing expectations when appropriate.",
+      "future_impact_ar": "قد تساعد دراسات أكبر وأطول متابعةً في تحديد ما إذا كان هذا الارتفاع مستمرًا وما إذا كان screening قبل الجراحة يحسن النتائج.",
+      "future_impact_en": "Larger studies with longer follow-up could determine whether this increase persists and whether preoperative screening improves outcomes.",
+      "why_important_ar": "تلفت الدراسة الانتباه إلى نتيجة نفسية-سلوكية محتملة بعد rhinoplasty لم تُقارن سابقًا مباشرةً بجراحة أنفية وظيفية.",
+      "why_important_en": "The study highlights a potential psychological-behavioral outcome after rhinoplasty that was directly compared with functional nasal surgery.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة prospective مع septoplasty، بينما لا تكفي النتائج وحدها لإثبات أن rhinoplasty تسبب زيادة مستمرة في social media use.",
+      "vs_previous_en": "The study adds a prospective comparison with septoplasty, but its findings alone do not establish that rhinoplasty causes a persistent increase in social media use.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective comparative جيدة الحجم نسبيًا وتقدم نتيجة جديدة، لكن المتابعة اقتصرت على ثلاثة أشهر، والنتيجة تعتمد على مقياس استبياني ولا تغيّر الممارسة حاليًا.",
+      "stars_reason_en": "This relatively sizeable prospective comparative study reports a novel finding, but follow-up was limited to three months, the outcome was questionnaire-based, and the results do not currently change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion for its direct comparison of aesthetic and functional surgery, including the limitations of BSMAS, subgroup interpretation, and association versus causation.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج الأبحاث إلى عينات أكبر ومتابعة أطول، مع تقييم عوامل نفسية واجتماعية إضافية والتحقق مما إذا كان screening قبل الجراحة يؤثر في النتائج.",
+      "research_gap_en": "Further research needs larger samples and longer follow-up, assessment of additional psychological and social factors, and evaluation of whether preoperative screening affects outcomes.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نتناول اليوم دراسة prospective comparative بحثت social media use بعد closed rhinoplasty مقارنةً بـ septoplasty. شملت الدراسة 161 مريضًا: 81 خضعوا لـ closed rhinoplasty، و80 خضعوا لـ septoplasty. أكمل المشاركون Turkish version of the Bergen Social Media Addiction Scale، أو BSMAS، قبل العملية وبعد ثلاثة أشهر.\n\nكانت المجموعتان متشابهتين في الخصائص الأساسية، بما فيها baseline BSMAS scores. بعد العملية، ارتفعت BSMAS scores بشكل significant لدى مجموعة rhinoplasty، مع p<0.001، بينما لم يظهر تغير significant لدى مجموعة septoplasty. وكان الفرق بين المجموعتين في مقدار التغير 2.15 نقطة، مع 95% confidence interval من 0.77 إلى 3.52 وp=0.002. بقي الفرق significant بعد adjustment. ووجد تحليل المجموعات الفرعية أن الزيادة تركزت إلى حد كبير لدى unmarried patients، ولدى من كانت baseline BSMAS score لديهم أقل من 19.\n\nما أهمية هذه النتيجة؟ تقدم الدراسة مقارنة مباشرة تشير إلى احتمال وجود تغير سلوكي قصير الأمد بعد rhinoplasty، لا يظهر في هذه العينة بعد جراحة الأنف الوظيفية. لكن يجب تفسيرها بحذر: المتابعة ثلاثة أشهر فقط، والمقياس استبياني، والنتائج لا تثبت أن الجراحة هي سبب الزيادة، كما أن ارتفاع score لا يعني بالضرورة تشخيص addiction سريريًا.\n\nعمليًا، لا تبرر الدراسة تغيير بروتوكولات الرعاية أو اعتبار social media use مانعًا للعملية. لكنها تدعم سؤال المرضى عن استخدامهم ومناقشة توقعاتهم واحتياجاتهم، خصوصًا عند وجود مخاوف نفسية أو سلوكية. وما زلنا بحاجة إلى دراسات أكبر ذات متابعة أطول، تشمل تقييم عوامل نفسية واجتماعية متعددة، لتحديد مدى استمرار التغير وما إذا كان screening قبل العملية يحسن النتائج.\n\nالخلاصة: هذه دراسة جديرة بالمناقشة في journal club، وتقدم إشارة جديدة ومحدودة الأثر السريري حاليًا؛ لذا تُعد مفيدة للمعرفة، لا ممارسةً مغيرةً للرعاية.",
+      "audio_script_en": "Today we are reviewing a prospective comparative study of social media use after closed rhinoplasty versus septoplasty. It included 161 patients: 81 undergoing closed rhinoplasty and 80 undergoing septoplasty. Participants completed the Turkish Bergen Social Media Addiction Scale, or BSMAS, before surgery and again at three months.\n\nThe groups were similar at baseline, including in their BSMAS scores. At three months, scores increased significantly in the rhinoplasty group, with p<0.001, while the septoplasty group showed no significant change. The between-group difference in score change was 2.15 points, with a 95% confidence interval from 0.77 to 3.52 and p=0.002. The difference remained significant after adjustment. Subgroup analyses suggested that the increase was concentrated among unmarried patients and those with baseline BSMAS scores below 19.\n\nWhy does this matter? The study provides a direct comparison suggesting a possible short-term behavioral change after rhinoplasty that was not observed after functional nasal surgery in this sample. However, the findings should be interpreted cautiously. Follow-up lasted only three months, the outcome was measured by questionnaire, and the study cannot show that surgery caused the increase. A higher score also does not, by itself, establish a clinical diagnosis of addiction.\n\nFor practice today, this study does not justify changing perioperative protocols or treating social media use as a contraindication to surgery. It does support asking patients about their use and discussing expectations and support needs when relevant, particularly when psychological or behavioral concerns are present. Larger studies with longer follow-up and broader assessment of psychological and social factors are needed to establish whether the change persists and whether preoperative screening improves outcomes.\n\nIn summary, this is a journal-club-worthy study offering a novel but preliminary observation. It is useful to know, but it does not currently change clinical practice.",
+      "mcq": [
+        {
+          "q_ar": "متى قِيست BSMAS بعد العملية في هذه الدراسة؟",
+          "q_en": "When was BSMAS measured after surgery in this study?",
+          "options_ar": [
+            "أ) بعد أسبوع",
+            "ب) بعد شهر",
+            "ج) بعد ثلاثة أشهر",
+            "د) بعد سنة"
+          ],
+          "options_en": [
+            "A) One week",
+            "B) One month",
+            "C) Three months",
+            "D) One year"
+          ],
+          "answer": 2,
+          "explanation_ar": "أُعيد قياس BSMAS عند postoperative month three.",
+          "explanation_en": "BSMAS was reassessed at postoperative month three."
+        },
+        {
+          "q_ar": "ما النتيجة الأساسية لمقارنة التغير في BSMAS scores بين المجموعتين؟",
+          "q_en": "What was the main result of comparing BSMAS score changes between groups?",
+          "options_ar": [
+            "أ) ارتفعت scores بالمقدار نفسه في المجموعتين",
+            "ب) ارتفعت scores بعد rhinoplasty ولم تتغير بشكل significant بعد septoplasty",
+            "ج) انخفضت scores في مجموعة rhinoplasty فقط",
+            "د) لم يحدث تغير في أي من المجموعتين"
+          ],
+          "options_en": [
+            "A) Scores increased equally in both groups",
+            "B) Scores increased after rhinoplasty and did not change significantly after septoplasty",
+            "C) Scores decreased only in the rhinoplasty group",
+            "D) Neither group changed"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتفعت BSMAS scores بشكل significant في مجموعة rhinoplasty، ولم يظهر تغير significant في مجموعة septoplasty.",
+          "explanation_en": "BSMAS scores increased significantly in the rhinoplasty group, with no significant change in the septoplasty group."
+        },
+        {
+          "q_ar": "أي استنتاج سريري هو الأكثر ملاءمة لهذه النتائج؟",
+          "q_en": "Which clinical conclusion is most appropriate based on these findings?",
+          "options_ar": [
+            "أ) يجب اعتبار social media use مانعًا مطلقًا لـ rhinoplasty",
+            "ب) تثبت الدراسة أن rhinoplasty تسبب addiction مستمرة",
+            "ج) ينبغي تغيير بروتوكولات الجراحة فورًا",
+            "د) يمكن سؤال المرضى عن problematic social media use، لكن النتائج لا تثبت السببية أو الاستمرار"
+          ],
+          "options_en": [
+            "A) Social media use should be an absolute contraindication to rhinoplasty",
+            "B) The study proves rhinoplasty causes persistent addiction",
+            "C) Surgical protocols should be changed immediately",
+            "D) Clinicians may ask about problematic social media use, but the study does not establish causality or persistence"
+          ],
+          "answer": 3,
+          "explanation_ar": "الدراسة قصيرة المتابعة وتعتمد على مقياس استبياني، لذا تدعم الوعي والمناقشة ولا تثبت السببية أو الأثر طويل الأمد.",
+          "explanation_en": "The study has short follow-up and uses a questionnaire-based measure, supporting awareness and discussion but not proving causality or long-term effects."
+        }
+      ]
+    },
+    {
+      "pmid": "42056850",
+      "title_ar": "Anatomical Reassessment of the Mandibular Septum: Relationship With the Marginal Mandibular Nerve and Deep Structures of Lower Face.",
+      "title_en": "Anatomical Reassessment of the Mandibular Septum: Relationship With the Marginal Mandibular Nerve and Deep Structures of Lower Face.",
+      "journal": "Aesthetic surgery journal",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1093/asj/sjag090",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42056850/",
+      "pdf_url": null,
+      "study_design": "Cadaveric anatomical study, 14 cadavers (28 hemifaces)",
+      "summary_ar": "فحصت الدراسة 14 cadavers، أي 28 hemifaces، لتحديد العلاقات التشريحية بين mandibular septum (MS) وplatysma mandibular ligament (PML) وmandibular osteocutaneous ligament (MOCL) وmarginal mandibular nerve (MMN). أظهر التشريح أن MS وPML متصلان ويشكلان بنية داعمة تحد من نزول jowl fat نحو الرقبة. وُجد MOCL أعلى MS وPML بنحو 5.4–5.8 mm، دون فرق ذي دلالة بين الجانبين. كان MMN أسفل MS عند gonial angle بنحو 8.4–8.7 mm، وعند اتصال MS بـPML عبر mandible متجهاً نحو mental foramen. يصبح مسار العصب أعمق عند الحافة الأمامية لـmasseter، وهي منطقة قد يرتفع فيها خطر إصابته أثناء facelift. تضيف النتائج تفاصيل تشريحية مفيدة للتخطيط الجراحي، لكنها مستمدة من cadavers ولا تثبت تحسناً سريرياً في نتائج الجراحة.",
+      "summary_en": "This cadaveric study examined 14 cadavers (28 hemifaces) to map the mandibular septum (MS), platysma mandibular ligament (PML), mandibular osteocutaneous ligament (MOCL), and marginal mandibular nerve (MMN). The MS and PML were continuous and appeared to support the lower face by limiting inferior migration of jowl fat toward the neck. The MOCL lay about 5.4–5.8 mm superior to the MS/PML, with no significant side-to-side difference. At the gonial angle, the MMN lay about 8.4–8.7 mm inferior to the MS, then crossed the mandible near the MS–PML junction toward the mental foramen. The nerve became deeper at the anterior border of the masseter, a potential zone of increased injury risk during facelift surgery. These anatomical observations may inform operative awareness, but clinical outcomes were not assessed.",
+      "practice_change_ar": "لا تبرر هذه الدراسة تغييراً فورياً في التقنية، لكنها تدعم الحذر من MMN خصوصاً عند الحافة الأمامية لـmasseter أثناء facelift.",
+      "practice_change_en": "This study does not justify an immediate change in technique, but it supports careful protection of the MMN, particularly near the anterior border of the masseter during facelift surgery.",
+      "future_impact_ar": "قد تساعد هذه الخريطة التشريحية في تحسين التخطيط لـfacelift، وينبغي اختبار أثرها على معدلات إصابة MMN في دراسات سريرية.",
+      "future_impact_en": "This anatomical map may refine facelift planning, and its effect on MMN injury rates should be evaluated in clinical studies.",
+      "why_important_ar": "توضح الدراسة علاقة MS وPML وMOCL بمسار MMN، وهو ما قد يدعم تجنب إصابة العصب أثناء جراحات أسفل الوجه.",
+      "why_important_en": "The study clarifies how the MS, PML, and MOCL relate to the MMN, potentially helping surgeons avoid nerve injury during lower-face surgery.",
+      "vs_previous_ar": "بدلاً من اعتبار mandibular septum بنية منفردة غير محددة، تصف الدراسة استمراريته مع PML وتحدد علاقته المكانية بـMMN وMOCL.",
+      "vs_previous_en": "Rather than treating the mandibular septum as an isolated, poorly defined structure, this study describes its continuity with the PML and maps its spatial relationship to the MMN and MOCL.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة تشريحية على cadavers وليست دراسة نتائج سريرية؛ تقدم معرفة مفيدة وجديدة نسبياً لجراحي facelift، لكنها لا تثبت تغييراً في الممارسة أو تحسناً في النتائج.",
+      "stars_reason_en": "This cadaveric anatomical study provides useful, relatively novel information for facelift surgeons, but it does not assess clinical outcomes or demonstrate a practice-changing benefit.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits journal club discussion because it links key anatomical landmarks to the MMN course and potential facelift injury zones, while illustrating the limitations of cadaveric evidence.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات سريرية تربط تطبيق هذه المعالم التشريحية بمعدل إصابة MMN والنتائج الوظيفية بعد facelift.",
+      "research_gap_en": "Clinical studies are needed to determine whether applying these anatomical landmarks reduces MMN injury and improves functional outcomes after facelift.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "تتناول هذه الدراسة التشريح الدقيق لمنطقة أسفل الوجه، مع تركيز خاص على mandibular septum، أو MS، وعلاقته بـplatysma mandibular ligament، وmandibular osteocutaneous ligament، والعصب marginal mandibular nerve، المعروف اختصاراً بـMMN. استخدم الباحثون تشريحاً طبقيّاً لـ14 cadavers، شملت 28 hemifaces، ولم يدرسوا مرضى أو نتائج جراحية فعلية.\n\nالنتيجة الأساسية هي أن MS وPML ليسا بنيتين منفصلتين تماماً؛ فقد ظهرا متصلين ويؤديان دوراً داعماً يحد من انتقال jowl fat إلى أسفل باتجاه الرقبة. وُجد MOCL أعلى هذه البنية بنحو خمسة إلى ستة millimeters. أما MMN فكان أسفل MS عند gonial angle بنحو ثمانية إلى تسعة millimeters، ثم عبر mandible قرب نقطة اتصال MS وPML باتجاه mental foramen. ويشير الباحثون إلى أن العصب يصبح أعمق عند الحافة الأمامية لـmasseter، ما قد يجعل هذه المنطقة عرضة بشكل أكبر للإصابة أثناء facelift.\n\nالأهمية العملية هي تعزيز الانتباه إلى مسار MMN والمعالم التشريحية المحيطة به، ولا سيما قرب الحافة الأمامية لـmasseter. لكن هذه النتائج لا تفرض تغييراً فورياً في التقنية؛ فهي مبنية على cadaveric anatomy ولا تثبت أن اتباع هذه المعالم يقلل إصابات العصب أو يحسن النتائج. لذلك تُعد الورقة مفيدة للمعرفة والتخطيط، مع ثقة متوسطة لا عالية. وتكمن الفجوة البحثية في الحاجة إلى دراسات سريرية تقارن معدلات إصابة MMN والنتائج الوظيفية قبل تطبيق هذه المعرفة وبعده.",
+      "audio_script_en": "This study revisits the anatomy of the lower face, focusing on the mandibular septum, or MS, and its relationship to the platysma mandibular ligament, the mandibular osteocutaneous ligament, and the marginal mandibular nerve, or MMN. The investigators performed layered dissections in 14 cadavers, representing 28 hemifaces. This is an anatomical study, not a clinical outcomes study.\n\nThe principal observation is that the MS and PML were continuous with one another and appeared to provide support that limits inferior migration of jowl fat toward the neck. The MOCL was located approximately five to six millimeters superior to the MS/PML. At the gonial angle, the MMN was approximately eight to nine millimeters inferior to the MS. The nerve crossed the mandible near the junction of the MS and PML and continued toward the mental foramen. The authors also describe the nerve becoming deeper at the anterior border of the masseter, which may be a higher-risk area during facelift dissection.\n\nFor practice, the findings are a useful reminder to recognize the MMN course and nearby landmarks, particularly around the anterior masseter. They do not, however, establish that a specific operative maneuver reduces nerve injury, so they do not warrant an immediate change in surgical technique. The evidence is worth knowing but remains limited by its cadaveric design and lack of patient outcomes. Future clinical studies should test whether using these landmarks reduces MMN injury and improves postoperative function after facelift surgery.",
+      "mcq": [
+        {
+          "q_ar": "ما البنيتان اللتان وُجدتا متصلتين في هذه الدراسة؟",
+          "q_en": "Which two structures were found to be continuous in this study?",
+          "options_ar": [
+            "أ) MS وPML",
+            "ب) MOCL وMMN",
+            "ج) MMN وPML",
+            "د) MOCL وMS"
+          ],
+          "options_en": [
+            "A) The MS and PML",
+            "B) The MOCL and MMN",
+            "C) The MMN and PML",
+            "D) The MOCL and MS"
+          ],
+          "answer": 0,
+          "explanation_ar": "وُصف MS وPML بأنهما متصلان ويشكلان بنية داعمة تحد من نزول jowl fat.",
+          "explanation_en": "The MS and PML were described as continuous, forming a supportive structure that limits inferior migration of jowl fat."
+        },
+        {
+          "q_ar": "أين يقع MMN بالنسبة إلى MS عند gonial angle وفقاً للقياسات؟",
+          "q_en": "Where was the MMN located relative to the MS at the gonial angle?",
+          "options_ar": [
+            "أ) أعلى MS بنحو 8–9 mm",
+            "ب) أسفل MS بنحو 8–9 mm",
+            "ج) على المستوى نفسه تماماً",
+            "د) أسفل MS بنحو 20 mm"
+          ],
+          "options_en": [
+            "A) About 8–9 mm superior to the MS",
+            "B) About 8–9 mm inferior to the MS",
+            "C) Exactly at the same level as the MS",
+            "D) About 20 mm inferior to the MS"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان MMN أسفل MS عند gonial angle بمتوسط يقارب 8.4–8.7 mm.",
+          "explanation_en": "At the gonial angle, the MMN was approximately 8.4–8.7 mm inferior to the MS."
+        },
+        {
+          "q_ar": "ما المنطقة التي أشار الباحثون إلى احتمال زيادة خطر إصابة MMN فيها أثناء facelift؟",
+          "q_en": "Which area did the authors identify as a potential higher-risk zone for MMN injury during facelift?",
+          "options_ar": [
+            "أ) الحافة الأمامية لـmasseter",
+            "ب) mental foramen فقط",
+            "ج) منتصف الجبهة",
+            "د) الحافة الخلفية لـsternocleidomastoid"
+          ],
+          "options_en": [
+            "A) The anterior border of the masseter",
+            "B) The mental foramen only",
+            "C) The center of the forehead",
+            "D) The posterior border of the sternocleidomastoid"
+          ],
+          "answer": 0,
+          "explanation_ar": "ذكر المؤلفون أن MMN يصبح أعمق عند الحافة الأمامية لـmasseter، وقد يكون أكثر عرضة للإصابة هناك.",
+          "explanation_en": "The authors noted that the MMN becomes deeper at the anterior border of the masseter, where it may be at increased risk of injury."
+        }
+      ]
+    }
+  ]
+}
