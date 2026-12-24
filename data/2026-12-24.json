@@ -1,0 +1,1380 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:09:26Z",
+  "articles": [
+    {
+      "pmid": "43234014",
+      "title_ar": "Agreement between the Caliper Pinch Test and High-Resolution Ultrasound for Measuring Nasal Soft-Tissue Thickness in Latin American Rhinoplasty Candidates.",
+      "title_en": "Agreement between the Caliper Pinch Test and High-Resolution Ultrasound for Measuring Nasal Soft-Tissue Thickness in Latin American Rhinoplasty Candidates.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1055/a-3038-6413",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43234014/",
+      "pdf_url": null,
+      "study_design": "Prospective cross-sectional method-comparison study n=49",
+      "summary_ar": "قيّمت هذه الدراسة prospective مدى الاتفاق بين caliper pinch test وhigh-resolution ultrasound لقياس nasal soft-tissue thickness لدى 49 مرشحًا لإجراء primary rhinoplasty. أُخذت القياسات عند nasion وrhinion وsupratip، واستُخدم Bland-Altman analysis لتقدير الانحياز وحدود الاتفاق. بلغ انحياز caliper مقارنةً بـultrasound مقدار 0.57 mm عند nasion، و0.11 mm عند rhinion، و-0.34 mm عند supratip، مع limits of agreement بعرض 1.4 إلى 3.4 mm. كان AUC لتحديد thick skin يساوي 0.65 (95% CI: 0.49–0.81). حقق cutoff قدره 9 mm عند supratip حساسية 45% ونوعية 85%. خلص الباحثون إلى أن pinch test لا يتفق بما يكفي مع ultrasound، وقد يقلل تقدير سماكة supratip لدى المرضى ذوي الأنسجة السميكة.",
+      "summary_en": "This prospective study compared the caliper pinch test with high-resolution ultrasound for measuring nasal soft-tissue thickness in 49 primary rhinoplasty candidates. Measurements were taken at the nasion, rhinion, and supratip, with agreement assessed using Bland-Altman analysis. Caliper-minus-ultrasound bias was 0.57 mm at the nasion, 0.11 mm at the rhinion, and -0.34 mm at the supratip; limits of agreement were 1.4–3.4 mm wide. The AUC for identifying thick skin was 0.65 (95% CI 0.49–0.81). A 9-mm supratip cutoff had 45% sensitivity and 85% specificity. The authors concluded that the pinch test does not agree adequately with ultrasound and may underestimate thick supratip tissue.",
+      "practice_change_ar": "لا يبرر هذا البحث استبدال الفحص السريري، لكنه يحذر من الاعتماد على 9-mm supratip pinch test وحده لتحديد thick skin قبل rhinoplasty.",
+      "practice_change_en": "This study does not justify replacing clinical examination, but cautions against using a 9-mm supratip pinch test alone to identify thick skin before rhinoplasty.",
+      "future_impact_ar": "قد تدعم دراسات أكبر ذات قياسات معيارية تحديد دور high-resolution ultrasound في التخطيط الموضوعي لـrhinoplasty.",
+      "future_impact_en": "Larger studies with standardized measurements may clarify the role of high-resolution ultrasound in objective rhinoplasty planning.",
+      "why_important_ar": "تُظهر النتائج أن اختبارًا سهلًا وشائعًا قد لا يعكس بدقة nasal soft-tissue thickness، وهي معلومة مهمة لتقدير النتائج قبل الجراحة.",
+      "why_important_en": "The findings show that a simple, commonly used test may not accurately reflect nasal soft-tissue thickness, which matters when counseling patients about surgical outcomes.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة كمية مباشرة بين caliper pinch test وultrasound، وتبين أن cutoff البالغ 9 mm محدود الحساسية بدل افتراض موثوقيته.",
+      "vs_previous_en": "The study adds a direct quantitative comparison of the caliper pinch test and ultrasound, showing that the 9-mm cutoff has limited sensitivity rather than establishing it as a reliable threshold.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective method-comparison على 49 مريضًا تقدم معلومة مفيدة ومحددة، لكن ultrasound لم يُثبت هنا كبديل محسّن للقرار السريري، كما أن صلاحية الاختبار محدودة؛ لذلك تستحق 3/5.",
+      "stars_reason_en": "This prospective method-comparison study of 49 patients provides useful, focused evidence, but does not establish ultrasound as a superior clinical decision tool and shows limited test performance; therefore, 3/5 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club discussion of Bland-Altman agreement versus correlation and the limitations of a diagnostic cutoff with low sensitivity.",
+      "watch": true,
+      "watch_detail_ar": "يستحق high-resolution ultrasound المتابعة كوسيلة تصوير موضوعية محتملة لقياس nasal soft-tissue thickness، مع الحاجة إلى تحقق إضافي قبل اعتماده روتينيًا.",
+      "watch_detail_en": "High-resolution ultrasound is worth tracking as a potential objective imaging method for nasal soft-tissue thickness, although further validation is needed before routine adoption.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات أكبر ومتعددة المراكز تقارن القياسات المعيارية لـultrasound بنتائج rhinoplasty وتختبر قابلية تكرار القياس وحدود التصنيف.",
+      "research_gap_en": "Larger multicenter studies should compare standardized ultrasound measurements with rhinoplasty outcomes and assess measurement reproducibility and classification thresholds.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة عن قياس nasal soft-tissue thickness لدى المرشحين لإجراء primary rhinoplasty. السؤال العملي هو: هل يمكن الاعتماد على caliper pinch test كبديل بسيط عن high-resolution ultrasound، وهل تساعد قراءة supratip مقدارها 9 mm أو أكثر في تحديد thick skin؟\n\nالدراسة prospective cross-sectional method-comparison، وشملت 49 مريضًا. أُجريت القياسات في ثلاثة مواضع: nasion وrhinion وsupratip. استخدم الباحثون Bland-Altman analysis لتقييم الاتفاق بين الطريقتين، بالإضافة إلى receiver operating characteristic analysis لتقييم cutoff المقترح.\n\nكان انحياز caliper مقارنةً بـultrasound 0.57 mm عند nasion، و0.11 mm عند rhinion، و-0.34 mm عند supratip. لكن حدود الاتفاق امتد عرضها من 1.4 إلى 3.4 mm، ما يعني أن الفارق بين القياسين قد يكون مهمًا عند تطبيقه على مريض بعينه. أما أداء cutoff البالغ 9 mm عند supratip فكان محدودًا: AUC يساوي 0.65، مع حساسية 45% ونوعية 85%. لذلك قد يفوّت هذا الحد عددًا معتبرًا من حالات thick skin، كما أن الدراسة خلصت إلى أن pinch test لا يتفق بما يكفي مع ultrasound، وقد يقلل تقدير سماكة supratip السميكة.\n\nالخلاصة السريرية ليست أن على الجراحين تبديل الفحص السريري فورًا بـultrasound؛ بل إن الاعتماد على pinch test أو cutoff 9 mm وحده غير مبرر. الدراسة تضيف مقارنة كمية مفيدة، لكنها لا تثبت أن ultrasound يحسن النتائج الجراحية أو التنبؤ بها. لهذا تُقيّم بثلاث نجوم، مع ثقة متوسطة: معلومة جديرة بالمعرفة، وليست تغييرًا للممارسة اليوم.\n\nمن نقاط القوة المقارنة المباشرة واستخدام تحليل مناسب للاتفاق. ومن القيود حجم العينة المحدود، وعدم تقديم دليل على ارتباط القياسات بنتائج rhinoplasty. ومن المهم أيضًا التفريق بين الاتفاق والارتباط؛ فوجود علاقة بين وسيلتين لا يعني بالضرورة إمكانية استبدال إحداهما بالأخرى.\n\nما يستحق المتابعة هو high-resolution ultrasound كوسيلة موضوعية محتملة، لكن الخطوة التالية هي دراسات أكبر ومتعددة المراكز، تقيس قابلية تكرار الفحص، وتربط القياسات بنتائج المرضى، وتحدد حدودًا تشخيصية قابلة للتعميم. الرسالة النهائية: لا تعتمد على 9-mm pinch test وحده لتصنيف سماكة جلد الأنف قبل rhinoplasty.",
+      "audio_script_en": "Today’s article examines how to measure nasal soft-tissue thickness in primary rhinoplasty candidates. The practical question is whether the caliper pinch test can serve as a simple substitute for high-resolution ultrasound, and whether a supratip pinch of at least 9 mm can identify thick skin.\n\nThis was a prospective cross-sectional method-comparison study involving 49 patients. Measurements were taken at three sites: the nasion, rhinion, and supratip. The investigators used Bland-Altman analysis to assess agreement and receiver operating characteristic analysis to evaluate the proposed cutoff.\n\nCaliper-minus-ultrasound bias was 0.57 mm at the nasion, 0.11 mm at the rhinion, and -0.34 mm at the supratip. However, the limits of agreement were 1.4 to 3.4 mm wide, so the difference between methods may matter for an individual patient. The 9-mm supratip cutoff performed modestly: the AUC was 0.65, sensitivity was 45%, and specificity was 85%. Thus, the cutoff could miss a substantial proportion of patients with thick skin. The authors concluded that the pinch test did not agree adequately with ultrasound and could underestimate thick supratip tissue.\n\nThe clinical message is not that surgeons should immediately replace examination with ultrasound. Rather, the pinch test—or a 9-mm cutoff used alone—should not be treated as a definitive measure. The study provides a useful direct comparison, but it does not show that ultrasound improves surgical outcomes or predicts them. This earns three stars and a yellow confidence rating: worth knowing, but not practice-changing today.\n\nStrengths include a direct comparison and an appropriate agreement analysis. Limitations include the modest sample size and lack of evidence linking measurements to rhinoplasty outcomes. It is also important to distinguish agreement from correlation: two methods can be related without being interchangeable.\n\nHigh-resolution ultrasound is worth tracking as a potential objective tool, but larger multicenter studies should assess reproducibility, relate measurements to patient outcomes, and establish thresholds that generalize across populations. The takeaway is simple: do not rely on a 9-mm pinch test alone to classify nasal skin thickness before rhinoplasty.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وحجم عينتها؟",
+          "q_en": "What were the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شملت 120 مريضًا",
+            "ب) Prospective cross-sectional method-comparison شملت 49 مريضًا",
+            "ج) Retrospective case series شملت 15 مريضًا",
+            "د) Meta-analysis شملت 8 دراسات"
+          ],
+          "options_en": [
+            "A) An RCT of 120 patients",
+            "B) A prospective cross-sectional method-comparison study of 49 patients",
+            "C) A retrospective case series of 15 patients",
+            "D) A meta-analysis of 8 studies"
+          ],
+          "answer": 1,
+          "explanation_ar": "قارنت الدراسة prospectively بين caliper pinch test وhigh-resolution ultrasound لدى 49 مرشحًا لـprimary rhinoplasty.",
+          "explanation_en": "The study prospectively compared the caliper pinch test with high-resolution ultrasound in 49 primary rhinoplasty candidates."
+        },
+        {
+          "q_ar": "ما أداء cutoff البالغ 9 mm عند supratip؟",
+          "q_en": "How did the 9-mm supratip cutoff perform?",
+          "options_ar": [
+            "أ) حساسية 95% ونوعية 45%",
+            "ب) حساسية 85% ونوعية 90%",
+            "ج) حساسية 45% ونوعية 85%",
+            "د) حساسية 65% ونوعية 65%"
+          ],
+          "options_en": [
+            "A) 95% sensitivity and 45% specificity",
+            "B) 85% sensitivity and 90% specificity",
+            "C) 45% sensitivity and 85% specificity",
+            "D) 65% sensitivity and 65% specificity"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغت حساسية cutoff مقدارها 45% ونوعيته 85%، مع AUC يساوي 0.65.",
+          "explanation_en": "The cutoff had 45% sensitivity and 85% specificity, with an AUC of 0.65."
+        },
+        {
+          "q_ar": "ما الاستنتاج العملي الأصح من هذه النتائج؟",
+          "q_en": "What is the most appropriate practical conclusion from these results?",
+          "options_ar": [
+            "أ) يمكن اعتبار pinch test بديلًا مكافئًا لـultrasound",
+            "ب) يجب استخدام 9 mm وحدها لاتخاذ قرار rhinoplasty",
+            "ج) لا يكفي pinch test أو cutoff 9 mm وحده لتحديد thick skin بثقة",
+            "د) أثبتت الدراسة أن ultrasound يحسن النتائج الجراحية"
+          ],
+          "options_en": [
+            "A) The pinch test can be considered equivalent to ultrasound",
+            "B) The 9-mm cutoff alone should guide rhinoplasty decisions",
+            "C) Neither the pinch test nor the 9-mm cutoff alone reliably identifies thick skin",
+            "D) The study proved that ultrasound improves surgical outcomes"
+          ],
+          "answer": 2,
+          "explanation_ar": "أظهرت الدراسة محدودية الاتفاق وأداء تشخيصيًا متواضعًا، ولم تختبر أثر القياسات على النتائج الجراحية.",
+          "explanation_en": "The study found limited agreement and modest diagnostic performance, and it did not test whether measurements affect surgical outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43063986",
+      "title_ar": "Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis.",
+      "title_en": "Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1055/a-3010-5633",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43063986/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis of 41 studies (243,454 patients)",
+      "summary_ar": "تناولت هذه systematic review وmeta-analysis أثر antibiotic prophylaxis في خفض surgical site infection (SSI) عبر إجراءات facial plastic surgery. شملت 41 دراسة و243,454 مريضًا، مع تجميع odds ratio باستخدام random-effects models وتقييم خطر التحيز وGRADE. ارتبطت جرعة perioperative واحدة بانخفاض SSI مقارنةً بعدم استخدام antibiotic (OR 0.47، 95% CI 0.25–0.86). كما ارتبطت أي prophylaxis بانخفاض SSI مقارنةً بعدمها (OR 0.55، 95% CI 0.33–0.93). لم تُظهر regimens الممتدة فائدة إضافية مقارنةً بجرعة واحدة (OR 0.92، 95% CI 0.63–1.34؛ I²=0%). ولم تختلف التأثيرات بصورة دالة بين أنواع الإجراءات. تدعم النتائج اعتماد جرعة perioperative واحدة كخيار افتراضي يوازن الوقاية مع antibiotic stewardship.",
+      "summary_en": "This systematic review and meta-analysis assessed antibiotic prophylaxis for surgical site infection (SSI) across facial plastic surgery procedures.\nIt included 41 studies with 243,454 patients and pooled odds ratios using random-effects models.\nA single perioperative dose was associated with lower SSI odds than no antibiotic (OR 0.47, 95% CI 0.25–0.86).\nAny prophylaxis was also associated with fewer SSIs than no prophylaxis (OR 0.55, 95% CI 0.33–0.93).\nExtended regimens offered no demonstrated advantage over a single dose (OR 0.92, 95% CI 0.63–1.34; I²=0%).\nEffects did not differ significantly by procedure type, supporting a single-dose default alongside antibiotic stewardship.",
+      "practice_change_ar": "يمكن اعتماد جرعة perioperative واحدة من antibiotic كخيار افتراضي للوقاية في facial plastic surgery، وتجنب إطالة المدة روتينيًا.",
+      "practice_change_en": "A single perioperative antibiotic dose can be used as the default prophylaxis strategy in facial plastic surgery, without routine extension of the course.",
+      "future_impact_ar": "قد تساعد هذه النتائج في توحيد بروتوكولات prophylaxis، مع الحاجة إلى دراسات أفضل لتحديد الفئات والإجراءات التي قد تستفيد من نهج مختلف.",
+      "future_impact_en": "These findings may help standardize prophylaxis protocols, while better studies are needed to identify patients or procedures that may warrant a different approach.",
+      "why_important_ar": "تجمع الدراسة بيانات واسعة لدعم الوقاية بجرعة واحدة وتحد من الاستخدام الممتد غير الضروري لـantibiotic.",
+      "why_important_en": "The large evidence synthesis supports single-dose prophylaxis and challenges unnecessary prolonged antibiotic use.",
+      "vs_previous_ar": "بدل الاقتصار على إجراءات محدودة، تجمع هذه المراجعة طيفًا واسعًا من facial plastic surgery وتجد أن الجرعة الواحدة تكفي غالبًا دون فائدة مثبتة للعلاج الممتد.",
+      "vs_previous_en": "Rather than focusing on a narrow set of procedures, this review spans facial plastic surgery broadly and finds no demonstrated added benefit from extended courses over a single dose.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review وmeta-analysis كبيرة ذات صلة مباشرة بالممارسة، وتدعم قرارًا عمليًا واضحًا بجرعة واحدة؛ لكن اختلاف الدراسات وعدم معرفة تفاصيل جودة كل مجموعة من الأدلة يحدان من اليقين.",
+      "stars_reason_en": "This large, directly relevant systematic review and meta-analysis supports a clear practical default of one dose; however, variation among studies and uncertainty about the quality of individual evidence sets temper certainty.",
+      "confidence": "🟢",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تجمع أدلة واسعة حول موضوع متباين الممارسة، وتوازن بين خفض SSI ومبادئ antibiotic stewardship.",
+      "jc_reason_en": "It merits discussion because it synthesizes a large evidence base on an area of variable practice and addresses the balance between SSI prevention and antibiotic stewardship.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تلزم دراسات مستقبلية عالية الجودة ومحددة لكل إجراء لتوضيح الفئات عالية الخطورة، واختيار antibiotic وتوقيته، ومدى قابلية تطبيق النتائج على الممارسات المختلفة.",
+      "research_gap_en": "High-quality procedure-specific studies are needed to clarify high-risk groups, antibiotic selection and timing, and the applicability of these findings across different practice settings.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis، وهي مراجعة منهجية وتحليل تلوي يبحثان استخدام antibiotic prophylaxis في جراحات facial plastic surgery.\n\nضمّت المراجعة 41 دراسة بإجمالي 243,454 مريضًا. كان الهدف تقييم أثر الوقاية على surgical site infection، ومقارنة جرعة perioperative واحدة بالعلاجات الممتدة. استخدم الباحثون random-effects models لتجميع odds ratios، وقيّموا خطر التحيز باستخدام RoB 2 وROBINS-I، كما قيّموا certainty of evidence باستخدام GRADE.\n\nالنتيجة الرئيسية أن جرعة perioperative واحدة ارتبطت بانخفاض SSI مقارنةً بعدم إعطاء antibiotic: OR بلغ 0.47، مع 95% confidence interval من 0.25 إلى 0.86. وعند مقارنة أي prophylaxis بعدمها، كان OR 0.55، مع 95% confidence interval من 0.33 إلى 0.93. أما إطالة العلاج فلم تُظهر فائدة إضافية مقارنةً بجرعة واحدة؛ OR كان 0.92، و95% confidence interval من 0.63 إلى 1.34، مع I² يساوي صفرًا. كذلك لم تختلف التأثيرات بصورة دالة بحسب نوع الإجراء.\n\nالخلاصة العملية هي أن جرعة perioperative واحدة تبدو خيارًا افتراضيًا مناسبًا، مع تجنب استخدام regimens ممتدة روتينيًا حين لا توجد مبررات سريرية خاصة. وهذا نهج يدعم antibiotic stewardship مع المحافظة على الوقاية من SSI.\n\nتستحق الدراسة اهتمام أطباء facial plastics لأنها تجمع عددًا كبيرًا من المرضى وتتناول ممارسة متفاوتة. لكن تفسير النتائج ينبغي أن يراعي أن المراجعة تضم دراسات متعددة، وأن النتائج الإجمالية لا تعني بالضرورة أن كل إجراء أو كل فئة من المرضى متطابقة. كما تظل الحاجة قائمة إلى دراسات عالية الجودة ومحددة لكل إجراء، توضح اختيار antibiotic وتوقيته وتحدد المرضى الذين قد يحتاجون نهجًا مختلفًا.\n\nلذلك، الرسالة ليست أن antibiotic prophylaxis غير ضروري، بل أن الدليل يدعم جرعة واحدة حول وقت العملية، ولا يثبت فائدة إضافية للعلاج الممتد بصورة روتينية.",
+      "audio_script_en": "Today we are reviewing “Antibiotic Prophylaxis in Facial Plastics: A Systematic Review and Meta-Analysis,” which evaluates antibiotic prophylaxis across facial plastic surgery procedures.\n\nThe review included 41 studies and 243,454 patients. Its aims were to assess the effect of prophylaxis on surgical site infection, or SSI, and to compare a single perioperative dose with extended-course regimens. The authors pooled odds ratios using random-effects models, assessed bias with RoB 2 and ROBINS-I, and evaluated certainty of evidence using GRADE.\n\nThe main finding was that a single perioperative dose was associated with lower SSI odds than no antibiotic: the odds ratio was 0.47, with a 95% confidence interval of 0.25 to 0.86. Any prophylaxis compared with none was also associated with fewer infections, with an odds ratio of 0.55 and a 95% confidence interval of 0.33 to 0.93. In contrast, extended courses did not demonstrate additional benefit over a single dose. The odds ratio was 0.92, with a 95% confidence interval of 0.63 to 1.34, and I-squared was zero percent. The authors also found no significant difference in effects by procedure type.\n\nThe practical takeaway is that one perioperative dose is a reasonable default, and routine extension of antibiotics is not supported by these results when there is no specific clinical indication. This approach aligns SSI prevention with antibiotic stewardship.\n\nThe article is important for facial plastics because it brings together a large body of evidence in an area where practice varies. Still, the pooled findings do not establish that every procedure or patient group has identical risks or benefits. The review includes multiple studies, and clinicians should consider the evidence quality and applicability to the specific procedure and patient. Further high-quality, procedure-specific research should clarify antibiotic choice and timing, and identify patients who may require a different strategy.\n\nThe message is not that prophylaxis should be abandoned. Rather, the evidence supports a single dose around the time of surgery and does not establish a routine advantage for extended antibiotic courses.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة الأساسية لمقارنة جرعة perioperative واحدة بعدم استخدام antibiotic؟",
+          "q_en": "What was the main finding when a single perioperative dose was compared with no antibiotic?",
+          "options_ar": [
+            "أ) ارتفعت SSI بوضوح",
+            "ب) انخفضت احتمالات SSI (OR 0.47)",
+            "ج) لم تتضمن المراجعة بيانات عن SSI",
+            "د) لم تختلف احتمالات SSI بحسب النتائج"
+          ],
+          "options_en": [
+            "A) SSI increased substantially",
+            "B) SSI odds were lower (OR 0.47)",
+            "C) The review did not report SSI outcomes",
+            "D) The results showed no difference in SSI odds"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبطت جرعة واحدة بانخفاض SSI مقارنةً بعدم إعطاء antibiotic، مع OR 0.47 و95% CI من 0.25 إلى 0.86.",
+          "explanation_en": "A single dose was associated with lower SSI odds than no antibiotic, with an OR of 0.47 and a 95% CI of 0.25–0.86."
+        },
+        {
+          "q_ar": "ما الذي وجدته الدراسة عند مقارنة extended-course regimens بجرعة واحدة؟",
+          "q_en": "What did the study find when extended-course regimens were compared with a single dose?",
+          "options_ar": [
+            "أ) فائدة إضافية كبيرة للعلاج الممتد",
+            "ب) زيادة مؤكدة في SSI مع الجرعة الواحدة",
+            "ج) لا توجد فائدة إضافية مثبتة للعلاج الممتد",
+            "د) تعذر إجراء المقارنة"
+          ],
+          "options_en": [
+            "A) A substantial additional benefit from extended courses",
+            "B) A definite increase in SSI with a single dose",
+            "C) No demonstrated additional benefit from extended courses",
+            "D) The comparison could not be made"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت نتيجة المقارنة OR 0.92 مع 95% CI من 0.63 إلى 1.34، ما لا يثبت فائدة للعلاج الممتد على الجرعة الواحدة.",
+          "explanation_en": "The comparison yielded an OR of 0.92 with a 95% CI of 0.63–1.34, showing no demonstrated advantage for extended treatment over a single dose."
+        },
+        {
+          "q_ar": "ما الخيار الافتراضي الذي تدعمه خلاصة المقال للوقاية في facial plastic surgery؟",
+          "q_en": "Which default prophylaxis strategy does the article support for facial plastic surgery?",
+          "options_ar": [
+            "أ) عدم إعطاء antibiotic في جميع الحالات",
+            "ب) إعطاء antibiotic ممتد لكل المرضى",
+            "ج) جرعة perioperative واحدة مع تجنب الإطالة الروتينية",
+            "د) اختيار مدة العلاج بحسب نوع الإجراء فقط"
+          ],
+          "options_en": [
+            "A) No antibiotic for every patient",
+            "B) An extended antibiotic course for every patient",
+            "C) One perioperative dose, avoiding routine extension",
+            "D) Select duration based only on procedure type"
+          ],
+          "answer": 2,
+          "explanation_ar": "تدعم النتائج جرعة perioperative واحدة كخيار افتراضي يراعي antibiotic stewardship، دون فائدة إضافية مثبتة للعلاج الممتد روتينيًا.",
+          "explanation_en": "The findings support a single perioperative dose as a stewardship-conscious default, with no demonstrated added benefit from routine extended courses."
+        }
+      ]
+    },
+    {
+      "pmid": "43231056",
+      "title_ar": "Clinical and videofluoroscopic outcomes of laryngeal cleft injection in children with liquid dysphagia and borderline laryngeal cleft.",
+      "title_en": "Clinical and videofluoroscopic outcomes of laryngeal cleft injection in children with liquid dysphagia and borderline laryngeal cleft.",
+      "journal": "The Annals of otology, rhinology, and laryngology",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1177/00034894261517573",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43231056/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=27",
+      "summary_ar": "راجعت هذه الدراسة بأثر رجعي نتائج laryngeal cleft injection لدى 27 طفلاً بعمر 8–33 شهراً لديهم borderline type 1 laryngeal cleft وliquid dysphagia. عُرّف التشريح الحدّي بوجود interarytenoid space عند مستوى medial surface of vocal process، أسفل free edge of true vocal fold. تلقى جميع المرضى حقن Juvederm Ultra XC، وكان لدى أغلبهم aspiration مع thin liquids قبل التدخل. أبلغ 24 من 27 عن تحسن الأعراض في أول متابعة، وأظهر post-operative VFSS انخفاضاً في penetration وaspiration خلال 1–3 أشهر. عادت الأعراض لدى 18 من 23 مريضاً بين 3 و5 أشهر، ثم خضع 17 من هؤلاء المرضى لـendoscopic cleft repair. تدعم النتائج تحسناً قصير الأمد بعد الحقن، لكنها لا تثبت فعاليته مقارنةً بعلاج آخر بسبب التصميم الاستعادي وغياب مجموعة ضابطة.",
+      "summary_en": [
+        "This retrospective case series evaluated laryngeal cleft injection in 27 children aged 8–33 months with liquid dysphagia and borderline type 1 laryngeal cleft.",
+        "The borderline anatomy was defined by an interarytenoid space at the level of the medial surface of the vocal process, just below the free edge of the true vocal fold.",
+        "All patients received Juvederm Ultra XC injection; most had aspiration of thin liquids at baseline.",
+        "At first follow-up, 24 of 27 patients reported symptom improvement, and VFSS at 1–3 months showed fewer penetration and aspiration events.",
+        "Symptoms recurred in 18 of 23 patients between 3 and 5 months; 17 of those patients subsequently underwent endoscopic cleft repair.",
+        "The findings suggest short-term clinical and videofluoroscopic benefit, but the retrospective design and lack of a control group limit causal conclusions."
+      ],
+      "practice_change_ar": "يمكن استخدام laryngeal cleft injection كخيار تشخيصي وعلاجي مؤقت لدى أطفال مختارين، مع إبلاغ الأسر بأن التحسن قد يكون قصير الأمد وأن endoscopic cleft repair قد يلزم عند عودة الأعراض.",
+      "practice_change_en": "Laryngeal cleft injection may be used as a temporary diagnostic and therapeutic option in selected children, with counseling that benefit may be short-lived and endoscopic cleft repair may be needed if symptoms recur.",
+      "future_impact_ar": "قد تساعد هذه النتائج في تصميم دراسات مستقبلية تحدد مدة التحسن ومن هم الأطفال الأكثر استفادة من الحقن مقارنةً بالإصلاح الجراحي المباشر.",
+      "future_impact_en": "These findings may inform prospective studies defining the duration of benefit and which children benefit most from injection compared with primary surgical repair.",
+      "why_important_ar": "تقدم الدراسة نتائج سريرية ونتائج VFSS لمجموعة محددة تشريحياً، وتوفر بيانات عملية لتوقع التحسن واحتمال نكس الأعراض.",
+      "why_important_en": "The study reports clinical and VFSS outcomes in a specifically defined borderline anatomy cohort, offering practical estimates of improvement and symptom recurrence.",
+      "vs_previous_ar": "تضيف الدراسة بيانات كمية لمجموعة أكبر من التقارير المحدودة السابقة، مع تعريف تشريحي واضح، لكنها لا تحسم المقارنة بين الحقن والإصلاح الجراحي.",
+      "vs_previous_en": "It adds quantified outcomes in a larger cohort than the limited prior reports and uses a clear anatomic definition, but does not resolve the comparison between injection and surgical repair.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة استعادية لسلسلة حالات من 27 طفلاً؛ تقدم نتائج سريرية وVFSS مفيدة للتثقيف وتخطيط المتابعة، لكن غياب مجموعة مقارنة وقصر المتابعة يحدان من قوة الدليل، ولا تغيّر الممارسة وحدها.",
+      "stars_reason_en": "This retrospective case series of 27 children provides useful clinical and VFSS outcomes for counseling and follow-up planning, but the lack of a comparator and limited follow-up constrain the evidence and do not alone change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Worth discussing to examine patient selection for injection, interpretation of symptom recurrence, and when to proceed to endoscopic cleft repair.",
+      "watch": true,
+      "watch_detail_ar": "راقب استخدام Juvederm Ultra XC كمواد حقن interarytenoid؛ إذ أظهرت السلسلة تحسناً مبكراً مع عودة الأعراض لدى كثير من المرضى خلال أشهر.",
+      "watch_detail_en": "Track Juvederm Ultra XC as an interarytenoid injection material; this series found early improvement but symptom recurrence in many patients within months.",
+      "watch_type": "device",
+      "research_gap_ar": "تلزم دراسة prospective متعددة المراكز مع مجموعة مقارنة ومقاييس موحدة لتحديد مدة الفائدة، ومخاطر الإجراء، ومعايير اختيار الحقن مقابل الإصلاح الجراحي.",
+      "research_gap_en": "A prospective multicenter study with a comparator and standardized outcomes is needed to define benefit duration, procedural risks, and criteria for injection versus surgical repair.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة تدبير liquid dysphagia لدى أطفال لديهم borderline type 1 laryngeal cleft، وهي حالة قد يصعب فيها تحديد ما إذا كان الشق ذا أهمية سريرية، وما إذا كان التدخل الجراحي ضرورياً. راجع الباحثون بأثر رجعي 27 طفلاً تتراوح أعمارهم بين 8 و33 شهراً، وعُرّف التشريح الحدّي بوجود interarytenoid space عند مستوى medial surface of vocal process، أسفل free edge of true vocal fold. تلقى جميع الأطفال laryngeal cleft injection باستخدام Juvederm Ultra XC. كان aspiration مع thin liquids شائعاً عند التقييم الأولي، وكانت الأعراض تشمل dysphagia وcough وnoisy breathing.\n\nفي المتابعة الأولى، أبلغ 24 من أصل 27 طفلاً عن تحسن الأعراض. كما أظهر VFSS بعد شهر إلى ثلاثة أشهر انخفاضاً في penetration وaspiration events. لكن يبدو أن الفائدة لدى كثير من الأطفال لم تكن مستمرة: من بين 23 مريضاً توفرت لهم بيانات المتابعة اللازمة، عادت الأعراض لدى 18 بين الشهرين الثالث والخامس بعد الحقن. وبعد عودة الأعراض، خضع 17 من هؤلاء المرضى لـendoscopic cleft repair.\n\nما الذي تعنيه النتائج للممارسة؟ يمكن التفكير في الحقن كخيار تشخيصي وعلاجي مؤقت لدى طفل مختار لديه أعراض متوافقة وتشريح حدّي. توفر النتائج نقاطاً عملية لمناقشة احتمال تحسن البلع في المدى القريب، مع التنبيه إلى احتمال عودة الأعراض خلال أشهر وإمكانية الحاجة إلى إصلاح تنظيري لاحق. لكن لا ينبغي اعتبار هذه الدراسة دليلاً على تفوق الحقن أو على ضرورة إجراء repair لكل طفل؛ فهي سلسلة استعادية بلا مجموعة ضابطة، كما أن المتابعة ومقاييس النتائج محدودة.\n\nتستحق الدراسة نقاشاً سريرياً حول اختيار المرضى، ومتى ينبغي إعادة VFSS، وما العلامات التي تبرر الانتقال إلى endoscopic cleft repair. الخطوة البحثية المهمة هي prospective multicenter study بمقارنة واضحة بين الحقن والمراقبة أو الإصلاح الجراحي، مع متابعة أطول ونتائج موحدة لقياس البلع والأعراض ومخاطر التدخل.",
+      "audio_script_en": "This study addresses the challenge of managing liquid dysphagia in children with borderline type 1 laryngeal cleft, where the clinical significance of the anatomy and the need for surgery can be uncertain. The authors retrospectively reviewed 27 children aged 8 to 33 months. Borderline anatomy was defined as an interarytenoid space at the level of the medial surface of the vocal process, just below the free edge of the true vocal fold. Every child received laryngeal cleft injection with Juvederm Ultra XC. Common presenting concerns included dysphagia, cough, and noisy breathing, and most children had aspiration of thin liquids.\n\nAt the first follow-up, 24 of 27 children were reported to have symptom improvement. VFSS at one to three months also showed fewer penetration and aspiration events. However, improvement was often not sustained. Among the 23 patients with relevant follow-up data, symptoms recurred in 18 between three and five months after injection. Seventeen of those 18 patients went on to endoscopic cleft repair.\n\nFor clinical practice, injection can be considered as a temporary diagnostic and therapeutic option in selected children with compatible symptoms and borderline anatomy. These results can help clinicians counsel families that short-term swallowing and symptom improvement is possible, but recurrence within months is also common in this cohort, and subsequent endoscopic repair may be pursued. The study does not establish that injection is superior to observation or primary repair, nor that every child with recurrence requires surgery. It is a retrospective case series without a control group, and the available follow-up and outcome measures limit the strength of conclusions.\n\nThe paper is useful for discussion of patient selection, timing of repeat VFSS, and criteria for moving from injection to endoscopic cleft repair. A prospective multicenter comparison with longer follow-up and standardized swallowing, symptom, and safety outcomes would help determine which children benefit most and how durable the effect is.",
+      "mcq": [
+        {
+          "q_ar": "كم طفلاً أبلغ عن تحسن الأعراض في أول متابعة بعد laryngeal cleft injection؟",
+          "q_en": "How many children reported symptom improvement at the first follow-up after laryngeal cleft injection?",
+          "options_ar": [
+            "أ) 17 من 27",
+            "ب) 18 من 23",
+            "ج) 24 من 27",
+            "د) 27 من 27"
+          ],
+          "options_en": [
+            "A) 17 of 27",
+            "B) 18 of 23",
+            "C) 24 of 27",
+            "D) 27 of 27"
+          ],
+          "answer": 2,
+          "explanation_ar": "أبلغ 24 من أصل 27 مريضاً عن تحسن الأعراض في أول متابعة.",
+          "explanation_en": "Twenty-four of the 27 patients reported symptom improvement at the first follow-up."
+        },
+        {
+          "q_ar": "متى عادت الأعراض لدى معظم المرضى الذين شهدوا تحسناً أولياً ثم حدث لديهم نكس؟",
+          "q_en": "When did symptoms recur in most patients who initially improved and then experienced recurrence?",
+          "options_ar": [
+            "أ) خلال أول أسبوع",
+            "ب) بين 1 و2 شهر",
+            "ج) بين 3 و5 أشهر",
+            "د) بعد أكثر من سنة"
+          ],
+          "options_en": [
+            "A) Within the first week",
+            "B) Between 1 and 2 months",
+            "C) Between 3 and 5 months",
+            "D) After more than a year"
+          ],
+          "answer": 2,
+          "explanation_ar": "بدأت الأعراض بالعودة لدى 18 من 23 مريضاً بين 3 و5 أشهر بعد الحقن.",
+          "explanation_en": "Symptoms began to recur in 18 of 23 patients between 3 and 5 months after injection."
+        },
+        {
+          "q_ar": "ما القيد المنهجي الأبرز الذي يحد من استنتاج فعالية laryngeal cleft injection؟",
+          "q_en": "What is the main methodological limitation on conclusions about the effectiveness of laryngeal cleft injection?",
+          "options_ar": [
+            "أ) الدراسة شملت أقل من 10 مرضى",
+            "ب) التصميم استعادي ولا توجد مجموعة مقارنة",
+            "ج) الدراسة أجريت على الحيوانات",
+            "د) لم تُذكر أي نتائج سريرية أو تصويرية"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) The study was retrospective and had no comparison group",
+            "C) The study was conducted in animals",
+            "D) No clinical or imaging outcomes were reported"
+          ],
+          "answer": 1,
+          "explanation_ar": "الدراسة سلسلة حالات استعادية من دون مجموعة مقارنة، لذا لا يمكنها إثبات السببية أو مقارنة الفعالية مباشرةً.",
+          "explanation_en": "This was a retrospective case series without a comparison group, so it cannot establish causality or directly compare effectiveness."
+        }
+      ]
+    },
+    {
+      "pmid": "43228192",
+      "title_ar": "Tissue MZB1 marks a Type 2-associated neutrophilic-remodeling phenotype in chronic rhinosinusitis with nasal polyps.",
+      "title_en": "Tissue MZB1 marks a Type 2-associated neutrophilic-remodeling phenotype in chronic rhinosinusitis with nasal polyps.",
+      "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1016/j.anai.2026.12.013",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43228192/",
+      "pdf_url": null,
+      "study_design": "Translational human tissue study with scRNA-seq, spatial analysis, in vitro fibroblast assays, and clinical outcome evaluation; sample size not stated",
+      "summary_ar": "بحثت الدراسة دور MZB1 في chronic rhinosinusitis with nasal polyps (CRSwNP)، باستخدام bulk وsingle-cell RNA sequencing، وتحليل مكاني للأنسجة، وتجارب على primary fibroblasts. كان MZB1 مرتفعًا في أنسجة Type 2 CRSwNP وارتبط بتواقيع neutrophil والـremodeling، ولم يظهر هذا الارتباط في السياقات الأخرى المذكورة. وُجد MZB1 أساسًا في plasma cells ذات نمط secretory وER-stress، مع توقع أن تؤثر هذه الخلايا في fibroblasts بدلًا من إفراز chemoattractants مباشرة. أدت معالجة fibroblasts بـrecombinant MZB1 إلى تنشيط مسارات chemokine وmatrix-remodeling. أظهر التحليل المكاني تزامن مناطق MZB1-positive cells مع التهاب مرتبط بـneutrophil elastase. ارتبط ارتفاع MZB1 بشدة المرض وبزيادة خطر postoperative recurrence، لكنه لا يثبت حاليًا أن قياسه أو استهدافه يحسن النتائج السريرية.",
+      "summary_en": "This translational study examined tissue MZB1 in chronic rhinosinusitis with nasal polyps (CRSwNP) using bulk and single-cell RNA sequencing, spatial tissue analysis, fibroblast assays, and clinical outcome evaluation.\nMZB1 was elevated in Type 2 CRSwNP and associated with neutrophil and remodeling signatures.\nSingle-cell analysis localized MZB1 mainly to plasma cells with secretory and ER-stress features.\nCell communication analyses implicated a plasma cell–fibroblast axis, and recombinant MZB1 activated chemokine and matrix-remodeling pathways in primary fibroblasts.\nSpatial analysis showed regional co-enrichment of MZB1-positive cells and neutrophil elastase-associated inflammation.\nHigher MZB1 was associated with severe disease and postoperative recurrence, but clinical utility and causality require further validation.",
+      "practice_change_ar": "لا يغيّر هذا البحث التدبير السريري اليوم، إذ لا تكفي النتائج لاعتماد قياس MZB1 روتينيًا أو لتغيير علاج CRSwNP.",
+      "practice_change_en": "This study does not change clinical management today; its findings are insufficient to support routine MZB1 testing or changes to CRSwNP treatment.",
+      "future_impact_ar": "إذا تأكدت النتائج في cohorts مستقلة، فقد يساعد MZB1 على تحديد المرضى المعرضين لـpostoperative recurrence وتطوير علاجات تستهدف محور plasma cell–fibroblast.",
+      "future_impact_en": "If validated in independent cohorts, MZB1 could help identify patients at risk of postoperative recurrence and guide therapies targeting the plasma cell–fibroblast axis.",
+      "why_important_ar": "تطرح الدراسة رابطًا محتملًا بين plasma cells وneutrophilic inflammation وtissue remodeling في Type 2 CRSwNP.",
+      "why_important_en": "The study suggests a potential link between plasma cells, neutrophilic inflammation, and tissue remodeling in Type 2 CRSwNP.",
+      "vs_previous_ar": "تتجاوز الدراسة اعتبار MZB1 مجرد marker لـplasma cells، وتقترح ارتباطه بمحور inflammatory-remodeling وبالنتائج السريرية.",
+      "vs_previous_en": "The study extends the view of MZB1 beyond a plasma-cell marker by proposing an inflammatory-remodeling axis associated with clinical outcomes.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة translational على أنسجة بشرية مع تجارب in vitro وتقييم للنتائج السريرية، وتقدم آلية وbiomarker محتملين؛ لكن حجم العينة والتفاصيل المنهجية غير متاحة في الملخص، ولا تغيّر النتائج الممارسة حاليًا.",
+      "stars_reason_en": "A translational human-tissue study with in vitro assays and clinical outcome evaluation offers a potentially novel mechanism and biomarker, but the abstract does not provide sample size or sufficient methodological detail, and the findings do not yet change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The proposed plasma cell–fibroblast axis merits discussion, alongside appraisal of sample size, independent validation, and the distinction between association and causation.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية متعددة المراكز للتحقق من قيمة MZB1 التنبؤية وتحديد ما إذا كان استهدافه يحد من recurrence أو remodeling.",
+      "research_gap_en": "Prospective multicenter studies are needed to validate the predictive value of MZB1 and determine whether targeting it reduces recurrence or remodeling.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "مرحبًا بكم في مراجعة ORL Daily. تتناول هذه الدراسة MZB1 في chronic rhinosinusitis with nasal polyps، أو CRSwNP، وتركز على احتمال أن يكون أكثر من مجرد marker لخلايا plasma cells. استخدم الباحثون bulk وsingle-cell RNA sequencing، وتحليلًا مكانيًا للأنسجة، وتجارب على primary fibroblasts، إضافة إلى تقييم للنتائج السريرية.\n\nكانت مستويات MZB1 أعلى في أنسجة Type 2 CRSwNP، وارتبطت بتواقيع neutrophil وtissue remodeling. وحدد single-cell RNA sequencing مصدره الأساسي في plasma cells ذات صفات secretory وER-stress. وتشير تحليلات التواصل الخلوي إلى أن هذه الخلايا قد تؤثر في fibroblasts، بدلًا من إفراز chemoattractants مباشرة. كما أدى تحفيز primary fibroblasts بـrecombinant MZB1 إلى تنشيط مسارات chemokine وmatrix-remodeling. وأظهر التحليل المكاني وجود مناطق متقاربة فيها MZB1-positive cells والتهاب مرتبط بـneutrophil elastase.\n\nسريريًا، ارتبط ارتفاع MZB1 بشدة CRSwNP وبزيادة خطر postoperative recurrence. إلا أن الملخص لا يذكر حجم العينة أو تفاصيل كافية لتقدير قوة هذه الارتباطات، كما أن البيانات لا تثبت أن MZB1 يسبب recurrence أو أن استهدافه سيحسن النتائج.\n\nالخلاصة العملية: لا يغيّر هذا البحث التدبير اليوم، ولا يبرر حاليًا قياس MZB1 روتينيًا. لكنه يقدم فرضية مفيدة عن محور plasma cell–fibroblast، ويستحق النقاش في journal club بسبب جمعه بين التحليل الجزيئي والمكاني والنتائج السريرية. نحتاج إلى cohorts مستقبلية مستقلة للتحقق من قيمته التنبؤية، وإلى دراسات تحدد إن كان استهداف هذا المحور يقلل recurrence أو remodeling.",
+      "audio_script_en": "Welcome to this ORL Daily review. This study investigates MZB1 in chronic rhinosinusitis with nasal polyps, or CRSwNP, asking whether it is more than a marker of plasma cells. The researchers used bulk and single-cell RNA sequencing, spatial tissue analysis, primary fibroblast experiments, and clinical outcome evaluation.\n\nMZB1 was elevated in Type 2 CRSwNP tissue and associated with neutrophil and remodeling signatures. Single-cell analysis localized MZB1 mainly to plasma cells with secretory and ER-stress features. Cell communication analyses suggested that these plasma cells may influence fibroblasts rather than directly releasing chemoattractants. In vitro, recombinant MZB1 activated chemokine and matrix-remodeling pathways in primary fibroblasts. Spatial analysis also showed regional co-enrichment of MZB1-positive cells and inflammation associated with neutrophil elastase.\n\nClinically, higher MZB1 was associated with greater disease severity and increased postoperative recurrence risk. However, the abstract does not report sample size or enough methodological detail to judge the strength of these associations. The findings do not establish that MZB1 causes recurrence or that targeting it improves outcomes.\n\nThe practical takeaway is that this work does not change management today and does not justify routine MZB1 testing. It does offer a potentially useful plasma cell–fibroblast hypothesis and merits journal-club discussion because it combines molecular, spatial, and clinical analyses. Independent prospective cohorts are needed to validate its predictive value, and further studies should test whether targeting this axis can reduce recurrence or remodeling.",
+      "mcq": [
+        {
+          "q_ar": "أين وُجد MZB1 بصورة أساسية بحسب تحليل single-cell RNA sequencing؟",
+          "q_en": "Where was MZB1 primarily localized by single-cell RNA sequencing?",
+          "options_ar": [
+            "أ) في plasma cells ذات صفات secretory وER-stress",
+            "ب) في neutrophils فقط",
+            "ج) في epithelial cells فقط",
+            "د) في endothelial cells"
+          ],
+          "options_en": [
+            "A) In plasma cells with secretory and ER-stress features",
+            "B) Exclusively in neutrophils",
+            "C) Exclusively in epithelial cells",
+            "D) In endothelial cells"
+          ],
+          "answer": 0,
+          "explanation_ar": "حدد single-cell RNA sequencing plasma cells بوصفها المصدر الأساسي لـMZB1، مع نمط secretory وER-stress.",
+          "explanation_en": "Single-cell RNA sequencing identified plasma cells with secretory and ER-stress features as the primary source of MZB1."
+        },
+        {
+          "q_ar": "ما الأثر الذي أحدثه recombinant MZB1 في primary fibroblasts؟",
+          "q_en": "What effect did recombinant MZB1 have on primary fibroblasts?",
+          "options_ar": [
+            "أ) خفّض chemokine وmatrix-remodeling pathways",
+            "ب) نشّط chemokine وmatrix-remodeling pathways",
+            "ج) لم يُحدث أي تغير",
+            "د) منع ER-stress في plasma cells"
+          ],
+          "options_en": [
+            "A) It reduced chemokine and matrix-remodeling pathways",
+            "B) It activated chemokine and matrix-remodeling pathways",
+            "C) It caused no change",
+            "D) It prevented ER stress in plasma cells"
+          ],
+          "answer": 1,
+          "explanation_ar": "أدى تحفيز primary fibroblasts بـrecombinant MZB1 إلى تنشيط مسارات chemokine وmatrix-remodeling.",
+          "explanation_en": "Recombinant MZB1 stimulation activated chemokine and matrix-remodeling pathways in primary fibroblasts."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن الاستخدام السريري لـMZB1 حاليًا؟",
+          "q_en": "What is the most appropriate conclusion about the current clinical use of MZB1?",
+          "options_ar": [
+            "أ) يجب اعتماده فورًا لاتخاذ قرارات الجراحة",
+            "ب) ثبت أنه يسبب postoperative recurrence",
+            "ج) هو biomarker واعد يحتاج إلى تحقق مستقل قبل الاستخدام الروتيني",
+            "د) يستبعد وجود Type 2 CRSwNP"
+          ],
+          "options_en": [
+            "A) It should immediately guide surgical decisions",
+            "B) It has been proven to cause postoperative recurrence",
+            "C) It is a promising biomarker requiring independent validation before routine use",
+            "D) It rules out Type 2 CRSwNP"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبط MZB1 بشدة المرض وpostoperative recurrence، لكن الدراسة لا تثبت السببية ولا تكفي لاعتماد اختبار روتيني.",
+          "explanation_en": "MZB1 was associated with disease severity and postoperative recurrence, but causality and clinical utility have not been established."
+        }
+      ]
+    },
+    {
+      "pmid": "43233268",
+      "title_ar": "Chronic rhinosinusitis: An overview of diagnosis and management.",
+      "title_en": "Chronic rhinosinusitis: An overview of diagnosis and management.",
+      "journal": "JAAPA : official journal of the American Academy of Physician Assistants",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1097/01.JAA.0000000000000460",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43233268/",
+      "pdf_url": "https://doi.org/10.1097/01.jaa.0000000000000460",
+      "study_design": "Narrative clinical review",
+      "summary_ar": "يستعرض المقال تشخيص وعلاج chronic rhinosinusitis (CRS)، وهي حالة التهابية شائعة تؤثر بوضوح في quality of life. يُشخَّص CRS عند وجود عرضين على الأقل من الأعراض الأساسية لمدة 12 أسبوعًا أو أكثر، مع دليل موضوعي على التهاب sinonasal. تُعد saline nasal irrigation وintranasal corticosteroids، بما فيها standard-delivery sprays وexhalation delivery system with fluticasone (EDS-FLU)، خيارات first-line ويمكن البدء بها في primary care. عند عدم كفاية التحسن مع standard-delivery corticosteroid spray، يمكن التفكير في التحويل إلى EDS-FLU. إذا استمرت الأعراض بعد 3 أشهر من العلاج الأولي، يُنصح بالنظر في الإحالة إلى specialist. تشمل الخيارات اللاحقة oral corticosteroids وantibiotics وcorticosteroid irrigations وendoscopic sinus surgery وcorticosteroid-eluting implants وbiologics.",
+      "summary_en": "This clinical overview summarizes diagnosis and management of chronic rhinosinusitis (CRS), a common inflammatory condition that substantially affects quality of life.\nDiagnosis requires at least two cardinal symptoms lasting 12 weeks or longer, together with objective evidence of sinonasal inflammation.\nSaline nasal irrigation and intranasal corticosteroids are recommended first-line treatments and can be started in primary care.\nIf standard-delivery corticosteroid sprays provide insufficient relief, switching to the exhalation delivery system with fluticasone (EDS-FLU) may be considered.\nPersistent symptoms after 3 months of first-line therapy should prompt consideration of specialist referral.\nAdditional options include oral corticosteroids, antibiotics, corticosteroid irrigations, endoscopic sinus surgery, corticosteroid-eluting implants, and biologics.",
+      "practice_change_ar": "ابدأ saline nasal irrigation وintranasal corticosteroid عند المرضى المناسبين في primary care، وفكّر في EDS-FLU عند عدم كفاية الاستجابة للـ standard spray، مع الإحالة إذا استمرت الأعراض بعد 3 أشهر.",
+      "practice_change_en": "Start saline nasal irrigation and an intranasal corticosteroid in appropriate primary-care patients, consider EDS-FLU when a standard spray is inadequate, and refer if symptoms persist after 3 months.",
+      "future_impact_ar": "قد يحسّن تطبيق مسار تشخيص وعلاج مبكر في primary care الوصول إلى specialist ويحدد المرضى الذين يحتاجون إلى خيارات علاجية متقدمة.",
+      "future_impact_en": "A structured pathway for early diagnosis and treatment in primary care may improve timely specialist access and identification of patients who need advanced therapies.",
+      "why_important_ar": "يوضح المقال معايير تشخيص CRS وخيارات تدبير عملية يمكن البدء بها قبل الإحالة إلى specialist.",
+      "why_important_en": "The article clarifies CRS diagnostic criteria and practical management options that can be initiated before specialist referral.",
+      "vs_previous_ar": "لا يقدم المقال دليلًا جديدًا أو إرشادات مقارنةً بالمعرفة الراسخة، لكنه يلخص دور EDS-FLU ومسار التصعيد والإحالة ضمن عرض سريري موجز.",
+      "vs_previous_en": "The article does not establish new evidence or guidance, but concisely reviews the role of EDS-FLU and the treatment-escalation and referral pathway.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة سريرية سردية بلا بيانات أصلية أو منهجية مراجعة موضحة؛ قيمتها عملية لتلخيص التشخيص والعلاج في primary care، لكن معظم التوصيات معروفة ولا تغيّر الممارسة جذريًا.",
+      "stars_reason_en": "A narrative clinical review without original data or a stated systematic-review method; it offers a useful primary-care summary, but most recommendations are established and do not substantially change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": null,
+      "watch": true,
+      "watch_detail_ar": "تابع EDS-FLU بوصفه وسيلة توصيل بديلة لـ intranasal fluticasone عند عدم كفاية التحسن باستخدام standard spray.",
+      "watch_detail_en": "Track EDS-FLU as an alternative delivery system for intranasal fluticasone when standard sprays provide inadequate relief.",
+      "watch_type": "device",
+      "research_gap_ar": "تحتاج المقارنة المباشرة بين EDS-FLU وstandard-delivery sprays، مع قياس الأعراض والالتزام والكلفة على المدى الطويل، إلى مزيد من الدراسات.",
+      "research_gap_en": "Further studies should directly compare EDS-FLU with standard-delivery sprays for symptoms, adherence, and long-term costs.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "يتناول هذا المقال تشخيص وتدبير chronic rhinosinusitis، أو CRS، وهي حالة التهابية شائعة تؤثر في quality of life. يذكّر المقال بأن التشخيص لا يعتمد على الأعراض وحدها: يلزم وجود عرضين أساسيين على الأقل لمدة 12 أسبوعًا أو أكثر، إضافة إلى دليل موضوعي على التهاب sinonasal. هذه النقطة مهمة لتجنب وصف الحالة اعتمادًا على أعراض عابرة فقط.\n\nفي primary care، يبدأ العلاج عادةً بـ saline nasal irrigation وintranasal corticosteroids. تتضمن الخيارات standard-delivery sprays، كما يمكن النظر في exhalation delivery system with fluticasone، أو EDS-FLU، إذا لم تتحسن الأعراض بما يكفي مع standard spray. وبعد نحو 3 أشهر من العلاج الأولي المستمر، إذا بقيت الأعراض، ينبغي التفكير في الإحالة إلى specialist.\n\nيسرد المقال خيارات إضافية للحالات المستمرة، منها oral corticosteroids وantibiotics وcorticosteroid irrigations، وكذلك endoscopic sinus surgery وcorticosteroid-eluting implants وbiologics. اختيار هذه الخيارات يحتاج إلى تقييم سريري مناسب، ولا يعني العرض أنها جميعًا مناسبة لكل مريض.\n\nمن ناحية جودة الدليل، هذا المقال مراجعة سريرية سردية وليس RCT أو systematic review، ولا يعرض نتائج مرضى أصلية. لذلك قيمته الأساسية تعليمية وعملية، لا إثبات فعالية مقارنة جديدة أو تغيير جوهري في المعايير. التقييم ثلاث نجوم والثقة متوسطة: مفيد لتوحيد خطوات التشخيص والعلاج والإحالة، لكن معظم التوصيات معروفة. النقطة الجديرة بالمتابعة هي EDS-FLU كوسيلة توصيل بديلة؛ وتبقى الحاجة قائمة إلى دراسات تقارنه مباشرةً بالـ standard sprays من حيث الأعراض والالتزام والكلفة على المدى الطويل.",
+      "audio_script_en": "This article reviews diagnosis and management of chronic rhinosinusitis, or CRS, a common inflammatory condition that can substantially impair quality of life. A key diagnostic reminder is that symptoms alone are not enough: patients need at least two cardinal symptoms lasting 12 weeks or longer, plus objective evidence of sinonasal inflammation. This helps distinguish persistent CRS from short-lived symptoms.\n\nFor appropriate patients, initial treatment can begin in primary care with saline nasal irrigation and intranasal corticosteroids. Options include standard-delivery sprays and the exhalation delivery system with fluticasone, or EDS-FLU. If relief is inadequate with a standard corticosteroid spray, the review suggests considering EDS-FLU. If symptoms remain after 3 months of first-line treatment, clinicians should consider referral to a specialist.\n\nThe article also outlines further options for persistent disease, including oral corticosteroids, antibiotics, corticosteroid irrigations, endoscopic sinus surgery, corticosteroid-eluting implants, and biologics. These are options for individualized assessment, not treatments that should automatically be used for every patient.\n\nIn terms of evidence quality, this is a narrative clinical review, not an RCT or systematic review, and it presents no original patient outcomes. Its value is a practical summary of diagnosis, treatment escalation, and referral rather than new comparative evidence. It receives three stars with medium confidence: useful for reinforcing a primary-care pathway, but unlikely to change practice substantially. EDS-FLU is the technology to track as an alternative delivery approach; direct comparisons with standard sprays, including symptoms, adherence, and long-term costs, remain an important research need.",
+      "mcq": [
+        {
+          "q_ar": "ما الشرط التشخيصي الأساسي لـ CRS المذكور في المقال؟",
+          "q_en": "What is the key diagnostic requirement for CRS described in the article?",
+          "options_ar": [
+            "أ) عرض واحد لمدة أسبوعين دون فحص موضوعي",
+            "ب) عرضان أساسيان على الأقل لمدة 12 أسبوعًا أو أكثر مع دليل موضوعي على التهاب sinonasal",
+            "ج) وجود nasal polyps في جميع الحالات",
+            "د) عدم الاستجابة لـ antibiotics لمدة شهر"
+          ],
+          "options_en": [
+            "A) One symptom for 2 weeks without objective assessment",
+            "B) At least two cardinal symptoms for 12 weeks or longer plus objective evidence of sinonasal inflammation",
+            "C) Nasal polyps in every case",
+            "D) Failure to respond to antibiotics for 1 month"
+          ],
+          "answer": 1,
+          "explanation_ar": "يتطلب التشخيص عرضين أساسيين على الأقل مستمرين 12 أسبوعًا أو أكثر، مع دليل موضوعي على الالتهاب.",
+          "explanation_en": "Diagnosis requires at least two cardinal symptoms persisting for 12 weeks or longer and objective evidence of inflammation."
+        },
+        {
+          "q_ar": "ما العلاجين الموصى بهما كخيارات first-line؟",
+          "q_en": "Which treatments are recommended as first-line options?",
+          "options_ar": [
+            "أ) Endoscopic sinus surgery وbiologics",
+            "ب) Oral corticosteroids وantibiotics لكل المرضى",
+            "ج) Saline nasal irrigation وintranasal corticosteroids",
+            "د) Corticosteroid-eluting implants وcorticosteroid irrigations"
+          ],
+          "options_en": [
+            "A) Endoscopic sinus surgery and biologics",
+            "B) Oral corticosteroids and antibiotics for all patients",
+            "C) Saline nasal irrigation and intranasal corticosteroids",
+            "D) Corticosteroid-eluting implants and corticosteroid irrigations"
+          ],
+          "answer": 2,
+          "explanation_ar": "يوصي المقال بـ saline nasal irrigation وintranasal corticosteroids كعلاج first-line يمكن البدء به في primary care.",
+          "explanation_en": "The article recommends saline nasal irrigation and intranasal corticosteroids as first-line treatments that can be initiated in primary care."
+        },
+        {
+          "q_ar": "متى ينبغي التفكير في إحالة المريض إلى specialist وفقًا للمقال؟",
+          "q_en": "When should referral to a specialist be considered according to the article?",
+          "options_ar": [
+            "أ) مباشرةً بعد ظهور أي عرض",
+            "ب) إذا استمرت الأعراض بعد 3 أشهر من علاجات first-line",
+            "ج) فقط عند وجود nasal polyps",
+            "د) بعد يومين من saline irrigation"
+          ],
+          "options_en": [
+            "A) Immediately after any symptom appears",
+            "B) If symptoms persist after 3 months of first-line treatments",
+            "C) Only when nasal polyps are present",
+            "D) After 2 days of saline irrigation"
+          ],
+          "answer": 1,
+          "explanation_ar": "ينبغي النظر في الإحالة إذا استمرت الأعراض بعد 3 أشهر من علاجات first-line.",
+          "explanation_en": "Referral should be considered when symptoms persist after 3 months of first-line treatment."
+        }
+      ]
+    },
+    {
+      "pmid": "42415377",
+      "title_ar": "Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty.",
+      "title_en": "Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty.",
+      "journal": "Aesthetic surgery journal",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1093/asj/sjag145",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42415377/",
+      "pdf_url": null,
+      "study_design": "Retrospective clinical series; sample size not reported",
+      "summary_ar": "قيّمت الدراسة النتائج الوظيفية والتجميلية لدى مرضى خضعوا لـ cosmetic primary rhinoplasty مع استخدام prophylactic autospreader flaps. قورنت درجات NOSE وVAS قبل الجراحة وبعدها عند 1 و6 و12 شهرًا، كما قيس عرض الأنف من الصور. انخفض العرض عند keystone area بشكل ملحوظ، واستمر هذا التغير حتى سنة. ظهر تورم مؤقت عند upper and lower lateral cartilages خلال المتابعة المبكرة، ثم عاد العرض إلى مستواه الطبيعي عند سنة. تحسنت درجات NOSE وVAS بعد تراجع الأعراض المبكرة، وعادت إلى مستويات ما قبل الجراحة عند سنة. لم يكن ارتفاع العرض بمقدار 1 mm عند سنة مقارنة بخط الأساس ذا دلالة إحصائية، ما يشير إلى الحفاظ على الوظيفة دون زيادة مهمة في عرض dorsum.",
+      "summary_en": "This study evaluated functional and cosmetic outcomes after cosmetic primary rhinoplasty using prophylactic autospreader flaps. NOSE and VAS scores were compared before surgery and at 1, 6, and 12 months, and nasal width was measured from photographs. Width at the keystone area decreased significantly, with the change maintained through 1 year. Width at the upper and lower lateral cartilages showed temporary postoperative swelling and returned to baseline by 1 year. NOSE and VAS scores worsened early but improved to preoperative levels by 1 year. The 1-mm increase in width at 1 year was not statistically significant, supporting functional preservation without meaningful dorsal widening.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة وحدها، لكنها تدعم استخدام autospreader flaps خيارًا وقائيًا في مرضى مختارين مع متابعة النتائج الوظيفية والتجميلية.",
+      "practice_change_en": "These findings do not change practice on their own, but support considering autospreader flaps prophylactically in selected patients while monitoring functional and cosmetic outcomes.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية أكبر ومقارنة على تحديد المرضى الأكثر استفادة من autospreader flaps ومدى ثبات النتائج على المدى الطويل.",
+      "future_impact_en": "Larger comparative studies may clarify which patients benefit most from autospreader flaps and how durable the outcomes are over the long term.",
+      "why_important_ar": "تتناول الدراسة المفاضلة بين الحفاظ على nasal valve function وتجنب زيادة عرض dorsum في cosmetic rhinoplasty.",
+      "why_important_en": "The study addresses the trade-off between preserving nasal valve function and avoiding increased dorsal width in cosmetic rhinoplasty.",
+      "vs_previous_ar": "تضيف الدراسة قياسات متسلسلة للعرض وNOSE وVAS بعد استخدام autospreader flaps، لكنها لا تثبت تفوقها على تقنيات بديلة لغياب مجموعة مقارنة مذكورة.",
+      "vs_previous_en": "The study adds serial width, NOSE, and VAS measurements after autospreader flap use, but does not establish superiority over alternatives because no comparator group is reported.",
+      "stars": 3,
+      "stars_reason_ar": "سلسلة سريرية بحجم عينة غير مذكور ومن دون مجموعة مقارنة؛ تقدم معلومات مفيدة عن النتائج الوظيفية والتجميلية، لكنها لا تكفي لتغيير الممارسة.",
+      "stars_reason_en": "This clinical series has an unreported sample size and no stated comparator; it offers useful functional and cosmetic outcome data but is insufficient to change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it addresses the balance between function and appearance, while the unreported sample size and lack of a comparator affect interpretation.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "ينبغي إجراء دراسة مستقبلية مقارنة بحجم عينة محدد تقيس NOSE وVAS وقياسات العرض على مدى متابعة أطول.",
+      "research_gap_en": "A prospective comparative study with a defined sample size should assess NOSE and VAS scores and width measurements over longer follow-up.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty، المنشورة في Aesthetic Surgery Journal. تبحث الدراسة سؤالًا عمليًا في cosmetic rhinoplasty: هل يمكن دعم nasal valve function باستخدام prophylactic autospreader flaps من دون زيادة غير مرغوبة في عرض dorsum؟\n\nتابع الباحثون مرضى خضعوا لـ cosmetic primary rhinoplasty، وقارنوا NOSE وVAS قبل العملية وعند 1 و6 و12 شهرًا. كما استخدموا الصور لقياس عرض الأنف في مناطق تشريحية مختلفة. لم يذكر الملخص حجم العينة أو مجموعة مقارنة، لذا ينبغي التعامل مع النتائج بوصفها بيانات سلسلة سريرية لا دليلًا حاسمًا على تفوق التقنية.\n\nكانت النتائج التجميلية مشجعة: انخفض العرض عند keystone area بصورة ذات دلالة إحصائية واستمر ذلك حتى سنة. أما عند upper and lower lateral cartilages، فظهر تورم مؤقت في المتابعة المبكرة ثم عاد العرض إلى مستواه الطبيعي عند سنة. كان هناك ارتفاع بمقدار 1 mm مقارنة بخط الأساس عند السنة، لكنه لم يكن ذا دلالة إحصائية.\n\nوظيفيًا، ساءت درجات NOSE وVAS في الفترة المبكرة، ثم تحسنت وعادت إلى مستويات ما قبل الجراحة عند سنة. لذلك، توحي النتائج بأن التقنية قد تحافظ على الوظيفة من دون زيادة مهمة في عرض dorsum، لكن لا يمكن الجزم بالسببية أو المقارنة مع تقنيات أخرى من هذه البيانات وحدها.\n\nالخلاصة السريرية: لا تفرض الدراسة تغييرًا فوريًا في الممارسة، لكنها تقدم معلومات مفيدة عند اختيار التقنية لمرضى مختارين، خصوصًا عندما يكون الحفاظ على الوظيفة والمظهر هدفين متزامنين. الثقة متوسطة، والتقييم بثلاث نجوم مناسب لأن حجم العينة غير مذكور ولا توجد مجموعة مقارنة موصوفة. الخطوة البحثية التالية هي دراسة مستقبلية مقارنة، بحجم عينة واضح ومتابعة أطول، مع قياسات وظيفية وتصويرية موحدة.",
+      "audio_script_en": "Today we review “Dorsal Width and Functional Outcomes With Use of Autospreader Flaps in Cosmetic Rhinoplasty,” published in Aesthetic Surgery Journal. The study addresses a practical question in cosmetic rhinoplasty: can prophylactic autospreader flaps help preserve nasal valve function without causing unwanted widening of the dorsum?\n\nThe authors evaluated patients undergoing cosmetic primary rhinoplasty. They compared NOSE and VAS scores before surgery and at 1, 6, and 12 months, and measured nasal width from photographs at several anatomical locations. The abstract does not report the sample size or describe a comparator group, so these findings should be considered clinical-series data rather than definitive evidence that the technique is superior.\n\nThe cosmetic findings were encouraging. Width at the keystone area decreased significantly, and this change was maintained through 1 year. At the upper and lower lateral cartilages, early postoperative swelling was observed, but width returned to baseline by 1 year. There was a 1-mm increase relative to baseline at 1 year, which was not statistically significant.\n\nFunctionally, NOSE and VAS scores worsened early after surgery, then improved and returned to preoperative levels by 1 year. Overall, the results suggest that autospreader flaps may preserve function without meaningfully increasing dorsal width. However, the study cannot establish causality or show how this approach compares with alternative techniques.\n\nThe clinical takeaway is that these results do not require an immediate practice change, but they offer useful information when selecting an approach for appropriate patients whose goals include both function and appearance. Confidence is moderate, and three stars are appropriate given the unreported sample size and absence of a stated comparator. A prospective comparative study with a defined sample size, standardized functional and photographic measurements, and longer follow-up would help determine which patients benefit most.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة المتعلقة بعرض الأنف عند keystone area بعد استخدام autospreader flaps؟",
+          "q_en": "What happened to nasal width at the keystone area after use of autospreader flaps?",
+          "options_ar": [
+            "أ) انخفض بشكل ملحوظ واستمر التغير حتى سنة",
+            "ب) ازداد بشكل ملحوظ واستمر التغير حتى سنة",
+            "ج) لم يتغير في أي وقت",
+            "د) ازداد مؤقتًا ثم بقي مرتفعًا عند سنة"
+          ],
+          "options_en": [
+            "A) It decreased significantly, with the change maintained through 1 year",
+            "B) It increased significantly, with the change maintained through 1 year",
+            "C) It did not change at any time",
+            "D) It increased temporarily and remained elevated at 1 year"
+          ],
+          "answer": 0,
+          "explanation_ar": "أفادت الدراسة بانخفاض ذي دلالة إحصائية في العرض عند keystone area، مع استمرار التغير حتى سنة.",
+          "explanation_en": "The study reported a statistically significant decrease in width at the keystone area that persisted through 1 year."
+        },
+        {
+          "q_ar": "كيف تطورت درجات NOSE وVAS بحلول سنة بعد العملية؟",
+          "q_en": "How had NOSE and VAS scores changed by 1 year after surgery?",
+          "options_ar": [
+            "أ) بقيت أسوأ من خط الأساس",
+            "ب) عادت إلى مستويات ما قبل الجراحة",
+            "ج) تحسنت فقط عند 1 شهر ثم تدهورت",
+            "د) لم تُقَس بعد العملية"
+          ],
+          "options_en": [
+            "A) They remained worse than baseline",
+            "B) They returned to preoperative levels",
+            "C) They improved only at 1 month and then worsened",
+            "D) They were not measured postoperatively"
+          ],
+          "answer": 1,
+          "explanation_ar": "بلغت الأعراض ذروتها مبكرًا ثم تحسنت درجات NOSE وVAS وعادت إلى مستويات ما قبل الجراحة عند سنة.",
+          "explanation_en": "Symptoms peaked early, then NOSE and VAS scores improved and returned to preoperative levels by 1 year."
+        },
+        {
+          "q_ar": "ما أبرز قيد يمنع اعتبار هذه النتائج دليلًا حاسمًا على تفوق autospreader flaps؟",
+          "q_en": "What is the key limitation preventing these findings from establishing that autospreader flaps are superior?",
+          "options_ar": [
+            "أ) الدراسة شملت حيوانات فقط",
+            "ب) لم تُقَس النتائج الوظيفية",
+            "ج) حجم العينة غير مذكور ولا توجد مجموعة مقارنة موصوفة",
+            "د) لم تتضمن الدراسة متابعة لمدة سنة"
+          ],
+          "options_en": [
+            "A) The study included only animals",
+            "B) Functional outcomes were not measured",
+            "C) The sample size is unreported and no comparator group is described",
+            "D) The study did not include 1-year follow-up"
+          ],
+          "answer": 2,
+          "explanation_ar": "لا يذكر الملخص حجم العينة أو مجموعة مقارنة، ما يحد من قوة الاستنتاجات والمقارنة مع تقنيات أخرى.",
+          "explanation_en": "The abstract does not report the sample size or a comparator group, limiting inference and comparison with other techniques."
+        }
+      ]
+    },
+    {
+      "pmid": "43085747",
+      "title_ar": "Artificial Intelligence across the Perioperative Continuum in Facial Plastic and Microvascular Surgery: A State-of-the-Art Narrative Review.",
+      "title_en": "Artificial Intelligence across the Perioperative Continuum in Facial Plastic and Microvascular Surgery: A State-of-the-Art Narrative Review.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1055/a-3009-2757",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43085747/",
+      "pdf_url": null,
+      "study_design": "State-of-the-art narrative review; 66 studies",
+      "summary_ar": "راجعت هذه المقالة تطبيقات artificial intelligence في facial plastic surgery وoral and maxillofacial surgery وmicrovascular head and neck surgery وfacial reanimation، اعتمادًا على بحث في ثلاث قواعد بيانات حتى 10 أغسطس 2026. من أصل 1,249 مقالة، استوفت 66 مقالة معايير الإدراج. تناولت 50% من الدراسات تطبيقات preoperative، خصوصًا surgical planning وimage segmentation وrisk stratification، بينما تناولت 45% تطبيقات postoperative، ومنها free flap monitoring وتقييم النتائج. شكّلت التطبيقات intraoperative نحو 6% من الدراسات، وكانت deep learning وconvolutional neural networks أكثر الأساليب شيوعًا. لم تتضمن سوى دراسات قليلة تقييمًا prospective، ما يحد من الاستنتاجات بشأن الفائدة السريرية والسلامة. تشير المراجعة إلى نمو سريع في استخدام AI، لكن الأدلة الحالية لا تكفي لتغيير الممارسة الروتينية، ولا سيما في التطبيقات intraoperative.",
+      "summary_en": "This state-of-the-art narrative review examined AI applications in facial plastic, oral and maxillofacial, microvascular head and neck, and facial reanimation surgery. Searches of three databases through August 10, 2026 identified 66 eligible studies from 1,249 records. Half of the studies evaluated preoperative applications, including surgical planning, image segmentation, and risk stratification. Postoperative applications accounted for 45%, notably free flap monitoring and outcome assessment; intraoperative applications accounted for 6%. Deep learning and convolutional neural networks were the most frequently used approaches. Few studies included prospective evaluation, leaving clinical validation limited, particularly for intraoperative use.",
+      "practice_change_ar": "لا تدعم الأدلة الحالية تغيير الممارسة الروتينية، وينبغي اعتبار AI أداة مساعدة لا بديلًا عن التقييم والقرار السريريين.",
+      "practice_change_en": "Current evidence does not support changing routine practice; AI should be considered an adjunct, not a replacement for clinical assessment and judgment.",
+      "future_impact_ar": "قد تساعد الدراسات prospective التي تقيس السلامة والأداء السريري في تحديد كيفية إدماج AI مستقبلًا في التخطيط الجراحي ومراقبة free flaps.",
+      "future_impact_en": "Prospective studies measuring safety and clinical performance may clarify how AI can be integrated into surgical planning and free flap monitoring.",
+      "why_important_ar": "تلخص المقالة اتساع تطبيقات AI عبر مراحل الرعاية الجراحية وتوضح الفجوة بين نمو التقنية والتحقق السريري.",
+      "why_important_en": "The review maps expanding AI applications across perioperative care and highlights the gap between technological growth and clinical validation.",
+      "vs_previous_ar": "تجمع هذه المراجعة تطبيقات AI عبر المراحل preoperative وintraoperative وpostoperative في facial plastic وmicrovascular surgery، بدل التركيز على تطبيق منفرد.",
+      "vs_previous_en": "This review brings together AI applications across preoperative, intraoperative, and postoperative care in facial plastic and microvascular surgery rather than focusing on a single application.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة سردية شملت 66 دراسة، وتقدم نظرة مفيدة على مجال ناشئ، لكن قلة التقييم prospective ومحدودية التحقق السريري تمنعان اعتمادها أساسًا لتغيير الممارسة.",
+      "stars_reason_en": "This narrative review of 66 studies offers a useful overview of an emerging field, but limited prospective evaluation and clinical validation mean it cannot support practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club discussion of promising AI applications and critical examination of the gap between tool development and clinical validation.",
+      "watch": true,
+      "watch_detail_ar": "تابع تطور AI، خصوصًا أدوات surgical planning وfree flap monitoring، مع التركيز على نتائج الدراسات prospective والتحقق السريري.",
+      "watch_detail_en": "Track AI tools, particularly for surgical planning and free flap monitoring, while prioritizing prospective outcomes and clinical validation.",
+      "watch_type": "technology",
+      "research_gap_ar": "توجد حاجة إلى دراسات prospective تقيس الدقة والسلامة والأثر على النتائج السريرية، وبخاصة لتطبيقات intraoperative ومراقبة free flaps.",
+      "research_gap_en": "Prospective studies are needed to assess accuracy, safety, and effects on clinical outcomes, especially for intraoperative applications and free flap monitoring.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "تستعرض هذه المراجعة السردية استخدامات artificial intelligence عبر مراحل الرعاية الجراحية في facial plastic وmicrovascular surgery، بما يشمل oral and maxillofacial surgery وfacial reanimation. بحث المؤلفون في PubMed وScopus وWeb of Science حتى 10 أغسطس 2026، وحددوا 66 دراسة مؤهلة من أصل 1,249 مقالة. \\n\\nتركز نصف الدراسات تقريبًا على التطبيقات preoperative، مثل surgical planning وimage segmentation وrisk stratification. أما التطبيقات postoperative فمثلت 45%، وشملت free flap monitoring وتقييم النتائج. كانت التطبيقات intraoperative أقل شيوعًا، إذ مثلت نحو 6% فقط. وظهرت deep learning وconvolutional neural networks بوصفها الأساليب الأكثر استخدامًا. \\n\\nالرسالة السريرية الأساسية هي أن مجال AI ينمو بسرعة، لكن النمو لا يعني أن الفائدة السريرية قد ثبتت. فعدد قليل من الدراسات تضمن تقييمًا prospective، ولا سيما أن الأدلة المتعلقة بالتطبيقات intraoperative محدودة. لذلك لا تبرر هذه المراجعة تغيير الممارسة الروتينية اليوم؛ ينبغي استخدام AI كأداة مساعدة، مع استمرار الاعتماد على التقييم والخبرة السريرية. \\n\\nتكمن أهمية المقالة في جمع التطبيقات عبر مراحل الرعاية وتوضيح فجوة التحقق السريري. والخطوة التالية هي دراسات prospective تقيس الدقة والسلامة وتأثير التقنية على النتائج، مع اهتمام خاص بمراقبة free flaps. تستحق أدوات AI المتاحة للمتابعة، لكن اعتمادها السريري ينبغي أن ينتظر أدلة أقوى.",
+      "audio_script_en": "This state-of-the-art narrative review surveys artificial intelligence across perioperative care in facial plastic and microvascular surgery, including oral and maxillofacial surgery and facial reanimation. The authors searched PubMed, Scopus, and Web of Science through August 10, 2026. Of 1,249 records, 66 studies met the inclusion criteria. \\n\\nAbout half of the studies focused on preoperative applications, such as surgical planning, image segmentation, and risk stratification. Postoperative applications made up 45%, including free flap monitoring and outcome assessment. Intraoperative applications were much less common, accounting for about 6%. Deep learning and convolutional neural networks were the most frequently used approaches. \\n\\nThe central clinical message is that AI use is expanding, but adoption is moving faster than clinical validation. Few studies included prospective evaluation, and evidence is particularly limited for intraoperative applications. This review does not justify changing routine practice today. AI should be treated as an adjunct to, rather than a replacement for, clinical judgment. \\n\\nThe article is valuable because it brings together applications across the perioperative continuum and identifies the evidence gap. The next step is prospective research that evaluates accuracy, safety, and effects on patient outcomes, especially for free flap monitoring and intraoperative tools. AI technologies are worth tracking, but broader clinical use should depend on stronger validation.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة الدراسات التي تناولت تطبيقات preoperative في هذه المراجعة؟",
+          "q_en": "What proportion of studies addressed preoperative applications in this review?",
+          "options_ar": [
+            "أ) 6%",
+            "ب) 45%",
+            "ج) 50%",
+            "د) 75%"
+          ],
+          "options_en": [
+            "A) 6%",
+            "B) 45%",
+            "C) 50%",
+            "D) 75%"
+          ],
+          "answer": 2,
+          "explanation_ar": "مثلت تطبيقات preoperative نصف الدراسات المشمولة، وركزت على surgical planning وimage segmentation وrisk stratification.",
+          "explanation_en": "Preoperative applications accounted for half of the included studies, focusing on surgical planning, image segmentation, and risk stratification."
+        },
+        {
+          "q_ar": "أي تطبيق كان من أبرز التطبيقات postoperative التي ناقشتها المراجعة؟",
+          "q_en": "Which was a prominent postoperative application discussed in the review?",
+          "options_ar": [
+            "أ) Free flap monitoring",
+            "ب) Cochlear implant programming",
+            "ج) Asthma phenotyping",
+            "د) Sleep staging"
+          ],
+          "options_en": [
+            "A) Free flap monitoring",
+            "B) Cochlear implant programming",
+            "C) Asthma phenotyping",
+            "D) Sleep staging"
+          ],
+          "answer": 0,
+          "explanation_ar": "شملت تطبيقات postoperative free flap monitoring وتقييم النتائج.",
+          "explanation_en": "Postoperative applications included free flap monitoring and outcome assessment."
+        },
+        {
+          "q_ar": "ما القيد الأهم الذي يحد من تطبيق AI سريريًا وفق المراجعة؟",
+          "q_en": "According to the review, what is the main limitation restricting clinical implementation of AI?",
+          "options_ar": [
+            "أ) غياب أي تطبيقات preoperative",
+            "ب) قلة الدراسات ذات التقييم prospective والتحقق السريري",
+            "ج) عدم استخدام deep learning",
+            "د) اقتصار الدراسات على pediatric surgery"
+          ],
+          "options_en": [
+            "A) No preoperative applications exist",
+            "B) Few studies include prospective evaluation and clinical validation",
+            "C) Deep learning is not used",
+            "D) Studies are limited to pediatric surgery"
+          ],
+          "answer": 1,
+          "explanation_ar": "أشارت المراجعة إلى أن التقييم prospective محدود، خصوصًا في التطبيقات intraoperative، ما يجعل التحقق السريري غير كافٍ.",
+          "explanation_en": "The review found limited prospective evaluation, particularly for intraoperative applications, leaving clinical validation inadequate."
+        }
+      ]
+    },
+    {
+      "pmid": "43061310",
+      "title_ar": "X-ray based 3D histology provides new anatomical and clinical insights into the human cribriform plate region.",
+      "title_en": "X-ray based 3D histology provides new anatomical and clinical insights into the human cribriform plate region.",
+      "journal": "iScience",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1016/j.isci.2026.118206",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43061310/",
+      "pdf_url": "https://doi.org/10.1016/j.isci.2026.118206",
+      "study_design": "Cadaveric anatomical imaging study; 2 specimens",
+      "summary_ar": "استخدمت الدراسة cryogenic contrast-enhanced microCT (cryo-CECT) لفحص منطقتين من cadaveric cribriform plate (CP) بتفصيل ثلاثي الأبعاد وعلى مقياس الميكرومتر. أتاح التصوير إظهار العظم والأوعية والأعصاب والبنى الشمية، مع إعادة بناء olfactory foramina وethmoidal slit وcribroethmoidal foramen. أعاد الباحثون بناء جزء من olfactory fila الممتدة من lamina propria عبر CP باتجاه olfactory bulbs. كما حددوا anterior ethmoidal artery وanterior ethmoidal nerve، ورصدوا فروعًا وعائية تعبر olfactory foramina. أظهرت خرائط السماكة تفاوتًا إقليميًا في العينتين، ما يشير إلى أن مناطق الضعف البنيوي قد لا تتبع الافتراضات التشريحية المعتادة. الدراسة تشريحية صغيرة ولا تثبت أن هذه التقنية تحسن نتائج الجراحة أو تغير التدبير السريري حاليًا.",
+      "summary_en": "The authors used cryogenic contrast-enhanced microCT (cryo-CECT) to examine two cadaveric cribriform plate (CP) region specimens in three dimensions at micrometer scale.\nThe method visualized bone, vessels, nerves, and olfactory structures, including partitioned olfactory foramina and the ethmoidal slit and cribroethmoidal foramen.\nA subset of olfactory fila was reconstructed from the lamina propria across the CP toward the olfactory bulbs.\nThe anterior ethmoidal artery and nerve were delineated, including vascular branches passing through olfactory foramina.\nThickness maps showed regional heterogeneity in these specimens, potentially refining assumptions about structurally vulnerable areas.\nThis small anatomical study does not establish improved surgical outcomes or an immediate change in clinical management.",
+      "practice_change_ar": "لا يغيّر هذا العمل الممارسة السريرية اليوم، لكنه يوضح تشريح CP بتفصيل قد يفيد التخطيط الجراحي مستقبلًا.",
+      "practice_change_en": "This work does not change clinical practice today, but it provides detailed CP anatomy that may inform future surgical planning.",
+      "future_impact_ar": "قد تساعد دراسات أكبر باستخدام cryo-CECT على تحديد مناطق الضعف ومخاطر الإصابة أثناء جراحات قاعدة الجمجمة والأنف.",
+      "future_impact_en": "Larger studies using cryo-CECT may help identify vulnerable regions and injury risks during nasal and skull-base surgery.",
+      "why_important_ar": "تقدم الدراسة تصويرًا ثلاثي الأبعاد غير إتلافيًا لتفاصيل عصبية ووعائية في منطقة CP يصعب حلها بالتصوير السريري أو المقاطع النسيجية ثنائية الأبعاد.",
+      "why_important_en": "The study offers nondestructive three-dimensional visualization of neural and vascular details in the CP region that are difficult to resolve with clinical imaging or two-dimensional histology.",
+      "vs_previous_ar": "بخلاف التصوير السريري التقليدي و2D histology، يتيح cryo-CECT تصورًا متكاملًا متعدد الأنسجة وإعادة بناء بعض البنى تشريحيًا في ثلاثة أبعاد.",
+      "vs_previous_en": "Unlike conventional clinical imaging and 2D histology, cryo-CECT enables integrated, mult tissue visualization and three-dimensional reconstruction of selected anatomical structures.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة تشريحية على عينتين cadaveric، وليست دراسة سريرية؛ تقدم تقنية تصوير مبتكرة ومعرفة مفيدة عن CP، لكن حجمها الصغير وعدم قياس نتائج سريرية يحدان من قوة الدليل والتأثير الفوري.",
+      "stars_reason_en": "This is an anatomical study of two cadaveric specimens, not a clinical study. It introduces an innovative imaging approach and useful CP anatomy, but the small sample and lack of clinical outcomes limit the evidence and immediate impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it presents a new imaging technique that may refine understanding of CP microanatomy, while raising questions about the two-specimen sample and unproven clinical utility.",
+      "watch": true,
+      "watch_detail_ar": "ينبغي متابعة cryo-CECT كتقنية تصوير ثلاثية الأبعاد عالية الدقة قد تساعد في رسم خرائط التشريح ومناطق الخطورة حول CP.",
+      "watch_detail_en": "Track cryo-CECT as a high-resolution three-dimensional imaging technology that may support anatomical mapping and risk assessment around the CP.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج الأهمية السريرية لخرائط السماكة والتباين التشريحي إلى التحقق في عينات أكبر وربطها بمواقع الإصابة والنتائج الجراحية.",
+      "research_gap_en": "The clinical relevance of thickness maps and anatomical variability needs validation in larger samples and correlation with injury sites and surgical outcomes.",
+      "subspecialty": "skull_base",
+      "audio_script_ar": "تتناول هذه الدراسة منطقة cribriform plate، أو CP، وهي واجهة دقيقة بين الأنف والجمجمة، وتكمن أهميتها في الشم وفي تقليل مخاطر الإصابة أثناء الجراحة والتعامل مع CSF leaks. استخدم الباحثون cryogenic contrast-enhanced microCT، المعروف اختصارًا بـ cryo-CECT، لفحص عينتين من cadaveric specimens. تتيح هذه التقنية تصويرًا ثلاثي الأبعاد غير إتلافي، بدقة تصل إلى مقياس الميكرومتر، بدل الاعتماد فقط على الصور السريرية أو شرائح histology ثنائية الأبعاد.\n\nأظهر التصوير العظم والأوعية والأعصاب والبنى الشمية. كما مكّن من إعادة بناء olfactory foramina، وethmoidal slit، وcribroethmoidal foramen. وتتبع الباحثون جزءًا من olfactory fila من lamina propria عبر CP باتجاه olfactory bulbs. كذلك حددوا anterior ethmoidal artery وanterior ethmoidal nerve، ولاحظوا فروعًا وعائية تعبر olfactory foramina. وأظهرت خرائط السماكة اختلافًا بين مناطق العينة، ما يطرح احتمال أن مناطق الضعف البنيوي تختلف عن الافتراضات التشريحية المعتادة.\n\nهذه النتائج مفيدة للتشريح الدقيق ولتوليد فرضيات تخص جراحات الأنف وقاعدة الجمجمة، لكنها لا تثبت أن التقنية تحسن نتائج الجراحة أو تغير الممارسة اليوم. فالدراسة محدودة بعينتين cadaveric، ولا تربط الخرائط بمعدلات الإصابة أو CSF leaks. لذلك تُقيّم بثلاث نجوم، وبثقة متوسطة: معرفة جديدة جديرة بالمتابعة، وليست دليلًا سريريًا حاسمًا.\n\nالخطوة التالية هي دراسة عينات أكبر وربط قياسات السماكة والتوزيع الوعائي بمواقع الإصابات والنتائج الجراحية. ينبغي أيضًا متابعة cryo-CECT بوصفها تقنية تصوير ناشئة قد تساعد في بناء خرائط تشريحية ومناطق خطورة أكثر دقة. الخلاصة: تقدم الدراسة أداة جديدة وتفاصيل تشريحية واعدة، لكن تطبيقها السريري ما زال يحتاج إلى تحقق.",
+      "audio_script_en": "This study examines the cribriform plate, or CP, a delicate interface between the nose and the skull. Its anatomy matters for olfaction, avoiding iatrogenic injury, and understanding cerebrospinal fluid leaks. The investigators used cryogenic contrast-enhanced microCT, or cryo-CECT, to image two cadaveric specimens. This nondestructive approach provides three-dimensional visualization at micrometer scale, complementing clinical imaging and conventional two-dimensional histology.\n\nThe images showed bone, vessels, nerves, and olfactory structures. The team reconstructed the CP, partitioned olfactory foramina, the ethmoidal slit, and the cribroethmoidal foramen. They also reconstructed a subset of olfactory fila from the lamina propria across the CP toward the olfactory bulbs. The anterior ethmoidal artery and nerve were delineated, including vascular branches crossing olfactory foramina. Color-coded thickness maps showed regional variation in the two specimens, suggesting that structural vulnerability may not match customary anatomical assumptions.\n\nThe findings add detailed anatomy and may help generate hypotheses relevant to nasal and skull-base surgery. However, they do not demonstrate that cryo-CECT improves surgical outcomes or changes current management. The study is limited to two cadaveric specimens and does not correlate anatomical maps with injury rates or CSF leak outcomes. It earns three stars with moderate confidence: useful and novel anatomical knowledge, but not yet clinical evidence.\n\nNext steps should include larger anatomical studies and correlation of thickness and vascular patterns with injury locations and surgical outcomes. Cryo-CECT is worth tracking as an emerging imaging technology that may support more precise anatomical and risk maps. The takeaway is that this method reveals promising CP microanatomy, while its practical clinical value remains to be established.",
+      "mcq": [
+        {
+          "q_ar": "ما التقنية الأساسية المستخدمة لتصوير منطقة CP؟",
+          "q_en": "What was the main technique used to image the CP region?",
+          "options_ar": [
+            "أ) MRI سريري",
+            "ب) cryogenic contrast-enhanced microCT",
+            "ج) Ultrasound داخل الأنف",
+            "د) 2D histology فقط"
+          ],
+          "options_en": [
+            "A) Clinical MRI",
+            "B) Cryogenic contrast-enhanced microCT",
+            "C) Intranasal ultrasound",
+            "D) 2D histology only"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدم الباحثون cryogenic contrast-enhanced microCT (cryo-CECT) لتصوير العينتين بدقة ميكرومترية وبشكل ثلاثي الأبعاد.",
+          "explanation_en": "The researchers used cryogenic contrast-enhanced microCT (cryo-CECT) for micrometer-scale three-dimensional imaging of the specimens."
+        },
+        {
+          "q_ar": "أي بنية أعاد الباحثون بناء جزء منها عبر CP باتجاه olfactory bulbs؟",
+          "q_en": "Which structures did the researchers partially reconstruct across the CP toward the olfactory bulbs?",
+          "options_ar": [
+            "أ) Olfactory fila",
+            "ب) Eustachian tubes",
+            "ج) Vocal folds",
+            "د) Cochlear nerves"
+          ],
+          "options_en": [
+            "A) Olfactory fila",
+            "B) Eustachian tubes",
+            "C) Vocal folds",
+            "D) Cochlear nerves"
+          ],
+          "answer": 0,
+          "explanation_ar": "أعاد الباحثون بناء مجموعة فرعية من olfactory fila الممتدة من lamina propria عبر CP باتجاه olfactory bulbs.",
+          "explanation_en": "The researchers reconstructed a subset of olfactory fila extending from the lamina propria across the CP toward the olfactory bulbs."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تأثير الدراسة على الممارسة السريرية الحالية؟",
+          "q_en": "What is the most appropriate conclusion about the study's effect on current clinical practice?",
+          "options_ar": [
+            "أ) تثبت ضرورة تغيير النهج الجراحي فورًا",
+            "ب) تثبت انخفاض CSF leaks بعد استخدام التقنية",
+            "ج) تقدم معرفة تشريحية واعدة دون إثبات تغيير الممارسة",
+            "د) لا صلة لها بتخصص ENT"
+          ],
+          "options_en": [
+            "A) It proves that surgical approaches must change immediately",
+            "B) It proves that the technique reduces CSF leaks",
+            "C) It provides promising anatomical knowledge without establishing a practice change",
+            "D) It has no relevance to ENT"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة على عينتين cadaveric ولم تقِس نتائج سريرية، لذا تقدم أداة ومعرفة جديدتين لكنها لا تثبت تغييرًا فوريًا للممارسة.",
+          "explanation_en": "The study used two cadaveric specimens and did not measure clinical outcomes, so it adds a new tool and anatomical knowledge without demonstrating an immediate practice change."
+        }
+      ]
+    },
+    {
+      "pmid": "42056850",
+      "title_ar": "Anatomical Reassessment of the Mandibular Septum: Relationship With the Marginal Mandibular Nerve and Deep Structures of Lower Face.",
+      "title_en": "Anatomical Reassessment of the Mandibular Septum: Relationship With the Marginal Mandibular Nerve and Deep Structures of Lower Face.",
+      "journal": "Aesthetic surgery journal",
+      "pub_date": "2026-Dec-22",
+      "doi": "10.1093/asj/sjag090",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42056850/",
+      "pdf_url": null,
+      "study_design": "Cadaveric anatomical study, 14 cadavers (28 hemifaces)",
+      "summary_ar": "فحصت الدراسة العلاقة التشريحية بين mandibular septum (MS)، وplatysma mandibular ligament (PML)، وmandibular osteocutaneous ligament (MOCL)، وmarginal mandibular nerve (MMN) في 14 cadavers. أظهر التشريح أن MS وPML متصلان ويشكلان بنية داعمة تحدّ من نزول jowl fat باتجاه الرقبة. يقع MOCL أعلى MS وPML بنحو 5.4–5.8 mm، بينما يقع MMN أسفل MS عند gonial angle بنحو 8.4–8.7 mm. عند نقطة اتصال MS وPML، يعبر MMN الفك السفلي ثم يتجه في مستوى preperiosteal نحو mental foramen. يصبح MMN أعمق عند الحافة الأمامية لـmasseter، وقد يكون أكثر عرضة للإصابة هناك. تدعم النتائج زيادة الوعي التشريحي أثناء facelift، لكنها لا تختبر نتائج جراحية سريرية أو تقيس معدلات إصابة العصب.",
+      "summary_en": "This cadaveric study examined the relationships among the mandibular septum (MS), platysma mandibular ligament (PML), mandibular osteocutaneous ligament (MOCL), and marginal mandibular nerve (MMN) in 14 cadavers (28 hemifaces).\nThe MS and PML were continuous, forming a supportive structure that limits inferior migration of jowl fat toward the neck.\nThe MOCL lay approximately 5.4–5.8 mm superior to the MS/PML, while the MMN lay approximately 8.4–8.7 mm inferior to the MS at the gonial angle.\nAt the MS–PML junction, the MMN crossed the mandible and continued preperiosteally toward the mental foramen.\nThe nerve became deeper at the anterior border of the masseter, a location the authors identify as potentially more vulnerable during surgery.\nThe findings inform facelift anatomy but do not establish clinical outcomes or quantify nerve-injury risk.",
+      "practice_change_ar": "لا تفرض النتائج تغييرًا فوريًا في التقنية، لكنها تدعم الحذر من MMN قرب الحافة الأمامية لـmasseter أثناء facelift.",
+      "practice_change_en": "The findings do not mandate an immediate change in technique, but support caution around the MMN near the anterior border of the masseter during facelift surgery.",
+      "future_impact_ar": "قد تساعد هذه المعالم التشريحية في تطوير خرائط جراحية أدق، إذا أكدت دراسات سريرية ارتباطها بتقليل إصابات MMN.",
+      "future_impact_en": "These anatomical landmarks may inform more precise surgical maps if clinical studies confirm an association with fewer MMN injuries.",
+      "why_important_ar": "توضح الدراسة مسار MMN بالنسبة إلى تراكيب أساسية في أسفل الوجه ذات صلة مباشرة بسلامة facelift.",
+      "why_important_en": "The study clarifies the MMN’s course relative to key lower-face structures relevant to facelift safety.",
+      "vs_previous_ar": "تضيف الدراسة وصفًا كميًا لعلاقة MS وPML وMOCL بـMMN، بدل الاكتفاء باعتبار MS بنية فاصلة بين compartments الدهنية.",
+      "vs_previous_en": "The study quantifies the relationships of the MS, PML, and MOCL to the MMN, extending the traditional description of the MS as a divider between fat compartments.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة تشريحية على 14 cadavers تقدم معلومات مفيدة لجراحة facelift، لكن غياب النتائج السريرية وعدم إثبات تغير الممارسة يحدّان من قوة الدليل.",
+      "stars_reason_en": "A 14-cadaver anatomical study offers useful information for facelift surgery, but the lack of clinical outcomes and demonstrated practice change limits the strength of evidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of anatomical landmarks that may help preserve the MMN during facelift surgery, including the limits of translating cadaveric findings to patients.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات سريرية مستقبلية تربط هذه المعالم بمواقع التشريح الجراحي ومعدلات إصابة MMN بعد facelift.",
+      "research_gap_en": "Prospective clinical studies should correlate these landmarks with operative dissection planes and MMN injury rates after facelift surgery.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نراجع اليوم دراسة تشريحية بعنوان «Anatomical Reassessment of the Mandibular Septum»، تبحث علاقة mandibular septum، أو MS، بالعصب marginal mandibular nerve، أو MMN، وبأربطة أسفل الوجه ذات الصلة بجراحة facelift.\n\nاستخدم الباحثون تشريحًا طبقيًا لـ14 جثة، أي 28 نصف وجه، لفحص MS وplatysma mandibular ligament، أو PML، وmandibular osteocutaneous ligament، أو MOCL، ومسار MMN. وجدوا أن MS وPML متصلان ويعملان كبنية داعمة تحد من انتقال jowl fat إلى أسفل باتجاه الرقبة. وكان MOCL أعلى من MS وPML بنحو خمسة إلى ستة millimeters. عند gonial angle، وُجد MMN أسفل MS بنحو ثمانية إلى تسعة millimeters.\n\nمن النتائج المهمة أن MMN يعبر الفك عند نقطة اتصال MS وPML، ثم يتجه في مستوى preperiosteal نحو mental foramen. كما يصبح مساره أعمق عند الحافة الأمامية لـmasseter؛ وهي منطقة قد يكون فيها العصب أكثر عرضة للإصابة أثناء dissection.\n\nما الذي تعنيه هذه النتائج للممارسة؟ إنها تذكير تشريحي مفيد للجراحين، وتدعم الانتباه لمسار MMN عند العمل قرب masseter. لكنها لا تثبت أن تعديلًا جراحيًا معينًا يقلل إصابة العصب، إذ لم تتضمن الدراسة مرضى أو نتائج سريرية، كما أن cadaveric anatomy لا يحاكي كل تفاصيل الجراحة الحية.\n\nلذلك نقيّمها بثلاث نجوم، وبثقة متوسطة: إضافة مفيدة إلى المعرفة التشريحية، لا تغيير فوري للممارسة. وهي مناسبة لـjournal club لمناقشة مدى قابلية تطبيق القياسات على المرضى. الفجوة البحثية الأساسية هي الحاجة إلى دراسات سريرية تقيس ارتباط هذه المعالم بمواقع العمل الجراحي ومعدلات إصابة MMN بعد facelift. الخلاصة: تذكّر العلاقة بين MS وPML ومسار MMN، خصوصًا قرب الحافة الأمامية لـmasseter، مع التعامل مع هذه النتائج كإرشاد تشريحي لا كدليل سريري حاسم.",
+      "audio_script_en": "Today’s review covers “Anatomical Reassessment of the Mandibular Septum,” a study of the mandibular septum, or MS, and its relationship to the marginal mandibular nerve, or MMN, and other lower-face structures relevant to facelift surgery.\n\nThe authors performed layer-by-layer dissections in 14 cadavers, comprising 28 hemifaces. They examined the MS, platysma mandibular ligament, or PML, mandibular osteocutaneous ligament, or MOCL, and the MMN. The MS and PML were continuous and appeared to provide support that limits inferior migration of jowl fat toward the neck. The MOCL was about five to six millimeters superior to the MS and PML. At the gonial angle, the MMN was about eight to nine millimeters inferior to the MS.\n\nA notable observation was that the MMN crossed the mandible at the MS–PML junction, then continued in a preperiosteal plane toward the mental foramen. The nerve became deeper near the anterior border of the masseter, which the authors describe as a potentially vulnerable area during dissection.\n\nFor practice, this is a useful anatomical reminder to pay close attention to the MMN when operating near the masseter. It does not, however, prove that a particular technique reduces nerve injury: there were no patient outcomes, and cadaveric anatomy cannot capture every feature of live surgery.\n\nWe rate this three stars with moderate confidence. It adds useful anatomical detail but does not warrant an immediate practice change. It is appropriate for journal club discussion, especially around how well these measurements translate to patients. The key research gap is clinical validation linking the landmarks to operative planes and MMN injury rates after facelift surgery. In short, remember the MS–PML relationship and the MMN’s course, particularly near the anterior masseter, while treating the findings as anatomical guidance rather than definitive clinical evidence.",
+      "mcq": [
+        {
+          "q_ar": "ما العلاقة التي وجدتها الدراسة بين MS وPML؟",
+          "q_en": "What relationship between the MS and PML did the study identify?",
+          "options_ar": [
+            "أ) منفصلان تمامًا",
+            "ب) متصلان ويشكلان بنية داعمة",
+            "ج) يتقاطعان فقط مع MOCL",
+            "د) يقع PML أعلى MOCL"
+          ],
+          "options_en": [
+            "A) They are completely separate",
+            "B) They are continuous and form a supportive structure",
+            "C) They intersect only with the MOCL",
+            "D) The PML lies superior to the MOCL"
+          ],
+          "answer": 1,
+          "explanation_ar": "وُصف MS وPML بأنهما متصلان، ويسهمان في الحد من نزول jowl fat نحو الرقبة.",
+          "explanation_en": "The MS and PML were described as continuous and as limiting inferior migration of jowl fat toward the neck."
+        },
+        {
+          "q_ar": "أين يصبح مسار MMN أعمق وفقًا للدراسة؟",
+          "q_en": "Where does the MMN become deeper according to the study?",
+          "options_ar": [
+            "أ) عند الحافة الأمامية لـmasseter",
+            "ب) فوق MOCL مباشرة",
+            "ج) عند منتصف platysma",
+            "د) داخل mental foramen"
+          ],
+          "options_en": [
+            "A) At the anterior border of the masseter",
+            "B) Immediately superior to the MOCL",
+            "C) At the midpoint of the platysma",
+            "D) Inside the mental foramen"
+          ],
+          "answer": 0,
+          "explanation_ar": "وجد الباحثون أن MMN يصبح أعمق عند الحافة الأمامية لـmasseter، وقد يكون أكثر عرضة للإصابة هناك.",
+          "explanation_en": "The investigators found that the MMN becomes deeper at the anterior border of the masseter, where it may be more vulnerable."
+        },
+        {
+          "q_ar": "ما التصميم المستخدم في هذه الدراسة؟",
+          "q_en": "What was the study design?",
+          "options_ar": [
+            "أ) RCT على مرضى facelift",
+            "ب) Meta-analysis لدراسات جراحية",
+            "ج) تشريح cadaveric لـ14 جثة",
+            "د) دراسة cohort prospective"
+          ],
+          "options_en": [
+            "A) An RCT of facelift patients",
+            "B) A meta-analysis of surgical studies",
+            "C) Cadaveric dissection of 14 cadavers",
+            "D) A prospective cohort study"
+          ],
+          "answer": 2,
+          "explanation_ar": "استخدمت الدراسة تشريحًا طبقيًا لـ14 cadavers، شملت 28 hemifaces.",
+          "explanation_en": "The study used layer-by-layer dissection of 14 cadavers, comprising 28 hemifaces."
+        }
+      ]
+    },
+    {
+      "pmid": "43231430",
+      "title_ar": "Surgical treatment for papillary thyroid cancer: hemithyroidectomy or total thyroidectomy? Results of an updated systematic review and meta-analysis.",
+      "title_en": "Surgical treatment for papillary thyroid cancer: hemithyroidectomy or total thyroidectomy? Results of an updated systematic review and meta-analysis.",
+      "journal": "Endocrine",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1007/s12020-026-04796-0",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43231430/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis of 49 studies",
+      "summary_ar": "راجعت هذه systematic review وmeta-analysis نتائج hemithyroidectomy (HT) مقارنةً بـtotal أو subtotal thyroidectomy (TT) لدى مرضى differentiated thyroid cancer. شملت 49 دراسة و40,098 مريضًا عولجوا بـHT و133,202 عولجوا بـTT. لم يظهر اختلاف في cancer-related mortality أو overall mortality بين الإجراءين. ارتبطت HT بزيادة odds of overall recurrence بنسبة 38%، مع زيادة متسقة في local وlocoregional recurrence. كان خطر recurrence أوضح لدى المرضى الأصغر سنًا والنساء، وارتبط حجم الورم الأولي بحدوث locoregional recurrence بعد HT. كما برز extrathyroidal extension وlymph node involvement وmultifocality كعوامل إضافية لزيادة خطر recurrence، لكن محدودية الدراسات المصممة جيدًا تمنع استنتاجًا نهائيًا.",
+      "summary_en": "This updated systematic review and meta-analysis compared hemithyroidectomy (HT) with total or subtotal thyroidectomy (TT) for differentiated thyroid cancer.\nIt included 49 studies, with 40,098 patients treated with HT and 133,202 with TT.\nCancer-related and overall mortality did not differ between the surgical approaches.\nHT was associated with 38% higher odds of overall recurrence, with increases also seen in local and locoregional recurrence.\nRecurrence risk appeared more pronounced in younger patients and women, and primary tumor size was associated with locoregional recurrence after HT.\nExtrathyroidal extension, lymph node involvement, and multifocality were additional recurrence risk factors; limitations in study quality preclude definitive conclusions.",
+      "practice_change_ar": "لا تدعم النتائج تغييرًا عامًا للممارسة اليوم، لكنها تعزز ضرورة اختيار extent of thyroidectomy بشكل فردي وفق خصائص الورم وتفضيلات المريض.",
+      "practice_change_en": "These findings do not support a universal practice change today, but reinforce individualizing the extent of thyroidectomy based on tumor features and patient preferences.",
+      "future_impact_ar": "قد تساعد دراسات prospective عالية الجودة في تحديد المرضى المناسبين لـhemithyroidectomy دون زيادة غير مقبولة في recurrence.",
+      "future_impact_en": "High-quality prospective studies may help identify patients suitable for hemithyroidectomy without an unacceptable increase in recurrence.",
+      "why_important_ar": "توضح الدراسة أن انخفاض extent of surgery قد يرتبط بزيادة recurrence، رغم عدم رصد فرق في mortality.",
+      "why_important_en": "The study highlights that less extensive surgery may be associated with more recurrence despite no observed mortality difference.",
+      "vs_previous_ar": "تضيف هذه المراجعة المحدثة تقديرًا مجمعًا واسعًا للمقارنة، لكنها لا تحسم الجدل القائم أو تتجاوز محدودية الأدلة غير العشوائية.",
+      "vs_previous_en": "This updated review provides a broad pooled comparison but does not resolve the ongoing debate or overcome the limitations of largely nonrandomized evidence.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل تلوي قوي من حيث حجم البيانات وعدد الدراسات، ويقدم معلومات مفيدة عن recurrence؛ لكن محدودية الدراسات المصممة جيدًا وعدم وجود أثر واضح على mortality يعنيان أنه لا يغيّر الممارسة بمفرده.",
+      "stars_reason_en": "This large meta-analysis offers useful recurrence data, but the lack of well-designed studies and absence of a clear mortality effect mean it does not independently change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "موضوع مناسب للنقاش لأنه يوازن بين recurrence ومقدار الجراحة، مع نتائج قد تؤثر في shared decision-making رغم عدم حسم الأدلة.",
+      "jc_reason_en": "This is a useful journal club topic because it weighs recurrence against surgical extent and informs shared decision-making while leaving important uncertainty.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات prospective مصممة جيدًا تقارن HT وTT مع ضبط tumor characteristics وقياس recurrence وmortality على المدى الطويل.",
+      "research_gap_en": "Well-designed prospective studies are needed to compare HT and TT while accounting for tumor characteristics and measuring long-term recurrence and mortality.",
+      "subspecialty": "head_neck",
+      "audio_script_ar": "نستعرض اليوم systematic review وmeta-analysis محدثة تقارن hemithyroidectomy، أو HT، مع total أو subtotal thyroidectomy، أو TT، لدى مرضى differentiated thyroid cancer. ضمت المراجعة 49 دراسة، وشملت 40,098 مريضًا خضعوا لـHT و133,202 خضعوا لـTT.\n\nالنتيجة الأهم هي عدم ملاحظة اختلاف في cancer-related mortality أو overall mortality بين مجموعتي الجراحة. في المقابل، ارتبطت HT بزيادة odds of overall recurrence بنسبة 38% مقارنةً بـTT، مع اتجاه مشابه لزيادة local وlocoregional recurrence. وأشارت تحليلات meta-regression إلى أن الزيادة قد تكون أوضح لدى المرضى الأصغر سنًا والنساء. كما ارتبط حجم الورم الأولي بـlocoregional recurrence بعد HT، وظهرت extrathyroidal extension وlymph node involvement وmultifocality كعوامل إضافية مرتبطة بالانتكاس.\n\nما الذي يعنيه ذلك للممارسة؟ لا تفرض النتائج اختيار TT لكل المرضى، ولا تثبت أن HT غير مناسبة؛ إذ لم يظهر اختلاف في mortality، كما أن المؤلفين يشيرون إلى أن الأدلة المتاحة لا تتضمن دراسات مصممة جيدًا بما يكفي للوصول إلى استنتاج نهائي. لذلك تبقى نقطة التطبيق هي individualization: مناقشة tumor characteristics، واحتمال recurrence، ومقدار الجراحة، وتفضيلات المريض ضمن shared decision-making.\n\nتستحق الورقة النقاش في journal club لأنها تلخص بيانات واسعة، لكنها تعتمد على دراسات prospective وretrospective متفاوتة، ما يحد من قوة الاستدلال السببي. الخلاصة أن HT قد تحمل recurrence أكثر لدى بعض المرضى، بينما لم تُظهر هذه المراجعة فرقًا في mortality. الحاجة البحثية الأساسية هي إجراء دراسات prospective عالية الجودة تقارن الإجرائين مع ضبط خصائص الورم ومتابعة النتائج طويلة الأمد.",
+      "audio_script_en": "Today we are reviewing an updated systematic review and meta-analysis comparing hemithyroidectomy, or HT, with total or subtotal thyroidectomy, or TT, for differentiated thyroid cancer. The review included 49 studies: 40,098 patients treated with HT and 133,202 treated with TT.\n\nThe key finding is that cancer-related mortality and overall mortality did not differ between the approaches. However, HT was associated with 38% higher odds of overall recurrence, with consistent increases in local and locoregional recurrence. Meta-regression suggested that the recurrence risk was more evident in younger patients and women. Primary tumor size was associated with locoregional recurrence after HT, while extrathyroidal extension, lymph node involvement, and multifocality also emerged as recurrence risk factors.\n\nFor clinical practice, these results do not justify choosing TT for every patient, nor do they establish that HT is inappropriate. No mortality difference was observed, and the authors emphasize that the available evidence lacks sufficiently well-designed studies for definitive conclusions. The practical message is to individualize the extent of surgery, considering tumor characteristics, recurrence risk, and patient preferences through shared decision-making.\n\nThis is a strong journal club article because it synthesizes a large body of evidence but still leaves meaningful uncertainty. The included prospective and retrospective studies vary in design, limiting causal interpretation. In brief, HT may be associated with more recurrence in some settings, while this analysis found no mortality difference. The key research need is high-quality prospective comparison of the procedures, with careful adjustment for tumor features and long-term outcome assessment.",
+      "mcq": [
+        {
+          "q_ar": "كم دراسة شملتها المراجعة؟",
+          "q_en": "How many studies were included in the review?",
+          "options_ar": [
+            "أ) 19",
+            "ب) 29",
+            "ج) 49",
+            "د) 69"
+          ],
+          "options_en": [
+            "A) 19",
+            "B) 29",
+            "C) 49",
+            "D) 69"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت systematic review وmeta-analysis عدد 49 دراسة.",
+          "explanation_en": "The systematic review and meta-analysis included 49 studies."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بـmortality عند مقارنة HT وTT؟",
+          "q_en": "What was the mortality finding when HT and TT were compared?",
+          "options_ar": [
+            "أ) ارتفعت cancer-related mortality مع HT",
+            "ب) انخفضت overall mortality مع HT",
+            "ج) لم يظهر اختلاف في cancer-related أو overall mortality",
+            "د) لم تُقَس mortality"
+          ],
+          "options_en": [
+            "A) Cancer-related mortality was higher with HT",
+            "B) Overall mortality was lower with HT",
+            "C) No difference was observed in cancer-related or overall mortality",
+            "D) Mortality was not assessed"
+          ],
+          "answer": 2,
+          "explanation_ar": "لم تُظهر النتائج اختلافًا في cancer-related mortality أو overall mortality بين الإجرائين.",
+          "explanation_en": "The analysis found no difference in cancer-related or overall mortality between the procedures."
+        },
+        {
+          "q_ar": "ما التغير المبلغ عنه في odds of overall recurrence بعد HT مقارنةً بـTT؟",
+          "q_en": "What change in the odds of overall recurrence was reported for HT versus TT?",
+          "options_ar": [
+            "أ) انخفاض بنسبة 38%",
+            "ب) زيادة بنسبة 18%",
+            "ج) زيادة بنسبة 38%",
+            "د) لا اختلاف"
+          ],
+          "options_en": [
+            "A) A 38% decrease",
+            "B) An 18% increase",
+            "C) A 38% increase",
+            "D) No difference"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبطت HT بزيادة odds of overall recurrence بنسبة 38% مقارنةً بـTT.",
+          "explanation_en": "HT was associated with 38% higher odds of overall recurrence than TT."
+        }
+      ]
+    },
+    {
+      "pmid": "43233470",
+      "title_ar": "Development, Usability Testing, and Pilot Randomized Controlled Trial of WeCareToFeedDysphagia: Web-Based Tool to Reduce Burden in Caregivers of Community-Dwelling Persons With Dementia and Oropharyngeal Dysphagia.",
+      "title_en": "Development, Usability Testing, and Pilot Randomized Controlled Trial of WeCareToFeedDysphagia: Web-Based Tool to Reduce Burden in Caregivers of Community-Dwelling Persons With Dementia and Oropharyngeal Dysphagia.",
+      "journal": "JMIR aging",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.2196/104737",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43233470/",
+      "pdf_url": "https://doi.org/10.2196/104737",
+      "study_design": "Three-phase study: qualitative development, usability testing (n=20), and pilot RCT (n=80)",
+      "summary_ar": "طوّرت الدراسة WeCareToFeedDysphagia، وهو موقع إلكتروني لدعم مقدّمي الرعاية للأشخاص المصابين بـ AD/ADRD وoropharyngeal dysphagia، استنادًا إلى مقابلات مع 15 مقدّم رعاية. في اختبار قابلية الاستخدام مع 20 مشاركًا، بلغ متوسط نجاح المهام 94%، وكان متوسط System Usability Scale هو 90.8، بما يشير إلى سهولة استخدام مرتفعة. شمل pilot RCT عدد 80 مقدّم رعاية في 11 مستشفى، وقارن الأداة مع enhanced control يتضمن usual care وإحالة إلى SLP. تحققت جميع معايير الجدوى الستة المحددة مسبقًا، بما يشمل التجنيد والمتابعة والوصول إلى الموقع والتفاعل مع الأداة. لم يظهر اختلاف ذو دلالة إحصائية بين المجموعتين في caregiver burden عند 3 أشهر، وكان Cohen d يساوي -0.1 مع 95% CI من -0.6 إلى 0.4. ظهر تحسن اسمي في CarerQol-VAS happiness، لكنه استكشافي ومن دون ضبط لتعدد المقارنات، لذا يحتاج إلى تأكيد في RCT أكبر.",
+      "summary_en": "The study developed WeCareToFeedDysphagia, a web-based resource for caregivers of people with AD/ADRD and oropharyngeal dysphagia, informed by interviews with 15 caregivers. In usability testing with 20 caregivers, mean task success was 94% and the mean System Usability Scale score was 90.8. The pilot RCT randomized 80 caregivers across 11 hospitals to enhanced control, including usual care and SLP referral, or enhanced control plus the website. All six prespecified feasibility milestones were met, including consent, follow-up, website access, and engagement. There was no significant between-group difference in caregiver burden at 3 months; the exploratory Cohen d was -0.1 (95% CI -0.6 to 0.4). A nominal improvement in CarerQol-VAS happiness was observed, but it was one of multiple unadjusted exploratory comparisons and requires confirmation.",
+      "practice_change_ar": "لا تدعم النتائج تغيير الرعاية المعتادة حاليًا، لكن يمكن للأطباء مشاركة الأداة كمورد إضافي مع مقدّمي الرعاية مع توضيح أن فعاليتها في خفض العبء لم تثبت بعد.",
+      "practice_change_en": "The findings do not support changing usual care today, although clinicians may share the tool as an additional caregiver resource while noting that burden reduction has not been demonstrated.",
+      "future_impact_ar": "ستحدد نتائج NIH stage IV RCT الأكبر ما إذا كان الموقع الإلكتروني يحسّن عبء الرعاية أو جودة الحياة على نحو موثوق.",
+      "future_impact_en": "The planned larger NIH stage IV RCT will determine whether the website reliably improves caregiver burden or quality of life.",
+      "why_important_ar": "تتناول الدراسة فجوة عملية في دعم مقدّمي الرعاية بعد خروج مرضى dementia المصابين بـ oropharyngeal dysphagia من المستشفى.",
+      "why_important_en": "The study addresses an important gap in support for caregivers after hospital discharge of people with dementia and oropharyngeal dysphagia.",
+      "vs_previous_ar": "بدلًا من الاعتماد على مواد متفرقة، تقدم الدراسة موردًا إلكترونيًا مركزيًا صُمم بمشاركة مقدّمي الرعاية، لكن أثره السريري ما زال غير مؤكد.",
+      "vs_previous_en": "Rather than relying on scattered materials, this study offers a centralized web resource co-developed with caregivers, although its clinical effect remains uncertain.",
+      "stars": 3,
+      "stars_reason_ar": "تقييم 3 من 5: pilot RCT جيد التصميم وحقق جميع معايير الجدوى، مع أداة مبتكرة وسهلة الاستخدام، لكن الدراسة لم تثبت خفض caregiver burden وكانت مقارنة الفعالية استكشافية.",
+      "stars_reason_en": "Three stars: this pilot RCT met all feasibility milestones and evaluated a novel, highly usable tool, but it did not demonstrate reduced caregiver burden and efficacy analyses were exploratory.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for journal club because it combines stakeholder-informed tool development with a pilot RCT and highlights the distinction between feasibility and efficacy.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا WeCareToFeedDysphagia ونتائج RCT الأكبر لمعرفة ما إذا كان هذا المورد الرقمي يحقق تحسنًا سريريًا يتجاوز سهولة الاستخدام والجدوى.",
+      "watch_detail_en": "Track WeCareToFeedDysphagia and the larger RCT to determine whether this digital resource produces clinical benefits beyond usability and feasibility.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم RCT أكبر ومتابعة أطول لتحديد أثر الأداة على caregiver burden وجودة الحياة، مع تحديد الفئات الأكثر استفادة.",
+      "research_gap_en": "A larger RCT with longer follow-up is needed to establish effects on caregiver burden and quality of life and identify which caregivers benefit most.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة تطوير واختبار WeCareToFeedDysphagia، وهو موقع إلكتروني موجّه إلى مقدّمي الرعاية للأشخاص المصابين بـ dementia وoropharyngeal dysphagia. تنبع أهمية الموضوع من أن صعوبات البلع قد تفرض احتياجات رعاية مستمرة بعد الخروج من المستشفى، بينما لا تتوافر دائمًا معلومات موحدة وشاملة للأسر.\n\nأُجريت الدراسة على ثلاث مراحل. أولًا، أُجريت مقابلات مع 15 مقدّم رعاية لتحديد المحتوى المطلوب. ثانيًا، خضع الموقع لاختبار قابلية الاستخدام مع 20 مشاركًا؛ بلغ نجاح المهام 94%، وكان متوسط System Usability Scale 90.8، وهما نتيجتان تدلان على استخدام سهل ومقبول. ثالثًا، أجرى الباحثون pilot RCT عن بُعد شمل 80 مقدّم رعاية في 11 مستشفى. تلقت مجموعة المقارنة usual care مع إحالة إلى SLP، فيما تلقت مجموعة التدخل ذلك بالإضافة إلى الموقع.\n\nتحققت معايير الجدوى الستة المحددة مسبقًا، ما يدعم الانتقال إلى تجربة أكبر. لكن النتيجة المتعلقة بعبء مقدّم الرعاية لم تظهر فرقًا مهمًا إحصائيًا عند 3 أشهر؛ وكان Cohen d -0.1، مع 95% CI من -0.6 إلى 0.4. سُجل فرق اسمي في CarerQol-VAS happiness لصالح التدخل، إلا أنه كان واحدًا من عدة تحليلات استكشافية ولم يُضبط لتعدد المقارنات، لذلك لا ينبغي اعتباره دليلًا حاسمًا على الفعالية.\n\nعمليًا، لا تبرر هذه النتائج تغيير الرعاية المعتادة أو الادعاء بأن الموقع يخفض العبء. يمكن للأطباء اعتباره موردًا إضافيًا، مع شرح حدود الأدلة. تكمن قيمة الدراسة في توفير أداة مركزية صُممت بمشاركة مقدّمي الرعاية وفي إثبات إمكانية اختبارها وتطبيقها عن بُعد. وتبقى الخطوة الحاسمة هي RCT أكبر لتقييم الفائدة السريرية وجودة الحياة وتحديد من يستفيد أكثر.",
+      "audio_script_en": "This study developed and tested WeCareToFeedDysphagia, a web-based resource for caregivers of people with dementia and oropharyngeal dysphagia. The need is substantial: swallowing difficulties can create ongoing caregiving needs after hospital discharge, while families may lack a comprehensive, centralized source of guidance.\n\nThe work had three phases. First, interviews with 15 caregivers informed the website content. Second, 20 caregivers tested usability. Mean task success was 94%, and the mean System Usability Scale score was 90.8, indicating high usability. Third, a fully remote pilot RCT randomized 80 caregivers across 11 hospitals. The control group received usual care plus referral to an SLP; the intervention group received that care plus the website.\n\nThe trial met all six prespecified feasibility milestones, supporting progression to a larger study. However, caregiver burden did not differ significantly between groups at 3 months. The exploratory Cohen d was -0.1, with a 95% CI from -0.6 to 0.4. A nominal difference favored the intervention on CarerQol-VAS happiness, but this was one of multiple exploratory comparisons without adjustment for multiplicity. It should therefore be treated as hypothesis-generating, not as evidence of established benefit.\n\nFor practice, the findings do not justify changing usual care or claiming that the tool reduces caregiver burden. Clinicians could offer it as an additional resource while explaining the current evidence limitations. The study matters because it provides a centralized, caregiver-informed resource and shows that remote testing and delivery are feasible. The next key step is a larger RCT to determine whether the tool improves caregiver outcomes and which families benefit most.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة الأساسية التي تدعم الانتقال إلى تجربة أكبر؟",
+          "q_en": "Which main finding supports progression to a larger trial?",
+          "options_ar": [
+            "أ) انخفاض مؤكد في caregiver burden",
+            "ب) تحقق جميع معايير الجدوى الستة المحددة مسبقًا",
+            "ج) إثبات فعالية الموقع في جميع المشاركين",
+            "د) اختفاء الحاجة إلى إحالة SLP"
+          ],
+          "options_en": [
+            "A) A confirmed reduction in caregiver burden",
+            "B) Meeting all six prespecified feasibility milestones",
+            "C) Demonstrated website efficacy in all participants",
+            "D) Elimination of the need for SLP referral"
+          ],
+          "answer": 1,
+          "explanation_ar": "استوفى pilot RCT معايير الجدوى الستة، بينما لم يُظهر انخفاضًا ذا دلالة إحصائية في caregiver burden.",
+          "explanation_en": "The pilot RCT met all six feasibility milestones, but did not show a statistically significant reduction in caregiver burden."
+        },
+        {
+          "q_ar": "كيف ينبغي تفسير الفرق في CarerQol-VAS happiness؟",
+          "q_en": "How should the difference in CarerQol-VAS happiness be interpreted?",
+          "options_ar": [
+            "أ) دليل حاسم على فعالية التدخل",
+            "ب) نتيجة أولية مؤكدة بسبب حجم العينة",
+            "ج) نتيجة استكشافية اسمية تحتاج إلى تأكيد",
+            "د) دليل على ضرر الموقع"
+          ],
+          "options_en": [
+            "A) Definitive evidence of intervention efficacy",
+            "B) A confirmed primary result because of the sample size",
+            "C) A nominal exploratory finding requiring confirmation",
+            "D) Evidence that the website is harmful"
+          ],
+          "answer": 2,
+          "explanation_ar": "كانت النتيجة واحدة من عدة مقارنات استكشافية ولم يُجرَ ضبط لتعدد المقارنات، لذا تُعد مولّدة للفرضيات.",
+          "explanation_en": "It was one of several exploratory comparisons without multiplicity adjustment, so it is hypothesis-generating."
+        },
+        {
+          "q_ar": "ما التدخل الذي أُضيف إلى مجموعة enhanced control؟",
+          "q_en": "What intervention was added to the enhanced control condition?",
+          "options_ar": [
+            "أ) جلسات علاج بلع أسبوعية",
+            "ب) WeCareToFeedDysphagia",
+            "ج) علاج دوائي لـ dementia",
+            "د) جراحة للبلع"
+          ],
+          "options_en": [
+            "A) Weekly swallowing therapy sessions",
+            "B) WeCareToFeedDysphagia",
+            "C) Drug treatment for dementia",
+            "D) Swallowing surgery"
+          ],
+          "answer": 1,
+          "explanation_ar": "تلقت مجموعة التدخل enhanced control بالإضافة إلى الموقع الإلكتروني.",
+          "explanation_en": "The intervention group received enhanced control plus the website."
+        }
+      ]
+    },
+    {
+      "pmid": "42284153",
+      "title_ar": "Atherosclerotic cardiovascular disease modifies ambulatory blood pressure response to mandibular advancement device vs. CPAP in obstructive sleep apnoea (ASCVD modifies BP response to OSA therapy).",
+      "title_en": "Atherosclerotic cardiovascular disease modifies ambulatory blood pressure response to mandibular advancement device vs. CPAP in obstructive sleep apnoea (ASCVD modifies BP response to OSA therapy).",
+      "journal": "European journal of preventive cardiology",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1093/eurjpc/zwag297",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42284153/",
+      "pdf_url": "https://doi.org/10.1093/eurjpc/zwag297",
+      "study_design": "Prespecified secondary analysis of an RCT, n=220",
+      "summary_ar": "حللت هذه الدراسة الثانوية المحددة مسبقًا بيانات 220 بالغًا لديهم moderate-to-severe OSA ومخاطر قلبية وعائية مرتفعة، وقارنت MAD مع CPAP وفق وجود ASCVD عند البداية. كان لدى 145 مشاركًا (66%) ASCVD، وقُيّم ضغط الدم المتنقل بعد 6 أشهر باستخدام ANCOVA مضبوطًا لقيم البداية. ضمن مجموعة ASCVD، ارتبط MAD بانخفاض أكبر من CPAP في 24-h systolic BP بمقدار 3.41 mmHg وفي 24-h mean BP بمقدار 2.50 mmHg. كما كان الانخفاض أكبر في asleep systolic BP بمقدار 5.13 mmHg وفي asleep mean BP بمقدار 3.97 mmHg. لم تُلاحظ فروق ذات دلالة إحصائية بين العلاجين لدى المشاركين دون ASCVD، وكان تفاعل العلاج مع ASCVD دالًا فقط بوضوح لـ asleep systolic BP. كانت آثار العلاج على daytime sleepiness وcardiovascular biomarkers متشابهة، لذا تدعم النتائج اعتبار MAD خيارًا محتملًا لدى مرضى OSA وASCVD دون أن تثبت تفوقًا عامًا أو تغير الممارسة وحدها.",
+      "summary_en": "This prespecified secondary analysis of the CRESCENT RCT included 220 adults with moderate-to-severe OSA and elevated cardiovascular risk, comparing MAD with CPAP by baseline ASCVD status.\nA total of 145 participants (66%) had ASCVD; ambulatory BP was assessed at 6 months using ANCOVA adjusted for baseline BP.\nIn participants with ASCVD, MAD was associated with greater reductions than CPAP in 24-h systolic BP and 24-h mean BP.\nGreater reductions were also observed for asleep systolic BP and asleep mean BP in the ASCVD subgroup.\nNo significant between-treatment differences were seen in participants without ASCVD; the clearest treatment-by-ASCVD interaction was for asleep systolic BP.\nDaytime sleepiness and cardiovascular biomarker effects were similar, so the findings inform treatment discussions but do not establish a universal change in practice.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة وحدها، لكنها تدعم مناقشة MAD كخيار لعلاج OSA لدى مرضى ASCVD مع مراعاة الملاءمة الفردية.",
+      "practice_change_en": "These findings do not change practice on their own, but support discussing MAD as an OSA treatment option for patients with ASCVD when clinically appropriate.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية أكبر ومحددة مسبقًا في تحديد ما إذا كان ASCVD يوجّه اختيار MAD أو CPAP لتحقيق خفض أفضل في ضغط الدم.",
+      "future_impact_en": "Larger prospective studies could establish whether ASCVD should guide selection of MAD versus CPAP to optimize BP reduction.",
+      "why_important_ar": "توضح الدراسة أن استجابة ضغط الدم لعلاجات OSA قد تختلف بحسب وجود ASCVD، وهو عامل مهم لدى المرضى ذوي المخاطر القلبية الوعائية.",
+      "why_important_en": "The study suggests that BP response to OSA therapy may differ by ASCVD status, an important consideration in patients at elevated cardiovascular risk.",
+      "vs_previous_ar": "تضيف الدراسة تحليلًا بحسب ASCVD إلى المقارنة بين MAD وCPAP، مع إشارة إلى فائدة ضغط دم أكبر لـ MAD في مجموعة ASCVD، لكن الدليل على اختلاف الأثر بين المجموعتين محدود أساسًا بـ asleep systolic BP.",
+      "vs_previous_en": "This analysis adds ASCVD-stratified evidence to the MAD-versus-CPAP comparison, suggesting greater BP reduction with MAD in the ASCVD subgroup, while formal evidence of effect modification was clearest for asleep systolic BP.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل ثانوي محدد مسبقًا لتجربة RCT عشوائية يوفر دليلًا سريريًا مفيدًا وحديثًا، لكن النتائج بحسب ASCVD لا تكفي وحدها لتغيير الممارسة، كما أن التفاعل الدال كان محدودًا أساسًا بـ asleep systolic BP.",
+      "stars_reason_en": "A prespecified secondary analysis of an RCT provides useful clinical evidence, but the ASCVD subgroup findings are not sufficient alone to change practice, and significant interaction evidence was clearest for asleep systolic BP.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق الدراسة النقاش لأنها تقيّم تعديل أثر العلاج بحسب ASCVD، وتُظهر أهمية التمييز بين فروق المجموعات الفرعية ودليل التفاعل الإحصائي.",
+      "jc_reason_en": "This merits discussion because it tests treatment-effect modification by ASCVD and highlights the distinction between subgroup differences and formal interaction evidence.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا أدلة MAD بوصفه جهازًا بديلًا لـ CPAP لدى مرضى OSA وASCVD، خصوصًا مع الحاجة إلى تأكيد نتائج ضغط الدم في دراسات أكبر.",
+      "watch_detail_en": "Track evidence for MAD as an alternative OSA device in patients with ASCVD, particularly as BP findings require confirmation in larger studies.",
+      "watch_type": "device",
+      "research_gap_ar": "يلزم إجراء تجربة مستقبلية أكبر تختبر تفاعل ASCVD مع نوع العلاج وتقيّم استدامة تغيرات ضغط الدم والنتائج القلبية الوعائية.",
+      "research_gap_en": "A larger prospective trial should test the ASCVD-by-treatment interaction and assess durability of BP changes and cardiovascular outcomes.",
+      "subspecialty": "sleep",
+      "audio_script_ar": "نستعرض اليوم تحليلًا ثانويًا محددًا مسبقًا من تجربة CRESCENT، نُشر في European Journal of Preventive Cardiology. قارنت التجربة بين MAD، أي جهاز تقديم الفك السفلي، وCPAP لدى بالغين لديهم moderate-to-severe OSA ومخاطر قلبية وعائية مرتفعة. شمل التحليل 220 مشاركًا، وكان لدى 145 منهم، أي نحو 66 بالمئة، ASCVD. كان السؤال هو: هل يغيّر وجود ASCVD استجابة ضغط الدم للعلاج؟\n\nبعد ستة أشهر، وفي مجموعة ASCVD، ارتبط MAD بانخفاض أكبر من CPAP في 24-h systolic BP بنحو 3.41 mmHg، وفي 24-h mean BP بنحو 2.50 mmHg. كما ظهر انخفاض أكبر في asleep systolic BP بنحو 5.13 mmHg، وفي asleep mean BP بنحو 3.97 mmHg. لم تظهر فروق ذات دلالة إحصائية بين العلاجين في المجموعة التي لا تعاني ASCVD. لكن من المهم تفسير ذلك بدقة: كان تفاعل العلاج مع ASCVD دالًا بوضوح فقط بالنسبة إلى asleep systolic BP، لذلك لا ينبغي اعتبار كل فرق داخل مجموعة فرعية دليلًا قاطعًا على اختلاف أثر العلاج بين المجموعتين.\n\nلم تختلف آثار العلاج على daytime sleepiness أو cardiovascular biomarkers بشكل واضح. عمليًا، لا تبرر هذه النتائج تغييرًا عامًا في اختيار العلاج، لكنها تدعم مناقشة MAD كخيار ممكن لمريض OSA لديه ASCVD، مع مراعاة خصائص المريض والملاءمة السريرية. قوة الدراسة تأتي من اعتمادها على بيانات RCT، لكن هذا تحليل ثانوي وعدد المشاركين محدود نسبيًا للتحليلات الفرعية. لذا فالثقة متوسطة، والدراسة مفيدة للنقاش السريري ونادي المجلات أكثر من كونها حاسمة للممارسة.\n\nالفجوة البحثية هي الحاجة إلى تجربة أكبر ومخططة مسبقًا لاختبار ما إذا كان ASCVD يوجّه الاختيار بين MAD وCPAP، مع متابعة طويلة الأمد لضغط الدم والنتائج القلبية الوعائية. ينبغي متابعة الأدلة على MAD لدى هذه الفئة، لكن التأكيد المستقل ضروري قبل اعتماد توصية علاجية جديدة.",
+      "audio_script_en": "Today’s article is a prespecified secondary analysis of the CRESCENT trial, published in the European Journal of Preventive Cardiology. The parent trial compared a mandibular advancement device, or MAD, with CPAP in adults with moderate-to-severe OSA and elevated cardiovascular risk. This analysis included 220 participants, 145 of whom—about 66 percent—had baseline ASCVD. The investigators asked whether ASCVD modified the ambulatory BP response to treatment.\n\nAt six months, among participants with ASCVD, MAD was associated with greater reductions than CPAP in 24-hour systolic BP, by about 3.41 mmHg, and 24-hour mean BP, by about 2.50 mmHg. The differences also favored MAD for asleep systolic BP, by 5.13 mmHg, and asleep mean BP, by 3.97 mmHg. No significant between-treatment differences were observed in the group without ASCVD. Interpretation requires care: the formal treatment-by-ASCVD interaction was significant most clearly for asleep systolic BP. A difference within one subgroup is not, by itself, proof that treatment effects differ between subgroups.\n\nTreatment effects on daytime sleepiness and cardiovascular biomarkers were similar. For clinicians, these findings do not justify a universal change in OSA treatment selection. They do, however, support discussing MAD as a potential option for an appropriate patient with OSA and ASCVD. The evidence is useful because it comes from an RCT population, but it is a secondary subgroup analysis and the sample is modest for testing effect modification. Confidence is therefore moderate: this is worth knowing and discussing, rather than practice-changing evidence.\n\nThe key research gap is a larger prospective trial designed to test the ASCVD-by-treatment interaction and follow longer-term BP and cardiovascular outcomes. MAD is a device worth tracking in this population, but independent confirmation is needed before making a new treatment recommendation.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد المشاركين الذين كان لديهم ASCVD عند بداية الدراسة؟",
+          "q_en": "How many participants had ASCVD at baseline?",
+          "options_ar": [
+            "أ) 75",
+            "ب) 145",
+            "ج) 220",
+            "د) 66"
+          ],
+          "options_en": [
+            "A) 75",
+            "B) 145",
+            "C) 220",
+            "D) 66"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان لدى 145 من أصل 220 مشاركًا ASCVD، أي نحو 66%.",
+          "explanation_en": "A total of 145 of the 220 participants had ASCVD, representing about 66%."
+        },
+        {
+          "q_ar": "في أي مقياس لضغط الدم كان تفاعل العلاج مع ASCVD دالًا إحصائيًا؟",
+          "q_en": "For which BP measure was the treatment-by-ASCVD interaction statistically significant?",
+          "options_ar": [
+            "أ) 24-h mean BP",
+            "ب) daytime systolic BP",
+            "ج) asleep systolic BP",
+            "د) جميع مقاييس ضغط الدم"
+          ],
+          "options_en": [
+            "A) 24-h mean BP",
+            "B) Daytime systolic BP",
+            "C) Asleep systolic BP",
+            "D) All BP measures"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان تفاعل العلاج مع ASCVD دالًا بالنسبة إلى asleep systolic BP، بقيمة P = 0.034.",
+          "explanation_en": "The treatment-by-ASCVD interaction was significant for asleep systolic BP (P = 0.034)."
+        },
+        {
+          "q_ar": "ما الاستنتاج السريري الأنسب من هذه النتائج؟",
+          "q_en": "What is the most appropriate clinical interpretation of these findings?",
+          "options_ar": [
+            "أ) يجب استبدال CPAP بـ MAD لدى جميع مرضى OSA",
+            "ب) النتائج تدعم النظر في MAD لدى مرضى OSA وASCVD، لكنها لا تثبت تغييرًا عامًا للممارسة",
+            "ج) لم يظهر أي فرق في ضغط الدم لدى أي مجموعة",
+            "د) ثبت أن MAD يحسن cardiovascular biomarkers أكثر من CPAP"
+          ],
+          "options_en": [
+            "A) CPAP should be replaced by MAD for all patients with OSA",
+            "B) The findings support considering MAD in OSA with ASCVD but do not establish a universal practice change",
+            "C) No BP differences were observed in any group",
+            "D) MAD was proven to improve cardiovascular biomarkers more than CPAP"
+          ],
+          "answer": 1,
+          "explanation_ar": "النتائج تشير إلى فائدة أكبر لـ MAD في بعض مقاييس ضغط الدم لدى مجموعة ASCVD، لكن التحليل الثانوي لا يبرر تغييرًا عامًا أو توصية حاسمة.",
+          "explanation_en": "Some BP measures favored MAD in the ASCVD subgroup, but this secondary analysis does not justify a universal change in practice."
+        }
+      ]
+    },
+    {
+      "pmid": "43231438",
+      "title_ar": "COVID-19 and Sudden Sensorineural Hearing Loss.",
+      "title_en": "COVID-19 and Sudden Sensorineural Hearing Loss.",
+      "journal": "JAMA otolaryngology-- head & neck surgery",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1001/jamaoto.2026.4196",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43231438/",
+      "pdf_url": null,
+      "study_design": "Retrospective registry-based cohort and self-controlled case series; cohort n=8,409,594, SCCS n=3,097",
+      "summary_ar": "بحثت هذه الدراسة السويدية ما إذا كانت SARS-CoV-2 infection مرتبطة بحدوث sudden sensorineural hearing loss (SSNHL) لدى البالغين. استخدم الباحثون تصميمين متكاملين: retrospective registry-based cohort شمل 8,409,594 شخصًا، وself-controlled case series شمل 3,097 حالة SSNHL. عُرّفت فترة الخطر بأنها 21 يومًا بعد positive SARS-CoV-2 PCR test، وقورنت النتائج بفترات تحكم تاريخية أو بفترات أخرى لدى الشخص نفسه. في تحليل cohort، لم يزد خطر SSNHL، إذ بلغ adjusted IRR 1.01 (95% CI, 0.59-1.58). كذلك لم يظهر تحليل SCCS زيادة في الحدوث، إذ بلغ IRR 0.87 (95% CI, 0.53-1.43). بقيت النتائج غير دالة في تحليلات الحساسية التي غيّرت تعريف فترات الخطر أو استبعدت حالات محددة. خلص الباحثون إلى عدم وجود ارتباط بين SARS-CoV-2 infection وSSNHL في هذه البيانات، مع بقاء الحاجة إلى دراسات إضافية لتقييم احتمالات الارتباط النادرة أو الفئات الفرعية.",
+      "summary_en": "This Swedish study examined whether SARS-CoV-2 infection is associated with sudden sensorineural hearing loss (SSNHL) in adults. It used two complementary designs: a retrospective registry-based cohort of 8,409,594 people and a self-controlled case series of 3,097 SSNHL cases. The risk period was 21 days after a positive SARS-CoV-2 PCR test, compared with historical control time or other periods within the same individual. The cohort analysis found no increased risk of SSNHL (adjusted IRR 1.01; 95% CI, 0.59-1.58). The SCCS analysis also showed no increased occurrence (IRR 0.87; 95% CI, 0.53-1.43). Sensitivity analyses using alternative risk periods and exclusions likewise yielded nonsignificant findings. The authors concluded that SARS-CoV-2 infection was not associated with SSNHL in this large adult population, while rare associations or subgroup effects may require further study.",
+      "practice_change_ar": "لا تدعم هذه النتائج تغيير تقييم أو تدبير SSNHL بسبب SARS-CoV-2 infection وحدها.",
+      "practice_change_en": "These findings do not support changing SSNHL evaluation or management solely because of SARS-CoV-2 infection.",
+      "future_impact_ar": "قد تساعد دراسات أكبر أو متعددة البلدان على تحديد ما إذا كانت هناك مخاطر نادرة أو فئات فرعية متأثرة.",
+      "future_impact_en": "Larger or multinational studies may clarify whether rare risks or affected subgroups exist.",
+      "why_important_ar": "تقدم الدراسة دليلًا سكانيًا كبيرًا يختبر فرضية ارتباط متداولة باستخدام تصميمين وبنتيجة غير دالة.",
+      "why_important_en": "The study provides large-scale population evidence addressing a widely discussed association using two complementary designs.",
+      "vs_previous_ar": "تتجاوز التقارير الفردية والدراسات السابقة غير المتسقة عبر استخدام cohort وself-controlled case series على مستوى وطني.",
+      "vs_previous_en": "It goes beyond case reports and inconsistent prior studies by using national cohort and self-controlled case series analyses.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة registry-based cohort وself-controlled case series ضخمة في JAMA Otolaryngology، وتقدم دليلًا قويًا مفيدًا لكنه لا يغيّر الممارسة السريرية حاليًا.",
+      "stars_reason_en": "A very large registry-based cohort and self-controlled case series in JAMA Otolaryngology provide useful evidence, although the findings do not change current clinical practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because two complementary epidemiologic designs address a common clinical question and offer an opportunity to interpret null findings in the context of observational data and defined risk windows.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم تقييم مجموعات فرعية وفترات متابعة أطول، مع دراسة حالات SSNHL النادرة التي قد لا تكشفها تقديرات السكان الكلية.",
+      "research_gap_en": "Further work should assess subgroups and longer follow-up, including rare SSNHL events that may not be apparent in population-level estimates.",
+      "subspecialty": "otology",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان “COVID-19 and Sudden Sensorineural Hearing Loss” المنشورة في JAMA Otolaryngology—Head & Neck Surgery. السؤال السريري هو: هل ترتبط SARS-CoV-2 infection بزيادة حدوث sudden sensorineural hearing loss، أو SSNHL؟ هذا سؤال مهم لأن حالات SSNHL أُبلغ عنها بعد COVID-19، بينما ظلت نتائج الدراسات الوبائية غير متسقة.\n\nاستخدم الباحثون بيانات السجلات الوطنية السويدية ضمن تصميمين متكاملين. الأول retrospective cohort ضخم شمل أكثر من 8.4 مليون بالغ، والثاني self-controlled case series شمل 3,097 شخصًا شُخّصوا بـSSNHL. عرّف الفريق فترة الخطر بأنها الأيام الـ21 التالية لنتيجة positive SARS-CoV-2 PCR test. في تحليل cohort، قورنت فترة الخطر بفترة تحكم تاريخية قبل الجائحة. أما في SCCS، فكان كل شخص بمثابة ضابط لنفسه، ما يتيح مقارنة حدوث SSNHL عبر فترات مختلفة لدى الشخص ذاته.\n\nلم يجد تحليل cohort زيادة ذات دلالة إحصائية؛ كان adjusted IRR يساوي 1.01، مع 95% confidence interval من 0.59 إلى 1.58. وبالمثل، لم يظهر SCCS زيادة في حدوث SSNHL، مع IRR قدره 0.87 و95% confidence interval من 0.53 إلى 1.43. كما ظلت النتائج غير دالة في تحليلات الحساسية، ومنها استبعاد بعض الحالات وتغيير طول فترة الخطر.\n\nما الذي يعنيه هذا للطبيب؟ لا تدعم النتائج تغيير تقييم أو تدبير SSNHL لمجرد وجود SARS-CoV-2 infection حديثة. لكنها لا تثبت استحالة وجود ارتباط نادر أو تأثير في فئة فرعية، ولا تلغي أهمية أخذ القصة المرضية المناسبة عند تقييم المريض. من نقاط القوة حجم العينة الكبير واستخدام تصميمين مختلفين، بينما تشمل الحدود الاعتماد على بيانات السجلات وعلى تعريف محدد لفترة الخطر. تستحق الدراسة المناقشة في journal club لأنها تقدم دليلًا سكانيًا قويًا على غياب زيادة قابلة للكشف، وتوضح كيف يمكن للتصميم الوبائي أن يختبر فرضيات ظهرت من تقارير الحالات. والخطوة البحثية التالية هي تقييم الفئات الفرعية والمتابعة الأطول، خصوصًا للأحداث النادرة.",
+      "audio_script_en": "Today’s paper is “COVID-19 and Sudden Sensorineural Hearing Loss,” published in JAMA Otolaryngology—Head & Neck Surgery. The clinical question is whether SARS-CoV-2 infection is associated with an increased risk of sudden sensorineural hearing loss, or SSNHL. SSNHL has been reported after COVID-19, but epidemiologic findings have not been consistent.\n\nThe investigators used Swedish national registry data and applied two complementary designs. The first was a retrospective cohort study of more than 8.4 million adults. The second was a self-controlled case series of 3,097 people diagnosed with SSNHL. The prespecified risk window was the 21 days after a positive SARS-CoV-2 PCR test. The cohort analysis compared that risk period with a historical prepandemic control period. In the SCCS, each person served as their own control, allowing comparison of SSNHL occurrence across periods within the same individual.\n\nThe cohort analysis found no statistically significant increase: the adjusted incidence rate ratio was 1.01, with a 95% confidence interval from 0.59 to 1.58. The SCCS result was also nonsignificant, with an incidence rate ratio of 0.87 and a 95% confidence interval from 0.53 to 1.43. Sensitivity analyses—including changes to the risk window and exclusions of selected cases—did not materially change the findings.\n\nFor clinical practice, the study does not support changing SSNHL evaluation or management solely because a patient recently had SARS-CoV-2 infection. However, the findings cannot rule out a rare association or an effect in a specific subgroup, and they do not replace an appropriate clinical history and assessment. Strengths include the very large population and two complementary analytic approaches. Limitations include reliance on registry data and a defined post-infection risk window. This paper is useful for journal club because it tests a frequently discussed association with robust population-level methods and demonstrates how epidemiology can assess signals arising from case reports. Future research could examine subgroups, longer follow-up, and rare events that may be difficult to detect in overall population estimates.",
+      "mcq": [
+        {
+          "q_ar": "ما التصميمان المستخدمان في الدراسة؟",
+          "q_en": "Which two study designs were used?",
+          "options_ar": [
+            "أ) RCT وmeta-analysis",
+            "ب) Retrospective cohort وself-controlled case series",
+            "ج) Case report وcross-sectional survey",
+            "د) Prospective trial وcase-control study"
+          ],
+          "options_en": [
+            "A) RCT and meta-analysis",
+            "B) Retrospective cohort and self-controlled case series",
+            "C) Case report and cross-sectional survey",
+            "D) Prospective trial and case-control study"
+          ],
+          "answer": 1,
+          "explanation_ar": "استخدم الباحثون retrospective registry-based cohort على مستوى السكان وself-controlled case series لدى حالات SSNHL.",
+          "explanation_en": "The investigators used a population-level retrospective registry cohort and a self-controlled case series among SSNHL cases."
+        },
+        {
+          "q_ar": "ما النتيجة الأساسية لتحليل cohort بشأن حدوث SSNHL بعد SARS-CoV-2 infection؟",
+          "q_en": "What was the main cohort finding regarding SSNHL after SARS-CoV-2 infection?",
+          "options_ar": [
+            "أ) زيادة كبيرة ذات دلالة إحصائية",
+            "ب) انخفاض مؤكد في الحدوث",
+            "ج) عدم وجود زيادة ذات دلالة إحصائية",
+            "د) تعذّر حساب IRR"
+          ],
+          "options_en": [
+            "A) A large statistically significant increase",
+            "B) A confirmed reduction in occurrence",
+            "C) No statistically significant increase",
+            "D) The IRR could not be calculated"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان adjusted IRR يساوي 1.01 مع 95% CI من 0.59 إلى 1.58، ولم يكن الارتباط ذا دلالة إحصائية.",
+          "explanation_en": "The adjusted IRR was 1.01 (95% CI, 0.59-1.58), showing no statistically significant association."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب لتطبيق النتائج سريريًا؟",
+          "q_en": "What is the most appropriate clinical interpretation?",
+          "options_ar": [
+            "أ) يجب تغيير تدبير SSNHL بعد كل SARS-CoV-2 infection",
+            "ب) لا تدعم النتائج تغيير التدبير بسبب العدوى وحدها",
+            "ج) تثبت الدراسة أن SSNHL لا يحدث بعد العدوى مطلقًا",
+            "د) ينبغي إيقاف تقييم SSNHL المعتاد"
+          ],
+          "options_en": [
+            "A) SSNHL management should change after every SARS-CoV-2 infection",
+            "B) The findings do not support changing management solely because of infection",
+            "C) The study proves SSNHL never occurs after infection",
+            "D) Standard SSNHL evaluation should be stopped"
+          ],
+          "answer": 1,
+          "explanation_ar": "لم تُظهر الدراسة ارتباطًا على مستوى السكان، لكنها لا تثبت استحالة حالات نادرة؛ لذلك لا يوجد أساس لتغيير التدبير بسبب العدوى وحدها.",
+          "explanation_en": "The study found no population-level association but cannot exclude rare events; it therefore does not justify changing management solely because of infection."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026122401",
+      "title_ar": "ميدترونيك وكارل شتورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-24",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أفادت «ماس ديفايس» بأن ميدترونيك وكارل شتورز تتعاونان لتطوير حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ويشير الإعلان إلى سعي الشركتين إلى جمع بعض من منتجاتهما لخدمة إجراءات هذا التخصص. لكن التقرير المتاح لا يحدد المنتجات أو التقنيات التي ستُدمج، ولا موعد إتاحة الحلول أو الأسواق التي ستُطرح فيها. كما لم تُذكر شروط مالية أو نتائج سريرية.",
+      "summary_en": "Medtronic and Karl Storz are collaborating on integrated surgical solutions for ear, nose and throat care, according to MassDevice. The announcement points to an effort to bring the companies’ offerings together for ENT procedures. The available report does not specify which products or technologies will be integrated, when the solutions will be available, or whether they will be offered in particular markets. No financial terms or clinical outcomes are provided.",
+      "practice_change_ar": "قد تتاح لجراحي الأنف والأذن والحنجرة مستقبلاً حلول أكثر تكاملاً في غرف العمليات، لكن الإعلان لا يثبت وجود تغيير فوري في الممارسة السريرية.",
+      "practice_change_en": "ENT surgeons may eventually have access to more integrated operating-room solutions, but no immediate change to clinical practice is established by the announcement.",
+      "future_impact_ar": "إذا أثمر التعاون عن أنظمة متوافقة ومفيدة سريرياً، فقد يؤثر في اختيار التجهيزات ودمجها في غرف عمليات الأنف والأذن والحنجرة.",
+      "future_impact_en": "If the partnership produces compatible, clinically useful systems, it could influence equipment choices and integration in ENT operating rooms.",
+      "why_important_ar": "قد يسهم التعاون في تحسين تكامل التقنيات الجراحية، لكن قيمته السريرية ستعتمد على المنتجات ومزايا سير العمل والأدلة التي ستُعرض لاحقاً.",
+      "why_important_en": "The collaboration could streamline how surgical technologies are used together, although its clinical value will depend on the products, workflow benefits and evidence ultimately provided.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يهم تجهيز غرف العمليات، لكن تفاصيل المنتجات والأثر السريري لم تُعلن.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزاً من أخبار قطاع الأنف والأذن والحنجرة. أعلنت ميدترونيك وكارل شتورز عن تعاون لتطوير حلول جراحية متكاملة لهذا التخصص، وفقاً لموقع «ماس ديفايس». ويشير الإعلان إلى محاولة جمع عروض الشركتين لدعم الإجراءات الجراحية، لكن المعلومات المتاحة لا توضح بعد المنتجات التي ستدخل في هذا التكامل أو موعد طرحها. كذلك لم تُذكر شروط التعاون المالية أو بيانات عن أثر سريري. بالنسبة إلى الجراحين، قد تكون لهذه الخطوة أهمية مستقبلية إذا أدت إلى أجهزة متوافقة وسير عمل أكثر سلاسة داخل غرفة العمليات، لكنها لا تعني حالياً ضرورة تغيير الممارسة أو اختيار المعدات. وستعتمد أهمية التعاون على تفاصيل المنتجات، وتوافرها، وما إذا كانت ستثبت فائدة عملية أو سريرية. سنترقب مزيداً من المعلومات عن نطاق الحلول وموعد إتاحتها.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026122402",
+      "title_ar": "شركات رائدة في طب الأنف والأذن والحنجرة تقود الابتكار في التكنولوجيا الطبية",
+      "title_en": "Leading ENT Companies Driving Medical Technology Innovation",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-24",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت SNS Insider مقالاً يسلط الضوء على شركات تصفها بأنها رائدة في الابتكار في التكنولوجيا الطبية الخاصة بطب الأنف والأذن والحنجرة. ولا يحدد الوصف المتاح أسماء الشركات أو المنتجات أو التطورات التي يتناولها المقال. كما لا يذكر أي استحواذ أو دعوى قضائية أو تحرك في الأسهم أو قرار تنظيمي. ويلزم توفر تفاصيل إضافية لتقييم أي تطور تجاري أو سريري بعينه.",
+      "summary_en": "SNS Insider published an article highlighting companies it characterizes as leaders in medical technology innovation for ear, nose, and throat care. The available description does not identify the companies, products, or specific developments discussed. It also reports no acquisition, lawsuit, stock move, or regulatory decision. Further details would be needed to assess any particular business or clinical development.",
+      "practice_change_ar": "لا يمكن استنتاج أي تغيير فوري في الممارسة السريرية، لأن التقرير المتاح لا يصف منتجاً أو تقنية محددة.",
+      "practice_change_en": "No immediate change to clinical practice can be inferred because the available report does not describe a specific product or technology.",
+      "future_impact_ar": "قد تؤثر تطورات محددة لدى الشركات والمنتجات في رعاية مرضى الأنف والأذن والحنجرة مستقبلاً، لكن هذا الخبر وحده لا يوضح التغييرات المحتملة.",
+      "future_impact_en": "Specific company and product developments may affect ENT care in the future, but this item alone does not indicate what changes are likely.",
+      "why_important_ar": "يشير الخبر إلى استمرار الاهتمام التجاري بتقنيات الأنف والأذن والحنجرة، لكنه لا يقدم تفاصيل كافية لإثبات أثر سريري مباشر.",
+      "why_important_en": "The item signals ongoing commercial interest in ENT technology, but provides too little detail to establish a direct clinical impact.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة لغياب تفاصيل محددة عن الشركات أو الابتكارات أو أثرها السريري.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "يتناول مقال نشرته SNS Insider شركات رائدة في مجال الابتكار التكنولوجي الطبي المرتبط بطب الأنف والأذن والحنجرة. لكن المعلومات المتاحة عن الخبر تقتصر على عنوان عام؛ فلا تذكر أسماء الشركات أو التقنيات أو المنتجات التي يناقشها المقال. كذلك لا يشير الوصف إلى صفقة استحواذ أو قرار من إدارة الغذاء والدواء أو تطور مالي محدد. لذلك لا يمكن في الوقت الحالي ربط الخبر بتغيير مباشر في اختيار الأجهزة أو في رعاية المرضى. بالنسبة إلى أطباء الأنف والأذن والحنجرة، تظل أهمية الابتكار مرتبطة بتفاصيل كل تقنية، ومدى ثبوت فائدتها وسلامتها، وتوفرها في الممارسة اليومية. وقد تكون متابعة التطورات التجارية مفيدة لفهم الاتجاه العام في القطاع، لكن تقييم أثر هذا الخبر يتطلب الاطلاع على المقال الكامل ومعرفة الشركات والابتكارات المقصودة.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026122403",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-24",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت شركة Fortune Business Insights تقريرًا بعنوان «حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034». ولا يتضمن الخبر المتاح أرقامًا عن حجم السوق أو توقعات النمو أو توزيعًا جغرافيًا أو تفاصيل عن فئات الأجهزة. لذلك لا يمكن الاستناد إليه وحده لاستخلاص استنتاجات محددة عن اتجاهات السوق أو شركات بعينها.",
+      "summary_en": "Fortune Business Insights has published a report titled “ENT Devices Market Size, Share & Growth Report, 2034.” The available news item provides the report title but no market-size figures, growth estimates, geographic breakdown, or device categories. It therefore does not support specific conclusions about market trends or individual companies.",
+      "practice_change_ar": "لا يقدم العنوان وحده أدلة تستدعي تغيير اختيارات الجراحين للأجهزة أو قرارات الشراء أو الممارسة السريرية.",
+      "practice_change_en": "The headline alone does not provide evidence that should change surgeons’ device choices, purchasing decisions, or clinical practice.",
+      "future_impact_ar": "قد يقدم التقرير تصورًا طويل الأجل لقطاع أجهزة الأنف والأذن والحنجرة، لكن لا يمكن تقييم دلالاته من دون الاطلاع على النتائج التفصيلية والمنهجية.",
+      "future_impact_en": "The report may offer a longer-term view of the ENT-device sector, but its implications cannot be assessed without the detailed findings and methodology.",
+      "why_important_ar": "قد تساعد توقعات السوق في التخطيط للمشتريات والأعمال، لكن هذا الخبر لا يعرض البيانات أو الافتراضات التي يستند إليها التقرير.",
+      "why_important_en": "Market forecasts may inform procurement and business planning, but the report’s underlying data and assumptions are not provided in this item.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية السريرية محدودة؛ الخبر يذكر عنوان تقرير سوقي فقط ولا يعرض نتائج أو بيانات قابلة للتقييم.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزًا عن خبر في قطاع الأنف والأذن والحنجرة. نشرت شركة Fortune Business Insights تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصته وتوقعات نموه حتى عام 2034. لكن الخبر المتاح لا يذكر قيمة السوق، أو معدل النمو المتوقع، أو المناطق الجغرافية المشمولة، كما لا يوضح أنواع الأجهزة التي يتناولها التقرير. لذلك لا يمكن استخلاص توقعات موثوقة بشأن فئات بعينها أو أثرها على قرارات الشراء والتوريد. بالنسبة إلى أطباء الأنف والأذن والحنجرة، لا يترتب على العنوان وحده أي تغيير في الممارسة السريرية أو اختيار الأجهزة. وقد يكون التقرير مفيدًا للتخطيط التجاري إذا أُتيحت تفاصيله، لكن تقييمه يتطلب مراجعة الأرقام والمنهجية والافتراضات المستخدمة. الخلاصة: الخبر يشير إلى إصدار تقرير سوقي، من دون معلومات كافية للحكم على اتجاهات السوق أو انعكاساتها العملية.",
+      "mcq": []
+    }
+  ]
+}
