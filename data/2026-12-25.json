@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:14:59Z",
+  "articles": [
+    {
+      "pmid": "43234014",
+      "title_ar": "Agreement between the Caliper Pinch Test and High-Resolution Ultrasound for Measuring Nasal Soft-Tissue Thickness in Latin American Rhinoplasty Candidates.",
+      "title_en": "Agreement between the Caliper Pinch Test and High-Resolution Ultrasound for Measuring Nasal Soft-Tissue Thickness in Latin American Rhinoplasty Candidates.",
+      "journal": "Facial plastic surgery : FPS",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1055/a-3038-6413",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43234014/",
+      "pdf_url": null,
+      "study_design": "Prospective cross-sectional method-comparison study, n=49",
+      "summary_ar": "قيّمت هذه الدراسة prospective cross-sectional مدى agreement بين caliper pinch test وhigh-resolution ultrasound لقياس nasal soft-tissue thickness لدى 49 مرشحًا لإجراء primary rhinoplasty. أُجريت القياسات في nasion وrhinion وsupratip، وحُللت باستخدام Bland-Altman وreceiver operating characteristic analyses. بلغ caliper-minus-ultrasound bias مقدار 0.57 mm عند nasion، و0.11 mm عند rhinion، و-0.34 mm عند supratip، مع limits of agreement بعرض 1.4–3.4 mm. كان AUC لتحديد thick skin عند supratip يساوي 0.65 (95% CI: 0.49–0.81). أعطى cutoff مقداره 9 mm حساسية 45% ونوعية 85%. خلص الباحثون إلى أن pinch test لا يتفق جيدًا مع ultrasound، وأنه يقلل تقدير thick supratip tissue.",
+      "summary_en": "This prospective cross-sectional method-comparison study assessed agreement between the caliper pinch test and high-resolution ultrasound in 49 primary rhinoplasty candidates. Measurements were taken at the nasion, rhinion, and supratip and analyzed using Bland-Altman and receiver operating characteristic methods. Caliper-minus-ultrasound bias was 0.57 mm at the nasion, 0.11 mm at the rhinion, and -0.34 mm at the supratip, with limits of agreement 1.4–3.4 mm wide. The AUC for identifying thick supratip skin was 0.65 (95% CI: 0.49–0.81). A 9-mm cutoff had 45% sensitivity and 85% specificity. Overall, the pinch test did not agree adequately with ultrasound and underestimated thick supratip tissue.",
+      "practice_change_ar": "لا تَعتمد على caliper pinch test وحده لتحديد nasal soft-tissue thickness قبل rhinoplasty، إذ لا تدعم النتائج اعتباره بديلًا موثوقًا عن ultrasound.",
+      "practice_change_en": "Do not rely on the caliper pinch test alone to assess nasal soft-tissue thickness before rhinoplasty; these results do not support it as a reliable substitute for ultrasound.",
+      "future_impact_ar": "قد تساعد دراسات أكبر على تحديد بروتوكول ultrasound موحد وعتبات سريرية أكثر دقة لتقييم nasal soft-tissue thickness.",
+      "future_impact_en": "Larger studies may establish a standardized ultrasound protocol and more accurate clinical thresholds for assessing nasal soft-tissue thickness.",
+      "why_important_ar": "تُظهر الدراسة أن قياسًا بسيطًا وشائعًا قبل rhinoplasty قد يخطئ في تقدير thick supratip tissue.",
+      "why_important_en": "The study shows that a simple, commonly used preoperative measure may misclassify thick supratip tissue.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة مباشرة بين caliper pinch test وhigh-resolution ultrasound، وتجد أن pinch test لا يحقق agreement كافيًا ولا يلتقط thick supratip tissue reliably.",
+      "vs_previous_en": "Unlike prior reliance on the pinch test as a practical assessment, this direct comparison finds inadequate agreement with high-resolution ultrasound and poor detection of thick supratip tissue.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective method-comparison ذات صلة سريرية وحجمها 49 مريضًا، وتقدم نتيجة مفيدة حول محدودية القياس التقليدي؛ لكنها لا تغيّر الممارسة وحدها، والمجلة ليست ضمن قائمة المجلات الأعلى تقييمًا المحددة.",
+      "stars_reason_en": "This prospective method-comparison study has clinical relevance and includes 49 patients, providing useful evidence about the limits of a traditional measurement; however, it is not practice-changing by itself, and the journal is not among the specified top-tier journals.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش بسبب استخدام Bland-Altman وreceiver operating characteristic analyses، ولأن النتائج تطرح سؤالًا عمليًا حول صلاحية الفحص السريري مقابل imaging قبل rhinoplasty.",
+      "jc_reason_en": "Suitable for journal club because it uses Bland-Altman and receiver operating characteristic analyses and raises a practical question about clinical examination versus imaging before rhinoplasty.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا دور high-resolution ultrasound كوسيلة imaging موضوعية لقياس nasal soft-tissue thickness، مع الحاجة إلى التحقق من reproducibility والجدوى السريرية.",
+      "watch_detail_en": "Track high-resolution ultrasound as an objective imaging method for measuring nasal soft-tissue thickness, while noting that reproducibility and clinical utility still require validation.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج الأبحاث المستقبلية إلى عينات أكبر، وتقييم interobserver وintraobserver reliability، وربط قياسات ultrasound بنتائج rhinoplasty.",
+      "research_gap_en": "Future research should use larger samples, assess interobserver and intraobserver reliability, and relate ultrasound measurements to rhinoplasty outcomes.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "في هذه الدراسة، بحث المؤلفون سؤالًا عمليًا في facial plastics: هل يستطيع caliper pinch test تقدير nasal soft-tissue thickness بدقة مماثلة لـhigh-resolution ultrasound قبل rhinoplasty؟ شملت الدراسة 49 مرشحًا لإجراء primary rhinoplasty، وقاست السماكة في ثلاث نقاط: nasion وrhinion وsupratip. استخدم الباحثون Bland-Altman لتقييم agreement، وreceiver operating characteristic analysis لاختبار قدرة قياس supratip على تحديد thick skin، مع تقييم cutoff مقداره 9 mm.\n\nكانت الفروق بين caliper وultrasound صغيرة في المتوسط: bias بلغ 0.57 mm عند nasion، و0.11 mm عند rhinion، و-0.34 mm عند supratip. لكن limits of agreement تراوحت بعرض 1.4 إلى 3.4 mm، ما يشير إلى أن القياسين قد يختلفان بدرجة ذات أهمية سريرية لدى بعض المرضى. كانت قدرة الاختبار على تحديد thick supratip skin محدودة؛ إذ بلغ AUC مقدار 0.65، مع 45% sensitivity و85% specificity عند cutoff البالغ 9 mm. وخلص الباحثون إلى أن pinch test لا يتفق مع ultrasound، كما أنه يقلل تقدير thick supratip tissue.\n\nما الذي يعنيه ذلك للممارسة؟ لا ينبغي اعتبار caliper pinch test بديلًا موثوقًا عن ultrasound أو الاعتماد عليه وحده عند تقييم سماكة الجلد قبل rhinoplasty. مع ذلك، هذه الدراسة لا تثبت أن إجراء ultrasound روتينيًا يحسن النتائج الجراحية، ولذلك لا تفرض تغييرًا فوريًا في الممارسة. تتمثل نقاط القوة في المقارنة المباشرة واستخدام تحليلات مناسبة للagreement، بينما تشمل القيود حجم العينة وغياب بيانات تربط القياسات بالنتائج طويلة الأمد.\n\nتستحق الدراسة النقاش في journal club لأنها تميّز بين الارتباط وagreement وتسلط الضوء على محدودية فحص سهل الاستخدام. الخطوة التالية هي دراسات أكبر لتقييم reproducibility، وتوحيد بروتوكول ultrasound، ومعرفة ما إذا كانت القياسات الموضوعية تحسن التخطيط أو نتائج rhinoplasty.",
+      "audio_script_en": "This study addresses a practical facial plastics question: can the caliper pinch test estimate nasal soft-tissue thickness as reliably as high-resolution ultrasound before rhinoplasty? It included 49 primary rhinoplasty candidates and measured thickness at three points: the nasion, rhinion, and supratip. The investigators used Bland-Altman analysis to assess agreement and receiver operating characteristic analysis to evaluate supratip measurement as a way to identify thick skin, including a 9-mm cutoff.\n\nThe average differences between caliper and ultrasound were modest: bias was 0.57 mm at the nasion, 0.11 mm at the rhinion, and -0.34 mm at the supratip. However, the limits of agreement were 1.4 to 3.4 mm wide, suggesting that the two measurements can differ meaningfully for individual patients. The pinch test performed poorly at identifying thick supratip skin: the AUC was 0.65, and the 9-mm cutoff had 45% sensitivity and 85% specificity. The authors concluded that the pinch test did not agree with ultrasound and underestimated thick supratip tissue.\n\nFor practice, the caliper pinch test should not be treated as a reliable substitute for ultrasound or used alone to assess skin thickness before rhinoplasty. This study does not demonstrate that routine ultrasound improves surgical outcomes, so it does not mandate an immediate change in practice. Strengths include the direct comparison and use of appropriate agreement analyses; limitations include the sample size and the lack of a link between measurements and long-term clinical outcomes.\n\nThis is worth discussing in journal club because it distinguishes agreement from association and questions the reliability of a convenient examination method. Next steps include larger studies of reproducibility, standardized ultrasound protocols, and determining whether objective measurements improve surgical planning or rhinoplasty outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما الهدف الأساسي من هذه الدراسة؟",
+          "q_en": "What was the primary aim of this study?",
+          "options_ar": [
+            "أ) مقارنة نتائج rhinoplasty بين تقنيات جراحية مختلفة",
+            "ب) تقييم agreement بين caliper pinch test وhigh-resolution ultrasound لقياس nasal soft-tissue thickness",
+            "ج) قياس مضاعفات ultrasound بعد rhinoplasty",
+            "د) اختبار دواء جديد لتقليل nasal soft-tissue thickness"
+          ],
+          "options_en": [
+            "A) Compare rhinoplasty outcomes between different surgical techniques",
+            "B) Assess agreement between the caliper pinch test and high-resolution ultrasound for nasal soft-tissue thickness",
+            "C) Measure ultrasound complications after rhinoplasty",
+            "D) Test a new medication to reduce nasal soft-tissue thickness"
+          ],
+          "answer": 1,
+          "explanation_ar": "قارنت الدراسة القياسين في ثلاثة مواضع من الأنف لدى مرشحي primary rhinoplasty.",
+          "explanation_en": "The study compared the two measurement methods at three nasal sites in primary rhinoplasty candidates."
+        },
+        {
+          "q_ar": "ما حساسية cutoff البالغ 9 mm لتحديد thick supratip skin؟",
+          "q_en": "What was the sensitivity of the 9-mm cutoff for identifying thick supratip skin?",
+          "options_ar": [
+            "أ) 45%",
+            "ب) 65%",
+            "ج) 85%",
+            "د) 95%"
+          ],
+          "options_en": [
+            "A) 45%",
+            "B) 65%",
+            "C) 85%",
+            "D) 95%"
+          ],
+          "answer": 0,
+          "explanation_ar": "بلغت الحساسية 45%، بينما بلغت النوعية 85% عند cutoff مقداره 9 mm.",
+          "explanation_en": "Sensitivity was 45%, while specificity was 85% at the 9-mm cutoff."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن استخدام caliper pinch test وحده؟",
+          "q_en": "What is the most appropriate conclusion about using the caliper pinch test alone?",
+          "options_ar": [
+            "أ) يطابق ultrasound بدقة عالية في جميع المواضع",
+            "ب) يحدد thick supratip skin بحساسية مرتفعة",
+            "ج) لا يتفق جيدًا مع ultrasound وقد يقلل تقدير thick supratip tissue",
+            "د) ثبت أنه يحسن نتائج rhinoplasty"
+          ],
+          "options_en": [
+            "A) It agrees closely with ultrasound at all sites",
+            "B) It identifies thick supratip skin with high sensitivity",
+            "C) It does not agree well with ultrasound and may underestimate thick supratip tissue",
+            "D) It has been shown to improve rhinoplasty outcomes"
+          ],
+          "answer": 2,
+          "explanation_ar": "أظهرت الدراسة قصور agreement بين الاختبار وultrasound، وخلصت إلى أن pinch test يقلل تقدير thick supratip tissue.",
+          "explanation_en": "The study found inadequate agreement with ultrasound and concluded that the pinch test underestimates thick supratip tissue."
+        }
+      ]
+    },
+    {
+      "pmid": "43231056",
+      "title_ar": "Clinical and videofluoroscopic outcomes of laryngeal cleft injection in children with liquid dysphagia and borderline laryngeal cleft.",
+      "title_en": "Clinical and videofluoroscopic outcomes of laryngeal cleft injection in children with liquid dysphagia and borderline laryngeal cleft.",
+      "journal": "The Annals of otology, rhinology, and laryngology",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1177/00034894261517573",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43231056/",
+      "pdf_url": null,
+      "study_design": "Retrospective case series n=27",
+      "summary_ar": "راجعت هذه الدراسة retrospective case series نتائج laryngeal cleft injection لدى 27 طفلًا بعمر 8–33 شهرًا لديهم borderline type 1 laryngeal cleft وliquid dysphagia. شملت الأعراض dysphagia وcough وnoisy breathing، وكان معظم الأطفال يُظهرون aspiration مع thin liquids. تلقى جميع الأطفال injection باستخدام Juvederm Ultra XC. أبلغ 24 من 27 عن تحسن الأعراض عند أول متابعة، كما أظهر post-operative VFSS انخفاضًا في penetration وaspiration خلال 1–3 أشهر. عادت الأعراض لدى 18 من 23 طفلًا بين 3 و5 أشهر، ثم خضع 17 من هؤلاء لـendoscopic cleft repair. تشير النتائج إلى فائدة قصيرة الأمد للإجراء، مع احتمال شائع لعودة الأعراض والحاجة إلى repair لاحقًا.",
+      "summary_en": "This retrospective case series evaluated laryngeal cleft injection in 27 children aged 8–33 months with borderline type 1 laryngeal cleft and liquid dysphagia.\nPresenting symptoms included dysphagia, cough, and noisy breathing; most children aspirated thin liquids.\nAll patients received Juvederm Ultra XC injection.\nAt first follow-up, 24 of 27 reported symptom improvement, and VFSS at 1–3 months showed reduced penetration and aspiration.\nSymptoms recurred in 18 of 23 children between 3 and 5 months after injection.\nSeventeen of those 18 children subsequently underwent endoscopic cleft repair, suggesting injection may offer temporary benefit and help inform treatment planning.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة وحدها، لكنها تدعم مناقشة laryngeal cleft injection كخيار تحسيني قصير الأمد مع توضيح احتمال عودة الأعراض والحاجة إلى endoscopic cleft repair.",
+      "practice_change_en": "These findings do not independently change practice, but support discussing laryngeal cleft injection as a potentially short-term treatment while counseling families about symptom recurrence and possible endoscopic cleft repair.",
+      "future_impact_ar": "قد تساعد دراسات prospective أطول متابعةً ومقارنةً بين injection وendoscopic cleft repair على تحديد أفضل تسلسل علاجي للأطفال ذوي borderline laryngeal cleft.",
+      "future_impact_en": "Prospective studies with longer follow-up comparing injection with endoscopic cleft repair may clarify the optimal treatment sequence for children with borderline laryngeal cleft.",
+      "why_important_ar": "تقدم الدراسة بيانات سريرية وVFSS محددة تساعد في ضبط توقعات العائلات بشأن التحسن الأولي واحتمال عودة الأعراض بعد injection.",
+      "why_important_en": "The study provides clinical and VFSS data that can help set family expectations about initial improvement and subsequent symptom recurrence after injection.",
+      "vs_previous_ar": "تضيف هذه السلسلة نتائج سريرية وvideofluoroscopic لمجموعة محددة بتعريف تشريحي واضح، بينما كانت النتائج المنشورة سابقًا محدودة ومتباينة في مقاييسها.",
+      "vs_previous_en": "This series adds clinical and videofluoroscopic outcomes in a cohort defined by a specific anatomic criterion, addressing the limited and variably measured evidence previously available.",
+      "stars": 3,
+      "stars_reason_ar": "تستحق 3 من 5: retrospective case series تضم 27 طفلًا في مجلة متخصصة، وتقدم معلومات مفيدة عن التحسن والانتكاس، لكن غياب مجموعة مقارنة وصغر العينة وقصر المتابعة يحدّ من قوة الدليل ولا يثبت تغييرًا للممارسة.",
+      "stars_reason_en": "Rated 3/5: this retrospective case series of 27 children in a specialty journal offers useful information on improvement and recurrence, but its small sample, lack of a comparator, and limited follow-up constrain the evidence and do not establish a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of injection as a potentially temporary diagnostic or therapeutic step, interpretation of VFSS improvement, and counseling about recurrence and subsequent repair.",
+      "watch": true,
+      "watch_detail_ar": "يجدر متابعة استخدام Juvederm Ultra XC كمواد injection في laryngeal cleft، مع تقييم مدة الفائدة ومخرجات السلامة في دراسات أكبر.",
+      "watch_detail_en": "Track Juvederm Ultra XC use for laryngeal cleft injection, particularly the durability of benefit and safety outcomes in larger studies.",
+      "watch_type": "device",
+      "research_gap_ar": "تلزم دراسات prospective متعددة المراكز تقارن injection بالمراقبة أو endoscopic cleft repair، مع مقاييس موحدة ومدة متابعة أطول.",
+      "research_gap_en": "Prospective multicenter studies comparing injection with observation or endoscopic cleft repair are needed, using standardized outcomes and longer follow-up.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة تدبير الأطفال المصابين بصعوبة بلع السوائل وborderline type 1 laryngeal cleft. وهي retrospective case series شملت 27 طفلًا بعمر 8 إلى 33 شهرًا، عولجوا بين عامي 2022 و2025. عُرّف الشق الحدّي بأنه وجود interarytenoid space عند مستوى السطح الإنسي لـvocal process، أسفل الحافة الحرة لـtrue vocal fold.\n\nكانت الأعراض الشائعة dysphagia وcough وnoisy breathing، وكان معظم الأطفال لديهم aspiration مع thin liquids. تلقى جميعهم laryngeal cleft injection باستخدام Juvederm Ultra XC. عند أول متابعة، أبلغ 24 من أصل 27 طفلًا عن تحسن الأعراض، وأظهر VFSS بعد شهر إلى ثلاثة أشهر انخفاضًا في penetration وaspiration.\n\nلكن التحسن لم يكن دائمًا لدى كثير من المرضى. فقد عادت الأعراض لدى 18 من 23 طفلًا بين الشهر الثالث والخامس بعد injection. ومن بين هؤلاء، خضع 17 طفلًا لاحقًا لـendoscopic cleft repair. لذلك، قد يقدم injection فائدة قصيرة الأمد، كما قد يساعد في توجيه القرار العلاجي، لكن هذه الدراسة لا تثبت أنه يغني عن الإصلاح الجراحي.\n\nالأهمية العملية الأساسية هي تحسين counseling للأهل: يمكن توقع تحسن أولي سريريًا وعلى VFSS، مع ضرورة مناقشة احتمال عودة الأعراض وخيار repair لاحقًا. قوة الدليل متوسطة إلى محدودة؛ فالدراسة retrospective، وعدد المرضى 27، ولا توجد مجموعة مقارنة، كما أن المتابعة محدودة. وهي لا تبرر تغيير الممارسة وحدها، لكنها تقدم بيانات مفيدة لمجموعة محددة بتعريف تشريحي واضح. نحتاج إلى prospective studies أكبر، بمقاييس موحدة ومتابعة أطول، تقارن injection بالمراقبة وendoscopic cleft repair لتحديد أفضل تسلسل علاجي.",
+      "audio_script_en": "This study examines management of children with liquid dysphagia and borderline type 1 laryngeal cleft. It is a retrospective case series of 27 children aged 8 to 33 months, treated between 2022 and 2025. The borderline cleft was defined by an interarytenoid space at the level of the medial surface of the vocal process, just below the free edge of the true vocal fold.\n\nCommon symptoms included dysphagia, cough, and noisy breathing, and most children had aspiration of thin liquids. All underwent laryngeal cleft injection using Juvederm Ultra XC. At the first follow-up, 24 of 27 children had reported symptom improvement. VFSS performed one to three months after injection also showed fewer penetration and aspiration events.\n\nHowever, benefit was often not sustained. Symptoms returned in 18 of 23 children between three and five months after injection. Seventeen of those 18 children subsequently underwent endoscopic cleft repair. The findings suggest injection may provide short-term improvement and may help inform treatment planning, but they do not show that it replaces surgical repair.\n\nThe practical value is better family counseling: initial clinical and VFSS improvement is possible, but recurrence and later repair should also be discussed. Evidence remains limited because this was a small retrospective series without a comparison group and with limited follow-up. The results do not justify a practice change on their own, but provide useful outcomes for a cohort with a clearly specified anatomic definition. Larger prospective studies with standardized outcomes and longer follow-up should compare injection with observation and endoscopic cleft repair to establish the best treatment sequence.",
+      "mcq": [
+        {
+          "q_ar": "ما نوع تصميم الدراسة؟",
+          "q_en": "What was the study design?",
+          "options_ar": [
+            "أ) Randomized controlled trial",
+            "ب) Retrospective case series",
+            "ج) Systematic review",
+            "د) Prospective controlled cohort"
+          ],
+          "options_en": [
+            "A) Randomized controlled trial",
+            "B) Retrospective case series",
+            "C) Systematic review",
+            "D) Prospective controlled cohort"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة مراجعة retrospective لملفات 27 طفلًا خضعوا للإجراء.",
+          "explanation_en": "The investigators retrospectively reviewed the records of 27 children who underwent the procedure."
+        },
+        {
+          "q_ar": "ما المادة المستخدمة في laryngeal cleft injection؟",
+          "q_en": "Which material was used for laryngeal cleft injection?",
+          "options_ar": [
+            "أ) Juvederm Ultra XC",
+            "ب) Botulinum toxin",
+            "ج) Corticosteroid",
+            "د) Hyaluronic acid drops"
+          ],
+          "options_en": [
+            "A) Juvederm Ultra XC",
+            "B) Botulinum toxin",
+            "C) Corticosteroid",
+            "D) Hyaluronic acid drops"
+          ],
+          "answer": 0,
+          "explanation_ar": "تلقى جميع الأطفال injection باستخدام Juvederm Ultra XC.",
+          "explanation_en": "All children received injection with Juvederm Ultra XC."
+        },
+        {
+          "q_ar": "ما النتيجة التي حدثت لدى معظم الأطفال الذين عادت لديهم الأعراض بعد تحسن أولي؟",
+          "q_en": "What outcome occurred in most children whose symptoms recurred after initial improvement?",
+          "options_ar": [
+            "أ) لم يحتاجوا إلى متابعة",
+            "ب) خضعوا لـendoscopic cleft repair",
+            "ج) عولجوا بـantibiotics طويل الأمد",
+            "د) خضعوا لـtracheostomy"
+          ],
+          "options_en": [
+            "A) They required no further follow-up",
+            "B) They underwent endoscopic cleft repair",
+            "C) They received long-term antibiotics",
+            "D) They underwent tracheostomy"
+          ],
+          "answer": 1,
+          "explanation_ar": "من أصل 18 طفلًا عادت لديهم الأعراض، خضع 17 لـendoscopic cleft repair.",
+          "explanation_en": "Of the 18 children with symptom recurrence, 17 proceeded to endoscopic cleft repair."
+        }
+      ]
+    },
+    {
+      "pmid": "43235036",
+      "title_ar": "Cost-Utility Analysis of Multiple Approved Biologics for Chronic Rhinosinusitis With Nasal Polyps.",
+      "title_en": "Cost-Utility Analysis of Multiple Approved Biologics for Chronic Rhinosinusitis With Nasal Polyps.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1002/lary.71129",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235036/",
+      "pdf_url": null,
+      "study_design": "Decision tree-Markov cost-utility model using transition probabilities from a retrospective cohort of 400 patients",
+      "summary_ar": "قيّمت هذه الدراسة cost-utility لخيارات علاج medically refractory CRSwNP من منظور US third-party payer، مع مقارنة ESS بعدة biologics معتمدة. استخدم الباحثون hybrid decision tree-Markov model يتضمن salvage surgery أو biologic switching عند فشل العلاج الأولي، واستندت احتمالات الانتقال إلى retrospective cohort شمل 400 مريض. خلال أفق زمني قدره 40 عاماً، حقق ESS أعلى فائدة وأقل تكلفة، مع 13.35 QALYs وكلفة $24,608. بالمقارنة، تراوحت النتائج بين 12.19 و12.68 QALYs وكلفة $461,546 إلى $590,408 لاستراتيجيات biologic. بقي ESS الخيار المهيمن في جميع تكرارات probabilistic sensitivity analysis، كما حافظ على net monetary benefit أعلى من dupilumab وtezepelumab حتى مع extended dose intervals. خلص الباحثون إلى أن الوصول إلى cost-effectiveness مماثل لـ ESS يتطلب خفضاً كبيراً في acquisition costs للـ biologics.",
+      "summary_en": "This study compared the cost-utility of ESS with multiple approved biologics for medically refractory CRSwNP from a US third-party payer perspective. A hybrid decision tree-Markov model included salvage surgery or biologic switching after first-line treatment failure, using transition probabilities from a retrospective cohort of 400 patients. Over 40 years, ESS generated 13.35 QALYs at a cost of $24,608. Biologic strategies generated 12.19–12.68 QALYs at costs ranging from $461,546 to $590,408. ESS remained dominant across all probabilistic sensitivity analysis iterations and retained a higher net monetary benefit than dupilumab or tezepelumab even with extended dose intervals. The authors conclude that substantial biologic acquisition-cost reductions would be needed to achieve cost-effectiveness parity with ESS.",
+      "practice_change_ar": "تدعم النتائج مناقشة ESS كخيار أول فعّال من حيث التكلفة في medically refractory CRSwNP، لكنها لا تثبت تفوقاً سريرياً جديداً يغيّر الممارسة بمفردها.",
+      "practice_change_en": "The findings support discussing ESS as a cost-effective first-line option for medically refractory CRSwNP, but do not independently establish a new clinical superiority that changes practice.",
+      "future_impact_ar": "قد تساعد النتائج في توجيه سياسات التغطية والتفاوض على أسعار biologics، مع الحاجة إلى نماذج تُحدّث التكاليف والنتائج طويلة الأمد.",
+      "future_impact_en": "The findings may inform coverage policies and biologic price negotiations, while updated models are needed to reflect long-term costs and outcomes.",
+      "why_important_ar": "توسّع الدراسة المقارنة الاقتصادية لتشمل عدة biologics ومسارات switching، وتوضح حجم فرق التكلفة المقدّر مقارنةً بـ ESS.",
+      "why_important_en": "The study expands economic comparisons to multiple biologics and switching pathways, quantifying the modeled cost difference relative to ESS.",
+      "vs_previous_ar": "على خلاف التحليلات السابقة التي قارنت ESS بكل biologic على حدة، يضم هذا النموذج عدة biologics ومسارات salvage surgery وbiologic switching وextended dose intervals.",
+      "vs_previous_en": "Unlike earlier analyses comparing ESS with one biologic at a time, this model includes multiple biologics, salvage surgery, biologic switching, and extended dose intervals.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة cost-utility modeling مبتكرة في Laryngoscope، مبنية على retrospective cohort كبير نسبياً وتتناول قراراً مهماً؛ لكنها تعتمد على افتراضات نموذجية ولا تُثبت تفوقاً سريرياً مباشراً، لذا تستحق المتابعة دون تغيير الممارسة وحدها.",
+      "stars_reason_en": "This novel cost-utility model in The Laryngoscope uses a relatively large retrospective cohort and addresses an important treatment decision, but relies on model assumptions and does not directly establish clinical superiority; it merits attention without changing practice on its own.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تقارن عدة biologics مع ESS عبر مسارات علاج واقعية، وتتيح مراجعة افتراضات النموذج وتأثير أسعار الأدوية على قرارات العلاج.",
+      "jc_reason_en": "Suitable for journal club because it compares multiple biologics with ESS across realistic treatment pathways and invites discussion of model assumptions and the effect of drug prices on treatment decisions.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا تغير أسعار biologics وبيانات extended dose intervals، إذ قد تؤثر هذه العوامل في جدواها الاقتصادية مقارنةً بـ ESS.",
+      "watch_detail_en": "Track biologic price changes and evidence on extended dose intervals, as these factors could alter their modeled cost-effectiveness relative to ESS.",
+      "watch_type": "drug",
+      "research_gap_ar": "هناك حاجة إلى دراسات مقارنة مستقبلية وبيانات واقعية طويلة الأمد للتحقق من نتائج QALYs والتكاليف، وإدراج اختلافات شدة المرض وتفضيلات المرضى.",
+      "research_gap_en": "Prospective comparative studies and long-term real-world data are needed to validate QALY and cost estimates while accounting for disease severity and patient preferences.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة بعنوان Cost-Utility Analysis of Multiple Approved Biologics for Chronic Rhinosinusitis With Nasal Polyps، نُشرت في The Laryngoscope. السؤال هو: هل يبقى ESS الخيار الأكثر جدوى اقتصادياً عند مقارنة عدة biologics، مع احتساب تبديل العلاج أو اللجوء إلى salvage surgery إذا فشل العلاج الأول؟\n\nاستخدم الباحثون hybrid decision tree-Markov model من منظور US third-party payer، واستندوا في احتمالات الانتقال إلى retrospective cohort من 400 مريض. شمل التحليل أفقاً زمنياً مدته 40 عاماً، وخصم التكاليف والنتائج بنسبة 3%، مع probabilistic sensitivity analysis عند عتبة $50,000 لكل QALY.\n\nكانت النتيجة الأساسية أن ESS كان الخيار المهيمن: حقق 13.35 QALYs بكلفة $24,608. أما استراتيجيات omalizumab وmepolizumab وdupilumab وtezepelumab فحققت QALYs أقل، مع تكاليف تراوحت تقريباً بين $462,000 و$590,000. ظل ESS مهيمنًا عبر جميع تكرارات التحليل الاحتمالي. وحتى عند اختبار extended dose intervals، بقي net monetary benefit المقدّر لـ ESS أعلى من dupilumab وtezepelumab.\n\nما أهمية ذلك؟ الدراسة توسع التحليلات السابقة التي قارنت ESS مع biologic واحد في كل مرة، وتضيف مسارات تبديل العلاج والجراحة الإنقاذية. لكنها دراسة نمذجة اقتصادية، وليست تجربة تقارن النتائج السريرية مباشرة؛ لذا تعتمد الاستنتاجات على افتراضات النموذج والأسعار والبيانات المستخدمة. عملياً، تدعم النتائج مناقشة ESS كخيار فعّال من حيث التكلفة في medically refractory CRSwNP، لكنها لا تكفي وحدها لفرض تغيير علاجي. كما تشير إلى أن خفض acquisition costs للـ biologics قد يغيّر المقارنة. الفجوة البحثية هي التحقق من هذه التقديرات ببيانات واقعية طويلة الأمد، مع مراعاة شدة المرض وتفضيلات المرضى. الخلاصة: معلومة مهمة للنقاش السريري وسياسات التغطية، مع ثقة متوسطة لا تُعد دليلاً حاسماً على تفوق سريري.",
+      "audio_script_en": "Today we review “Cost-Utility Analysis of Multiple Approved Biologics for Chronic Rhinosinusitis With Nasal Polyps,” published in The Laryngoscope. The central question is whether ESS remains the most cost-effective strategy when several biologics are available and treatment pathways include switching biologics or using salvage surgery after first-line treatment failure.\n\nThe authors built a hybrid decision tree-Markov model from a US third-party payer perspective. Transition probabilities came from a retrospective institutional cohort of 400 patients. The analysis covered 40 years, discounted costs and outcomes by 3%, and used probabilistic sensitivity analysis at a willingness-to-pay threshold of $50,000 per QALY.\n\nThe main result was that ESS was dominant: it produced 13.35 QALYs at a cost of $24,608. Omalizumab, mepolizumab, dupilumab, and tezepelumab produced fewer QALYs and substantially higher modeled costs, ranging from roughly $462,000 to $590,000. ESS remained dominant across probabilistic iterations. In sensitivity analyses involving extended dose intervals, its net monetary benefit also remained higher than that of dupilumab and tezepelumab.\n\nWhy does this matter? Earlier analyses often compared ESS with one biologic at a time. This model includes multiple biologics, treatment switching, and salvage surgery, making the comparison more relevant to real-world pathways. However, this is an economic model, not a direct clinical trial; its conclusions depend on assumptions, drug prices, and the source data. For current practice, it supports discussing ESS as a cost-effective option for medically refractory CRSwNP, but does not by itself mandate a change in treatment. The analysis suggests that substantial reductions in biologic acquisition costs could alter the comparison. A key research gap is validation using long-term real-world outcomes that account for disease severity and patient preferences. In short, this is useful evidence for clinical discussion and coverage policy, with moderate confidence rather than proof of clinical superiority.",
+      "mcq": [
+        {
+          "q_ar": "ما الاستراتيجية التي كانت مهيمنة اقتصادياً في النموذج؟",
+          "q_en": "Which strategy was economically dominant in the model?",
+          "options_ar": [
+            "أ) omalizumab",
+            "ب) ESS",
+            "ج) dupilumab",
+            "د) tezepelumab"
+          ],
+          "options_en": [
+            "A) Omalizumab",
+            "B) ESS",
+            "C) Dupilumab",
+            "D) Tezepelumab"
+          ],
+          "answer": 1,
+          "explanation_ar": "حقق ESS QALYs أكثر بتكلفة أقل من جميع استراتيجيات biologic في النموذج.",
+          "explanation_en": "ESS generated more QALYs at lower cost than all biologic strategies in the model."
+        },
+        {
+          "q_ar": "ما المصدر الذي استُخدم لاشتقاق احتمالات الانتقال في النموذج؟",
+          "q_en": "What source was used to derive the model’s transition probabilities?",
+          "options_ar": [
+            "أ) RCT متعددة المراكز",
+            "ب) مراجعة منهجية",
+            "ج) retrospective institutional cohort من 400 مريض",
+            "د) قاعدة بيانات حيوانية"
+          ],
+          "options_en": [
+            "A) A multicenter RCT",
+            "B) A systematic review",
+            "C) A retrospective institutional cohort of 400 patients",
+            "D) An animal database"
+          ],
+          "answer": 2,
+          "explanation_ar": "استندت احتمالات الانتقال إلى retrospective institutional cohort شمل 400 مريض.",
+          "explanation_en": "Transition probabilities were derived from a retrospective institutional cohort of 400 patients."
+        },
+        {
+          "q_ar": "ما العامل الذي أشار إليه الباحثون بوصفه ضرورياً لتحقيق cost-effectiveness parity للـ biologics مع ESS؟",
+          "q_en": "What did the authors identify as necessary for biologics to achieve cost-effectiveness parity with ESS?",
+          "options_ar": [
+            "أ) زيادة acquisition costs",
+            "ب) خفض كبير في acquisition costs",
+            "ج) إلغاء salvage surgery",
+            "د) تقليل أفق النموذج إلى سنة واحدة"
+          ],
+          "options_en": [
+            "A) Increasing acquisition costs",
+            "B) Substantial reductions in acquisition costs",
+            "C) Eliminating salvage surgery",
+            "D) Reducing the model horizon to one year"
+          ],
+          "answer": 1,
+          "explanation_ar": "خلصت الدراسة إلى أن خفض acquisition costs للـ biologics بصورة كبيرة مطلوب لمعادلة جدوى ESS.",
+          "explanation_en": "The study concluded that biologic acquisition costs would need to fall substantially to match ESS cost-effectiveness."
+        }
+      ]
+    },
+    {
+      "pmid": "43241161",
+      "title_ar": "Diagnostic Value of Laryngeal Endoscopic Signs in Unilateral Vocal Fold Paresis.",
+      "title_en": "Diagnostic Value of Laryngeal Endoscopic Signs in Unilateral Vocal Fold Paresis.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-25",
+      "doi": "10.1016/j.jvoice.2026.11.030",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241161/",
+      "pdf_url": null,
+      "study_design": "Retrospective study with prospective evaluation, n=33",
+      "summary_ar": "هدفت الدراسة إلى تقييم قيمة 12 علامة في laryngostroboscopy لتشخيص unilateral vocal fold paresis مقارنةً بنتائج LEMG. شملت 33 مريضًا، وأكد LEMG وجود paresis لدى 24 منهم، مع تقييم التسجيلات بواسطة laryngologists اثنين لم يعرفا النتائج. ارتبطت thinner vocal fold at rest وreduced vocal fold mobility وvocal fold bowing وshorter vocal fold وipsilateral false vocal fold hyperfunction بالجهة المصابة. أظهرت thinner vocal fold at rest وvocal fold bowing وipsilateral false vocal fold hyperfunction أعلى interobserver agreement، مع κ > 0.5. حدد senior laryngologist الجهة المصابة بصورة صحيحة في 75% من الحالات، مقابل 66.7% لدى junior، وكان الاتفاق الإجمالي 79% وκ نحو 0.50. تساند هذه العلامات الاشتباه السريري، لكنها لا تغني عن LEMG، وتحتاج إلى تحقق في دراسات أكبر.",
+      "summary_en": "This study evaluated 12 laryngostroboscopic signs for diagnosing unilateral vocal fold paresis against LEMG. It included 33 patients, with paresis confirmed by LEMG in 24; two laryngologists reviewed recordings while blinded to LEMG results. Thinner vocal fold at rest, reduced mobility, vocal fold bowing, shorter vocal fold, and ipsilateral false vocal fold hyperfunction were associated with the affected side. Thinner vocal fold at rest, vocal fold bowing, and ipsilateral false vocal fold hyperfunction had the best interobserver agreement (κ > 0.5). The senior and junior reviewers correctly identified the affected side in 75% and 66.7% of cases, respectively; overall agreement was 79% (κ ≈ 0.50). These signs can guide clinical suspicion but do not replace LEMG; larger studies are needed.",
+      "practice_change_ar": "يمكن استخدام هذه العلامات لتوجيه الاشتباه وتحديد الجهة، لكن ينبغي الاستمرار في طلب LEMG عند الحاجة إلى تأكيد التشخيص.",
+      "practice_change_en": "Use these signs to guide suspicion and identify the likely side, but continue to use LEMG when diagnostic confirmation is needed.",
+      "future_impact_ar": "قد تساعد دراسات prospective أكبر على توحيد معايير laryngoscopy وتحديد متى يمكن أن تقلل الحاجة إلى LEMG.",
+      "future_impact_en": "Larger prospective studies may standardize laryngoscopy criteria and clarify when they can reduce reliance on LEMG.",
+      "why_important_ar": "توضح الدراسة أي علامات endoscopic ترتبط أكثر بجهة vocal fold paresis، مع إبراز حدود دقتها واتفاق المقيّمين.",
+      "why_important_en": "The study identifies endoscopic signs most associated with the side of vocal fold paresis while demonstrating limits in accuracy and reviewer agreement.",
+      "vs_previous_ar": "بدل الاعتماد على انطباعات عامة عن laryngoscopy، تقارن الدراسة 12 علامة محددة بنتائج LEMG وتقيّم اتفاق المراقبين.",
+      "vs_previous_en": "Rather than relying on general laryngoscopic impressions, this study compares 12 predefined signs with LEMG and assesses interobserver agreement.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة صغيرة ذات تقييم blinded ومرجع تشخيصي LEMG، وتضيف معلومات مفيدة عن العلامات الأكثر موثوقية، لكنها لا تغيّر الممارسة ولا تثبت إمكانية الاستغناء عن LEMG.",
+      "stars_reason_en": "This small study uses blinded review and LEMG as a diagnostic reference, adding useful information on the more reliable signs, but it neither changes practice nor supports replacing LEMG.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion because of the clinical relevance of diagnosing paresis, comparison with LEMG, and limitations in sample size and side-identification accuracy.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة prospective متعددة المراكز بعينة أكبر لتحديد دقة العلامات منفردة ومجتمعة، ومدى تأثير خبرة الفاحص.",
+      "research_gap_en": "A larger multicenter prospective study should establish the diagnostic accuracy of individual and combined signs and assess the effect of examiner experience.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن القيمة التشخيصية لعلامات laryngeal endoscopy لدى المرضى المشتبه بإصابتهم بـ unilateral vocal fold paresis. تكمن أهمية السؤال في أن تشخيص paresis عبر laryngoscopy قد يكون صعبًا، وأن LEMG يُستخدم لتأكيد التشخيص لكنه قد لا يكون متاحًا أو مطلوبًا في كل حالة.\n\nشملت الدراسة 33 مريضًا، وأكد LEMG وجود paresis لدى 24 منهم. راجع laryngologists اثنان تسجيلات laryngostroboscopy، وكانا blinded عن نتائج LEMG، وقيّما 12 علامة محددة. ارتبطت عدة علامات بالجهة المصابة، أهمها thinner vocal fold at rest وreduced vocal fold mobility وvocal fold bowing وshorter vocal fold وipsilateral false vocal fold hyperfunction. كانت أفضل علامات الاتفاق بين المقيّمين thinner vocal fold at rest وvocal fold bowing وipsilateral false vocal fold hyperfunction، مع κ أكبر من 0.5.\n\nمع ذلك، لم تكن الدقة كافية لاستبدال الاختبار المرجعي: حدد الفاحص الأقدم الجهة المصابة بصورة صحيحة في 75% من الحالات، والفاحص الأصغر في 66.7%، وكان الاتفاق الإجمالي 79% مع κ يقارب 0.50. هذه دراسة صغيرة، لذا لا ينبغي اعتبار نتائجها معيارًا تشخيصيًا نهائيًا.\n\nالخلاصة العملية: تساعد هذه العلامات على توجيه الاشتباه وتحديد الجهة المحتملة، لكنها لا تحل محل LEMG عندما يكون تأكيد paresis مهمًا لاتخاذ القرار. تستحق الدراسة النقاش لأنها تربط علامات محددة بنتائج LEMG وتختبر اتفاق المراقبين. الخطوة التالية هي دراسة prospective أكبر ومتعددة المراكز للتحقق من دقة العلامات، منفردة ومجتمعة، ومعرفة أثر خبرة الفاحص.",
+      "audio_script_en": "Today’s article examines the diagnostic value of laryngeal endoscopic signs in suspected unilateral vocal fold paresis. The clinical problem is that paresis can be difficult to diagnose with laryngoscopy alone. LEMG can help confirm the diagnosis, but clinicians need to know which visible signs are most informative.\n\nThis study included 33 patients, with paresis confirmed by LEMG in 24. Two laryngologists, blinded to the LEMG findings, reviewed laryngostroboscopic recordings and assessed 12 predefined signs. Several findings were associated with the affected side: thinner vocal fold at rest, reduced vocal fold mobility, vocal fold bowing, shorter vocal fold, and ipsilateral false vocal fold hyperfunction. The best interobserver agreement was seen for thinner vocal fold at rest, vocal fold bowing, and ipsilateral false vocal fold hyperfunction, with kappa values above 0.5.\n\nHowever, side identification was imperfect. The senior reviewer correctly identified the affected side in 75% of cases, compared with 66.7% for the junior reviewer. Overall agreement was 79%, with a kappa of approximately 0.50. The small sample and moderate agreement mean these findings should not be treated as definitive diagnostic criteria.\n\nThe practical message is that these signs can strengthen clinical suspicion and help identify the likely side, but they cannot replace LEMG when confirmation matters for management. The study is useful for clinicians because it compares specific endoscopic signs with an LEMG reference and measures reviewer agreement. Larger prospective, preferably multicenter studies are needed to validate the diagnostic performance of individual and combined signs and determine how examiner experience affects accuracy.",
+      "mcq": [
+        {
+          "q_ar": "ما الاختبار المستخدم كمرجع لتأكيد vocal fold paresis في هذه الدراسة؟",
+          "q_en": "Which test was used as the reference to confirm vocal fold paresis?",
+          "options_ar": [
+            "أ) CT",
+            "ب) LEMG",
+            "ج) MRI",
+            "د) Pulmonary function testing"
+          ],
+          "options_en": [
+            "A) CT",
+            "B) LEMG",
+            "C) MRI",
+            "D) Pulmonary function testing"
+          ],
+          "answer": 1,
+          "explanation_ar": "خضع جميع المرضى لـ LEMG، واستُخدمت نتائجه لتأكيد paresis ومقارنة علامات laryngostroboscopy بها.",
+          "explanation_en": "All patients underwent LEMG, which was used to confirm paresis and serve as the comparator for laryngostroboscopic signs."
+        },
+        {
+          "q_ar": "أي مجموعة من العلامات أظهرت أعلى interobserver agreement؟",
+          "q_en": "Which signs showed the highest interobserver agreement?",
+          "options_ar": [
+            "أ) Reduced mobility وshorter vocal fold فقط",
+            "ب) Thinner vocal fold at rest وvocal fold bowing وipsilateral false vocal fold hyperfunction",
+            "ج) Vocal fold length وglottic closure فقط",
+            "د) جميع العلامات الاثنتي عشرة بالتساوي"
+          ],
+          "options_en": [
+            "A) Reduced mobility and shorter vocal fold only",
+            "B) Thinner vocal fold at rest, vocal fold bowing, and ipsilateral false vocal fold hyperfunction",
+            "C) Vocal fold length and glottic closure only",
+            "D) All 12 signs equally"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت هذه العلامات الثلاث ذات أعلى interobserver agreement، مع κ > 0.5.",
+          "explanation_en": "These three signs had the highest interobserver agreement, with κ > 0.5."
+        },
+        {
+          "q_ar": "ما الاستنتاج السريري الأنسب من نتائج الدراسة؟",
+          "q_en": "What is the most appropriate clinical conclusion from the study?",
+          "options_ar": [
+            "أ) يمكن الاستغناء عن LEMG في كل الحالات",
+            "ب) لا فائدة من laryngoscopy في تقييم paresis",
+            "ج) تساعد العلامات على توجيه الاشتباه لكنها لا تستبدل LEMG",
+            "د) يحدد junior laryngologist الجهة بدقة أعلى من senior"
+          ],
+          "options_en": [
+            "A) LEMG can be omitted in all cases",
+            "B) Laryngoscopy has no role in assessing paresis",
+            "C) The signs guide suspicion but do not replace LEMG",
+            "D) The junior laryngologist identified the side more accurately than the senior"
+          ],
+          "answer": 2,
+          "explanation_ar": "خلص الباحثون إلى أن العلامات مفيدة لتوجيه الاشتباه، لكن دقتها لا تبرر استبدال LEMG.",
+          "explanation_en": "The authors concluded that the signs can guide clinical suspicion but are not accurate enough to replace LEMG."
+        }
+      ]
+    },
+    {
+      "pmid": "43235487",
+      "title_ar": "Postoperative Pain and Analgesic Use After Septoplasty: A Prospective Cohort Study of 129 Patients.",
+      "title_en": "Postoperative Pain and Analgesic Use After Septoplasty: A Prospective Cohort Study of 129 Patients.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-23",
+      "doi": "10.1002/lary.71143",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235487/",
+      "pdf_url": null,
+      "study_design": "Prospective cohort n=129",
+      "summary_ar": "قيّمت هذه prospective cohort شدة pain واستخدام analgesics لدى 129 بالغًا بعد primary septoplasty، مع متابعة pain حتى POD 30. بلغ median pain intensity ذروته في POD 2 عند 32/100، ثم عاد إلى مستوى ما قبل الجراحة، 10/100، بحلول POD 9. استخدم 86.0% من المرضى NSAID و82.9% acetaminophen، بينما استخدم 24.0% weak opioid خلال المتابعة. ارتفعت نسبة المرضى الذين لم يستخدموا أي analgesic من 5.0% في POD 2 إلى 69.7% في POD 14، وكان median cumulative opioid consumption بين مستخدميه 31.5 MME دون تصعيد للجرعة. كان pain أعلى لدى مستخدمي opioid مقارنة بمستخدمي nonopioid analgesics في PODs 3–8، وارتبط moderate أو severe preoperative pain بزيادة pain burden. تشير النتائج إلى أن pain بعد septoplasty غالبًا mild وقصير الأمد، وأن nonopioid regimen يكفي لمعظم المرضى، مع الحاجة إلى الحذر لأن الدراسة cohort وليست مقارنة عشوائية للعلاجات.",
+      "summary_en": "This prospective cohort followed pain and analgesic use in 129 adults after primary septoplasty, with pain assessments through POD 30. Median pain intensity peaked at 32/100 on POD 2 and returned to the preoperative level of 10/100 by POD 9. During follow-up, 86.0% used an NSAID, 82.9% used acetaminophen, and 24.0% used a weak opioid. The proportion taking no analgesic increased from 5.0% on POD 2 to 69.7% on POD 14; median cumulative opioid use among opioid users was 31.5 MME, with no dose escalation. Opioid users reported greater pain than nonopioid analgesic users on PODs 3–8, and moderate or severe preoperative pain was associated with greater pain burden. Overall, postoperative pain was usually mild and brief, supporting a nonopioid regimen for most patients, although the cohort design cannot establish comparative treatment efficacy.",
+      "practice_change_ar": "يمكن اعتماد NSAID وacetaminophen كخيار أول لمعظم مرضى primary septoplasty، مع تجنب الوصف الروتيني لـopioid وتخصيصه عند الحاجة.",
+      "practice_change_en": "Use an NSAID and acetaminophen as first-line analgesia for most patients after primary septoplasty, without routine opioid prescribing.",
+      "future_impact_ar": "قد تدعم النتائج تطوير بروتوكولات analgesia متعددة الوسائط مع تقييم مسبق للمرضى ذوي preoperative pain المرتفع.",
+      "future_impact_en": "These findings may support standardized multimodal analgesia protocols that identify patients with greater preoperative pain for closer assessment.",
+      "why_important_ar": "تقدم الدراسة بيانات مستقبلية عن مسار pain واستخدام analgesics، وتوضح أن معظم المرضى يتعافون دون opioid.",
+      "why_important_en": "The study provides prospective data on pain trajectories and analgesic use, showing that most patients recover without opioids.",
+      "vs_previous_ar": "تضيف الدراسة قياسات متكررة لـpain واستهلاك analgesics بعد septoplasty، وتدعم التوجه نحو تقليل opioid بدل افتراض الحاجة إليه روتينيًا.",
+      "vs_previous_en": "By repeatedly measuring pain and analgesic use after septoplasty, the study adds practical evidence supporting opioid-sparing care rather than routine opioid prescribing.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة prospective cohort بحجم 129 مريضًا منشورة في The Laryngoscope؛ تقدم معلومات سريرية مفيدة تدعم تقليل opioid، لكن تصميمها غير العشوائي يحد من إثبات فعالية regimen بعينه.",
+      "stars_reason_en": "A prospective cohort of 129 patients in The Laryngoscope provides useful clinical evidence supporting opioid-sparing care, but its nonrandomized design cannot establish the comparative efficacy of a specific regimen.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "موضوع ملائم للممارسة اليومية، ويتيح مناقشة كفاية nonopioid analgesia وحدود تفسير الفروق بين مستخدمي opioid وغيرهم في دراسة cohort.",
+      "jc_reason_en": "This is relevant to routine care and provides a useful basis for discussing nonopioid analgesia and the limits of comparing opioid users with nonusers in a cohort study.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج النتائج إلى تأكيد في prospective randomized studies تقارن بروتوكولات analgesia محددة، مع تقييم الألم والآثار الجانبية ورضا المرضى.",
+      "research_gap_en": "Prospective randomized studies comparing defined analgesic regimens are needed, including assessment of pain, adverse effects, and patient satisfaction.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن pain واستخدام analgesics بعد septoplasty، نُشرت في The Laryngoscope. شملت prospective cohort عددها 129 بالغًا خضعوا لـprimary septoplasty، في بيئة لا يُوصف فيها strong opioid لهذا الإجراء. سجّل المرضى pain intensity على مقياس VAS من صفر إلى مئة، وأبلغوا عن analgesics التي استخدموها وجرعاتها خلال فترة المتابعة.\n\nكانت ذروة median pain في POD 2، وبلغت 32 من 100، ثم انخفضت إلى مستوى ما قبل الجراحة، وهو 10 من 100، بحلول POD 9. استخدم 86% NSAID وقرابة 83% acetaminophen، في حين استخدم 24% weak opioid. كما ارتفعت نسبة المرضى الذين لم يتناولوا أي analgesic من 5% في POD 2 إلى قرابة 70% في POD 14. بين من استخدموا opioid، بلغ median الاستهلاك التراكمي 31.5 MME، ولم يظهر تصعيد للجرعة.\n\nأبلغ مستخدمو opioid عن pain أعلى من مستخدمي nonopioid analgesics في PODs 3 إلى 8. ويُحتمل أن يعكس ذلك جزئيًا أن المرضى ذوي pain الأعلى اختاروا opioid، وليس بالضرورة أن opioid زاد pain؛ فالدراسة لم تكن randomized. كذلك ارتبط moderate أو severe preoperative pain بزيادة pain burden خلال التعافي.\n\nالخلاصة العملية أن pain بعد primary septoplasty كان غالبًا mild وقصير الأمد، وأن nonopioid regimen بدا ممكنًا لمعظم المرضى. لذلك لا تدعم هذه النتائج الوصف الروتيني لـopioid، مع أهمية تكييف الخطة العلاجية حسب pain المسبق والاستجابة الفردية. قوة الدراسة أنها prospective وبعدد معقول، لكن حدودها تشمل غياب المقارنة العشوائية وعدم القدرة على إثبات تفوق دواء أو بروتوكول محدد. الحاجة البحثية التالية هي randomized studies تقارن regimens واضحة وتقيس pain والآثار الجانبية ورضا المرضى.",
+      "audio_script_en": "Today’s review examines postoperative pain and analgesic use after septoplasty, in a prospective cohort published in The Laryngoscope. The study included 129 adults undergoing primary septoplasty in a hospital district where strong opioids are not prescribed for this indication. Participants rated pain on a 0-to-100 VAS and reported their analgesic use and doses during follow-up.\n\nMedian pain peaked at 32 out of 100 on POD 2, then returned to the preoperative level of 10 by POD 9. Across follow-up, 86% used an NSAID and about 83% used acetaminophen, while 24% used a weak opioid. The proportion taking no analgesic increased from 5% on POD 2 to nearly 70% on POD 14. Among opioid users, median cumulative consumption was 31.5 MME, with no dose escalation.\n\nOpioid users reported more pain than patients using nonopioid analgesics on PODs 3 through 8. This should not be interpreted as evidence that opioids caused greater pain: patients with more pain may have been more likely to take an opioid, and treatment was not randomized. Moderate or severe preoperative pain was also associated with a greater pain burden during recovery.\n\nThe practical takeaway is that pain after primary septoplasty was generally mild and short-lived, and a nonopioid regimen appears feasible for most patients. The findings argue against routine opioid prescribing, while supporting individualized assessment, especially for patients with higher preoperative pain. Strengths include prospective data collection and a clinically useful sample size. Limitations include the observational design and the inability to determine whether one analgesic regimen is superior. Future randomized comparisons should evaluate defined regimens, pain control, adverse effects, and patient satisfaction.",
+      "mcq": [
+        {
+          "q_ar": "متى بلغ median pain intensity ذروته بعد septoplasty؟",
+          "q_en": "When did median pain intensity peak after septoplasty?",
+          "options_ar": [
+            "أ) POD 2",
+            "ب) POD 9",
+            "ج) POD 14",
+            "د) POD 30"
+          ],
+          "options_en": [
+            "A) POD 2",
+            "B) POD 9",
+            "C) POD 14",
+            "D) POD 30"
+          ],
+          "answer": 0,
+          "explanation_ar": "بلغ median pain intensity ذروته عند 32/100 في POD 2، ثم عاد إلى مستوى ما قبل الجراحة بحلول POD 9.",
+          "explanation_en": "Median pain intensity peaked at 32/100 on POD 2 and returned to the preoperative level by POD 9."
+        },
+        {
+          "q_ar": "ما النتيجة العملية الأساسية المتعلقة باستخدام opioid بعد primary septoplasty؟",
+          "q_en": "What is the main practical conclusion about opioid use after primary septoplasty?",
+          "options_ar": [
+            "أ) يحتاج جميع المرضى إلى strong opioid",
+            "ب) يمكن استخدام nonopioid regimen لمعظم المرضى، ولا يبدو الوصف الروتيني لـopioid ضروريًا",
+            "ج) يجب تصعيد جرعة opioid يوميًا",
+            "د) لا يحتاج المرضى إلى أي analgesic في POD 2"
+          ],
+          "options_en": [
+            "A) All patients need a strong opioid",
+            "B) A nonopioid regimen is feasible for most patients, and routine opioid prescribing appears unnecessary",
+            "C) The opioid dose should be escalated daily",
+            "D) Patients need no analgesic on POD 2"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت pain غالبًا mild وقصيرة الأمد، واستخدم أقل من ربع المرضى weak opioid؛ لذا تدعم النتائج عدم وصف opioid روتينيًا.",
+          "explanation_en": "Pain was generally mild and brief, and fewer than one-quarter used a weak opioid; the findings therefore support avoiding routine opioid prescribing."
+        },
+        {
+          "q_ar": "ما العامل المرتبط بزيادة pain burden في التحليل الاستكشافي؟",
+          "q_en": "Which factor was associated with greater pain burden in the exploratory analysis?",
+          "options_ar": [
+            "أ) عدم استخدام analgesic في POD 14",
+            "ب) استخدام acetaminophen",
+            "ج) moderate أو severe preoperative pain، أي VAS ≥45",
+            "د) العودة إلى مستوى pain الأساسي في POD 9"
+          ],
+          "options_en": [
+            "A) No analgesic use on POD 14",
+            "B) Acetaminophen use",
+            "C) Moderate or severe preoperative pain, defined as VAS ≥45",
+            "D) Return to baseline pain by POD 9"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبط preoperative pain بدرجة VAS ≥45 بزيادة pain burden، مع median shift قدره 16.2.",
+          "explanation_en": "Preoperative pain with VAS ≥45 was associated with greater pain burden, with a median shift of 16.2."
+        }
+      ]
+    },
+    {
+      "pmid": "43237162",
+      "title_ar": "Comparing Patient Adherence With Nasal Sprays, Nasal Irrigations, and Oral Medications.",
+      "title_en": "Comparing Patient Adherence With Nasal Sprays, Nasal Irrigations, and Oral Medications.",
+      "journal": "The Annals of otology, rhinology, and laryngology",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1177/00034894261517579",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237162/",
+      "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/00034894261517579?download=true",
+      "study_design": "Multicenter prospective observational study, n=239",
+      "summary_ar": "قيّمت هذه الدراسة متعددة المراكز التزام مرضى rhinologic diseases بالعلاجات الموصوفة باستخدام استبيان يقارن الاستخدام الفعلي بالتكرار الموصى به. بلغ الالتزام الإجمالي بالأدوية الفموية والأنفية 64.2%، وكان الالتزام بالأدوية الفموية 89% مقابل 51% مع nasal sprays. كان المرضى الذين يتناولون 10 أدوية أو أكثر يوميًا أقل التزامًا، بينما ارتبط التقدم في العمر والحالة الاجتماعية married بزيادة الالتزام. ارتبطت الدرجات الأعلى في المجالات النفسية والاجتماعية من SNOT-22 بانخفاض الالتزام. تشير النتائج إلى أن ضعف التحسن العرضي قد يعكس عدم الالتزام، وليس بالضرورة فشل العلاج. تظل النتائج رصدية وتعتمد على الإبلاغ الذاتي، لذا لا تثبت السببية ولا تقارن فعالية العلاجات.",
+      "summary_en": "This multicenter prospective observational study surveyed 239 patients with rhinologic diseases about prescribed and actual medication use. Overall adherence to oral and nasal medications was 64.2%. Adherence was 89% for oral medications and 51% for nasal sprays. Patients taking 10 or more medications daily were less likely to adhere, while older age and being married were associated with greater adherence. Higher psychosocial subdomain scores on SNOT-22 were associated with lower adherence. Poor symptom improvement may therefore reflect nonadherence rather than treatment failure. The findings are observational and self-reported, so they do not establish causation or compare treatment efficacy.",
+      "practice_change_ar": "تحققوا من الالتزام وطريقة استخدام nasal sprays قبل اعتبار استمرار الأعراض فشلًا علاجيًا أو تصعيد العلاج.",
+      "practice_change_en": "Check adherence and nasal spray technique before interpreting persistent symptoms as treatment failure or escalating therapy.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية على اختبار تدخلات موجهة لتحسين الالتزام، خصوصًا لدى المرضى ذوي العبء الدوائي أو psychosocial burden الأعلى.",
+      "future_impact_en": "Future studies could test targeted adherence interventions, particularly for patients with high medication burden or psychosocial burden.",
+      "why_important_ar": "تُظهر الدراسة فجوة واضحة بين الالتزام بالأدوية الفموية والأنفية، وهي عامل قابل للتقييم عند مراجعة علاج rhinologic diseases.",
+      "why_important_en": "The study demonstrates a marked adherence gap between oral and nasal medications, a factor clinicians can assess when reviewing treatment for rhinologic diseases.",
+      "vs_previous_ar": "تضيف الدراسة بيانات مقارنة مباشرة بين الالتزام بالأدوية الفموية وnasal sprays في عيادات rhinology، لكنها لا تقدم تدخلًا جديدًا أو دليلًا سببيًا.",
+      "vs_previous_en": "The study adds a direct comparison of adherence to oral medications and nasal sprays in rhinology practices, but provides neither a new intervention nor causal evidence.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مستقبلية متعددة المراكز على 239 مريضًا تقدم معلومة عملية مفيدة، لكن الاعتماد على استبيان وملاحظة ارتباطات دون إثبات السببية يحدان من قوة الدليل وتأثيره على الممارسة.",
+      "stars_reason_en": "This multicenter prospective study of 239 patients provides useful practical information, but its survey-based observational design and lack of causal evidence limit the strength of the evidence and its impact on practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion of self-reported adherence measurement, associated factors, and how to distinguish nonadherence from treatment failure in clinical practice.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية تستخدم مقاييس موضوعية للالتزام وتختبر تدخلات لتحسين استخدام nasal sprays وnasal irrigations.",
+      "research_gap_en": "Future studies should use objective adherence measures and test interventions to improve the use of nasal sprays and nasal irrigations.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن التزام المرضى بعلاجات rhinology، وتقارن بين الأدوية الفموية وnasal sprays وnasal irrigations. أُجريت الدراسة بشكل مستقبلي في مركزين أكاديميين، وشملت 239 مريضًا. جُمعت البيانات باستبيان عن نوع الدواء، وتكرار الاستخدام الموصى به، وتكرار الاستخدام الفعلي، إلى جانب معلومات سريرية ونتائج أبلغ عنها المرضى.\n\nكان الالتزام الإجمالي 64.2%. وظهر تفاوت ملحوظ بحسب طريقة إعطاء العلاج: التزم 89% من المرضى بالأدوية الفموية، مقارنةً بـ51% فقط مع nasal sprays. كما ارتبط تناول 10 أدوية أو أكثر يوميًا بانخفاض الالتزام. كان المرضى الأكبر سنًا أكثر التزامًا، وكذلك المرضى المتزوجون مقارنةً بغير المتزوجين. وارتبطت الدرجات الأعلى في المجالات النفسية والاجتماعية من SNOT-22 بالتزام أقل.\n\nما الرسالة العملية؟ إذا لم تتحسن الأعراض، فمن المفيد سؤال المريض بوضوح عن الالتزام الفعلي، والصعوبات في الاستخدام، وطريقة تطبيق nasal spray، قبل افتراض أن العلاج غير فعال أو تصعيد الخطة. فعدم الالتزام قد يفسر استمرار الأعراض.\n\nمع ذلك، هذه دراسة رصدية تعتمد على الإبلاغ الذاتي؛ لذلك لا تثبت أن العوامل المذكورة تسبب انخفاض الالتزام، وقد تتأثر النتائج بدقة تذكر المرضى. كما أنها لا تقارن فعالية الأدوية أو تثبت أن تدخلًا معينًا سيحسن الالتزام. قوتها أنها تقدم مقارنة مباشرة مفيدة في بيئة rhinology، لكن أثرها على الممارسة تدريجي وليس تغييرًا جذريًا. تستحق الدراسة النقاش في journal club، خاصةً حول كيفية قياس الالتزام عمليًا، وما إذا كانت التذكيرات أو التثقيف أو تبسيط الأنظمة العلاجية تحسن استخدام العلاجات الأنفية. وتبقى الحاجة قائمة إلى دراسات تستخدم مقاييس موضوعية وتختبر تدخلات محددة.",
+      "audio_script_en": "Today’s study examines adherence to medications used for rhinologic diseases, comparing oral medications with nasal sprays and nasal irrigations. This multicenter prospective observational study included 239 patients seen at two academic rhinology practices. Patients completed surveys about medication type, recommended frequency, and actual frequency of use, alongside collection of clinical and patient-reported information.\n\nOverall adherence was 64.2%. There was a substantial difference by route of administration: 89% of patients were adherent to oral medications, compared with 51% for nasal sprays. Patients taking 10 or more medications daily were less likely to adhere. Older patients were more likely to adhere, as were married patients compared with single patients. Higher psychosocial subdomain scores on SNOT-22 were associated with lower adherence.\n\nThe practical takeaway is to ask directly about actual medication use, difficulties, and nasal spray technique when symptoms persist. Nonadherence may help explain a lack of improvement, so it is worth checking before labeling treatment ineffective or escalating therapy.\n\nThere are important limitations. This is an observational study based on self-report, so it cannot establish that the associated factors cause nonadherence, and the results may be affected by recall or reporting error. It also does not compare treatment efficacy or show that a particular intervention improves adherence. Its value is a useful direct comparison in a rhinology setting, rather than a practice-changing intervention. The findings make this a reasonable journal club article, especially for discussing how adherence should be assessed and whether education, reminders, or simpler regimens could help. Future research should use objective adherence measures and test specific interventions to improve use of nasal therapies.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة الالتزام المبلغ عنها مع nasal sprays في الدراسة؟",
+          "q_en": "What adherence rate did the study report for nasal sprays?",
+          "options_ar": [
+            "أ) 89%",
+            "ب) 64.2%",
+            "ج) 51%",
+            "د) 32%"
+          ],
+          "options_en": [
+            "A) 89%",
+            "B) 64.2%",
+            "C) 51%",
+            "D) 32%"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغ الالتزام بالأدوية الفموية 89%، بينما كان الالتزام مع nasal sprays 51%.",
+          "explanation_en": "Adherence was 89% for oral medications and 51% for nasal sprays."
+        },
+        {
+          "q_ar": "أي فئة كانت أقل احتمالًا للالتزام بالعلاج وفقًا للنتائج؟",
+          "q_en": "Which group was less likely to adhere according to the findings?",
+          "options_ar": [
+            "أ) المرضى الأكبر سنًا",
+            "ب) المرضى الذين يتناولون 10 أدوية أو أكثر يوميًا",
+            "ج) المرضى المتزوجون",
+            "د) المرضى ذوو الالتزام بالأدوية الفموية"
+          ],
+          "options_en": [
+            "A) Older patients",
+            "B) Patients taking 10 or more medications daily",
+            "C) Married patients",
+            "D) Patients adherent to oral medications"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط تناول 10 أدوية أو أكثر يوميًا بانخفاض احتمال الالتزام.",
+          "explanation_en": "Taking 10 or more medications daily was associated with a lower likelihood of adherence."
+        },
+        {
+          "q_ar": "ما أهم قيد منهجي عند تفسير نتائج الدراسة؟",
+          "q_en": "What is the main methodological limitation when interpreting the study?",
+          "options_ar": [
+            "أ) اقتصرت على دراسة حيوانية",
+            "ب) لم تشمل مرضى",
+            "ج) اعتمدت على استبيان في دراسة رصدية، فلا تثبت السببية",
+            "د) كانت تجربة عشوائية دون مجموعة مقارنة"
+          ],
+          "options_en": [
+            "A) It was limited to an animal study",
+            "B) It included no patients",
+            "C) It relied on surveys in an observational study and cannot establish causation",
+            "D) It was a randomized trial without a comparison group"
+          ],
+          "answer": 2,
+          "explanation_ar": "صُممت الدراسة مستقبلية ورصدية واعتمدت على الإبلاغ الذاتي، ما يحد من الاستدلال السببي وقد يؤثر في دقة قياس الالتزام.",
+          "explanation_en": "The study was prospective and observational and relied on self-report, limiting causal inference and potentially affecting adherence measurement."
+        }
+      ]
+    },
+    {
+      "pmid": "43241165",
+      "title_ar": "Effects of Injection Laryngoplasty Approaches on Outcomes in Unilateral Vocal Fold Paralysis.",
+      "title_en": "Effects of Injection Laryngoplasty Approaches on Outcomes in Unilateral Vocal Fold Paralysis.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1016/j.jvoice.2026.11.031",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241165/",
+      "pdf_url": null,
+      "study_design": "Retrospective comparative cohort n=54",
+      "summary_ar": "قارنت هذه الدراسة retrospective بين طريقتي cricothyroid (CT) وthyrohyoid (TH) لإجراء injection laryngoplasty (IL) باستخدام calcium hydroxylapatite (CaHA) لدى مرضى unilateral vocal fold paralysis (UVFP) الذين خضعوا لحقنتين على الأقل. شملت العينة 54 مريضًا، منهم 31 في مجموعة TH و23 في مجموعة CT. لم تظهر فروق مهمة بين المجموعتين في VHI-10 أو EAT-10 أو maximum phonation time قبل الحقن أو بعده، كما تحسنت VHI-10 في كلتا المجموعتين. كان متوسط الفترة بين الحقنتين أطول مع CT مقارنةً بـTH، إذ بلغ 412.3 مقابل 235.6 يومًا (p-value=0.002؛ effect size r=0.42). لم يختلف حجم المادة المحقونة إحصائيًا بين النهجين، لكن التصميم retrospective ومحدودية العينة يحدان من قوة الاستنتاج حول دوام الفائدة.",
+      "summary_en": "This retrospective study compared cricothyroid (CT) and thyrohyoid (TH) injection laryngoplasty (IL) with calcium hydroxylapatite (CaHA) in patients with unilateral vocal fold paralysis (UVFP) who received at least two injections. The analysis included 54 patients: 31 in the TH group and 23 in the CT group. The groups did not differ significantly in VHI-10, EAT-10, or maximum phonation time before or after the primary injection. VHI-10 improved significantly in both groups. The mean interval between injections was longer with CT than TH (412.3 vs. 235.6 days; p=0.002; effect size r=0.42). Injected volume did not differ significantly; the retrospective design and small sample limit certainty about durability.",
+      "practice_change_ar": "لا تدعم النتائج تغيير النهج المعتاد؛ يمكن اختيار CT أو TH وفق خبرة الطبيب والظروف التشريحية، مع توضيح أن CT ارتبط بفترة أطول حتى إعادة الحقن في هذه الدراسة.",
+      "practice_change_en": "These findings do not warrant changing routine practice; choose CT or TH based on clinician experience and anatomy, while noting that CT was associated with a longer time to reinjection in this study.",
+      "future_impact_ar": "قد تساعد دراسة prospective متعددة المراكز مع متابعة موحدة في تحديد ما إذا كان اختلاف فترة إعادة الحقن ناتجًا عن النهج نفسه أو عن عوامل المرضى والممارسة.",
+      "future_impact_en": "A prospective multicenter study with standardized follow-up could determine whether the difference in reinjection interval reflects the approach itself or patient and practice factors.",
+      "why_important_ar": "تتناول الدراسة سؤالًا عمليًا عن دوام CaHA بعد IL، وتجد ارتباطًا بين نهج CT وفترة أطول قبل إعادة الحقن رغم تشابه مقاييس النتائج القصيرة الأمد.",
+      "why_important_en": "The study addresses a practical question about CaHA durability after IL, finding an association between CT and a longer reinjection interval despite similar short-term outcome measures.",
+      "vs_previous_ar": "تضيف مقارنة مباشرة بين CT وTH، بينما لم تُظهر فروقًا في مقاييس الصوت والبلع لكنها وجدت اختلافًا في فترة إعادة الحقن.",
+      "vs_previous_en": "It directly compares CT with TH, finding no differences in voice or swallowing measures but a difference in reinjection interval.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective مقارنة صغيرة نسبيًا ومن مركز واحد؛ تقدم معلومة سريرية مفيدة عن فترة إعادة الحقن، لكن لا تثبت السببية ولا تكفي لتغيير الممارسة.",
+      "stars_reason_en": "This is a relatively small, single-center retrospective comparison. It offers useful information on reinjection intervals but cannot establish causality or justify a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because reinjection intervals differed despite similar functional outcomes, and because clinical selection and confounding may explain the association.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسة prospective أكبر تقارن النهجين مع ضبط شدة UVFP وسببها وتقنية الحقن ومتابعة مدة الفائدة بصورة موحدة.",
+      "research_gap_en": "A larger prospective comparison is needed, controlling for UVFP severity and etiology, injection technique, and standardized assessment of durability.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة تقارن طريقتين شائعتين لإجراء injection laryngoplasty لدى مرضى unilateral vocal fold paralysis، أو UVFP: نهج cricothyroid، المختصر CT، ونهج thyrohyoid، المختصر TH. استخدم الباحثون calcium hydroxylapatite، أو CaHA، وراجعوا سجلات مركز أكاديمي واحد بأثر رجعي. من أصل 350 مريضًا خضعوا لإجراء injection laryngoplasty خلال فترة الدراسة، أُدرج 54 مريضًا ممن تلقوا حقنتين على الأقل من CaHA. كان 31 مريضًا في مجموعة TH و23 في مجموعة CT. قورنت مقاييس VHI-10 وEAT-10 وmaximum phonation time قبل الحقن وبعده، إضافة إلى حجم المادة المحقونة والفترة بين الحقنتين. لم تُسجل فروق ذات دلالة إحصائية بين النهجين في مقاييس الصوت أو البلع أو maximum phonation time، كما تحسنت درجات VHI-10 في المجموعتين. ولم يختلف حجم CaHA المحقون بين المجموعتين. لكن متوسط الفترة حتى الحقنة التالية كان أطول بوضوح في مجموعة CT: 412.3 يومًا مقابل 235.6 يومًا في مجموعة TH، مع p-value تساوي 0.002 وeffect size متوسط إلى كبير. سريريًا، توحي النتيجة بأن CT قد يرتبط بدوام أطول، لكنها لا تثبت أن النهج هو سبب الاختلاف؛ فالدراسة retrospective، أحادية المركز، وتضم عينة صغيرة منتقاة من المرضى الذين احتاجوا إلى تكرار الحقن. لذلك لا تستدعي تغيير الممارسة وحدها. يمكن للطبيب اختيار النهج وفق خبرته وتشريح المريض، مع مناقشة احتمال اختلاف مدة الفائدة. الخطوة البحثية المهمة هي دراسة prospective متعددة المراكز تضبط شدة UVFP وسببه وتوحّد التقنية والمتابعة. الخلاصة: فوائد قصيرة الأمد متشابهة، مع إشارة تحتاج إلى التحقق إلى فترة أطول قبل إعادة الحقن مع CT.",
+      "audio_script_en": "Today we review a comparison of two commonly used approaches for injection laryngoplasty in unilateral vocal fold paralysis, or UVFP: the cricothyroid approach, abbreviated CT, and the thyrohyoid approach, abbreviated TH. The investigators retrospectively reviewed patients at a single academic center who received calcium hydroxylapatite, or CaHA. Of 350 patients who underwent injection laryngoplasty during the study period, 54 met the study criteria of receiving at least two CaHA injections. Thirty-one patients were treated via TH and 23 via CT. The researchers compared VHI-10, EAT-10, and maximum phonation time before and after the primary injection, as well as injected volume and the interval between injections. There were no significant differences between groups in voice, swallowing, or maximum phonation time measures. VHI-10 improved in both groups, and the injected volume was also similar. The key finding was a longer mean interval before reinjection in the CT group: 412.3 days compared with 235.6 days in the TH group. The difference was statistically significant, with a p-value of 0.002 and a medium-to-large effect size. Clinically, this suggests CT may be associated with greater durability, but it does not establish that the approach caused the difference. The study was retrospective, single-center, and included a small selected group of patients who required repeat injections. It is not sufficient to change practice on its own. Clinicians can continue to select an approach based on their experience and patient anatomy, while discussing the possibility of differing durability. A larger prospective multicenter study should account for UVFP severity and cause, standardize injection technique, and use consistent follow-up. In summary, short-term benefits were similar, while the longer interval associated with CT is a signal that requires confirmation.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة التي اختلفت بوضوح بين مجموعتي CT وTH؟",
+          "q_en": "Which outcome clearly differed between the CT and TH groups?",
+          "options_ar": [
+            "أ) التحسن في VHI-10",
+            "ب) درجة EAT-10 بعد الحقن",
+            "ج) الفترة بين الحقنتين",
+            "د) حجم CaHA المحقون"
+          ],
+          "options_en": [
+            "A) Improvement in VHI-10",
+            "B) Post-injection EAT-10 score",
+            "C) Interval between injections",
+            "D) Injected CaHA volume"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان متوسط الفترة بين الحقنتين أطول في مجموعة CT (412.3 يومًا) من مجموعة TH (235.6 يومًا)، وكان الفرق ذا دلالة إحصائية.",
+          "explanation_en": "The mean interval between injections was longer with CT (412.3 days) than TH (235.6 days), and the difference was statistically significant."
+        },
+        {
+          "q_ar": "أي مقاييس لم تختلف إحصائيًا بين النهجين؟",
+          "q_en": "Which measures did not differ significantly between approaches?",
+          "options_ar": [
+            "أ) VHI-10 وEAT-10 وmaximum phonation time",
+            "ب) الفترة بين الحقنتين فقط",
+            "ج) فترة المتابعة فقط",
+            "د) عدد المرضى الذين تلقوا الحقن فقط"
+          ],
+          "options_en": [
+            "A) VHI-10, EAT-10, and maximum phonation time",
+            "B) Reinjection interval only",
+            "C) Follow-up duration only",
+            "D) Number of patients injected only"
+          ],
+          "answer": 0,
+          "explanation_ar": "لم تظهر فروق مهمة بين CT وTH في مقاييس VHI-10 أو EAT-10 أو maximum phonation time قبل الحقن أو بعده.",
+          "explanation_en": "There were no significant between-group differences in VHI-10, EAT-10, or maximum phonation time before or after injection."
+        },
+        {
+          "q_ar": "ما القيد الأهم عند تفسير ارتباط CT بفترة أطول قبل إعادة الحقن؟",
+          "q_en": "What is the most important limitation when interpreting the association between CT and a longer time to reinjection?",
+          "options_ar": [
+            "أ) الدراسة prospective وعشوائية",
+            "ب) الدراسة retrospective وصغيرة ومن مركز واحد",
+            "ج) لم تُقَس أي نتائج سريرية",
+            "د) لم يستخدم المرضى CaHA"
+          ],
+          "options_en": [
+            "A) The study was prospective and randomized",
+            "B) The study was retrospective, small, and single-center",
+            "C) No clinical outcomes were measured",
+            "D) Patients did not receive CaHA"
+          ],
+          "answer": 1,
+          "explanation_ar": "التصميم retrospective والعينة الصغيرة من مركز واحد لا يتيحان إثبات السببية أو استبعاد العوامل المربكة.",
+          "explanation_en": "The retrospective design and small single-center sample prevent establishing causality and leave potential confounding."
+        }
+      ]
+    },
+    {
+      "pmid": "43241191",
+      "title_ar": "Within-patient blood eosinophil-symptom coupling in eosinophilic chronic rhinosinusitis.",
+      "title_en": "Within-patient blood eosinophil-symptom coupling in eosinophilic chronic rhinosinusitis.",
+      "journal": "Allergology international : official journal of the Japanese Society of Allergology",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1016/j.alit.2026.10.006",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241191/",
+      "pdf_url": "https://doi.org/10.1016/j.alit.2026.10.006",
+      "study_design": "Retrospective longitudinal single-center cohort, 461 adults and 5621 visits",
+      "summary_ar": "درست هذه الدراسة retrospective longitudinal cohort شملت 461 بالغًا لديهم CRS، مع 5621 زيارة، لتحديد ما إذا كانت تغيرات AEC داخل المريض تترافق مع تغيرات SNOT-22. استخدم الباحثون linear mixed models لفصل التأثيرات داخل المريض عن الفروق بين المرضى، مع ضبط عوامل مربكة متعددة. ارتبطت زيادة AEC بمقدار الضعف بارتفاع SNOT-22 بمقدار 1.15 إلى 1.80 نقطة، وكان الارتباط دالًا في DS1–DS3 لكنه تراجع في DS4. ازداد هذا الارتباط مع ارتفاع HPEC، وكان واضحًا عند ≥70 cells/HPF أو baseline AEC ≥500/μL، بينما كان قريبًا من الصفر عند HPEC يساوي 10 cells/HPF. عند تعريف ECRS باستخدام حد ≥70 cells/HPF، بدا الارتباط أقوى في eCRSsNP مقارنةً بـ eCRSwNP، ولم يظهر في non-ECRS. تدعم النتائج ارتباطًا بين AEC والأعراض لدى بعض مرضى ECRS، لكنها لا تثبت أن AEC يحدد التشخيص أو يغير العلاج.",
+      "summary_en": "This retrospective longitudinal cohort included 461 adults with CRS and 5,621 visits to assess whether within-patient changes in AEC track changes in SNOT-22. Linear mixed models separated within-patient associations from differences between patients and adjusted for confounders. A doubling of AEC accompanied a 1.15–1.80-point increase in SNOT-22, significant in DS1–DS3 but attenuated in DS4. Coupling strengthened with eosinophilic burden and was evident at HPEC ≥70 cells/HPF or baseline AEC ≥500/μL, but was near zero at HPEC 10 cells/HPF. Using HPEC ≥70 cells/HPF to define ECRS, the association appeared stronger in eCRSsNP than eCRSwNP and was absent in non-ECRS. These findings support symptom tracking associations in ECRS but do not establish AEC as a diagnostic test or a basis for changing treatment.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة اليوم؛ إذ لا ينبغي استخدام AEC وحده لتشخيص ECRS أو لاتخاذ قرار علاجي.",
+      "practice_change_en": "These findings do not change practice today; AEC alone should not be used to diagnose ECRS or determine treatment.",
+      "future_impact_ar": "قد تساعد دراسات prospective متعددة المراكز على تحديد ما إذا كانت قياسات AEC المتكررة تضيف قيمة لمتابعة الأعراض أو توجيه العلاج في ECRS.",
+      "future_impact_en": "Prospective multicenter studies may determine whether serial AEC measurements add value for symptom monitoring or treatment guidance in ECRS.",
+      "why_important_ar": "تُظهر الدراسة أن العلاقة بين blood eosinophil count والأعراض قد تتغير داخل المريض، وأنها تبدو مرتبطة بدرجة eosinophilic burden.",
+      "why_important_en": "The study suggests that the association between blood eosinophil count and symptoms can vary within patients and may depend on eosinophilic burden.",
+      "vs_previous_ar": "على خلاف الأدلة cross-sectional السابقة، تحلل هذه الدراسة التغير داخل المريض عبر الزمن، وتجد أن الارتباط يتركز في ECRS بدلًا من CRS عمومًا.",
+      "vs_previous_en": "Unlike prior cross-sectional evidence, this study evaluates within-patient change over time and finds the association concentrated in ECRS rather than CRS overall.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective longitudinal كبيرة نسبيًا ذات قيمة معرفية جديدة، لكنها من مركز واحد ولا تثبت السببية أو تقدم تغييرًا مباشرًا للممارسة؛ لذا تستحق 3/5.",
+      "stars_reason_en": "This relatively large retrospective longitudinal study offers useful new knowledge, but its single-center design does not establish causality or directly change practice; 3/5.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it separates within-patient change from between-patient differences and raises questions about the HPEC threshold and the role of AEC in symptom monitoring.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات prospective متعددة المراكز لتقييم قابلية تعميم هذه النتائج، وتحديد ما إذا كانت متابعة AEC تحسن التنبؤ بالأعراض أو نتائج العلاج.",
+      "research_gap_en": "Prospective multicenter studies are needed to test generalizability and determine whether serial AEC monitoring improves prediction of symptoms or treatment outcomes.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن العلاقة بين عدد eosinophils في الدم والأعراض لدى مرضى chronic rhinosinusitis، أو CRS، مع التركيز على eosinophilic CRS، المعروف باسم ECRS. السؤال الأساسي كان: هل ترتبط التغيرات في absolute eosinophil count، أو AEC، لدى المريض نفسه بتغيرات الأعراض بمرور الوقت؟ هذا مختلف عن سؤال ما إذا كان المرضى ذوو AEC الأعلى يعانون أعراضًا أشد، لأن الدراسة فصلت بين التغير داخل المريض والفروق بين المرضى.\n\nكانت الدراسة retrospective longitudinal ومن مركز واحد، وشملت 461 بالغًا ساهموا بـ5621 زيارة. قاس الباحثون الأعراض باستخدام SNOT-22، واستخدموا linear mixed models مع ضبط عوامل مربكة. مع كل تضاعف في AEC داخل المريض، ارتفعت نتيجة SNOT-22 بمقدار يقارب 1.15 إلى 1.80 نقطة. ظهر الارتباط في ثلاث مجموعات تحليل، لكنه تراجع في المجموعة الرابعة بعد مزيد من الضبط، لذلك ينبغي تفسيره بحذر.\n\nكانت النتيجة الأهم أن الارتباط ازداد مع ارتفاع eosinophilic burden. كان قريبًا من الصفر عند HPEC يساوي 10 cells/HPF، لكنه أصبح واضحًا عند 70 cells/HPF أو أكثر، وكذلك لدى من كان baseline AEC لديهم 500/μL أو أكثر. وعند استخدام HPEC ≥70 cells/HPF لتعريف ECRS، بدا الارتباط أقوى في eCRSsNP منه في eCRSwNP، ولم يظهر في non-ECRS. ومع ذلك، لم تكن المقارنة ثابتة في كل التحليلات؛ فقد استبعدت 99% confidence interval الصفر في DS1–DS3، لا في DS4.\n\nما الذي يعنيه هذا في العيادة؟ لا تثبت الدراسة أن ارتفاع AEC يسبب زيادة الأعراض، ولا تثبت أن قياس AEC يمكن أن يشخص ECRS أو يحدد العلاج. كما أن الفرق في SNOT-22 قد يكون محدودًا من الناحية السريرية، والدراسة أحادية المركز ورصدية. لذلك لا يُنصح بتغيير الممارسة بناءً عليها أو بتفسير عتبة 70 cells/HPF على أنها اختبار تشخيصي جديد. لكنها تضيف منظورًا مهمًا: العلاقة بين blood eosinophils والأعراض قد تُلاحظ داخل المريض، وتبدو أكثر وضوحًا مع ارتفاع eosinophilic burden. الخطوة التالية هي دراسات prospective متعددة المراكز لمعرفة ما إذا كانت القياسات المتكررة تحسن متابعة الأعراض أو نتائج العلاج.",
+      "audio_script_en": "Today’s paper examines whether blood eosinophil levels track symptom changes over time in chronic rhinosinusitis, with a focus on eosinophilic CRS, or ECRS. The key question is not simply whether patients with higher eosinophil counts have worse symptoms. Instead, the authors ask whether a change in absolute eosinophil count, or AEC, within an individual patient is associated with a change in that patient’s symptoms.\n\nThis was a retrospective, longitudinal, single-center cohort of 461 adults contributing 5,621 visits. Symptoms were measured with SNOT-22, and the investigators used linear mixed models to separate within-patient effects from between-patient differences and adjust for confounders. A doubling of AEC within a patient was accompanied by a 1.15- to 1.80-point increase in SNOT-22. The association was significant in three adjusted datasets but weakened in the fourth, so the result is not completely robust to every analytic specification.\n\nThe most notable finding was effect modification by eosinophilic burden. The association was close to zero at an HPEC of 10 cells per high-power field, but was significant at 70 cells per high-power field or higher. It was also evident among patients with baseline AEC of at least 500 per microliter. When ECRS was defined using HPEC of at least 70 cells per high-power field, coupling appeared stronger in eCRSsNP than in eCRSwNP, and was not seen in non-ECRS. However, this subgroup difference was not consistent across all datasets: the 99% confidence interval excluded zero in DS1 through DS3, but not DS4.\n\nFor clinical practice, this is not a reason to use AEC alone to diagnose ECRS, select treatment, or change monitoring. The study is observational, single-center, and does not show that eosinophils cause symptom worsening. The average SNOT-22 change may also be modest in clinical terms. The authors’ findings provide symptom-based support consistent with the 70-cells-per-high-power-field threshold, but do not validate that threshold as a diagnostic test. The useful contribution is the within-patient perspective: AEC and symptom burden may fluctuate together in ECRS, particularly with greater tissue eosinophilia. Prospective multicenter work is needed to establish whether serial AEC measurements improve symptom monitoring or treatment decisions.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وحجم العينة؟",
+          "q_en": "What were the study design and sample size?",
+          "options_ar": [
+            "أ) RCT شملت 461 مريضًا",
+            "ب) retrospective longitudinal cohort شملت 461 بالغًا و5621 زيارة",
+            "ج) prospective cohort شملت 5621 مريضًا",
+            "د) case series شملت 45 مريضًا"
+          ],
+          "options_en": [
+            "A) An RCT of 461 patients",
+            "B) A retrospective longitudinal cohort of 461 adults and 5,621 visits",
+            "C) A prospective cohort of 5,621 patients",
+            "D) A case series of 45 patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة retrospective longitudinal cohort من مركز واحد، وضمت 461 بالغًا و5621 زيارة.",
+          "explanation_en": "The study was a single-center retrospective longitudinal cohort of 461 adults contributing 5,621 visits."
+        },
+        {
+          "q_ar": "في أي مجموعة ظهر ارتباط AEC بتغير SNOT-22 بشكل أوضح؟",
+          "q_en": "In which group was the association between AEC and SNOT-22 change most evident?",
+          "options_ar": [
+            "أ) في جميع مرضى CRS بالتساوي",
+            "ب) في non-ECRS فقط",
+            "ج) مع ارتفاع eosinophilic burden، بما في ذلك HPEC ≥70 cells/HPF",
+            "د) فقط عند HPEC يساوي 10 cells/HPF"
+          ],
+          "options_en": [
+            "A) Equally across all patients with CRS",
+            "B) Only in non-ECRS",
+            "C) With higher eosinophilic burden, including HPEC ≥70 cells/HPF",
+            "D) Only at HPEC 10 cells/HPF"
+          ],
+          "answer": 2,
+          "explanation_ar": "قوي الارتباط مع ارتفاع eosinophilic burden، وكان واضحًا عند HPEC ≥70 cells/HPF وقريبًا من الصفر عند 10 cells/HPF.",
+          "explanation_en": "Coupling strengthened with greater eosinophilic burden, was evident at HPEC ≥70 cells/HPF, and was near zero at 10 cells/HPF."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب لتطبيق النتائج سريريًا؟",
+          "q_en": "What is the most appropriate clinical interpretation of these findings?",
+          "options_ar": [
+            "أ) AEC وحده أصبح اختبارًا تشخيصيًا مؤكدًا لـ ECRS",
+            "ب) يجب تغيير علاج كل مريض عند تضاعف AEC",
+            "ج) لا تثبت النتائج السببية ولا تبرر تغيير الممارسة اليوم",
+            "د) لا توجد أي علاقة بين AEC والأعراض في ECRS"
+          ],
+          "options_en": [
+            "A) AEC alone is now a validated diagnostic test for ECRS",
+            "B) Treatment should change whenever AEC doubles",
+            "C) The findings do not establish causality or justify changing practice today",
+            "D) There is no association between AEC and symptoms in ECRS"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة رصدية، وتدعم ارتباطًا داخل المريض في ECRS لكنها لا تثبت السببية أو صلاحية AEC كاختبار تشخيصي أو أداة لاتخاذ قرارات العلاج.",
+          "explanation_en": "This observational study supports a within-patient association in ECRS but does not establish causality or validate AEC for diagnosis or treatment decisions."
+        }
+      ]
+    },
+    {
+      "pmid": "43241162",
+      "title_ar": "Acoustic Voice Characteristics across Young and Middle-Aged Adults Using VAGMI Software.",
+      "title_en": "Acoustic Voice Characteristics across Young and Middle-Aged Adults Using VAGMI Software.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1016/j.jvoice.2026.12.005",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241162/",
+      "pdf_url": null,
+      "study_design": "Cross-sectional normative study, n=160",
+      "summary_ar": "هدفت الدراسة إلى تحديد القيم المعيارية لخصائص الصوت acoustic لدى البالغين الشباب ومتوسطي العمر في غرب India باستخدام VAGMI software. شملت 160 مشاركًا موزعين بالتساوي حسب العمر والجنس، وطُلب منهم إطالة vowels /a/ و/i/ و/u/ في بيئة معالجة صوتيًا. قاس الباحثون fundamental frequency وintensity وjitter وshimmer وharmonics-to-noise ratio (HNR). ظهرت فروق ذات دلالة بين الجنسين في fundamental frequency وHNR وintensity عبر vowels الثلاثة. كانت بعض مؤشرات perturbation، ومنها Jitter Fo وRAP-3 وRAP-5، أعلى لدى الإناث مع /a/ و/i/ مقارنةً بـ/u/. توفر النتائج بيانات معيارية إقليمية قد تساعد في تفسير acoustic voice analysis، لكنها لا تختبر تأثير استخدامها على التشخيص أو نتائج العلاج.",
+      "summary_en": "This cross-sectional study aimed to establish VAGMI acoustic voice norms for young and middle-aged adults in Western India.\nIt included 160 participants, equally divided by age group and gender, who sustained /a/, /i/, and /u/ in a sound-treated environment.\nThe researchers measured fundamental frequency, intensity, jitter, shimmer, and harmonics-to-noise ratio (HNR).\nSignificant gender differences were reported in fundamental frequency, HNR, and intensity across all three vowels.\nSome perturbation measures—Jitter Fo, RAP-3, and RAP-5—were greater in females for /a/ and /i/ than for /u/.\nThese regional normative data may support interpretation of acoustic voice analysis, but the study did not assess diagnostic or treatment outcomes.",
+      "practice_change_ar": "لا تغيّر النتائج تدبير المرضى اليوم، لكنها قد تساعد على وضع نتائج VAGMI ضمن سياق معياري محلي عند تقييم الصوت.",
+      "practice_change_en": "The findings do not change patient management today, but may help clinicians interpret VAGMI results against local normative data during voice assessment.",
+      "future_impact_ar": "قد تدعم هذه القيم المعيارية تطوير قواعد بيانات أوسع وتقييمًا أكثر ملاءمة للسكان المحليين عند استخدام VAGMI.",
+      "future_impact_en": "These normative values may support broader reference databases and more locally appropriate assessment when using VAGMI.",
+      "why_important_ar": "تقدم الدراسة بيانات معيارية من غرب India لثلاثة vowels وعلى فئات عمرية وجندرية محددة، وهي بيانات كانت محدودة في سياق VAGMI.",
+      "why_important_en": "The study provides Western Indian normative data for three vowels across defined age and gender groups, addressing limited reference data for VAGMI.",
+      "vs_previous_ar": "على خلاف المراجع المحدودة المتاحة لـVAGMI في السكان الهنود، تشمل هذه الدراسة مجموعتين عمريتين وكلا الجنسين وثلاثة vowels، دون إثبات تفوق سريري أو تغيير في الإرشادات.",
+      "vs_previous_en": "Unlike the limited VAGMI reference data available for Indian populations, this study covers two age groups, both genders, and three vowels, without establishing clinical superiority or changing guidelines.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقطعية معيارية جيدة الحجم (n=160) تقدم بيانات محلية مفيدة، لكن غياب تقييم النتائج التشخيصية أو العلاجية يجعل أثرها السريري محدودًا حاليًا.",
+      "stars_reason_en": "This reasonably sized cross-sectional normative study (n=160) provides useful local data, but the lack of diagnostic or treatment outcome assessment limits its current clinical impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It is suitable for discussion of how acoustic norms are established and how generalizable they are across populations and platforms.",
+      "watch": true,
+      "watch_detail_ar": "يجدر متابعة VAGMI software بوصفه منصة لتحليل الصوت، مع تقييم قابلية تكرار قياساته وفائدته التشخيصية مقارنةً بالمنصات الأخرى.",
+      "watch_detail_en": "VAGMI software is worth tracking as a voice-analysis platform, particularly for measurement reproducibility and diagnostic utility compared with other platforms.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج الدراسات اللاحقة إلى اختبار موثوقية VAGMI وقيمه التشخيصية لدى مرضى اضطرابات الصوت وربط القياسات بالنتائج السريرية.",
+      "research_gap_en": "Future studies should assess VAGMI reliability and diagnostic performance in patients with voice disorders and relate measurements to clinical outcomes.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تتناول هذه الدراسة خصائص الصوت acoustic لدى البالغين الشباب ومتوسطي العمر، وتهدف إلى توفير قيم معيارية لاستخدام VAGMI software لدى سكان غرب India. تأتي أهمية السؤال من أن القيم المرجعية المنشورة لهذه المنصة في السكان الهنود محدودة، وقد تتأثر قراءة التحليل الصوتي بالعمر والجنس وبنوع الـvowel المستخدم.\n\nاستخدم الباحثون تصميمًا مقطعيًا، وضمّت الدراسة 160 مشاركًا: 40 رجلًا شابًا، و40 امرأة شابة، و40 رجلًا متوسط العمر، و40 امرأة متوسطة العمر. طُلب من المشاركين إطالة vowels /a/ و/i/ و/u/ في بيئة معالجة صوتيًا. شملت القياسات fundamental frequency، بما فيها المتوسط والأقصى والمدى، وintensity، ومؤشرات jitter وshimmer، إضافةً إلى harmonics-to-noise ratio أو HNR. واستُخدمت اختبارات إحصائية للمقارنة بين المجموعات.\n\nأفاد الباحثون بوجود فروق ذات دلالة بين الجنسين في fundamental frequency وHNR وintensity عبر الـvowels الثلاثة. كما ظهرت قيم أكبر لبعض مؤشرات perturbation، وهي Jitter Fo وRAP-3 وRAP-5، لدى الإناث مع /a/ و/i/ مقارنةً بـ/u/. تقدم هذه النتائج مرجعًا إقليميًا مفيدًا، لكنها لا تثبت أن استخدام هذه الحدود يحسن التشخيص أو يغير اختيار العلاج.\n\nتقييمنا هو ثلاث نجوم وثقة متوسطة، لأن حجم العينة مناسب لدراسة معيارية، بينما يبقى التصميم المقطعي دون تقييم للمرضى أو للنتائج السريرية. لا تغيّر الدراسة الممارسة اليوم، لكنها قد تساعد اختصاصيي laryngology على تفسير قياسات VAGMI ضمن سياق محلي. ومن المناسب مناقشتها في journal club عند مراجعة التعميم والاختلاف بين منصات التحليل الصوتي. مستقبلًا، نحتاج إلى دراسات تختبر موثوقية VAGMI وأداءه التشخيصي لدى مرضى اضطرابات الصوت، وتقارن نتائجه بالمنصات الأخرى وبالتقييم السريري.",
+      "audio_script_en": "This study examines acoustic voice characteristics in young and middle-aged adults and aims to provide normative values for VAGMI software in Western India. The question is relevant because published reference data for this platform in Indian populations are limited, and acoustic measurements may vary with age, gender, and the vowel being assessed.\n\nThe researchers used a cross-sectional design and enrolled 160 participants: 40 young men, 40 young women, 40 middle-aged men, and 40 middle-aged women. Participants sustained the vowels /a/, /i/, and /u/ in a sound-treated environment. Measures included fundamental frequency—mean, maximum, and range—intensity, jitter and shimmer metrics, and harmonics-to-noise ratio, or HNR. Statistical tests were used to compare groups.\n\nThe authors reported significant gender differences in fundamental frequency, HNR, and intensity for all three vowels. Some perturbation measures—Jitter Fo, RAP-3, and RAP-5—were greater in females for /a/ and /i/ than for /u/. These findings provide a regional reference, but the study does not show that applying these values improves diagnosis or changes treatment decisions.\n\nOur assessment is three stars with moderate confidence: the sample is appropriate for a normative study, but the cross-sectional design does not assess patients or clinical outcomes. The findings do not change practice today, though they may help laryngology clinicians interpret VAGMI measurements in a local context. The paper is suitable for journal-club discussion about generalizability and differences between acoustic-analysis platforms. Future research should evaluate VAGMI reliability and diagnostic performance in people with voice disorders and compare its measurements with other platforms and clinical assessment.",
+      "mcq": [
+        {
+          "q_ar": "ما هدف الدراسة الأساسي؟",
+          "q_en": "What was the primary aim of the study?",
+          "options_ar": [
+            "أ) مقارنة جراحة الحنجرة بين فئتين عمريتين",
+            "ب) تحديد قيم معيارية لخصائص الصوت acoustic باستخدام VAGMI",
+            "ج) اختبار دواء لعلاج اضطرابات الصوت",
+            "د) تقييم نتائج علاج النطق بعد الجراحة"
+          ],
+          "options_en": [
+            "A) Compare laryngeal surgery between two age groups",
+            "B) Establish normative acoustic voice values using VAGMI",
+            "C) Test a medication for voice disorders",
+            "D) Evaluate speech therapy outcomes after surgery"
+          ],
+          "answer": 1,
+          "explanation_ar": "استهدفت الدراسة إنشاء بيانات معيارية لقياسات الصوت acoustic لدى بالغين من غرب India باستخدام VAGMI.",
+          "explanation_en": "The study aimed to establish normative acoustic voice measurements for adults in Western India using VAGMI."
+        },
+        {
+          "q_ar": "كم بلغ إجمالي عدد المشاركين؟",
+          "q_en": "How many participants were included in total?",
+          "options_ar": [
+            "أ) 40",
+            "ب) 80",
+            "ج) 120",
+            "د) 160"
+          ],
+          "options_en": [
+            "A) 40",
+            "B) 80",
+            "C) 120",
+            "D) 160"
+          ],
+          "answer": 3,
+          "explanation_ar": "ضمت الدراسة أربع مجموعات، في كل مجموعة 40 مشاركًا، أي 160 مشاركًا بالمجموع.",
+          "explanation_en": "The study included four groups of 40 participants each, for a total of 160."
+        },
+        {
+          "q_ar": "أي القياسات أظهرت فروقًا ذات دلالة بين الجنسين عبر الـvowels الثلاثة؟",
+          "q_en": "Which measures showed significant gender differences across all three vowels?",
+          "options_ar": [
+            "أ) fundamental frequency وHNR وintensity",
+            "ب) shimmer وAPQ-11 فقط",
+            "ج) RAP-3 وRAP-5 فقط",
+            "د) مدة إطالة الـvowel فقط"
+          ],
+          "options_en": [
+            "A) Fundamental frequency, HNR, and intensity",
+            "B) Shimmer and APQ-11 only",
+            "C) RAP-3 and RAP-5 only",
+            "D) Vowel sustain duration only"
+          ],
+          "answer": 0,
+          "explanation_ar": "أبلغت الدراسة عن فروق بين الجنسين في fundamental frequency وHNR وintensity للـvowels /a/ و/i/ و/u/.",
+          "explanation_en": "The study reported gender differences in fundamental frequency, HNR, and intensity for /a/, /i/, and /u/."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026122501",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة في الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-25",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز عن تعاون يركز على حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ويشير الإعلان إلى شراكة بين شركتين للأجهزة الطبية، لكن التقرير المتاح لا يحدد المنتجات أو موعد إطلاقها أو الشروط التجارية. ولم تُذكر نتائج سريرية أو قرارات تنظيمية. وستلزم تفاصيل إضافية لتقييم مدى توفر الحلول وتأثيرها في سير العمل الجراحي.",
+      "summary_en": "Medtronic and Karl Storz have announced a collaboration focused on integrated surgical solutions for ear, nose and throat care. The announcement signals a partnership between the two medical-device companies, but the supplied report does not specify the products, launch timing, or commercial terms. No clinical outcomes or regulatory decisions are described. Further details will be needed to assess the solutions’ availability and impact on surgical workflows.",
+      "practice_change_ar": "قد تتاح لجراحي الأنف والأذن والحنجرة مستقبلاً أدوات جراحية أكثر تكاملاً، لكن الإعلان لا يثبت حدوث تغيير فوري في الممارسة السريرية.",
+      "practice_change_en": "ENT surgeons may eventually have access to more integrated surgical tools, but no immediate change to clinical practice is established by the announcement.",
+      "future_impact_ar": "قد توسّع الشراكة خيارات التقنيات المتكاملة في جراحة الأنف والأذن والحنجرة، رهنًا بتفاصيل تطوير المنتجات وتوفرها وأدائها السريري.",
+      "future_impact_en": "The collaboration may broaden integrated technology options in ENT surgery, pending details on product development, availability, and clinical performance.",
+      "why_important_ar": "قد يسهم التكامل الأفضل في تبسيط سير العمل داخل غرفة العمليات، لكن قيمته السريرية ستعتمد على المنتجات المحددة والأدلة المتاحة.",
+      "why_important_en": "Better integration could simplify operating-room workflows, although its clinical value will depend on the specific products and evidence.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "أهمية محدودة حاليًا؛ فالإعلان عن تعاون دون تفاصيل المنتجات أو أثر سريري مثبت.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يخص قطاع الأنف والأذن والحنجرة، أعلنت ميدترونيك وكارل ستورز عن تعاون لتطوير حلول جراحية متكاملة. قد يفتح هذا التعاون المجال أمام أدوات وتقنيات تعمل بصورة أكثر ترابطًا داخل غرفة العمليات، وهو ما قد يساعد على تحسين سير الإجراءات الجراحية. لكن المعلومات المتاحة حتى الآن لا توضح ما المنتجات التي يشملها التعاون، ولا موعد توفرها أو تفاصيل طرحها التجاري. كذلك لم تُذكر بيانات عن نتائج سريرية أو تأثير هذه الحلول في سلامة المرضى أو كفاءة العمليات. لذلك، لا يعني الإعلان وجود تغيير فوري في الممارسة اليومية للجراحين. الأهمية العملية ستتوقف على ما ستقدمه الشركتان فعليًا، ومدى توافق الحلول مع التجهيزات المستخدمة، وما إذا كانت ستثبت فائدة سريرية واضحة. سنحتاج إلى متابعة تفاصيل المنتجات وتوفرها قبل الحكم على أثر الشراكة في جراحة الأنف والأذن والحنجرة.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026122502",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robot Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-25",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية لاستخدامها في جراحات الأنف والأذن والحنجرة، وفقًا لموقع MassDevice. وتتيح العلامة تسويق المنصة في السوق الأوروبية للاستخدام المصرح به، مع الالتزام بالمتطلبات التنظيمية المعمول بها. ولم يحدد الإعلان الإجراءات أو الاستطبابات المشمولة، كما لم يعرض نتائج سريرية أو جدولًا زمنيًا لبدء الطرح التجاري. ولا تعني علامة CE بحد ذاتها حصول الجهاز على تصريح من إدارة الغذاء والدواء الأمريكية للاستخدام في الولايات المتحدة.",
+      "summary_en": "Medtronic has earned a CE mark for its Stealth AXiS robot platform for use in ENT surgery, according to MassDevice. The mark permits the platform to be marketed for its authorized use in the European market, subject to applicable requirements. The announcement does not specify which ENT procedures or indications are covered, nor does it describe clinical outcomes or a commercial rollout timeline. The CE mark is not, by itself, an FDA authorization for use in the United States.",
+      "practice_change_ar": "قد تتاح المنصة مستقبلًا لجراحي الأنف والأذن والحنجرة في أوروبا ضمن الاستطبابات المصرح بها، لكن ينبغي انتظار تفاصيل التوفر والتدريب والإجراءات التي تدعمها.",
+      "practice_change_en": "ENT surgeons in Europe may eventually have access to the platform for its authorized indications, but should await details on availability, training, and the procedures it supports.",
+      "future_impact_ar": "قد تسهم هذه الخطوة في انتشار أوسع للمنصات الروبوتية في اختصاص الأنف والأذن والحنجرة، وسيعتمد تبنيها مستقبلًا على الأدلة السريرية وملاءمتها لسير العمل وإمكانية الوصول إليها.",
+      "future_impact_en": "The milestone could contribute to wider adoption of robotic platforms in ENT, with future uptake hinging on clinical evidence, workflow fit, and access.",
+      "why_important_ar": "تمثل علامة CE خطوة تنظيمية قد توسع الوصول إلى التقنية الروبوتية في مجال الأنف والأذن والحنجرة، لكن قيمتها السريرية ستعتمد على الاستخدامات المصرح بها والأدلة المتاحة.",
+      "why_important_en": "The CE mark is a regulatory milestone that may broaden access to robotic technology in ENT, although its clinical value will depend on the approved uses and evidence.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي مهم قد يفتح السوق الأوروبية أمام منصة روبوتية جديدة، لكن أثرها العملي غير واضح دون معرفة الاستطبابات والتوفر والبيانات السريرية.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية على علامة CE لاستخدامها في جراحات الأنف والأذن والحنجرة. وتمثل هذه الخطوة إنجازًا تنظيميًا يتيح تسويق المنصة في السوق الأوروبية للاستخدامات التي تشملها الموافقة، وفق المتطلبات المعمول بها. لكن الإعلان المتاح لا يحدد الإجراءات الجراحية أو الاستطبابات المشمولة، ولا يذكر موعدًا لبدء التوفر أو نتائج سريرية. كما أن علامة CE لا تعني حصول المنصة تلقائيًا على تصريح من إدارة الغذاء والدواء الأمريكية. بالنسبة إلى الجراحين، قد تفتح هذه الخطوة الباب أمام خيار روبوتي جديد في أوروبا، لكنها لا تعني تغييرًا فوريًا في الممارسة. وستعتمد أهمية المنصة على تفاصيل الاستخدام المصرح به، والتدريب المطلوب، ومدى ملاءمتها لسير العمل، وما ستظهره الأدلة بشأن النتائج السريرية. لذلك، تظل المعلومات عن نطاق الاستخدام والتوفر العملي نقاطًا أساسية لمتابعتها قبل تقييم أثرها على رعاية المرضى.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026122503",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها ونموها حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-25",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت Fortune Business Insights تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها وتوقعات نموها حتى عام 2034. ولا يتضمن العنوان أرقامًا محددة أو تفاصيل عن فئات المنتجات أو النتائج حسب المناطق. هذا تقرير لأبحاث السوق، وليس إعلانًا عن استحواذ أو قرار تنظيمي أو دراسة سريرية.",
+      "summary_en": "Fortune Business Insights has published a report on the size, share and projected growth of the ENT devices market through 2034. The headline does not provide specific figures, product segments or regional findings. This is a market-research report, not an announcement of an acquisition, regulatory decision or clinical study.",
+      "practice_change_ar": "لا يقدم عنوان التقرير وحده معلومات تستدعي تغيير الممارسة السريرية أو قرارات شراء الأجهزة لدى جرّاحي الأنف والأذن والحنجرة.",
+      "practice_change_en": "The report headline alone offers no actionable change to clinical practice or purchasing decisions for ENT surgeons.",
+      "future_impact_ar": "قد يساعد التقرير في تأطير النقاش حول قطاع أجهزة الأنف والأذن والحنجرة، لكن لا يمكن تقييم دلالاته دون الاطلاع على البيانات والمنهجية الأصليتين.",
+      "future_impact_en": "The report may help frame discussions about the ENT device sector, but its implications cannot be assessed without the underlying data and methodology.",
+      "why_important_ar": "قد توفر توقعات السوق سياقًا عن القطاع، لكن المادة المتاحة لا تتضمن نتائج تثبت أثرًا سريريًا أو تأثيرًا على الممارسة.",
+      "why_important_en": "Market forecasts may provide industry context, but the available item contains no findings that establish a clinical or practice impact.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "أهمية محدودة للممارسة؛ العنوان يعلن عن تقرير سوقي ولا يعرض نتائج أو تغييرات عملية محددة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أصدرت شركة Fortune Business Insights تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها وتوقعات نموها حتى عام 2034. لكن العنوان المتاح لا يوضح حجم السوق المتوقع، ولا المنتجات أو المناطق التي تناولها التقرير، كما لا يعرض أرقامًا أو نتائج تفصيلية. لذلك، لا يمكن استنتاج اتجاهات محددة أو تقييم دقة التوقعات من هذه المادة وحدها. بالنسبة إلى جرّاحي الأنف والأذن والحنجرة، لا يشير الخبر إلى تغيير مباشر في الرعاية السريرية أو إلى قرار تنظيمي أو صفقة تجارية. وقد تكون تقارير السوق مفيدة لفهم المشهد الصناعي، لكن تقدير أهميتها يتطلب مراجعة التقرير الكامل وبياناته ومنهجيته.",
+      "mcq": []
+    }
+  ]
+}
