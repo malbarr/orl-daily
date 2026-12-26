@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T09:43:07Z",
+  "articles": [
+    {
+      "pmid": "43241161",
+      "title_ar": "Diagnostic Value of Laryngeal Endoscopic Signs in Unilateral Vocal Fold Paresis.",
+      "title_en": "Diagnostic Value of Laryngeal Endoscopic Signs in Unilateral Vocal Fold Paresis.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-25",
+      "doi": "10.1016/j.jvoice.2026.11.030",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241161/",
+      "pdf_url": "https://www.jvoice.org/article/S0892-1997(26)00680-6/pdf",
+      "study_design": "Retrospective study with prospective evaluation, n=33",
+      "summary_ar": "هدفت الدراسة إلى تحديد أكثر علامات laryngoscopy فائدة للتعرف على unilateral vocal fold paresis، ومقارنة تقييمها بنتائج LEMG. شملت 33 مريضًا خضعوا جميعًا لـ LEMG، وأُخفيت النتائج عن اثنين من laryngologists اللذين قيّما تسجيلات laryngostroboscopy بحثًا عن 12 علامة محددة مسبقًا. تأكد وجود paresis لدى 24 مريضًا. ارتبطت thinner vocal fold at rest، وreduced vocal fold mobility، وvocal fold bowing، وshorter vocal fold، وipsilateral false vocal fold hyperfunction أثناء phonation بجانب الإصابة. حققت thinner vocal fold at rest وvocal fold bowing وipsilateral false vocal fold hyperfunction أعلى interobserver agreement، مع κ > 0.5. حدد senior laryngologist الجانب المصاب بدقة 75%، مقابل 66.7% لدى junior، وكان الاتفاق الإجمالي 79% وκ ≈ 0.50. تفيد العلامات في توجيه الاشتباه السريري، لكنها لا تغني عن LEMG، وتبقى الحاجة قائمة إلى دراسات أكبر.",
+      "summary_en": "This study assessed which laryngoscopic signs best identify unilateral vocal fold paresis compared with LEMG. It included 33 patients, all of whom underwent LEMG, and two laryngologists blinded to the results reviewed laryngostroboscopic recordings for 12 predefined signs. Paresis was confirmed in 24 patients. Thinner vocal fold at rest, reduced vocal fold mobility, vocal fold bowing, shorter vocal fold, and ipsilateral false vocal fold hyperfunction during phonation were associated with the side of paresis. Thinner vocal fold at rest, vocal fold bowing, and ipsilateral false vocal fold hyperfunction had the highest interobserver agreement, with κ > 0.5. The senior and junior reviewers correctly identified the affected side in 75% and 66.7% of cases, respectively; overall agreement was 79% (κ ≈ 0.50). These signs can inform clinical suspicion but cannot replace LEMG, and larger studies are needed.",
+      "practice_change_ar": "لا تغيّر النتائج الممارسة حاليًا، لكنها تدعم استخدام هذه العلامات لتوجيه الاشتباه مع الاستمرار في LEMG عند الحاجة للتأكيد.",
+      "practice_change_en": "The findings do not change practice today, but support using these signs to guide suspicion while retaining LEMG when confirmation is needed.",
+      "future_impact_ar": "قد تساعد دراسات prospective أكبر على توحيد معايير laryngoscopy وتحديد متى يمكن الاستغناء عن LEMG.",
+      "future_impact_en": "Larger prospective studies may standardize laryngoscopy criteria and clarify when LEMG might be avoidable.",
+      "why_important_ar": "توضح الدراسة أي علامات endoscopic تبدو أكثر فائدة عند تقييم unilateral vocal fold paresis، مع بيان حدود دقتها واتفاق المقيمين.",
+      "why_important_en": "The study highlights the more useful endoscopic signs for unilateral vocal fold paresis while documenting their diagnostic and interobserver limitations.",
+      "vs_previous_ar": "بدل الاعتماد على انطباعات غير موحدة، تقارن الدراسة 12 علامة محددة مسبقًا بنتائج LEMG، لكنها لا تثبت إمكانية استبداله.",
+      "vs_previous_en": "Rather than relying on unstandardized impressions, the study compares 12 predefined signs with LEMG, but does not establish that LEMG can be replaced.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة صغيرة تضم 33 مريضًا بتقييم استعادي وتحقق prospective، وتقدم معلومات سريرية مفيدة عن علامات laryngoscopy لكنها لا تغيّر الممارسة ولا تستبدل LEMG.",
+      "stars_reason_en": "A small study of 33 patients with retrospective design and prospective evaluation provides useful diagnostic information, but does not change practice or replace LEMG.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "موضوع مهم سريريًا، ويتيح نقاشًا حول موثوقية علامات laryngoscopy ودور LEMG، مع محدودية حجم العينة والاتفاق بين المقيمين.",
+      "jc_reason_en": "This clinically relevant diagnostic question invites discussion of laryngoscopic sign reliability and the role of LEMG, while highlighting the small sample and moderate interobserver agreement.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات prospective متعددة المراكز وبعينات أكبر للتحقق من دقة العلامات وتحديد قيمتها الإضافية مقارنةً بـ LEMG.",
+      "research_gap_en": "Larger multicenter prospective studies are needed to validate sign accuracy and establish their added value relative to LEMG.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "في هذا الملخص من ORL Daily، نراجع دراسة عن القيمة التشخيصية لعلامات laryngoscopy في unilateral vocal fold paresis. شملت الدراسة 33 مريضًا، وأُكدت paresis لدى 24 منهم باستخدام LEMG. راجع اثنان من laryngologists، لم يطلعا على نتائج LEMG، تسجيلات laryngostroboscopy بحثًا عن 12 علامة محددة مسبقًا. ارتبطت عدة علامات بجانب الإصابة، أبرزها thinner vocal fold at rest، وvocal fold bowing، وipsilateral false vocal fold hyperfunction أثناء phonation. وكانت هذه العلامات الثلاث أيضًا الأعلى من حيث interobserver agreement، لكن الاتفاق ظل متوسطًا، مع κ أكبر من 0.5. حدد senior reviewer الجانب المصاب في 75% من الحالات، بينما حققه junior reviewer في 66.7%، وبلغ الاتفاق الإجمالي 79%. الرسالة العملية هي أن هذه العلامات قد تساعد في رفع أو توجيه الاشتباه السريري، لكنها لا تملك دقة كافية لتحل محل LEMG. لذلك لا تدعم الدراسة تغييرًا مباشرًا في الممارسة، لكنها تقدم إطارًا عمليًا لما ينبغي الانتباه إليه أثناء الفحص. من نقاط القوة التقييم المعمى والمقارنة بمرجع تشخيصي، بينما تشمل المحددات صغر العينة والتصميم الاستعادي. وتبقى الحاجة إلى دراسات prospective أكبر لتوحيد تفسير العلامات وتحديد ما إذا كانت تضيف قيمة إلى LEMG أو تساعد على اختيار المرضى الذين يحتاجون إليه. تستحق الدراسة النقاش في journal club لأنها تتناول معضلة تشخيصية شائعة وتوضح الفرق بين علامة مفيدة وعلامة كافية لاتخاذ قرار نهائي.",
+      "audio_script_en": "This ORL Daily review looks at the diagnostic value of laryngoscopic signs in unilateral vocal fold paresis. The study included 33 patients, with paresis confirmed by LEMG in 24. Two laryngologists, blinded to LEMG results, reviewed laryngostroboscopic recordings for 12 predefined signs. Several signs were associated with the affected side, particularly a thinner vocal fold at rest, vocal fold bowing, and ipsilateral false vocal fold hyperfunction during phonation. These three signs also showed the highest interobserver agreement, although agreement was moderate, with κ greater than 0.5. The senior reviewer identified the affected side correctly in 75% of cases, compared with 66.7% for the junior reviewer; overall agreement was 79%. The practical message is that these signs can support clinical suspicion, but their accuracy is not sufficient to replace LEMG. The findings therefore do not justify an immediate change in practice, but they offer clinicians a useful set of findings to consider during examination. Strengths include blinded review and comparison with a diagnostic reference test. Limitations include the small sample and retrospective design. Larger prospective studies are needed to standardize interpretation and establish whether these signs add value to LEMG or can help select which patients need it. This is a worthwhile journal club paper because it addresses a common diagnostic challenge and illustrates the difference between a helpful clinical sign and a definitive diagnostic test.",
+      "mcq": [
+        {
+          "q_ar": "أي العلامات حققت أعلى interobserver agreement في الدراسة؟",
+          "q_en": "Which signs had the highest interobserver agreement in the study?",
+          "options_ar": [
+            "أ) reduced vocal fold mobility وshorter vocal fold",
+            "ب) thinner vocal fold at rest وvocal fold bowing وipsilateral false vocal fold hyperfunction",
+            "ج) vocal fold asymmetry وglottic gap",
+            "د) posterior glottic gap وsupraglottic compression"
+          ],
+          "options_en": [
+            "A) Reduced vocal fold mobility and shorter vocal fold",
+            "B) Thinner vocal fold at rest, vocal fold bowing, and ipsilateral false vocal fold hyperfunction",
+            "C) Vocal fold asymmetry and glottic gap",
+            "D) Posterior glottic gap and supraglottic compression"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت العلامات الثلاث المذكورة في الخيار ب) الأعلى اتفاقًا بين المقيمين، مع κ > 0.5.",
+          "explanation_en": "The three signs in option B had the highest interobserver agreement, with κ > 0.5."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن دور هذه العلامات في التشخيص؟",
+          "q_en": "What is the most appropriate conclusion about the diagnostic role of these signs?",
+          "options_ar": [
+            "أ) تحل محل LEMG في جميع المرضى",
+            "ب) تؤكد paresis بدقة كاملة",
+            "ج) تساعد في توجيه الاشتباه لكنها لا تستبدل LEMG",
+            "د) لا ترتبط بجانب الإصابة"
+          ],
+          "options_en": [
+            "A) They replace LEMG in all patients",
+            "B) They confirm paresis with perfect accuracy",
+            "C) They guide clinical suspicion but do not replace LEMG",
+            "D) They are unrelated to the side of paresis"
+          ],
+          "answer": 2,
+          "explanation_ar": "خلص الباحثون إلى أن العلامات مفيدة لتوجيه الاشتباه السريري، لكنها لا تملك ما يكفي لاستبدال LEMG.",
+          "explanation_en": "The authors concluded that the signs are useful for guiding suspicion but cannot replace LEMG."
+        },
+        {
+          "q_ar": "كم مريضًا شملتهم الدراسة، وكم حالة paresis تأكدت؟",
+          "q_en": "How many patients were included, and how many had confirmed paresis?",
+          "options_ar": [
+            "أ) 33 مريضًا، مع 24 حالة مؤكدة",
+            "ب) 24 مريضًا، مع 33 حالة مؤكدة",
+            "ج) 100 مريض، مع 75 حالة مؤكدة",
+            "د) 12 مريضًا، مع 9 حالات مؤكدة"
+          ],
+          "options_en": [
+            "A) 33 patients, with 24 confirmed cases",
+            "B) 24 patients, with 33 confirmed cases",
+            "C) 100 patients, with 75 confirmed cases",
+            "D) 12 patients, with 9 confirmed cases"
+          ],
+          "answer": 0,
+          "explanation_ar": "تضمنت الدراسة 33 مريضًا، وأكد LEMG وجود paresis لدى 24 منهم.",
+          "explanation_en": "The study included 33 patients, and LEMG confirmed paresis in 24."
+        }
+      ]
+    },
+    {
+      "pmid": "43237162",
+      "title_ar": "Comparing Patient Adherence With Nasal Sprays, Nasal Irrigations, and Oral Medications",
+      "title_en": "Comparing Patient Adherence With Nasal Sprays, Nasal Irrigations, and Oral Medications",
+      "journal": "The Annals of otology, rhinology, and laryngology",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1177/00034894261517579",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237162/",
+      "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/00034894261517579?download=true",
+      "study_design": "Multicenter prospective study, n=239",
+      "summary_ar": "قيّمت هذه الدراسة متعددة المراكز مدى التزام مرضى rhinologic diseases بالعلاجات oral وintranasal باستخدام survey يسجل التكرار الموصوف والفعلي للاستخدام. بلغ الالتزام الإجمالي بالأدوية oral وnasal معًا 64.2%. كان الالتزام بالأدوية oral أعلى من nasal sprays، إذ بلغ 89% مقابل 51%، وأفاد الباحثون بأن الالتزام باستخدام irrigations medicated منخفض أيضًا. ارتبط تناول 10 أدوية أو أكثر يوميًا بانخفاض احتمال الالتزام، بينما ارتبط العمر الأكبر والحالة الزوجية باحتمال أعلى للالتزام. ارتبطت الدرجات الأعلى في الجوانب psychosocial من SNOT-22 بانخفاض الالتزام. تشير النتائج إلى أن عدم تحسن الأعراض قد يعكس عدم الالتزام بالعلاج، وليس بالضرورة عدم فعالية العلاج الموصوف.",
+      "summary_en": "This multicenter prospective study assessed adherence to oral and intranasal regimens among 239 patients with rhinologic diseases using a patient survey. Overall adherence to oral and nasal medications was 64.2%. Adherence was higher for oral medications than for nasal sprays: 89% versus 51%; the authors also noted low adherence to medicated irrigations. Taking 10 or more medications daily was associated with lower adherence, while older age and being married were associated with higher adherence. Higher psychosocial subdomain scores on SNOT-22 were associated with lower medication adherence. The findings highlight that persistent symptoms may reflect nonadherence rather than lack of treatment efficacy.",
+      "practice_change_ar": "ينبغي سؤال مرضى rhinologic diseases عن الاستخدام الفعلي لـ nasal sprays وirrigations قبل تصعيد العلاج بسبب استمرار الأعراض.",
+      "practice_change_en": "Ask patients with rhinologic diseases about actual nasal spray and irrigation use before escalating treatment for persistent symptoms.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية تختبر تدخلات عملية لتحسين adherence على تحديد وسائل الحد من الفجوة بين الوصفات والاستخدام الفعلي.",
+      "future_impact_en": "Future studies testing practical adherence interventions may identify ways to reduce the gap between prescriptions and actual medication use.",
+      "why_important_ar": "توضح الدراسة أن انخفاض الالتزام بـ nasal sprays شائع وقد يؤدي إلى تفسير غير دقيق لعدم تحسن الأعراض.",
+      "why_important_en": "The study shows that poor adherence to nasal sprays is common and may lead to misinterpretation of persistent symptoms.",
+      "vs_previous_ar": "تضيف الدراسة تقديرًا مباشرًا للالتزام المبلغ عنه من المرضى، مع مقارنة واضحة بين oral medications وnasal sprays، بدل افتراض تكافؤ استخدامها.",
+      "vs_previous_en": "The study provides a direct patient-reported estimate of adherence and a clear comparison between oral medications and nasal sprays rather than assuming their use is equivalent.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة prospective متعددة المراكز شملت 239 مريضًا وتقدم معلومات مفيدة عن فجوة الالتزام، لكن الاعتماد على survey والنتائج الرصدية لا يثبتان أن تحسين الالتزام يغير النتائج السريرية.",
+      "stars_reason_en": "This multicenter prospective study of 239 patients provides useful information about adherence gaps, but survey-based observational findings do not establish that improving adherence changes clinical outcomes.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق الدراسة النقاش لأنها تقارن الالتزام بين طرق إعطاء شائعة وتثير أسئلة حول كيفية قياس adherence ومعالجته سريريًا.",
+      "jc_reason_en": "This study merits discussion because it compares adherence across common medication routes and raises questions about how adherence should be measured and addressed in practice.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية تستخدم مقاييس موضوعية للالتزام وتختبر تدخلات لتحسين استخدام nasal sprays وirrigations وتأثيرها على الأعراض.",
+      "research_gap_en": "Future studies should use objective adherence measures and test interventions to improve nasal spray and irrigation use and assess their effects on symptoms.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نتناول اليوم دراسة عن الالتزام بالعلاج لدى مرضى rhinologic diseases، منشورة في The Annals of Otology, Rhinology, and Laryngology. صُممت كدراسة prospective متعددة المراكز في ممارستين أكاديميتين، وشملت 239 مريضًا. قاس الباحثون الالتزام عبر survey يقارن عدد مرات الاستخدام الموصوفة بعدد مرات الاستخدام الفعلي، وشملت العلاجات oral medications وnasal sprays وirrigations.\n\nبلغ الالتزام الإجمالي 64.2%. وكان الفرق الأبرز بين طرق الإعطاء: أبلغ 89% عن الالتزام بـ oral medications، مقابل 51% فقط مع nasal sprays. وذكر الباحثون أيضًا أن الالتزام بـ medicated irrigations منخفض. ارتبط تناول 10 أدوية أو أكثر يوميًا بانخفاض الالتزام، كما كان المرضى الأكبر سنًا والمتزوجون أكثر احتمالًا للالتزام. أما الدرجات الأعلى في الجوانب psychosocial من SNOT-22 فارتبطت بانخفاض الالتزام.\n\nما أهمية ذلك في العيادة؟ إذا استمرت أعراض المريض، فقد لا يكون السبب فشل الدواء؛ ربما لا يستخدم المريض nasal spray أو irrigation حسب الوصفة. لذلك، قبل تصعيد العلاج، من المفيد السؤال بطريقة مباشرة وغير لومّية عن طريقة الاستخدام وعدد مرات الاستخدام الفعلية، والتحقق من وجود صعوبات في administration أو التحمل أو الطعم.\n\nالدراسة مفيدة سريريًا، لكنها تعتمد على الالتزام المبلغ عنه ذاتيًا ولا تثبت أن تحسينه سيؤدي بالضرورة إلى نتائج أفضل. لذا فالدليل يستحق المعرفة، لكنه لا يغيّر وحده معايير العلاج. الخطوة البحثية التالية هي استخدام مقاييس موضوعية واختبار تدخلات عملية لتحسين adherence ومتابعة أثرها على الأعراض. الخلاصة: تحققوا من الاستخدام الفعلي للعلاج قبل اعتبار الأعراض المستمرة دليلًا على عدم فعالية الخطة.",
+      "audio_script_en": "Today’s article examines medication adherence in patients with rhinologic diseases. This multicenter prospective study was conducted at two academic rhinology practices and included 239 patients. Adherence was assessed with a survey comparing prescribed frequency with actual use of oral medications, nasal sprays, and irrigations.\n\nOverall adherence was 64.2%. The most striking difference was by route: 89% of patients reported adherence to oral medications, compared with 51% for nasal sprays. The authors also describe adherence to medicated irrigations as low. Taking 10 or more medications daily was associated with lower adherence. Older patients and married individuals were more likely to adhere, while higher psychosocial subdomain scores on SNOT-22 were associated with lower adherence.\n\nWhy does this matter in clinic? Persistent symptoms do not necessarily mean that a medication has failed. A patient may not be using a nasal spray or irrigation as prescribed. Before escalating treatment, clinicians can ask directly and without judgment about actual use, and explore possible barriers such as difficulty with administration, poor tolerance, nasal sensitivity, or unpleasant taste.\n\nThe study is clinically useful, but adherence was self-reported, and the observational design does not show that improving adherence will necessarily improve outcomes. It is worth knowing, but does not by itself change treatment guidelines. Future studies should use objective adherence measures, test practical interventions, and determine whether improved use leads to better symptom outcomes. The practical takeaway is simple: verify actual medication use before interpreting persistent symptoms as evidence that the treatment plan is ineffective.",
+      "mcq": [
+        {
+          "q_ar": "ما نسبة الالتزام المبلغ عنها بـ nasal sprays مقارنةً بـ oral medications؟",
+          "q_en": "What were the reported adherence rates for nasal sprays versus oral medications?",
+          "options_ar": [
+            "أ) 89% مقابل 51%",
+            "ب) 51% مقابل 89%",
+            "ج) 64.2% مقابل 89%",
+            "د) 51% مقابل 64.2%"
+          ],
+          "options_en": [
+            "A) 89% versus 51%",
+            "B) 51% versus 89%",
+            "C) 64.2% versus 89%",
+            "D) 51% versus 64.2%"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان الالتزام المبلغ عنه 51% لـ nasal sprays و89% لـ oral medications.",
+          "explanation_en": "Reported adherence was 51% for nasal sprays and 89% for oral medications."
+        },
+        {
+          "q_ar": "أي عامل ارتبط بانخفاض احتمال الالتزام؟",
+          "q_en": "Which factor was associated with lower adherence?",
+          "options_ar": [
+            "أ) العمر الأكبر",
+            "ب) الحالة الزوجية",
+            "ج) تناول 10 أدوية أو أكثر يوميًا",
+            "د) انخفاض درجات الجوانب psychosocial في SNOT-22"
+          ],
+          "options_en": [
+            "A) Older age",
+            "B) Being married",
+            "C) Taking 10 or more medications daily",
+            "D) Lower psychosocial subdomain scores on SNOT-22"
+          ],
+          "answer": 2,
+          "explanation_ar": "ارتبط تناول 10 أدوية أو أكثر يوميًا باحتمال أقل للالتزام؛ أما العمر الأكبر والحالة الزوجية فارتبطا باحتمال أعلى.",
+          "explanation_en": "Taking 10 or more medications daily was associated with lower adherence; older age and being married were associated with higher adherence."
+        },
+        {
+          "q_ar": "ما الدلالة السريرية الأساسية التي ينبغي أخذها من الدراسة؟",
+          "q_en": "What is the main clinical takeaway from the study?",
+          "options_ar": [
+            "أ) يجب إيقاف العلاج intranasal عند استمرار الأعراض",
+            "ب) ينبغي التحقق من الاستخدام الفعلي قبل تصعيد العلاج",
+            "ج) oral medications غير فعالة في rhinologic diseases",
+            "د) تثبت الدراسة أن تحسين الالتزام سيحسن النتائج"
+          ],
+          "options_en": [
+            "A) Intranasal treatment should be stopped if symptoms persist",
+            "B) Actual medication use should be checked before escalating treatment",
+            "C) Oral medications are ineffective for rhinologic diseases",
+            "D) The study proves that improving adherence will improve outcomes"
+          ],
+          "answer": 1,
+          "explanation_ar": "قد يعكس استمرار الأعراض عدم الالتزام، لكن الدراسة الرصدية لا تثبت أن تحسين الالتزام سيؤدي حتمًا إلى تحسن النتائج.",
+          "explanation_en": "Persistent symptoms may reflect nonadherence, but this observational study does not prove that improved adherence will necessarily improve outcomes."
+        }
+      ]
+    },
+    {
+      "pmid": "43241165",
+      "title_ar": "Effects of Injection Laryngoplasty Approaches on Outcomes in Unilateral Vocal Fold Paralysis.",
+      "title_en": "Effects of Injection Laryngoplasty Approaches on Outcomes in Unilateral Vocal Fold Paralysis.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1016/j.jvoice.2026.11.031",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241165/",
+      "pdf_url": null,
+      "study_design": "Retrospective comparative cohort, n=54",
+      "summary_ar": "قارنت هذه الدراسة retrospective بين طريقتي cricothyroid (CT) وthyrohyoid (TH) لإجراء injection laryngoplasty باستخدام calcium hydroxylapatite (CaHA) لدى مرضى بالغين مصابين بـ unilateral vocal fold paralysis (UVFP) خضعوا لحقنتين أو أكثر. شملت التحليلات 54 مريضًا: 31 عولجوا عبر TH و23 عبر CT. لم تُلاحظ فروق مهمة بين المجموعتين في VHI-10 أو EAT-10 أو maximum phonation time قبل الحقن أو بعده، كما لم يختلف حجم المادة المحقونة. تحسنت درجات VHI-10 بعد الحقن في كلتا المجموعتين. كان متوسط الفاصل بين الحقنتين أطول مع CT مقارنةً بـ TH، إذ بلغ 412.3 مقابل 235.6 يومًا، مع p-value قدره 0.002 وحجم أثر متوسط إلى كبير. تشير النتائج إلى فوائد قصيرة الأمد متشابهة، مع احتمال استمرار التأثير مدة أطول بعد CT، لكن طبيعة الدراسة retrospective وحصرها بمن تلقوا حقنًا متكررة يحدان من الاستنتاجات.",
+      "summary_en": "This retrospective comparative study assessed cricothyroid (CT) versus thyrohyoid (TH) injection laryngoplasty using calcium hydroxylapatite (CaHA) in adults with unilateral vocal fold paralysis (UVFP) who had received at least two injections. The analysis included 54 patients: 31 treated through TH and 23 through CT. The groups did not differ significantly in VHI-10, EAT-10, or maximum phonation time before or after injection, or in the volume injected. VHI-10 improved after injection in both groups. The mean interval between injections was longer with CT than with TH: 412.3 versus 235.6 days, respectively (p=0.002; medium-to-large effect size). The findings suggest similar short-term benefits but potentially longer-lasting results with CT; retrospective design and selection of patients receiving repeat injections limit interpretation.",
+      "practice_change_ar": "لا تبرر النتائج تغيير النهج المعتاد، لكن يمكن أخذ CT في الاعتبار عند اختيار المسار مع توضيح أن أفضلية دوام التأثير غير مؤكدة.",
+      "practice_change_en": "These findings do not warrant changing routine practice, but CT may be considered when selecting an approach while explaining that its apparent durability advantage remains uncertain.",
+      "future_impact_ar": "قد تساعد دراسة prospective أكبر تقارن الطريقتين مع متابعة موحدة في تحديد ما إذا كان CT يطيل مدة الفعالية فعلًا.",
+      "future_impact_en": "A larger prospective study with standardized follow-up could determine whether CT truly extends treatment durability.",
+      "why_important_ar": "تتناول الدراسة سؤالًا عمليًا حول اختيار مسار injection laryngoplasty وما إذا كان يؤثر في توقيت الحاجة إلى إعادة الحقن.",
+      "why_important_en": "The study addresses a practical question about injection laryngoplasty approach and whether it affects the timing of repeat treatment.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة مباشرة بين CT وTH، وتطرح احتمال اختلاف مدة الفعالية رغم تشابه مقاييس النتائج القصيرة الأمد.",
+      "vs_previous_en": "It adds a direct comparison of CT and TH, suggesting that durability may differ despite similar short-term outcome measures.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective مقارنة صغيرة نسبيًا شملت 54 مريضًا؛ تقدم معلومة سريرية مفيدة عن فاصل إعادة الحقن، لكن محدودية التصميم والاختيار لا تكفي لتغيير الممارسة.",
+      "stars_reason_en": "This relatively small retrospective comparative study of 54 patients offers useful clinical information on reinjection intervals, but its design and selection limitations do not support a practice change.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تصلح للمناقشة بسبب المقارنة المباشرة بين مسارين شائعين، والفرق الملحوظ في مدة إعادة الحقن، مع أهمية تقييم تحيز اختيار المرضى.",
+      "jc_reason_en": "It is suitable for journal club because it directly compares two common approaches, reports a notable difference in reinjection interval, and raises important questions about selection bias.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تحتاج المسألة إلى دراسة prospective متعددة المراكز تقيس دوام الفعالية وتضبط خصائص المرضى وتقنية الحقن وفترة المتابعة.",
+      "research_gap_en": "A prospective multicenter study is needed to assess durability while accounting for patient characteristics, injection technique, and follow-up duration.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة تقارن طريقتين شائعتين لإجراء injection laryngoplasty لدى مرضى unilateral vocal fold paralysis، وهما cricothyroid، أو CT، وthyrohyoid، أو TH. استخدم الباحثون calcium hydroxylapatite، واختاروا مراجعة سجلات المرضى البالغين الذين تلقوا حقنتين أو أكثر، لذلك كانت هذه دراسة retrospective وليست تجربة عشوائية.\n\nمن أصل المرضى الذين خضعوا للإجراء خلال فترة الدراسة، شملت المقارنة الأساسية 54 مريضًا تلقوا حقنًا متكررة: 31 عبر TH و23 عبر CT. قارن الباحثون VHI-10 للصوت، وEAT-10 للبلع، وmaximum phonation time، إضافةً إلى حجم المادة المحقونة والفاصل الزمني بين الحقنتين.\n\nكانت النتائج قصيرة الأمد متشابهة؛ فلم تظهر فروق مهمة بين المسارين في مقاييس الصوت أو البلع أو مدة التصويت قبل الحقن أو بعده، ولم يختلف حجم الحقن. وتحسنت درجات VHI-10 بعد العلاج في كلتا المجموعتين. أما النتيجة اللافتة فكانت أن متوسط الفترة حتى الحقن التالي بلغ نحو 412 يومًا في مجموعة CT، مقارنة بنحو 236 يومًا في مجموعة TH، وكان الفرق ذا دلالة إحصائية، مع حجم أثر متوسط إلى كبير.\n\nكيف نفسر ذلك؟ قد يرتبط مسار CT بتأثير أطول، لكن الدراسة لا تثبت أن المسار هو سبب الفرق. فقد اقتصرت العينة على مرضى احتاجوا إلى إعادة الحقن، وقد تؤثر عوامل مثل اختيار المسار، وحالة المريض، وتوقيت المتابعة في النتائج. كما أن التصميم retrospective ومركز الدراسة الواحد يحدان من تعميمها.\n\nعمليًا، لا تدعم هذه النتائج تغيير الممارسة أو اعتبار CT الخيار الأفضل لكل مريض. لكنها تقدم معلومة مفيدة عند مناقشة الخيارات مع المرضى، وتبرر إجراء دراسة prospective أكبر، ويفضل أن تكون متعددة المراكز، لتحديد ما إذا كان الفرق في دوام الفعالية حقيقيًا. خلاصة المقال: تحسن قصير الأمد متقارب مع الطريقتين، مع إشارة تستحق المتابعة إلى فاصل أطول بين الحقن بعد CT.",
+      "audio_script_en": "Today we review a comparison of two commonly used injection laryngoplasty approaches for unilateral vocal fold paralysis: the cricothyroid, or CT, approach and the thyrohyoid, or TH, approach. The injections used calcium hydroxylapatite. The investigators retrospectively reviewed adults who had received at least two injections, so this was not a randomized trial.\n\nThe main comparison included 54 patients with repeat injections: 31 treated through TH and 23 through CT. Outcomes included VHI-10 for voice, EAT-10 for swallowing, maximum phonation time, injected volume, and the interval between injections.\n\nShort-term outcomes were similar. The groups did not differ significantly in voice, swallowing, or phonatory measures before or after injection, and injected volume was also comparable. VHI-10 improved after treatment in both groups. The notable finding was the time to the next injection: the mean interval was approximately 412 days in the CT group compared with 236 days in the TH group. This difference was statistically significant, with a medium-to-large effect size.\n\nHow should clinicians interpret this? CT may be associated with a longer-lasting effect, but the study cannot establish that the approach itself caused the difference. The cohort was limited to patients who received repeat injections, and approach selection, patient characteristics, and follow-up timing could have influenced the findings. The retrospective, single-center design also limits generalizability.\n\nFor practice today, the results do not justify changing routine care or declaring CT the preferred approach for every patient. They do provide useful information for discussing procedural options and highlight the need for a larger prospective, ideally multicenter study to clarify whether the apparent durability difference is real. In short: both approaches showed similar short-term clinical benefits, while the longer reinjection interval after CT is a signal worth testing further.",
+      "mcq": [
+        {
+          "q_ar": "ما الطريقتان اللتان قارنت بينهما الدراسة لإجراء injection laryngoplasty؟",
+          "q_en": "Which two approaches to injection laryngoplasty did the study compare?",
+          "options_ar": [
+            "أ) cricothyroid وthyrohyoid",
+            "ب) endoscopic وtransoral",
+            "ج) transnasal وtransthyroid",
+            "د) medialization وreinnervation"
+          ],
+          "options_en": [
+            "A) Cricothyroid and thyrohyoid",
+            "B) Endoscopic and transoral",
+            "C) Transnasal and transthyroid",
+            "D) Medialization and reinnervation"
+          ],
+          "answer": 0,
+          "explanation_ar": "قارنت الدراسة مساري cricothyroid (CT) وthyrohyoid (TH) لدى مرضى UVFP.",
+          "explanation_en": "The study compared the cricothyroid (CT) and thyrohyoid (TH) approaches in patients with UVFP."
+        },
+        {
+          "q_ar": "ما النتيجة التي اختلفت إحصائيًا بين مجموعتي CT وTH؟",
+          "q_en": "Which outcome differed significantly between the CT and TH groups?",
+          "options_ar": [
+            "أ) التغير في EAT-10 بعد الحقن",
+            "ب) حجم المادة المحقونة",
+            "ج) الفاصل الزمني بين الحقنتين",
+            "د) maximum phonation time بعد الحقن"
+          ],
+          "options_en": [
+            "A) Change in EAT-10 after injection",
+            "B) Injected material volume",
+            "C) Interval between injections",
+            "D) Maximum phonation time after injection"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان متوسط الفاصل بين الحقنتين أطول مع CT (412.3 يومًا) منه مع TH (235.6 يومًا)، وبلغت p-value 0.002.",
+          "explanation_en": "The mean reinjection interval was longer with CT (412.3 days) than with TH (235.6 days), with p=0.002."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن تطبيق النتائج على الممارسة؟",
+          "q_en": "What is the most appropriate conclusion about applying these findings to practice?",
+          "options_ar": [
+            "أ) يجب استبدال TH بـ CT لجميع المرضى",
+            "ب) CT وTH متشابهان في النتائج القصيرة الأمد، مع إشارة إلى دوام أطول بعد CT تحتاج إلى تأكيد",
+            "ج) TH يحسن VHI-10 بينما CT لا يفعل",
+            "د) لا تحقق أي من الطريقتين تحسنًا سريريًا"
+          ],
+          "options_en": [
+            "A) TH should be replaced by CT for all patients",
+            "B) CT and TH have similar short-term outcomes, with a possible durability advantage for CT that needs confirmation",
+            "C) TH improves VHI-10 while CT does not",
+            "D) Neither approach provides clinical improvement"
+          ],
+          "answer": 1,
+          "explanation_ar": "تحسن VHI-10 في المجموعتين ولم تختلف المقاييس القصيرة الأمد، لكن الدراسة retrospective ولا تثبت أن CT يسبب دوامًا أطول.",
+          "explanation_en": "VHI-10 improved in both groups and short-term measures were similar, but the retrospective study cannot establish that CT causes longer durability."
+        }
+      ]
+    },
+    {
+      "pmid": "43241191",
+      "title_ar": "Within-patient blood eosinophil-symptom coupling in eosinophilic chronic rhinosinusitis.",
+      "title_en": "Within-patient blood eosinophil-symptom coupling in eosinophilic chronic rhinosinusitis.",
+      "journal": "Allergology international : official journal of the Japanese Society of Allergology",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1016/j.alit.2026.10.006",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241191/",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1323893026001383/pdf",
+      "study_design": "Retrospective longitudinal cohort n=461 adults, 5621 visits",
+      "summary_ar": "درست هذه الدراسة بأثر رجعي ما إذا كانت تغيرات absolute eosinophil count (AEC) لدى المريض نفسه تترافق مع تغير أعراض chronic rhinosinusitis (CRS)، باستخدام Sino-Nasal Outcome Test-22 (SNOT-22). شملت cohort عدد 461 بالغًا و5621 زيارة، وحللت البيانات باستخدام linear mixed models مع ضبط عوامل الالتباس. ارتبطت الزيادة داخل المريض في AEC بارتفاع SNOT-22 بمقدار 1.15 إلى 1.80 نقطة لكل تضاعف في AEC، مع دلالة في معظم مجموعات التحليل. كان الارتباط أوضح مع ارتفاع histopathologic eosinophil count (HPEC)، وظهر عند ≥70 cells/HPF أو baseline AEC ≥500/μL، لكنه كان شبه معدوم عند HPEC يساوي 10 cells/HPF. عند استخدام حد 70 cells/HPF لتعريف eosinophilic CRS (ECRS)، بدا الارتباط أقوى في eCRSsNP مقارنةً بـ eCRSwNP، ولم يظهر في non-ECRS. تشير النتائج إلى أن AEC قد يتابع تغير الأعراض لدى بعض مرضى ECRS، لكنها لا تثبت السببية ولا تجعل AEC بديلًا عن تقييم الأعراض أو الفحص السريري.",
+      "summary_en": "This retrospective study examined whether within-patient changes in absolute eosinophil count (AEC) track symptom changes in chronic rhinosinusitis (CRS), measured by the Sino-Nasal Outcome Test-22 (SNOT-22).\nIt included 461 adults and 5621 visits and used confounder-adjusted linear mixed models.\nA doubling of AEC within a patient was associated with a 1.15–1.80-point increase in SNOT-22 in most analytic datasets.\nThe association strengthened with greater histopathologic eosinophil count (HPEC), appearing at ≥70 cells/HPF or baseline AEC ≥500/μL, but was near zero at HPEC 10 cells/HPF.\nUsing ≥70 cells/HPF to define eosinophilic CRS (ECRS), coupling appeared stronger in eCRSsNP than eCRSwNP and was absent in non-ECRS.\nThe findings support AEC as a potential symptom-tracking correlate in ECRS, not as a causal measure or replacement for clinical assessment.",
+      "practice_change_ar": "لا تبرر النتائج تغيير التدبير اليوم، لكن يمكن أخذ تغير AEC في الاعتبار كقرينة مساندة عند متابعة أعراض مرضى ECRS.",
+      "practice_change_en": "These findings do not warrant a change in management today, although AEC fluctuations may be considered a supportive correlate when monitoring symptoms in ECRS.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية متعددة المراكز على تحديد ما إذا كان دمج AEC المتسلسل مع تقييم الأعراض يحسن متابعة ECRS.",
+      "future_impact_en": "Future multicenter studies could determine whether combining serial AEC measurements with symptom assessment improves ECRS monitoring.",
+      "why_important_ar": "تقدم الدراسة دليلًا طوليًا على أن تغير AEC داخل المريض قد يرتبط بعبء أعراض ECRS، لا بمجرد اختلافه بين المرضى.",
+      "why_important_en": "The study provides longitudinal evidence that within-patient AEC variation may relate to ECRS symptom burden, beyond differences between patients.",
+      "vs_previous_ar": "على خلاف الأدلة المقطعية السابقة، تفصل الدراسة الارتباط داخل المريض عن الفروق بين المرضى، وتجد أن الارتباط يتركز في ECRS ولا يظهر في non-ECRS.",
+      "vs_previous_en": "Unlike prior cross-sectional evidence, this study separates within-patient from between-patient associations and finds coupling concentrated in ECRS, not non-ECRS.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort طولية بأثر رجعي كبيرة نسبيًا، وتضيف معرفة مفيدة عن ارتباط AEC بالأعراض داخل المريض، لكن النتائج رصدية ومحدودة الأثر الفوري على الممارسة.",
+      "stars_reason_en": "A relatively large retrospective longitudinal cohort adds useful evidence about within-patient AEC-symptom association, but the observational findings have limited immediate impact on practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Worth discussing for its separation of within- and between-patient effects, the dependence of results on the ECRS definition, and attenuation in the most adjusted dataset.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم تحقق مستقبلي متعدد المراكز لتحديد مدى قابلية تعميم الارتباط، وقيمته التنبؤية، وما إذا كان يضيف فائدة إلى التقييم السريري المعتاد.",
+      "research_gap_en": "Prospective multicenter validation is needed to establish generalizability, predictive value, and whether this association adds to routine clinical assessment.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن العلاقة بين absolute eosinophil count، أو AEC، وأعراض chronic rhinosinusitis لدى المريض نفسه عبر الزمن. السؤال مهم لأن الأدلة السابقة كانت غالبًا مقطعية؛ أي إنها قارنت مرضى مختلفين، ولم توضح ما إذا كان تغير biomarker عند الشخص الواحد يترافق مع تغير أعراضه.\n\nكانت هذه دراسة cohort طولية بأثر رجعي في مركز واحد، وشملت 461 بالغًا مع 5621 زيارة. قاس الباحثون الأعراض باستخدام Sino-Nasal Outcome Test-22، واستخدموا linear mixed models للفصل بين التغير داخل المريض والاختلاف بين المرضى، مع ضبط عوامل الالتباس. كان AEC هو biomarker الوحيد الذي ارتبط باستمرار مع SNOT-22. ارتبط تضاعف AEC داخل المريض بزيادة تقارب 1.15 إلى 1.80 نقطة في SNOT-22 في معظم مجموعات التحليل، لكن هذا الارتباط ضعف في مجموعة التحليل الأكثر ضبطًا.\n\nالنتيجة الأبرز أن العلاقة اعتمدت على العبء eosinophilic. كانت قريبة من الصفر عند histopathologic eosinophil count يساوي 10 cells/HPF، لكنها ظهرت عند 70 cells/HPF أو أكثر، وكذلك عند baseline AEC لا يقل عن 500/μL. وعند تعريف eosinophilic CRS باستخدام حد 70 cells/HPF، بدا الارتباط أقوى في eCRSsNP منه في eCRSwNP، ولم يُلاحظ في non-ECRS. ومع ذلك، لم تكن كل المقارنات مستقرة في جميع مجموعات التحليل.\n\nسريريًا، لا تدعم هذه النتائج تغيير العلاج أو استخدام AEC بديلًا عن تقييم الأعراض والفحص. هي تقدم قرينة قد تساعد في تفسير المتابعة لدى بعض مرضى ECRS، ولا تثبت أن ارتفاع AEC يسبب تفاقم الأعراض. ومن نقاط القوة قياس العلاقة داخل المريض على مدى زيارات متعددة؛ أما القيود فتشمل التصميم بأثر رجعي، ومركزًا واحدًا، واحتمال بقاء عوامل التباس. الخطوة التالية هي التحقق prospective ومتعدد المراكز، ومعرفة ما إذا كانت القياسات المتسلسلة تضيف قيمة عملية للتقييم المعتاد.",
+      "audio_script_en": "Today’s article examines whether blood absolute eosinophil count, or AEC, tracks symptom changes within the same patient over time in chronic rhinosinusitis. Earlier evidence was largely cross-sectional, comparing different patients rather than testing whether an individual’s biomarker fluctuations accompany changes in their own symptoms.\n\nThis was a retrospective, single-center longitudinal cohort of 461 adults with 5621 visits. Symptoms were measured using the Sino-Nasal Outcome Test-22, and linear mixed models separated within-patient from between-patient associations while adjusting for confounders. AEC was the only biomarker consistently associated with SNOT-22. A within-patient doubling in AEC accompanied an approximately 1.15- to 1.80-point increase in SNOT-22 in most analytic datasets, although the association attenuated in the most adjusted dataset.\n\nThe key finding was that coupling depended on eosinophilic burden. It was near zero at a histopathologic eosinophil count of 10 cells per high-power field, but was observed at 70 cells per high-power field or greater, and at baseline AEC of at least 500 per microliter. When eosinophilic CRS was defined using the 70-cell threshold, coupling appeared stronger in eCRSsNP than in eCRSwNP and was not observed in non-ECRS. However, not all subgroup comparisons remained robust across every analytic dataset.\n\nFor practice, the study does not justify changing treatment or substituting AEC for symptom assessment and clinical examination. It offers a potential supportive clue when monitoring some patients with ECRS, but does not show that higher AEC causes symptom worsening. Strengths include repeated measurements and explicit separation of within- and between-patient effects. Limitations include the retrospective single-center design and the possibility of residual confounding. Prospective multicenter validation should establish whether serial AEC measurements add useful information to routine assessment.",
+      "mcq": [
+        {
+          "q_ar": "ما مقياس الأعراض المستخدم في هذه الدراسة؟",
+          "q_en": "Which symptom measure was used in this study?",
+          "options_ar": [
+            "أ) SNOT-22",
+            "ب) Lund-Mackay score",
+            "ج) NOSE score",
+            "د) VAS للألم فقط"
+          ],
+          "options_en": [
+            "A) SNOT-22",
+            "B) Lund-Mackay score",
+            "C) NOSE score",
+            "D) Pain-only VAS"
+          ],
+          "answer": 0,
+          "explanation_ar": "استخدمت الدراسة Sino-Nasal Outcome Test-22 (SNOT-22) لقياس عبء الأعراض.",
+          "explanation_en": "The study used the Sino-Nasal Outcome Test-22 (SNOT-22) to measure symptom burden."
+        },
+        {
+          "q_ar": "عند أي HPEC كان ارتباط AEC بالأعراض ذا دلالة بحسب الخلاصة؟",
+          "q_en": "At which HPEC level was AEC-symptom coupling significant according to the conclusions?",
+          "options_ar": [
+            "أ) عند 10 cells/HPF",
+            "ب) عند 70 cells/HPF أو أكثر",
+            "ج) عند أقل من 5 cells/HPF فقط",
+            "د) لم يرتبط عند أي مستوى"
+          ],
+          "options_en": [
+            "A) At 10 cells/HPF",
+            "B) At 70 cells/HPF or higher",
+            "C) Only below 5 cells/HPF",
+            "D) It was not associated at any level"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان الارتباط شبه معدوم عند 10 cells/HPF، وظهر عند الحد المحدد مسبقًا البالغ 70 cells/HPF.",
+          "explanation_en": "Coupling was near zero at 10 cells/HPF and was observed at the prespecified 70 cells/HPF threshold."
+        },
+        {
+          "q_ar": "أي عبارة تصف بدقة الأثر السريري المباشر لهذه النتائج؟",
+          "q_en": "Which statement best describes the immediate clinical implication of these findings?",
+          "options_ar": [
+            "أ) تثبت أن خفض AEC سيحسن الأعراض",
+            "ب) تبرر استبدال تقييم الأعراض بقياس AEC",
+            "ج) تدعم AEC كقرينة متابعة محتملة، لكنها لا تغير التدبير وحدها",
+            "د) تثبت أن الارتباط موجود في non-ECRS"
+          ],
+          "options_en": [
+            "A) They prove that lowering AEC will improve symptoms",
+            "B) They justify replacing symptom assessment with AEC measurement",
+            "C) They support AEC as a possible monitoring correlate, but not as a standalone management change",
+            "D) They prove the association is present in non-ECRS"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة رصدية وتُظهر ارتباطًا لا سببية؛ لذلك قد تكون AEC قرينة مساندة، لا بديلًا عن التقييم السريري.",
+          "explanation_en": "The observational study shows association rather than causation, so AEC may be supportive but cannot replace clinical assessment."
+        }
+      ]
+    },
+    {
+      "pmid": "43241162",
+      "title_ar": "Acoustic Voice Characteristics across Young and Middle-Aged Adults Using VAGMI Software.",
+      "title_en": "Acoustic Voice Characteristics across Young and Middle-Aged Adults Using VAGMI Software.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-24",
+      "doi": "10.1016/j.jvoice.2026.12.005",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241162/",
+      "pdf_url": null,
+      "study_design": "Cross-sectional normative study n=160",
+      "summary_ar": "هدفت هذه الدراسة cross-sectional إلى تحديد القيم المعيارية لعدد من acoustic voice parameters باستخدام VAGMI لدى بالغين شباب ومتوسطي العمر من Western India. شملت العينة 40 شابًا و40 شابة و40 رجلًا متوسط العمر و40 امرأة متوسطة العمر. سجّل المشاركون vowels /a/ و/i/ و/u/ في sound-treated environment، ثم قاس الباحثون F0، وintensity، وjitter، وshimmer، وHNR. ظهرت فروق ذات دلالة إحصائية بين الجنسين في F0 وHNR وvocal intensity عبر vowels الثلاثة. كما كانت بعض قيم perturbation، وهي Jitter Fo وRAP-3 وRAP-5، أعلى لدى الإناث في vowels /a/ و/i/ مقارنةً بـ/u/. تقدم الدراسة بيانات معيارية محلية واسعة نسبيًا، لكن abstract لا يحدد قيم القياسات التفصيلية أو يختبر قدرة هذه القياسات على تشخيص اضطرابات الصوت.",
+      "summary_en": "This cross-sectional study established VAGMI acoustic voice reference data for young and middle-aged adults in Western India.\nIt included 160 participants divided equally by age group and gender.\nParticipants sustained /a/, /i/, and /u/ in a sound-treated environment.\nThe analysis included F0, intensity, jitter, shimmer, and HNR.\nSignificant gender differences in F0, HNR, and vocal intensity were reported across all three vowels.\nSome perturbation measures were higher in females for /a/ and /i/ than for /u/.\nThe study offers local normative data, but the abstract does not report detailed reference values or diagnostic performance.",
+      "practice_change_ar": "لا تغيّر هذه النتائج تدبير المرضى اليوم، لكنها قد تساعد في تفسير acoustic voice analysis باستخدام VAGMI ضمن سياق سكاني محلي.",
+      "practice_change_en": "These findings do not change patient management today, but may help interpret VAGMI acoustic voice analysis in a local population context.",
+      "future_impact_ar": "قد تدعم هذه البيانات تطوير معايير مرجعية ملائمة للسكان، إذا جرى التحقق منها في عينات أوسع وربطها باضطرابات الصوت.",
+      "future_impact_en": "These data may support population-appropriate reference standards if validated in larger samples and linked to voice disorders.",
+      "why_important_ar": "توفر الدراسة بيانات معيارية محلية لـVAGMI تشمل الجنسين وفئتين عمريتين وثلاثة vowels.",
+      "why_important_en": "The study provides local VAGMI reference data across genders, two age groups, and three vowels.",
+      "vs_previous_ar": "على خلاف محدودية المعايير المنشورة لـVAGMI في السكان الهنود، تقدم الدراسة بيانات من Western India تشمل ثلاثة cardinal vowels.",
+      "vs_previous_en": "Unlike the limited published VAGMI norms for Indian populations, this study reports Western Indian data across three cardinal vowels.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cross-sectional معيارية بعينة 160، وتضيف بيانات محلية مفيدة لكنها لا تثبت فائدة تشخيصية أو تغييرًا في الممارسة؛ لذا تستحق 3 من 5 نجوم.",
+      "stars_reason_en": "This cross-sectional normative study includes 160 participants and adds useful local data, but does not establish diagnostic utility or practice change; therefore, it merits 3 of 5 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of local acoustic voice norms and the limitations of normative data without detailed values or clinical validation.",
+      "watch": true,
+      "watch_detail_ar": "يجدر متابعة VAGMI بوصفه software platform لتحليل الصوت، مع تقييم reproducibility وclinical validity في مجموعات سكانية ومرضية متنوعة.",
+      "watch_detail_en": "VAGMI is worth tracking as a voice-analysis software platform, particularly for reproducibility and clinical validity across diverse healthy and patient populations.",
+      "watch_type": "technology",
+      "research_gap_ar": "تحتاج المعايير إلى نشر القيم الرقمية التفصيلية والتحقق منها في عينات أكبر، مع اختبار قدرتها على التمييز بين الأصوات الطبيعية واضطرابات الصوت.",
+      "research_gap_en": "The reference values should be reported in detail and validated in larger samples, with testing of their ability to distinguish normal voices from voice disorders.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن acoustic voice characteristics لدى البالغين الشباب ومتوسطي العمر، باستخدام VAGMI، وهو software platform لتحليل الصوت. تأتي أهمية العمل من محدودية المعايير المنشورة لهذا النظام لدى السكان الهنود، وخصوصًا في Western India.\n\nاستخدم الباحثون تصميمًا cross-sectional، وضمّت الدراسة 160 مشاركًا: أربعين شابًا، وأربعين شابة، وأربعين رجلًا متوسط العمر، وأربعين امرأة متوسطة العمر. طُلب من المشاركين إطالة نطق vowels /a/ و/i/ و/u/ في sound-treated environment. قاس الباحثون F0، وintensity، ومؤشرات jitter وshimmer، إضافة إلى HNR، واستخدموا independent-samples t tests وtwo-way ANOVA.\n\nكانت هناك فروق ذات دلالة إحصائية بين الجنسين في F0 وHNR وvocal intensity عبر vowels الثلاثة. كذلك ظهرت قيم أعلى لبعض مؤشرات perturbation، وهي Jitter Fo وRAP-3 وRAP-5، لدى الإناث في /a/ و/i/ مقارنةً بـ/u/. الخلاصة أن الدراسة تقدم normative data محلية تشمل ثلاثة cardinal vowels، وقد تساعد في وضع سياق لتفسير قياسات VAGMI.\n\nلكن هذه النتائج لا تغيّر تدبير المرضى اليوم. فالدراسة وصفية، والملخص لا يقدم القيم الرقمية التفصيلية، ولا يختبر قدرة المؤشرات على التفريق بين الصوت الطبيعي واضطرابات الصوت. لذلك مستوى الثقة متوسط، والتقييم ثلاث نجوم من خمس: معرفة مفيدة، لا دليل على أثر مباشر في الممارسة. من المفيد مناقشة الدراسة في journal club عند تناول بناء المعايير الصوتية المحلية، وحدود تعميمها.\n\nما يستحق المتابعة هو VAGMI كـtechnology لتحليل الصوت، مع الحاجة إلى دراسات تحقق من reproducibility وclinical validity عبر مجموعات سكانية مختلفة، وإلى مقارنة النتائج بمرضى لديهم اضطرابات صوت مشخصة. الفجوة البحثية الأساسية هي نشر القيم المرجعية كاملة واختبار فائدتها التشخيصية. باختصار، توفر الدراسة أساسًا محليًا أوليًا، لكنها لا تثبت بعد أن استخدام هذه المعايير يحسن التشخيص أو يغيّر القرار السريري.",
+      "audio_script_en": "Today we review a study of acoustic voice characteristics in young and middle-aged adults using VAGMI, a software platform for voice analysis. The motivation is that published VAGMI norms for Indian populations are limited, including data relevant to Western India.\n\nThis was a cross-sectional study of 160 participants: 40 young men, 40 young women, 40 middle-aged men, and 40 middle-aged women. Participants sustained the vowels /a/, /i/, and /u/ in a sound-treated environment. The investigators measured F0, intensity, jitter, shimmer, and HNR, and used independent-samples t tests and two-way ANOVA.\n\nSignificant gender differences were reported in F0, HNR, and vocal intensity for all three vowels. Some perturbation measures—Jitter Fo, RAP-3, and RAP-5—were higher in females for /a/ and /i/ than for /u/. The study therefore contributes local normative acoustic data across three cardinal vowels, which may help clinicians contextualize VAGMI measurements.\n\nHowever, the results do not change patient management today. This is a descriptive study, and the abstract does not provide detailed numerical reference values or test whether the measures distinguish healthy voices from voice disorders. Confidence is therefore moderate, with a rating of three out of five stars: useful information, but no demonstrated direct practice impact. The article is suitable for journal club discussion about locally derived voice norms and the limits of generalizing them.\n\nVAGMI is worth tracking as a voice-analysis technology, especially with respect to reproducibility and clinical validity across different populations. Future work should report complete reference values, include larger and more diverse samples, and test diagnostic performance in patients with established voice disorders. In short, this study provides an initial local reference foundation, but it does not yet show that these norms improve diagnosis or alter clinical decisions.",
+      "mcq": [
+        {
+          "q_ar": "ما تصميم الدراسة وحجم عينتها؟",
+          "q_en": "What were the study design and sample size?",
+          "options_ar": [
+            "أ) دراسة RCT شملت 160 مشاركًا",
+            "ب) دراسة cross-sectional شملت 160 مشاركًا",
+            "ج) دراسة cohort prospective شملت 40 مشاركًا",
+            "د) دراسة case series شملت 16 مشاركًا"
+          ],
+          "options_en": [
+            "A) An RCT with 160 participants",
+            "B) A cross-sectional study with 160 participants",
+            "C) A prospective cohort with 40 participants",
+            "D) A case series with 16 participants"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة cross-sectional، وضمت أربع مجموعات متساوية مجموعها 160 مشاركًا.",
+          "explanation_en": "The study was cross-sectional and included four equal groups, for a total of 160 participants."
+        },
+        {
+          "q_ar": "أي مجموعة من النتائج أظهرت فروقًا ذات دلالة إحصائية بين الجنسين عبر vowels الثلاثة؟",
+          "q_en": "Which set of findings showed significant gender differences across all three vowels?",
+          "options_ar": [
+            "أ) F0 وHNR وvocal intensity",
+            "ب) shimmer وAPQ-5 وAPQ-11",
+            "ج) Jitter To وRAP-3 وRAP-5",
+            "د) العمر ومدة التسجيل وF0 Range"
+          ],
+          "options_en": [
+            "A) F0, HNR, and vocal intensity",
+            "B) Shimmer, APQ-5, and APQ-11",
+            "C) Jitter To, RAP-3, and RAP-5",
+            "D) Age, recording duration, and F0 Range"
+          ],
+          "answer": 0,
+          "explanation_ar": "ذكر الملخص فروقًا بين الجنسين في F0 وHNR وvocal intensity لجميع vowels الثلاثة.",
+          "explanation_en": "The abstract reported gender differences in F0, HNR, and vocal intensity for all three vowels."
+        },
+        {
+          "q_ar": "ما القيد الأهم عند تفسير الأثر السريري لهذه النتائج؟",
+          "q_en": "What is the key limitation when interpreting the clinical impact of these findings?",
+          "options_ar": [
+            "أ) الدراسة لم تتضمن أي مشاركين بالغين",
+            "ب) القياسات اقتصرت على vowel واحد",
+            "ج) النتائج لا تقدم في الملخص قيمًا تفصيلية أو اختبارًا للأداء التشخيصي",
+            "د) الدراسة أجريت على حيوانات"
+          ],
+          "options_en": [
+            "A) The study included no adult participants",
+            "B) Measurements were limited to one vowel",
+            "C) The abstract gives no detailed values or diagnostic-performance testing",
+            "D) The study was conducted in animals"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة تقدم normative data وصفية، لكن الملخص لا يعرض القيم المرجعية كاملة أو يختبر تمييز اضطرابات الصوت.",
+          "explanation_en": "The study provides descriptive normative data, but the abstract does not report complete reference values or test discrimination of voice disorders."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026122601",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتقديم حلول جراحية متكاملة في الأنف والأذن والحنجرة",
+      "title_en": "Medtronic and KARL STORZ Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-26",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورز عن تعاون يركز على حلول متكاملة لجراحات الأنف والأذن والحنجرة. ويشير العنوان إلى شراكة، وليس إلى استحواذ أو دعوى قضائية أو قرار تنظيمي. ولا يوضح الخبر الموجز المنتجات المعنية أو موعد طرحها أو الشروط التجارية.",
+      "summary_en": "Medtronic and KARL STORZ announced a collaboration focused on integrated solutions for ENT surgery. The headline indicates a partnership, not an acquisition, lawsuit, or regulatory decision. The brief item does not specify the products involved, launch timing, or commercial terms.",
+      "practice_change_ar": "قد تتاح للجراحين مستقبلاً تقنيات جراحية أكثر تكاملاً، لكن الإعلان وحده لا يؤكد حدوث تغيير فوري في المعدات المتاحة أو سير العمل.",
+      "practice_change_en": "Surgeons may eventually have access to more coordinated surgical technologies, but the announcement alone does not establish an immediate change in available equipment or workflow.",
+      "future_impact_ar": "قد يؤثر هذا التعاون في حلول غرف العمليات المتكاملة للأنف والأذن والحنجرة مستقبلاً، وستعتمد أهميته العملية على المنتجات والأدلة التي ستصدر لاحقاً.",
+      "future_impact_en": "The collaboration could shape future integrated ENT operating-room offerings; its practical significance will depend on the products and evidence that follow.",
+      "why_important_ar": "قد يسهم تنسيق الجهود بين شركتين راسختين في تسهيل دمج تقنيات جراحة الأنف والأذن والحنجرة، لكن الفوائد السريرية لم تُفصّل.",
+      "why_important_en": "Closer coordination between established device companies could simplify how ENT surgical technologies are combined, although clinical benefits have not been detailed.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون صناعي قد يهم الجراحين مستقبلاً، لكن تفاصيل المنتجات والأثر السريري غير متاحة في الخبر الموجز.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزاً عن خبر صناعي يهم اختصاصيي الأنف والأذن والحنجرة. أعلنت ميدترونيك وكارل ستورز عن تعاون يهدف إلى تطوير حلول جراحية متكاملة لهذا التخصص. الإعلان يشير إلى شراكة بين الشركتين، وليس إلى استحواذ أو قرار تنظيمي. لكن الخبر المتاح لا يحدد المنتجات التي ستشملها الشراكة، ولا موعد توفرها، ولا ما إذا كانت ستتطلب تغييراً في تجهيزات غرف العمليات الحالية. بالنسبة للجراحين، قد يعني التعاون مستقبلاً أدوات وتقنيات تعمل بصورة أكثر تنسيقاً، لكن لا توجد حتى الآن تفاصيل كافية للحكم على الفائدة السريرية أو أثرها في سير العمل. لذلك، تظل أهمية الخبر مبدئية، ويستحسن انتظار معلومات عن المنتجات، والتوافق مع الأنظمة المستخدمة، وأي بيانات عن الأداء أو النتائج السريرية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026122602",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robotic Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-26",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية لاستخدامها في جراحات الأنف والأذن والحنجرة، وفقاً لموقع MassDevice. وتشير العلامة إلى مطابقة المنتج للمتطلبات الأوروبية المعمول بها، وتتيح تسويقه في الأسواق الأوروبية ذات الصلة. ولم يحدد الخبر الإجراءات المستهدفة بالمنصة أو موعد طرحها أو الأدلة السريرية المتاحة عنها.",
+      "summary_en": "Medtronic has earned a CE mark for its Stealth AXiS robotic platform for use in ENT surgery, according to MassDevice. The CE mark indicates conformity with applicable European requirements and allows the product to be marketed in the relevant European markets. The report provided does not specify the platform’s intended procedures, launch timing, or clinical evidence.",
+      "practice_change_ar": "قد يرغب جراحو الأنف والأذن والحنجرة في أوروبا بمتابعة توافر المنصة وخطط التدريب، لكن الإعلان وحده لا يثبت ضرورة تغيير الممارسة السريرية الحالية.",
+      "practice_change_en": "ENT surgeons in Europe may want to follow availability and training plans, but the announcement alone does not establish a change to current clinical practice.",
+      "future_impact_ar": "قد تسهم علامة CE في توسيع استخدام التقنية الروبوتية في تخصص الأنف والأذن والحنجرة، على أن يعتمد انتشارها على النتائج السريرية وملاءمتها لسير العمل والتكلفة.",
+      "future_impact_en": "The CE mark could expand the use of robotic technology in ENT, with adoption likely to depend on clinical results, workflow fit, and cost.",
+      "why_important_ar": "يمثل الحصول على الموافقة التنظيمية الأوروبية خطوة مهمة نحو إتاحة المنصة سريرياً، لكن قيمتها العملية ستعتمد على دواعي استخدامها والأدلة وخطط التطبيق.",
+      "why_important_en": "European regulatory clearance is an important step toward clinical access, although the platform’s practical value will depend on its indications, evidence, and implementation.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "تطور تنظيمي مهم يتيح التمهيد لتسويق المنصة في أوروبا، لكن تفاصيل الاستخدام والأدلة السريرية غير متاحة في الخبر.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في تطور يهم قطاع تقنيات الأنف والأذن والحنجرة، حصلت شركة ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة لجراحات هذا التخصص، بحسب موقع MassDevice. وتعني علامة CE أن المنتج استوفى المتطلبات الأوروبية ذات الصلة، وتفتح الطريق أمام تسويقه في الأسواق الأوروبية المعنية.\n\nلكن الخبر لا يذكر الإجراءات الجراحية التي تستهدفها المنصة، أو موعد إتاحتها، كما لا يعرض تفاصيل عن نتائج الدراسات السريرية أو التدريب المطلوب. لذلك، لا يعني الحصول على العلامة بحد ذاته أن الجراحين بحاجة إلى تغيير ممارساتهم الحالية.\n\nبالنسبة إلى أطباء الأنف والأذن والحنجرة، تتمثل الخطوة التالية في متابعة المعلومات المتعلقة بالتوافر، ودواعي الاستخدام، والأدلة على السلامة والفعالية، إضافة إلى أثر التقنية على سير العمل والتكلفة. وقد تساهم المنصة في توسيع حضور الروبوتات في جراحات التخصص، لكن قيمتها الفعلية ستتضح مع الاستخدام السريري وتراكم البيانات.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026122603",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share, and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-26",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت شركة Fortune Business Insights تقريرًا بعنوان «حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034». ولا يتضمن الخبر المتاح تقديرات لحجم السوق أو معدلات نموه، كما لا يوضح أنواع الأجهزة أو المناطق التي تناولها التقرير. لذا يشير الخبر إلى صدور تقرير أبحاث سوق، وليس إلى استحواذ أو قرار تنظيمي أو إعلان محدد من شركة.",
+      "summary_en": "Fortune Business Insights has published a report titled “ENT Devices Market Size, Share & Growth Report, 2034.” The available news item provides the report title but does not include market estimates, growth rates, or details about the devices or regions analyzed. It therefore signals a market-research publication rather than a specific acquisition, regulatory decision, or company announcement.",
+      "practice_change_ar": "لا يقدم عنوان التقرير وحده أدلة تستدعي تغيير اختيار الأجهزة أو سير العمل السريري أو قرارات الشراء في عيادة الأنف والأذن والحنجرة.",
+      "practice_change_en": "The report title alone does not provide evidence that should change device selection, clinical workflows, or purchasing decisions in an ENT practice.",
+      "future_impact_ar": "إذا أُتيحت توقعات التقرير لاحقًا، فقد تساعد الأطباء والأنظمة الصحية على تقييم فئات الأجهزة الناشئة واتجاهات السوق حتى عام 2034.",
+      "future_impact_en": "If the report’s projections are later made available, they may help clinicians and health systems assess emerging device categories and market trends through 2034.",
+      "why_important_ar": "قد توفر توقعات السوق سياقًا بشأن توافر الأجهزة والاستثمار فيها مستقبلًا، لكن الخبر المتاح لا يتضمن نتائج التقرير.",
+      "why_important_en": "Market forecasts may offer context for future device availability and investment, but the underlying findings are not included in the available item.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية السريرية محدودة؛ فالخبر لا يعرض بيانات أو نتائج قد تؤثر في ممارسة اختصاصيي الأنف والأذن والحنجرة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزًا عن خبر في قطاع الأنف والأذن والحنجرة. نشرت شركة Fortune Business Insights تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034. لكن الخبر المتاح يذكر عنوان التقرير فقط، ولا يتضمن أرقامًا عن حجم السوق أو توقعات النمو، ولا يحدد فئات الأجهزة أو المناطق التي شملها التحليل. لذلك لا يمكن استخلاص أثر مباشر على اختيار الأجهزة أو الممارسة السريرية في الوقت الحالي. قد تكون تقارير السوق مفيدة لمتابعة اتجاهات الاستثمار والتوافر المستقبلي للأجهزة، لكن تقييم هذا التقرير يتطلب الاطلاع على نتائجه ومنهجيته. الخلاصة للأطباء: لا توجد في الخبر معلومات كافية لتغيير القرارات السريرية أو الشرائية.",
+      "mcq": []
+    }
+  ]
+}
