@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:36:03Z",
+  "articles": [
+    {
+      "pmid": "43251583",
+      "title_ar": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
+      "title_en": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "pub_date": "2026-Dec-28",
+      "doi": "10.1177/26893614261520025",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43251583/",
+      "pdf_url": null,
+      "study_design": "Retrospective evaluation of 50 rhinoplasty consultations with repeated assessment by 7 multimodal LLMs and expert consensus from 5 surgeons",
+      "summary_ar": "قيّمت هذه الدراسة بأثر رجعي 50 استشارة rhinoplasty، وقارنت قرارات 7 multimodal LLMs بتوافق 5 جراحين مدرّبين في facial plastic surgery. صنّف الخبراء 33 مريضًا كمرشحين للجراحة و17 كغير مرشحين. حققت جميع النماذج sensitivity بنسبة 100%، لكن specificity بقيت منخفضة، بين 0.11 و0.35، ما يشير إلى الإفراط في التوصية بالجراحة. تراوحت macro-averaged F1 scores لاختيار التقنية بين 0.41 و0.46، مع أداء أفضل للتقنيات الشائعة وأضعف للتقنيات المتخصصة أو الأقل شيوعًا. أضافت clinical photographs تحسنًا محدودًا في concordance، وظهر تحسن صغير لدى نموذجين فقط من أصل سبعة. خلص الباحثون إلى أن هذه الأدوات لا تصلح لاتخاذ قرارات التخطيط الجراحي بشكل مستقل، وينبغي استخدامها كوسائل مساعدة تحت إشراف الجراح.",
+      "summary_en": "This retrospective study compared seven multimodal LLMs with consensus from five fellowship-trained facial plastic surgeons across 50 rhinoplasty consultations.\nExperts classified 33 patients as surgical candidates and 17 as non-candidates.\nAll models had 100% sensitivity for candidacy, but specificity was low, ranging from 0.11 to 0.35, indicating systematic over-recommendation.\nTechnique-selection macro-averaged F1 scores were modest, ranging from 0.41 to 0.46.\nModels performed better on common techniques than on specialized or less prevalent maneuvers.\nClinical photographs added little concordance, with small gains in only two of the seven models.\nThe authors recommend that LLMs remain surgeon-supervised adjuncts, not independent rhinoplasty planning tools.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة الجراحية بحد ذاتها، لكنها تدعم عدم الاعتماد على LLMs لاتخاذ قرار أهلية rhinoplasty أو اختيار التقنية دون إشراف الجراح.",
+      "practice_change_en": "These findings do not change surgical practice directly, but support avoiding unsupervised LLM use for rhinoplasty candidacy decisions or technique selection.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية أكبر ومتعددة المراكز على تحديد ما إذا كانت LLMs قادرة على دعم التخطيط بأمان بعد تحسين specificity والتحقق السريري.",
+      "future_impact_en": "Larger, multicenter studies may determine whether LLMs can safely support planning after improvements in specificity and clinical validation.",
+      "why_important_ar": "توضح الدراسة خطرًا عمليًا مهمًا، إذ قد تشجع LLMs المرضى على إجراء rhinoplasty رغم ضعف قدرتها على تمييز غير المرشحين.",
+      "why_important_en": "The study highlights a practical risk: LLMs may encourage rhinoplasty in patients who are not appropriate candidates because they poorly identify non-candidates.",
+      "vs_previous_ar": "بدلًا من تقييم معلومات المرضى العامة عن AI، تختبر هذه الدراسة مباشرة توافق multimodal LLMs مع قرارات الجراحين في أهلية rhinoplasty واختيار التقنية.",
+      "vs_previous_en": "Rather than assessing general patient-facing AI information, this study directly tests multimodal LLM concordance with surgeons on rhinoplasty candidacy and technique selection.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة تقييمية استعادية صغيرة نسبيًا شملت 50 استشارة، وتقدم بيانات جديدة عن أداء LLMs لكنها لا تثبت فائدة سريرية أو تغيّر الممارسة؛ لذا تستحق اهتمامًا متوسطًا.",
+      "stars_reason_en": "This relatively small retrospective evaluation of 50 consultations offers novel data on LLM performance but does not establish clinical benefit or change practice, meriting a moderate score.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "موضوع مناسب للنقاش حول إدخال AI في facial plastic surgery، مع نتائج قابلة للنقد تتعلق بضعف specificity، وتعميم نتائج عينة صغيرة، واستخدام توافق الخبراء معيارًا مرجعيًا.",
+      "jc_reason_en": "This is a useful journal-club topic on AI in facial plastic surgery, with discussion points including low specificity, generalizability from a small sample, and expert consensus as the reference standard.",
+      "watch": true,
+      "watch_detail_ar": "تابع تطور multimodal LLMs في التخطيط الجراحي، مع التركيز على تحسين تمييز المرضى غير المرشحين والتحقق من الأداء في مجموعات سريرية أوسع.",
+      "watch_detail_en": "Track multimodal LLM development for surgical planning, particularly improvements in identifying non-candidates and validation across broader clinical cohorts.",
+      "watch_type": "technology",
+      "research_gap_ar": "يلزم إجراء دراسات prospective متعددة المراكز تقيس أداء LLMs على مرضى متنوعين وتقيّم أثر استخدامها على قرارات الجراحين ونتائج المرضى.",
+      "research_gap_en": "Prospective multicenter studies are needed to assess LLM performance in diverse patients and measure effects on surgeon decisions and patient outcomes.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "في هذه الدراسة المنشورة في Facial Plastic Surgery & Aesthetic Medicine، اختبر الباحثون سبعة multimodal large language models في تخطيط rhinoplasty، وقارنوا نتائجها بتوافق خمسة جراحين مدرّبين في facial plastic surgery. شملت الدراسة بأثر رجعي خمسين استشارة، وجرى سؤال النماذج عشر مرات لكل حالة، مع الصور السريرية ومن دونها.\n\nصنّف الخبراء 33 مريضًا كمرشحين للجراحة و17 كغير مرشحين. كانت الحساسية لدى النماذج كلها 100 بالمئة، لكنها لم تتمكن جيدًا من استبعاد غير المرشحين؛ إذ تراوحت specificity بين 0.11 و0.35. وهذا هو الخطر الأبرز: ميل منهجي إلى التوصية بالجراحة. أما اختيار التقنية، فكان توافقه متوسطًا ومحدودًا، مع macro-averaged F1 scores بين 0.41 و0.46. كان الأداء أفضل مع التقنيات الشائعة وأضعف مع المناورات المتخصصة أو الأقل شيوعًا. كما أن إضافة الصور حسّنت concordance بشكل طفيف في نموذجين فقط من أصل سبعة.\n\nالدراسة صغيرة واستعادية، لذلك لا تثبت أن هذه النماذج تحسن النتائج أو القرارات السريرية. لكنها تقدم تنبيهًا مفيدًا في وقت يتزايد فيه استخدام المرضى لأدوات AI. الرسالة العملية هي عدم استخدام LLMs بشكل مستقل لتحديد أهلية المريض أو اختيار تقنية rhinoplasty؛ يمكن النظر إليها كأدوات مساعدة فقط، مع بقاء القرار النهائي للجراح. وتحتاج الأبحاث التالية إلى دراسات prospective متعددة المراكز، تشمل مجموعات أوسع وتختبر أثر استخدام AI على قرارات الجراحين ونتائج المرضى.",
+      "audio_script_en": "This study in Facial Plastic Surgery & Aesthetic Medicine evaluated seven multimodal large language models for rhinoplasty planning and compared their recommendations with consensus from five fellowship-trained facial plastic surgeons. The retrospective analysis included 50 consultations. Each model was queried ten times per case, both with and without clinical photographs.\n\nThe surgeons classified 33 patients as candidates and 17 as non-candidates. Every model achieved 100% sensitivity, but specificity was poor, ranging from 0.11 to 0.35. In practical terms, the models were prone to recommending surgery and did not reliably identify patients considered unsuitable by the surgeons. Technique selection was also only modestly concordant, with macro-averaged F1 scores between 0.41 and 0.46. Performance was better for common techniques and worse for specialized or less frequently selected maneuvers. Photographs provided little additional value, with small gains in only two of the seven models.\n\nThis is a relatively small retrospective evaluation, and it does not show that AI improves surgical decisions or patient outcomes. Still, it offers an important caution as patients increasingly use AI tools for medical information. The immediate clinical message is not to rely on LLMs independently to determine rhinoplasty candidacy or select a surgical technique. They should remain supervised adjuncts, with the surgeon responsible for assessment and planning. Future prospective, multicenter research should test these systems in more diverse patient populations and evaluate their effect on decisions and outcomes.",
+      "mcq": [
+        {
+          "q_ar": "ما أبرز مشكلة واجهتها النماذج في تقييم أهلية rhinoplasty؟",
+          "q_en": "What was the main limitation of the models in assessing rhinoplasty candidacy?",
+          "options_ar": [
+            "أ) انخفاض sensitivity",
+            "ب) انخفاض specificity والإفراط في التوصية بالجراحة",
+            "ج) عدم قدرتها على تحليل الصور مطلقًا",
+            "د) تفوقها على توافق الجراحين في جميع القرارات"
+          ],
+          "options_en": [
+            "A) Low sensitivity",
+            "B) Low specificity and over-recommendation of surgery",
+            "C) Inability to analyze any photographs",
+            "D) Outperforming surgeon consensus on every decision"
+          ],
+          "answer": 1,
+          "explanation_ar": "حققت النماذج sensitivity بنسبة 100%، لكن specificity كانت منخفضة بين 0.11 و0.35، ما يعني أنها كثيرًا ما أوصت بالجراحة لغير المرشحين.",
+          "explanation_en": "The models achieved 100% sensitivity, but specificity was only 0.11–0.35, indicating frequent surgical recommendations for non-candidates."
+        },
+        {
+          "q_ar": "ما مدى توافق النماذج مع الخبراء في اختيار تقنية rhinoplasty؟",
+          "q_en": "How well did the models agree with experts on rhinoplasty technique selection?",
+          "options_ar": [
+            "أ) توافق مرتفع، مع macro-averaged F1 score فوق 0.9",
+            "ب) توافق متوسط ومحدود، مع macro-averaged F1 scores بين 0.41 و0.46",
+            "ج) لم تُقيّم الدراسة اختيار التقنية",
+            "د) كان التوافق معدومًا في جميع الحالات"
+          ],
+          "options_en": [
+            "A) High agreement, with macro-averaged F1 scores above 0.9",
+            "B) Modest agreement, with macro-averaged F1 scores of 0.41–0.46",
+            "C) Technique selection was not assessed",
+            "D) There was no agreement in any cases"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت درجات macro-averaged F1 متقاربة ومتواضعة بين 0.41 و0.46، مع أداء أفضل للتقنيات الشائعة.",
+          "explanation_en": "Macro-averaged F1 scores were similar and modest, ranging from 0.41 to 0.46, with better performance for common techniques."
+        },
+        {
+          "q_ar": "ما الاستنتاج العملي الأنسب من هذه الدراسة؟",
+          "q_en": "What is the most appropriate practical conclusion from this study?",
+          "options_ar": [
+            "أ) يمكن للنماذج أن تحل محل تقييم الجراح",
+            "ب) ينبغي استخدام الصور وحدها لتحديد التقنية",
+            "ج) تبقى LLMs أدوات مساعدة تحت إشراف الجراح وليست أدوات تخطيط مستقلة",
+            "د) يجب منع المرضى من استخدام أي أداة AI"
+          ],
+          "options_en": [
+            "A) Models can replace surgeon assessment",
+            "B) Photographs alone should determine the technique",
+            "C) LLMs should remain surgeon-supervised adjuncts, not independent planning tools",
+            "D) Patients should be prohibited from using any AI tool"
+          ],
+          "answer": 2,
+          "explanation_ar": "خلصت الدراسة إلى أن التوافق جزئي وأن النماذج تميل إلى الإفراط في التوصية بالجراحة؛ لذلك ينبغي ألا تعمل بشكل مستقل عن إشراف الجراح.",
+          "explanation_en": "The study found only partial concordance and systematic over-recommendation, so models should not be used independently of surgeon supervision."
+        }
+      ]
+    },
+    {
+      "pmid": "43251386",
+      "title_ar": "Examining The Relationships Among Voice And Intelligibility Measures In Children With Dysphonia.",
+      "title_en": "Examining The Relationships Among Voice And Intelligibility Measures In Children With Dysphonia.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-28",
+      "doi": "10.1016/j.jvoice.2026.11.029",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43251386/",
+      "pdf_url": null,
+      "study_design": "Two-experiment perceptual and acoustic study; n=14 in Experiment 1 and n=25 in Experiment 2",
+      "summary_ar": "بحثت الدراسة العلاقة بين dysphonia وintelligibility لدى أطفال لديهم vocal fold nodules (VFN)، بما في ذلك عند وجود background noise. في Experiment 1، قيّم مستمعون بالغون تسجيلات 14 طفلًا في quiet وظروف ضوضاء مختلفة، وكانت intelligibility أقل مع الضوضاء مقارنةً بالهدوء. ارتبطت تقييمات dysphonia وintelligibility في baseline SNR وSNR+0، واختار الباحثون SNR+0 للتقييم الإضافي. في Experiment 2، جرى تقييم تسجيلات 25 طفلًا وتحليل fundamental frequency وCPP وslope of the second formant وalpha ratio. كان CPP هو المقياس الصوتي الوحيد المرتبط بكل من dysphonia وintelligibility في SNR+0. تشير النتائج إلى وجود ارتباط إدراكي بين جودة الصوت ومدى فهم الكلام، لكن المقاييس الصوتية المدروسة لم تفسر هذا الارتباط بصورة كافية.",
+      "summary_en": "This two-experiment study examined dysphonia and intelligibility in children with vocal fold nodules (VFN), including speech presented in background noise.\nIn Experiment 1, adult listeners rated recordings from 14 children in quiet and two noise conditions; intelligibility was lower with background noise.\nDysphonia and intelligibility ratings were correlated at baseline SNR and SNR+0, leading the authors to use SNR+0 in Experiment 2.\nExperiment 2 assessed recordings from 25 children and analyzed fundamental frequency, CPP, second-formant slope, and alpha ratio.\nOnly CPP was correlated with both dysphonia and intelligibility in SNR+0.\nThe findings support a perceptual relationship between voice quality and how well children are understood, but the tested acoustic measures did not fully explain it.",
+      "practice_change_ar": "لا تغيّر هذه النتائج التدبير السريري اليوم، لكنها تدعم الانتباه إلى أثر الضوضاء على وضوح كلام الأطفال المصابين بـVFN.",
+      "practice_change_en": "These findings do not change clinical management today, but they support considering the effect of noise on speech intelligibility in children with VFN.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية تستخدم مقاييس إدراكية وبيئات استماع واقعية على تطوير تقييم أدق للأثر الوظيفي لـdysphonia لدى الأطفال.",
+      "future_impact_en": "Future studies using perceptual measures and realistic listening environments may improve assessment of the functional impact of dysphonia in children.",
+      "why_important_ar": "توضح الدراسة أن فهم الكلام لدى الأطفال المصابين بـVFN قد يتأثر بالضوضاء، وأن التقييم في الهدوء وحده قد لا يعكس تحديات التواصل اليومية.",
+      "why_important_en": "The study highlights that background noise may impair intelligibility in children with VFN, so quiet-only assessment may not reflect everyday communication challenges.",
+      "vs_previous_ar": "تضيف الدراسة اختبارًا مباشرًا للعلاقة بين dysphonia وintelligibility في ظروف ضوضاء، مع فحص مجموعة من المقاييس الصوتية.",
+      "vs_previous_en": "The study directly examines the relationship between dysphonia and intelligibility in noise and tests several acoustic measures.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة إدراكية وصوتية من تجربتين، بعينات صغيرة إلى متوسطة؛ تقدم معرفة مفيدة عن أثر الضوضاء وارتباط جودة الصوت بوضوح الكلام، لكنها لا تغيّر الممارسة الحالية.",
+      "stars_reason_en": "This two-experiment perceptual and acoustic study has small-to-moderate samples. It offers useful insight into noise and the relationship between voice quality and intelligibility, but does not change current practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة للنقاش لأنها تقارن ظروف استماع مختلفة وتختبر ما إذا كانت المقاييس الصوتية تفسر أثر dysphonia على intelligibility.",
+      "jc_reason_en": "Suitable for discussion because it compares listening conditions and tests whether acoustic measures explain the effect of dysphonia on intelligibility.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "تلزم دراسات أكبر تشمل مجموعات مقارنة ومقاييس وظيفية واقعية لتحديد كيف تؤثر dysphonia والضوضاء في التواصل اليومي للأطفال.",
+      "research_gap_en": "Larger studies with comparison groups and ecologically valid functional measures are needed to determine how dysphonia and noise affect children's everyday communication.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن العلاقة بين الصوت ومدى وضوح الكلام لدى الأطفال المصابين بـvocal fold nodules، أو VFN. ركز الباحثون على سؤال عملي: هل يصبح فهم الطفل أصعب عندما يتحدث في بيئة فيها ضوضاء، مثل الصف؟\n\nأُجريت الدراسة في تجربتين. في التجربة الأولى، استمع بالغون إلى تسجيلات 14 طفلًا، وقيّموا dysphonia وintelligibility في الهدوء، ومع ضوضاء بمستوى مساوٍ للصوت، ومع ضوضاء أعلى بخمسة ديسيبل. كانت intelligibility أقل في ظروف الضوضاء مقارنةً بالهدوء. كما ارتبطت تقييمات dysphonia وintelligibility في الهدوء وعند SNR+0. لذلك اختار الباحثون SNR+0 لمزيد من الفحص.\n\nفي التجربة الثانية، شملت التسجيلات 25 طفلًا. فحص الباحثون fundamental frequency وCPP وslope of the second formant وalpha ratio. كان CPP وحده مرتبطًا بتقييمات dysphonia وintelligibility في SNR+0. وبشكل عام، لم تفسر القياسات الصوتية العلاقة بصورة كافية، وقد تكون التقييمات الإدراكية الشاملة أكثر فائدة لفهمها.\n\nما أهمية ذلك سريريًا؟ لا تقدم الدراسة علاجًا جديدًا ولا تغيّر التدبير اليوم، لكنها تذكّرنا بأن تقييم الطفل في غرفة هادئة قد لا يعكس صعوبة التواصل في الصف أو في الأماكن الصاخبة. كما تدعم أخذ الأثر الوظيفي للصوت في الاعتبار عند تقييم الأطفال المصابين بـVFN.\n\nمن نقاط القوة مقارنة الاستماع في ظروف مختلفة وفحص عدة مقاييس صوتية. أما القيود فتشمل حجم العينات المحدود، وعدم وجود مجموعة مقارنة مذكورة في الملخص، وعدم توضيح مقياس صوتي يفسر الارتباط بالكامل. الحاجة البحثية التالية هي دراسات أكبر، مع مجموعات مقارنة وتقييمات تحاكي التواصل اليومي.\n\nالخلاصة: ترتبط dysphonia بمدى وضوح كلام الأطفال المصابين بـVFN، وقد يظهر هذا الارتباط بوضوح في وجود background noise. هذه معرفة مفيدة لأخصائيي laryngology وطب الأطفال، لكنها لا تكفي وحدها لتغيير الممارسة.",
+      "audio_script_en": "Today we are reviewing a study of voice and speech intelligibility in children with vocal fold nodules, or VFN. The practical question is whether children are harder to understand when they speak in noisy settings, such as a classroom.\n\nThe study had two experiments. In Experiment 1, adult listeners rated dysphonia and intelligibility in recordings from 14 children. They heard the speech in quiet, with noise at the same intensity as the speech, and with noise five decibels louder. Intelligibility ratings were lower in both noise conditions than in quiet. Dysphonia and intelligibility ratings were correlated in quiet and at SNR+0. The investigators therefore selected SNR+0 for further study.\n\nExperiment 2 examined recordings from 25 children. The acoustic measures included fundamental frequency, CPP, second-formant slope, and alpha ratio. Only CPP was associated with both dysphonia and intelligibility ratings at SNR+0. Overall, the acoustic measures did not adequately explain the relationship, and broader perceptual assessment may better capture it.\n\nWhy does this matter clinically? The findings do not introduce a new treatment or change management today. However, they are a reminder that assessment in a quiet room may not represent communication challenges in a classroom or other noisy environment. Clinicians evaluating children with VFN may want to consider the functional impact of their voice and the environments in which they need to be understood.\n\nThe study’s strengths include comparing listening conditions and examining several acoustic measures. Limitations include the relatively small samples, the lack of a comparison group described in the abstract, and the fact that no acoustic measure fully accounted for the perceptual relationship. Larger studies with comparison groups and realistic measures of everyday communication would help clarify these findings.\n\nThe takeaway: dysphonia and intelligibility are related in children with VFN, and background noise can make speech harder to understand. This is useful knowledge for laryngology and pediatric practice, but it is not yet practice-changing.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة الرئيسية لتجربة 1 بشأن intelligibility؟",
+          "q_en": "What was the main Experiment 1 finding regarding intelligibility?",
+          "options_ar": [
+            "أ) تحسنت intelligibility مع الضوضاء",
+            "ب) انخفضت intelligibility في ظروف الضوضاء مقارنةً بالهدوء",
+            "ج) لم تتغير intelligibility بين الظروف",
+            "د) انخفضت intelligibility في الهدوء فقط"
+          ],
+          "options_en": [
+            "A) Intelligibility improved with noise",
+            "B) Intelligibility was lower in noise than in quiet",
+            "C) Intelligibility did not vary by condition",
+            "D) Intelligibility was lower only in quiet"
+          ],
+          "answer": 1,
+          "explanation_ar": "قيّم المستمعون كلام الأطفال على أنه أقل وضوحًا في ظروف الضوضاء مقارنةً بخط الأساس في الهدوء.",
+          "explanation_en": "Listeners rated speech as less intelligible in the noise conditions than at the quiet baseline."
+        },
+        {
+          "q_ar": "أي مقياس صوتي ارتبط بكل من dysphonia وintelligibility في SNR+0؟",
+          "q_en": "Which acoustic measure was associated with both dysphonia and intelligibility at SNR+0?",
+          "options_ar": [
+            "أ) fundamental frequency",
+            "ب) alpha ratio",
+            "ج) CPP",
+            "د) slope of the second formant"
+          ],
+          "options_en": [
+            "A) Fundamental frequency",
+            "B) Alpha ratio",
+            "C) CPP",
+            "D) Second-formant slope"
+          ],
+          "answer": 2,
+          "explanation_ar": "كان CPP المقياس الصوتي الوحيد المرتبط بكلا التقييمين في SNR+0.",
+          "explanation_en": "CPP was the only acoustic measure associated with both ratings at SNR+0."
+        },
+        {
+          "q_ar": "ما الدلالة السريرية الأنسب لهذه النتائج؟",
+          "q_en": "What is the most appropriate clinical implication of these findings?",
+          "options_ar": [
+            "أ) استبدال التقييم الإدراكي بتحليل acoustic",
+            "ب) اعتماد علاج جديد للأطفال المصابين بـVFN",
+            "ج) إلغاء تقييم الصوت في الهدوء",
+            "د) الانتباه إلى أثر الضوضاء على التواصل، دون تغيير التدبير الحالي"
+          ],
+          "options_en": [
+            "A) Replace perceptual assessment with acoustic analysis",
+            "B) Adopt a new treatment for children with VFN",
+            "C) Stop assessing voice in quiet",
+            "D) Consider noise-related communication effects without changing current management"
+          ],
+          "answer": 3,
+          "explanation_ar": "توضح الدراسة احتمال تأثر وضوح الكلام بالضوضاء، لكنها لا تقدم تدخلًا علاجيًا أو دليلًا كافيًا لتغيير الممارسة.",
+          "explanation_en": "The study suggests that noise may affect intelligibility, but it provides neither a new intervention nor sufficient evidence to change practice."
+        }
+      ]
+    },
+    {
+      "pmid": "43254371",
+      "title_ar": "Incidence and survival of laryngeal cancer in Denmark 2011-2021: a nationwide cohort study.",
+      "title_en": "Incidence and survival of laryngeal cancer in Denmark 2011-2021: a nationwide cohort study.",
+      "journal": "Acta oto-laryngologica",
+      "pub_date": "2026-Dec-29",
+      "doi": "10.1080/00016489.2026.2781969",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254371/",
+      "pdf_url": null,
+      "study_design": "Nationwide registry-based cohort, n=2,412",
+      "summary_ar": "حللت هذه الدراسة cohort وطنية قائمة على السجلات جميع مرضى laryngeal cancer المشخّصين في Denmark بين 2011 و2021، وكان median age عند التشخيص 68 سنة. انخفض age-adjusted incidence rate من 3.5 إلى 2.5 لكل 100,000، مع average annual percentage change بلغ ‎-3.4%، وكان الانخفاض واضحًا لدى الرجال. بلغ five-year relative survival للمرضى المشخّصين بين 2011 و2018 نسبة 65.7%، مع أفضل النتائج في glottic tumors (81.1%) وأدناها في supraglottic tumors (50.8%). تحسن five-year relative survival إجمالًا من 63.6% في فترة 2011-2014 إلى 67.3% في فترة 2015-2018. لم يتغير survival في T1/T2 tumors، بينما ارتفع بشكل ملحوظ في T3/T4 tumors من 29.7% إلى 41.6%. تشير النتائج إلى تحسن النتائج السكانية، لكنها لا تثبت أن تغييرات guidelines وحدها سببت هذا التحسن.",
+      "summary_en": "This nationwide registry-based cohort included 2,412 patients diagnosed with laryngeal cancer in Denmark from 2011 to 2021; median age was 68 years.\nThe age-adjusted incidence rate fell from 3.5 to 2.5 per 100,000, with an average annual percentage change of -3.4%, driven by a significant decline in men.\nAmong patients diagnosed in 2011-2018, five-year relative survival was 65.7% overall, 81.1% for glottic tumors, and 50.8% for supraglottic tumors.\nOverall five-year relative survival increased from 63.6% in 2011-2014 to 67.3% in 2015-2018.\nSurvival for T1/T2 tumors was unchanged, while survival for T3/T4 tumors rose significantly from 29.7% to 41.6%.\nThe findings provide a contemporary population benchmark but do not establish that guideline changes alone caused the observed improvement.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة مباشرة، لكنها تدعم أهمية التشخيص المبكر وتحسين رعاية مرضى supraglottic cancer وadvanced-stage disease.",
+      "practice_change_en": "These findings do not directly change practice, but reinforce the importance of early diagnosis and improved care for supraglottic cancer and advanced-stage disease.",
+      "future_impact_ar": "يمكن أن تساعد متابعة هذه المؤشرات على تقييم أثر التغييرات المستقبلية في guidelines وتحفيز أبحاث تستهدف ضعف survival في supraglottic cancer.",
+      "future_impact_en": "Tracking these measures may help evaluate future guideline changes and motivate research addressing poor survival in supraglottic cancer.",
+      "why_important_ar": "توفر الدراسة benchmark وطنيًا حديثًا يوضح انخفاض incidence وتحسن survival، مع استمرار تفاوت النتائج حسب tumor site وstage.",
+      "why_important_en": "The study provides a contemporary national benchmark showing declining incidence and improving survival, while documenting differences by tumor site and stage.",
+      "vs_previous_ar": "تضيف الدراسة بيانات وطنية معاصرة للفترة التالية لتغييرات guidelines في 2011-2012، لكنها لا تثبت علاقة سببية بين تلك التغييرات وتحسن survival.",
+      "vs_previous_en": "The study adds contemporary national data after the 2011-2012 guideline changes, but does not establish a causal link between those changes and improved survival.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort وطنية قائمة على السجلات وبحجم كبير، تقدم معلومات مفيدة عن trends في incidence وsurvival، لكنها لا تثبت السببية ولا تغيّر الممارسة مباشرة.",
+      "stars_reason_en": "This large nationwide registry-based cohort provides useful incidence and survival trends, but cannot establish causality and does not directly change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تقدم benchmark سكانيًا حديثًا وتُظهر تحسنًا في advanced-stage disease مع استمرار ضعف النتائج في supraglottic tumors.",
+      "jc_reason_en": "It merits discussion because it offers a contemporary population benchmark and shows improved outcomes in advanced-stage disease alongside persistently poor outcomes for supraglottic tumors.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات تحدد العوامل المرتبطة بتحسن survival في T3/T4 tumors، وتقيّم أسباب استمرار ضعف النتائج في supraglottic cancer.",
+      "research_gap_en": "Further research should identify factors associated with improved survival in T3/T4 tumors and explain persistently poor outcomes in supraglottic cancer.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة وطنية من Denmark عن incidence وsurvival لمرضى laryngeal cancer خلال الفترة من 2011 إلى 2021. اعتمد الباحثون على بيانات السجلات الوطنية، وشملت الدراسة 2,412 مريضًا، وكان median age عند التشخيص 68 سنة.\n\nالنتيجة الأولى هي استمرار انخفاض incidence. تراجع age-adjusted incidence rate من 3.5 إلى 2.5 لكل 100,000، وبلغ average annual percentage change سالب 3.4%. وكان الانخفاض ذا دلالة لدى الرجال. أما بالنسبة إلى survival، فبلغ five-year relative survival لدى المرضى المشخّصين بين 2011 و2018 نحو 65.7%. تفاوتت النتائج حسب الموقع: 81.1% في glottic tumors مقابل 50.8% في supraglottic tumors.\n\nارتفع five-year relative survival إجمالًا من 63.6% في 2011-2014 إلى 67.3% في 2015-2018. لكن التحسن لم يكن متساويًا بين مراحل المرض: بقي survival في T1/T2 tumors دون تغير، بينما ارتفع في T3/T4 tumors من 29.7% إلى 41.6%.\n\nهذه دراسة cohort كبيرة قائمة على السجلات، ولذلك تقدم صورة سكانية مفيدة وbenchmark معاصر بعد تغييرات guidelines في 2011-2012. مع ذلك، لا يمكن من هذه البيانات وحدها إثبات أن تغييرات guidelines سببت تحسن survival. كما أن النتائج الوصفية لا تحدد آليات التحسن أو الفروق في العلاج.\n\nسريريًا، لا تفرض الدراسة تغييرًا مباشرًا في التدبير، لكنها تسلط الضوء على الحاجة إلى تشخيص أبكر، وعلى استمرار تحدي supraglottic cancer. ومن المهم بحث أسباب تحسن النتائج في T3/T4 tumors وتحديد التدخلات التي يمكن أن تحسن survival في المواقع ذات النتائج الأضعف. الخلاصة: incidence يتراجع، وsurvival يتحسن إجمالًا، لكن المكاسب متفاوتة وتبقى الحاجة واضحة إلى تحسين النتائج في supraglottic disease.",
+      "audio_script_en": "Today we review a nationwide Danish study of laryngeal cancer incidence and survival from 2011 through 2021. Using national registry data, the investigators included 2,412 patients, with a median age of 68 years.\n\nThe first key finding is that incidence continued to decline. The age-adjusted incidence rate fell from 3.5 to 2.5 per 100,000, corresponding to an average annual percentage change of -3.4%. The decline was significant among men. Among patients diagnosed between 2011 and 2018, five-year relative survival was 65.7%. Outcomes varied substantially by site: survival was 81.1% for glottic tumors and 50.8% for supraglottic tumors.\n\nOverall five-year relative survival increased from 63.6% in 2011-2014 to 67.3% in 2015-2018. That improvement was not uniform across tumor stages. Survival for T1/T2 tumors was unchanged, whereas survival for T3/T4 tumors rose from 29.7% to 41.6%.\n\nThis is a large registry-based cohort, so it provides a useful population-level benchmark following the 2011-2012 guideline changes. However, the study cannot establish that guideline changes caused the survival improvement. The reported trends also do not identify the mechanisms behind the improvement or differences in treatment.\n\nThe findings do not mandate an immediate change in clinical management. They do reinforce the importance of early diagnosis and highlight the continuing challenge of supraglottic cancer. Further research should investigate why outcomes improved for T3/T4 disease and identify interventions that could improve survival in the groups with poorer outcomes. In summary, incidence is declining and survival is improving overall, but gains are uneven and important unmet needs remain.",
+      "mcq": [
+        {
+          "q_ar": "ما الاتجاه الذي رصدته الدراسة في age-adjusted incidence rate لمرض laryngeal cancer؟",
+          "q_en": "What trend did the study report in the age-adjusted incidence rate of laryngeal cancer?",
+          "options_ar": [
+            "أ) ارتفع من 2.5 إلى 3.5 لكل 100,000",
+            "ب) انخفض من 3.5 إلى 2.5 لكل 100,000",
+            "ج) بقي ثابتًا عند 3.5 لكل 100,000",
+            "د) انخفض فقط لدى النساء"
+          ],
+          "options_en": [
+            "A) It increased from 2.5 to 3.5 per 100,000",
+            "B) It decreased from 3.5 to 2.5 per 100,000",
+            "C) It remained stable at 3.5 per 100,000",
+            "D) It decreased only among women"
+          ],
+          "answer": 1,
+          "explanation_ar": "انخفض age-adjusted incidence rate من 3.5 إلى 2.5 لكل 100,000، وكان الانخفاض مدفوعًا بتراجع ملحوظ لدى الرجال.",
+          "explanation_en": "The age-adjusted incidence rate declined from 3.5 to 2.5 per 100,000, driven by a significant decrease among men."
+        },
+        {
+          "q_ar": "في أي مجموعة كان تحسن five-year relative survival الأوضح؟",
+          "q_en": "In which group was the clearest improvement in five-year relative survival observed?",
+          "options_ar": [
+            "أ) T1/T2 tumors",
+            "ب) T3/T4 tumors",
+            "ج) Glottic tumors فقط",
+            "د) لم يتحسن survival في أي مجموعة"
+          ],
+          "options_en": [
+            "A) T1/T2 tumors",
+            "B) T3/T4 tumors",
+            "C) Glottic tumors only",
+            "D) Survival did not improve in any group"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتفع survival في T3/T4 tumors من 29.7% إلى 41.6%، بينما بقي دون تغير في T1/T2 tumors.",
+          "explanation_en": "Survival in T3/T4 tumors increased from 29.7% to 41.6%, while it was unchanged in T1/T2 tumors."
+        },
+        {
+          "q_ar": "ما الموقع الذي سجل أدنى five-year relative survival؟",
+          "q_en": "Which tumor site had the lowest five-year relative survival?",
+          "options_ar": [
+            "أ) Glottic",
+            "ب) Supraglottic",
+            "ج) T1/T2",
+            "د) لم تذكر الدراسة اختلافًا حسب الموقع"
+          ],
+          "options_en": [
+            "A) Glottic",
+            "B) Supraglottic",
+            "C) T1/T2",
+            "D) The study reported no differences by site"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان five-year relative survival الأدنى في supraglottic tumors، إذ بلغ 50.8% مقارنة بـ81.1% في glottic tumors.",
+          "explanation_en": "Five-year relative survival was lowest for supraglottic tumors at 50.8%, compared with 81.1% for glottic tumors."
+        }
+      ]
+    },
+    {
+      "pmid": "43253817",
+      "title_ar": "Long-term outcomes of dupilumab in chronic rhinosinusitis with nasal polyps: A 3-year real-world study focusing on olfactory function and safety.",
+      "title_en": "Long-term outcomes of dupilumab in chronic rhinosinusitis with nasal polyps: A 3-year real-world study focusing on olfactory function and safety.",
+      "journal": "Auris, nasus, larynx",
+      "pub_date": "2026-Dec-29",
+      "doi": "10.1016/j.anl.2026.10.001",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43253817/",
+      "pdf_url": null,
+      "study_design": "Retrospective single-center cohort n=61",
+      "summary_ar": "تابعت هذه الدراسة 61 مريضًا لديهم chronic rhinosinusitis with nasal polyps عولجوا بـ dupilumab، وتوفرت بيانات 36 شهرًا لـ54 مريضًا. تحسنت Nasal Polyp Score وSino-Nasal Outcome Test-22 وT&T olfactometry وLund-Mackay score بشكل ملحوظ خلال المتابعة. ارتبط كل من العمر الأكبر وارتفاع T&T score عند baseline بصورة مستقلة بضعف olfactory outcome في الشهر 36. كانت القيم الفاصلة المثلى 52 عامًا وT&T score قدره 5.8، وأدى اجتماع الشرطين إلى حساسية 69.6% ونوعية 80.6%. سُجلت 16 حالة TEAE لدى 14 مريضًا، وأوقف 7 مرضى dupilumab نهائيًا بسبب TEAEs، منهم 5 خلال أول 6 أشهر.",
+      "summary_en": "This retrospective single-center study followed 61 patients with CRSwNP treated with dupilumab; 54 had 36-month outcome data.\nNasal Polyp Score, SNOT-22, T&T olfactometry, and Lund-Mackay scores improved significantly over follow-up.\nOlder age and worse baseline T&T olfactometry score were independently associated with poor olfactory outcome at 36 months.\nThe identified cutoffs were age 52 years and baseline T&T score 5.8; meeting both had 69.6% sensitivity and 80.6% specificity.\nSixteen TEAEs occurred in 14 patients, and seven permanently discontinued treatment, including five within the first six months.",
+      "practice_change_ar": "يمكن استخدام العمر وbaseline T&T olfactometry لتوجيه توقعات المرضى، مع تعزيز مراقبة TEAEs خصوصًا خلال أول 6 أشهر، دون تغيير معايير العلاج الحالية.",
+      "practice_change_en": "Age and baseline T&T olfactometry can inform counseling, with closer TEAE monitoring during the first six months, but the findings do not change current treatment criteria.",
+      "future_impact_ar": "تحتاج هذه المؤشرات إلى تحقق مستقبلي متعدد المراكز لتحديد قدرتها على التنبؤ بنتائج olfactory function على المدى الطويل.",
+      "future_impact_en": "These predictors require prospective multicenter validation to establish their value for forecasting long-term olfactory outcomes.",
+      "why_important_ar": "تقدم الدراسة بيانات واقعية لمدة 3 سنوات عن استمرارية الفائدة وتحمل dupilumab، وتحدد عوامل مرتبطة بتعافي olfactory function غير المكتمل.",
+      "why_important_en": "The study provides three-year real-world data on sustained benefit and tolerability of dupilumab and identifies factors associated with incomplete olfactory recovery.",
+      "vs_previous_ar": "تضيف الدراسة متابعة واقعية طويلة الأمد ومؤشرات baseline مرتبطة بنتيجة olfactory function إلى الأدلة السابقة، لكنها لا تقارن dupilumab بعلاج بديل.",
+      "vs_previous_en": "It adds long-term real-world follow-up and baseline predictors of olfactory outcome to prior evidence, but does not compare dupilumab with an alternative treatment.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort استعادية أحادية المركز بحجم محدود (n=61)، لكنها تقدم متابعة 3 سنوات ومعلومات عملية عن olfactory function وTEAEs؛ لذا فهي مفيدة دون أن تكون ممارسةً مغيرة.",
+      "stars_reason_en": "This small, single-center retrospective cohort (n=61) offers useful three-year olfactory and safety data, but is not practice-changing.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion for its long follow-up, olfactory outcome predictors, and TEAE-related discontinuations, while considering the limitations of its retrospective design.",
+      "watch": true,
+      "watch_detail_ar": "تابعوا dupilumab كـ biologic لـCRSwNP، مع الانتباه إلى استمرار الفائدة واحتمال TEAEs التي قد تؤدي إلى إيقاف العلاج، خاصة في الأشهر الستة الأولى.",
+      "watch_detail_en": "Track dupilumab as a biologic for CRSwNP, including sustained benefit and TEAEs that may prompt discontinuation, particularly during the first six months.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم إجراء دراسة prospective متعددة المراكز لتأكيد cutoffs الخاصة بالعمر وT&T score، وتقييم العوامل المؤثرة في TEAEs واستمرار العلاج.",
+      "research_gap_en": "A prospective multicenter study is needed to validate the age and T&T score cutoffs and assess factors influencing TEAEs and treatment persistence.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة واقعية عن النتائج طويلة الأمد لـdupilumab لدى مرضى chronic rhinosinusitis with nasal polyps، مع التركيز على olfactory function والسلامة. الدراسة استعادية ومن مركز واحد، وشملت 61 مريضًا، لكن بيانات الشهر 36 توفرت لـ54 منهم. جرى تقييم المرضى عند البداية، ثم في الأشهر 4 و12 و24 و36.\n\nأظهرت النتائج تحسنًا مستمرًا في Nasal Polyp Score وSino-Nasal Outcome Test-22 وT&T olfactometry وLund-Mackay score. مع ذلك، لم يستعد بعض المرضى حاسة الشم بشكل كافٍ. ارتبط العمر الأكبر وارتفاع T&T score عند baseline بصورة مستقلة بنتيجة olfactory function ضعيفة في الشهر 36. كانت cutoffs المقترحة 52 عامًا وT&T score قدره 5.8. وعند اجتماع العاملين، بلغت الحساسية 69.6% والنوعية 80.6%، وهي أرقام قد تساعد في النقاش مع المريض، لكنها لا تكفي وحدها لاتخاذ قرار علاجي.\n\nمن ناحية السلامة، سُجلت 16 حالة TEAE لدى 14 مريضًا، أي 23% من المجموعة، وأوقف 7 مرضى dupilumab نهائيًا بسبب TEAEs. حدثت 5 من حالات الإيقاف خلال أول 6 أشهر، ما يدعم الانتباه المبكر للآثار الجانبية ومتابعة المرضى بعد بدء العلاج.\n\nالخلاصة السريرية: تقدم الدراسة دليلًا واقعيًا على استمرار التحسن حتى 3 سنوات، وتضيف مؤشرات محتملة للتنبؤ بتعافي olfactory function. لكنها دراسة صغيرة استعادية أحادية المركز، ولا تثبت أن هذه cutoffs تصلح لكل المرضى أو أنها تغير معايير وصف dupilumab. نحتاج إلى تحقق prospective متعدد المراكز، ومقارنة عوامل السلامة والاستمرار بين مجموعات أكبر. عمليًا، يمكن استخدام العمر وbaseline olfactory assessment لتحسين التوقعات، مع مراقبة TEAEs خصوصًا في الأشهر الأولى.",
+      "audio_script_en": "Today we are reviewing a real-world study of long-term dupilumab outcomes in chronic rhinosinusitis with nasal polyps, focusing on olfactory function and safety. This was a retrospective, single-center study of 61 patients. Fifty-four had outcome data at 36 months, with assessments at baseline and at months 4, 12, 24, and 36.\n\nThe investigators reported sustained improvement in Nasal Polyp Score, Sino-Nasal Outcome Test-22, T&T olfactometry, and Lund-Mackay score. However, some patients did not achieve adequate long-term olfactory recovery. Older age and a higher baseline T&T score were independently associated with a poor olfactory outcome at 36 months. The proposed cutoffs were age 52 years and a baseline T&T score of 5.8. Meeting both thresholds identified poor outcome with 69.6% sensitivity and 80.6% specificity. These values may support patient counseling, but they should not be treated as definitive treatment-selection rules.\n\nFor safety, 16 TEAEs occurred in 14 patients, or 23% of the cohort. Seven patients permanently discontinued dupilumab because of TEAEs, and five of these discontinuations occurred in the first six months. This highlights the importance of early follow-up and discussing potential adverse events after treatment initiation.\n\nThe clinical takeaway is that dupilumab was associated with sustained improvement over three years, while baseline age and olfactory impairment may help identify patients at risk of incomplete recovery. The study is small, retrospective, and single-center, so the proposed cutoffs need validation and cannot establish causation or change prescribing criteria. Prospective multicenter research should confirm the predictors and further characterize treatment persistence and safety. In current practice, use these findings to guide expectations and maintain careful early safety monitoring.",
+      "mcq": [
+        {
+          "q_ar": "ما العاملان اللذان ارتبطا بصورة مستقلة بضعف olfactory outcome عند 36 شهرًا؟",
+          "q_en": "Which two factors were independently associated with poor olfactory outcome at 36 months?",
+          "options_ar": [
+            "أ) الجنس وLund-Mackay score",
+            "ب) العمر الأكبر وارتفاع baseline T&T score",
+            "ج) مدة المرض وSino-Nasal Outcome Test-22",
+            "د) Nasal Polyp Score ووجود TEAE"
+          ],
+          "options_en": [
+            "A) Sex and Lund-Mackay score",
+            "B) Older age and higher baseline T&T score",
+            "C) Disease duration and Sino-Nasal Outcome Test-22",
+            "D) Nasal Polyp Score and occurrence of a TEAE"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط العمر الأكبر وارتفاع baseline T&T score بصورة مستقلة بنتيجة olfactory function ضعيفة في الشهر 36.",
+          "explanation_en": "Older age and a higher baseline T&T score were independently associated with poor olfactory outcome at month 36."
+        },
+        {
+          "q_ar": "كم مريضًا أوقف dupilumab نهائيًا بسبب TEAEs؟",
+          "q_en": "How many patients permanently discontinued dupilumab because of TEAEs?",
+          "options_ar": [
+            "أ) 5",
+            "ب) 7",
+            "ج) 14",
+            "د) 16"
+          ],
+          "options_en": [
+            "A) 5",
+            "B) 7",
+            "C) 14",
+            "D) 16"
+          ],
+          "answer": 1,
+          "explanation_ar": "أوقف 7 مرضى dupilumab نهائيًا بسبب TEAEs، وكان 5 منهم قد أوقفوه خلال أول 6 أشهر.",
+          "explanation_en": "Seven patients permanently discontinued dupilumab because of TEAEs; five of these discontinuations occurred within the first six months."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب لنتائج هذه الدراسة عند تطبيقها سريريًا؟",
+          "q_en": "What is the most appropriate clinical interpretation of these findings?",
+          "options_ar": [
+            "أ) تثبت cutoffs أن العلاج يجب منعه عن جميع المرضى الأكبر سنًا",
+            "ب) تلغي الحاجة إلى تقييم olfactory function عند baseline",
+            "ج) قد تدعم التوقعات والمتابعة، لكنها تحتاج إلى تحقق قبل تغيير معايير العلاج",
+            "د) تثبت تفوق dupilumab على جميع العلاجات البديلة"
+          ],
+          "options_en": [
+            "A) The cutoffs prove treatment should be withheld from all older patients",
+            "B) They eliminate the need for baseline olfactory assessment",
+            "C) They may inform counseling and monitoring but need validation before changing treatment criteria",
+            "D) They prove dupilumab is superior to all alternative treatments"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة استعادية ومن مركز واحد، لذا يمكن الاستفادة من المؤشرات في counseling والمتابعة، لكن يلزم تحقق مستقبلي قبل تغيير الممارسة.",
+          "explanation_en": "Because the study is retrospective and single-center, the predictors may inform counseling and follow-up but require prospective validation before changing practice."
+        }
+      ]
+    },
+    {
+      "pmid": "43254643",
+      "title_ar": "Aerodynamic Measurements of Vocally Healthy Individuals: A Comparative Study Across Age Groups.",
+      "title_en": "Aerodynamic Measurements of Vocally Healthy Individuals: A Comparative Study Across Age Groups.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-29",
+      "doi": "10.1016/j.jvoice.2026.11.063",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254643/",
+      "pdf_url": "https://doi.org/10.1016/j.jvoice.2026.11.063",
+      "study_design": "Observational cross-sectional analytical study, n=144",
+      "summary_ar": "قارنت هذه الدراسة aerodynamic measurements لدى 144 شخصًا أصحاء صوتيًا، بينهم 72 امرأة و72 رجلًا، موزعين على ثلاث فئات عمرية. شملت القياسات oral pressure وsubglottic pressure وtransglottic pressure وtransglottic flow وglottal resistance، إضافة إلى phonation threshold pressure (PTP). أُجريت القياسات أثناء إنتاج [pa] بصوت اعتيادي، واستخدم MANCOVA لتحليل الفروق مع أخذ العمر في الاعتبار. أظهر التحليل أن الرجال يميلون إلى قيم أعلى من subglottic pressure وtransglottic flow مقارنة بالنساء عند مراعاة العمر. كما ارتبط العمر بتغير PTP لدى الجنسين، وأشارت الخلاصة إلى تأثيره أيضًا في subglottal pressure وtransglottal airflow. هذه دراسة وصفية مقطعية، لذلك لا تثبت السببية ولا تحدد وحدها حدودًا تشخيصية سريرية.",
+      "summary_en": "This cross-sectional study compared aerodynamic measurements in 144 vocally healthy people: 72 women and 72 men across three age groups. Measures included oral, subglottic, and transglottic pressure, transglottic flow, glottal resistance, and phonation threshold pressure (PTP). Participants produced [pa] at usual pitch and loudness, and at the lowest possible loudness for PTP assessment. MANCOVA found that men tended to have higher subglottic pressure and transglottic flow when age was considered. Age was associated with PTP in both sexes, and the conclusions also report age-related effects on subglottic pressure and transglottal airflow. The cross-sectional design describes associations but cannot establish causality or, by itself, define clinical diagnostic thresholds.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة السريرية اليوم، لكنها تدعم مراعاة العمر والجنس عند تفسير aerodynamic measurements الصوتية.",
+      "practice_change_en": "These findings do not change practice today, but support considering age and sex when interpreting vocal aerodynamic measurements.",
+      "future_impact_ar": "قد تساعد هذه النتائج على تطوير reference values تراعي العمر والجنس لتفسير القياسات الصوتية مستقبلًا.",
+      "future_impact_en": "These findings may help develop age- and sex-specific reference values for interpreting vocal aerodynamic measurements.",
+      "why_important_ar": "توضح الدراسة أن العمر والجنس قد يؤثران في بعض القياسات الهوائية لدى الأشخاص الأصحاء صوتيًا، ما يهم عند مقارنة نتائج المرضى بالقيم المرجعية.",
+      "why_important_en": "The study indicates that age and sex may influence aerodynamic measures in vocally healthy people, which matters when comparing patients with reference values.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة مباشرة بين الجنسين وثلاث فئات عمرية، لكنها لا تثبت أن النتائج تستلزم تغييرًا في الإرشادات أو أساليب التقييم الحالية.",
+      "vs_previous_en": "The study adds a direct comparison across sexes and three age groups, but does not establish a need to change current guidelines or assessment methods.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقطعية تحليلية بعينة جيدة نسبيًا من 144 مشاركًا، وتقدم معرفة مفيدة عن أثر العمر والجنس، لكن النتائج وصفية ولا تغيّر التدبير السريري حاليًا.",
+      "stars_reason_en": "This analytical cross-sectional study has a reasonably sized sample of 144 and offers useful information about age and sex effects, but its descriptive findings do not currently change clinical management.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it examines age and sex effects on measures used in voice assessment, while prompting consideration of the cross-sectional design and clinical applicability.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات طولية ووضع reference values بحسب العمر والجنس، مع اختبار فائدتها في التمييز بين الصوت الطبيعي والاضطرابات الصوتية.",
+      "research_gap_en": "Longitudinal studies and age- and sex-specific reference values are needed, with validation of their ability to distinguish healthy voices from voice disorders.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نراجع اليوم دراسة بعنوان Aerodynamic Measurements of Vocally Healthy Individuals: A Comparative Study Across Age Groups، وهي دراسة تهم اختصاص laryngology وتقييم الصوت. شملت الدراسة 144 مشاركًا أصحاء صوتيًا، نصفهم من النساء ونصفهم من الرجال، وقُسموا إلى ثلاث فئات عمرية: Young Adults وAdults وOlder Adults.\n\nاستخدم الباحثون إنتاج المقطع [pa] لقياس oral pressure وsubglottic pressure وtransglottic pressure وtransglottic flow وglottal resistance. كما قاسوا phonation threshold pressure، أو PTP، أثناء إنتاج المقطع بأخفض شدة صوت ممكنة من دون whispering. استُخدم MANCOVA لدراسة الفروق مع أخذ العمر في الاعتبار.\n\nأظهرت النتائج أن الرجال يميلون إلى قيم أعلى من subglottic pressure وtransglottic flow مقارنة بالنساء عند مراعاة العمر. كما كان للعمر أثر على PTP لدى النساء والرجال، وذكرت خلاصة الدراسة أن العمر يؤثر أيضًا في subglottal pressure وtransglottal airflow. هذه نتائج لمجموعة أصحاء صوتيًا، ولا تعني أن اختلافًا معينًا يثبت وجود مرض.\n\nمن الناحية السريرية، لا تقدم الدراسة تدخلًا جديدًا ولا تستدعي تغيير الممارسة اليوم. لكنها تذكّرنا بأن العمر والجنس قد يؤثران في القياسات الهوائية، لذا ينبغي الحذر عند تفسيرها ومقارنة المريض بمرجع عام واحد. أهمية الدراسة أنها تضيف مقارنة بين الجنسين وثلاث فئات عمرية، بينما تبقى قدرتها على تحديد حدود تشخيصية أو تحسين قرارات العلاج غير مثبتة.\n\nالدراسة مقطعية، ولذلك لا تثبت السببية ولا تتبع التغيرات لدى الفرد مع الزمن. كما أن النتائج تحتاج إلى تحقق في مجموعات سريرية. الخطوة البحثية التالية هي تطوير reference values تراعي العمر والجنس، ثم اختبار فائدتها في التمييز بين الأصحاء والمرضى. الخلاصة: معرفة مفيدة لتفسير القياسات الصوتية، لكنها لا تغيّر الممارسة السريرية بعد.",
+      "audio_script_en": "Today’s review is a laryngology study titled “Aerodynamic Measurements of Vocally Healthy Individuals: A Comparative Study Across Age Groups.” It included 144 vocally healthy participants: 72 women and 72 men, divided into Young Adults, Adults, and Older Adults.\n\nThe researchers used production of the syllable [pa] to measure oral pressure, subglottic pressure, transglottic pressure, transglottic flow, and glottal resistance. They also measured phonation threshold pressure, or PTP, while participants produced [pa] at the lowest possible loudness without whispering. MANCOVA was used to assess differences while accounting for age.\n\nThe analysis found that men tended to have higher subglottic pressure and transglottic flow than women when age was considered. Age was associated with PTP in both sexes; the study’s conclusions also report age effects on subglottic pressure and transglottal airflow. These are findings in vocally healthy people, and an observed difference should not be taken as evidence of disease.\n\nFor clinical practice, this study does not introduce a new intervention or require a change in management today. It does offer a useful reminder that age and sex may influence aerodynamic measurements, so clinicians should be cautious about interpreting results against a single, general reference. Its contribution is a comparison across sexes and three age groups, while its ability to set diagnostic thresholds or improve treatment decisions remains unestablished.\n\nThe cross-sectional design cannot establish causality or track changes within an individual over time. The findings also need validation in clinical populations. Future research could develop age- and sex-specific reference values and test whether these improve discrimination between healthy voices and voice disorders. In short, this is useful contextual knowledge for interpreting voice measurements, but not yet a practice-changing study.",
+      "mcq": [
+        {
+          "q_ar": "كم بلغ عدد المشاركين في الدراسة؟",
+          "q_en": "How many participants were included in the study?",
+          "options_ar": [
+            "أ) 72",
+            "ب) 100",
+            "ج) 144",
+            "د) 216"
+          ],
+          "options_en": [
+            "A) 72",
+            "B) 100",
+            "C) 144",
+            "D) 216"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت الدراسة 144 شخصًا أصحاء صوتيًا: 72 امرأة و72 رجلًا.",
+          "explanation_en": "The study included 144 vocally healthy people: 72 women and 72 men."
+        },
+        {
+          "q_ar": "ما القياسان اللذان مال الرجال إلى تسجيل قيم أعلى فيهما عند أخذ العمر في الاعتبار؟",
+          "q_en": "Which two measures tended to be higher in men when age was considered?",
+          "options_ar": [
+            "أ) oral pressure وglottal resistance",
+            "ب) subglottic pressure وtransglottic flow",
+            "ج) PTP وoral pressure",
+            "د) transglottic pressure وglottal resistance"
+          ],
+          "options_en": [
+            "A) Oral pressure and glottal resistance",
+            "B) Subglottic pressure and transglottic flow",
+            "C) PTP and oral pressure",
+            "D) Transglottic pressure and glottal resistance"
+          ],
+          "answer": 1,
+          "explanation_ar": "أفاد التحليل بأن الرجال يميلون إلى قيم أعلى من subglottic pressure وtransglottic flow عند مراعاة العمر.",
+          "explanation_en": "The analysis reported that men tended to have higher subglottic pressure and transglottic flow when age was considered."
+        },
+        {
+          "q_ar": "ما أحد القيود الأساسية لهذا التصميم؟",
+          "q_en": "What is a key limitation of this study design?",
+          "options_ar": [
+            "أ) لا يتضمن قياسات صوتية",
+            "ب) لا يمكنه إثبات السببية أو تتبع التغير داخل الفرد مع الزمن",
+            "ج) يقتصر على دراسة حالة واحدة",
+            "د) يتضمن مشاركين غير بشريين"
+          ],
+          "options_en": [
+            "A) It includes no voice measurements",
+            "B) It cannot establish causality or track within-person change over time",
+            "C) It is limited to a single case",
+            "D) It includes non-human participants"
+          ],
+          "answer": 1,
+          "explanation_ar": "التصميم المقطعي يصف الارتباطات في وقت محدد، لكنه لا يثبت السببية ولا يقيس التغير الطولي لدى الفرد.",
+          "explanation_en": "A cross-sectional design describes associations at a point in time but cannot establish causality or measure longitudinal change within an individual."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026123001",
+      "title_ar": "ميدترونيك وكارل ستورتس تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-30",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل ستورتس عن تعاون يركز على حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة. ويشير الإعلان إلى مسعى لدمج عروض الشركتين لدعم إجراءات هذا التخصص. ولا يوضح وصف التقرير المتاح المنتجات المعنية أو شروط التعاون أو موعد إطلاقها. كما لا يتضمن المعلومات المتاحة قرارًا تنظيميًا أو استحواذًا أو تفاصيل مالية.",
+      "summary_en": "Medtronic and Karl Storz announced a collaboration focused on integrated surgical solutions for ear, nose, and throat care. The announcement signals an effort to bring the companies’ offerings together for ENT procedures. The available report description does not specify the products involved, the terms of the collaboration, or a launch timeline. No regulatory decision, acquisition, or financial terms are identified in the information provided.",
+      "practice_change_ar": "قد تتاح لجراحي الأنف والأذن والحنجرة مستقبلًا حلول جراحية أكثر تكاملًا، لكن الإعلان وحده لا يثبت حدوث تغيير فوري في المعدات المتاحة أو سير العمل السريري.",
+      "practice_change_en": "ENT surgeons may eventually have access to more integrated surgical solutions, but the announcement alone does not establish an immediate change in available equipment or clinical workflows.",
+      "future_impact_ar": "قد يسهم التعاون في تشكيل حلول متكاملة مستقبلية للأنف والأذن والحنجرة، وستعتمد أهميته العملية على المنتجات وتوافرها والأدلة التي ستظهر.",
+      "future_impact_en": "The collaboration may shape future integrated ENT solutions, with its practical significance depending on the products, availability, and evidence that emerge.",
+      "why_important_ar": "قد يؤثر جمع عروض شركتين راسختين في تقنيات الجراحة على طريقة تقييم فرق الأنف والأذن والحنجرة لتكامل المعدات، لكن الفوائد السريرية المحددة لم تُذكر بعد.",
+      "why_important_en": "Combining offerings from two established surgical-technology companies could affect how ENT teams evaluate equipment integration, although specific clinical benefits have not yet been detailed.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "تعاون صناعي قد يؤثر في تكامل الأجهزة مستقبلًا، لكن تفاصيل المنتجات والأثر السريري غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك وكارل ستورتس عن تعاون يركز على حلول جراحية متكاملة لتخصص الأنف والأذن والحنجرة. وقد يتيح هذا التعاون، إذا تُرجم إلى منتجات عملية، خيارات أكثر تكاملًا لفرق الجراحة. لكن المعلومات المتاحة لا توضح حتى الآن ما المنتجات التي يشملها التعاون، أو متى ستُطرح، أو ما إذا كانت هناك شروط تجارية محددة. كذلك لم تُذكر بيانات تثبت فوائد سريرية أو تغييرات في سير العمل. لذلك، يُعد الخبر تطورًا صناعيًا يستحق المتابعة، لا تغييرًا فوريًا في الممارسة اليومية. وسيكون من المهم معرفة تفاصيل المنتجات، وتوافرها، وأي أدلة مستقبلية على أثرها في كفاءة الإجراءات أو نتائج المرضى.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026123002",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحات الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robot Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-30",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية لاستخدامها في جراحات الأنف والأذن والحنجرة، وفقاً لموقع MassDevice. وتتيح العلامة مساراً تنظيمياً لدخول المنصة إلى الأسواق الأوروبية، مع مراعاة المتطلبات المعمول بها وتوافرها. ولا يحدد التقرير الإجراءات المشمولة أو موعد الإطلاق، كما لا يذكر ما إذا كانت المنصة حاصلة على ترخيص في مناطق أخرى. ويمثل ذلك إنجازاً تنظيمياً وتجارياً، وليس إعلاناً عن نتائج سريرية.",
+      "summary_en": "Medtronic has earned a CE mark for its Stealth AXiS robot platform for use in ENT surgery, according to MassDevice. The mark supports the platform’s regulatory access in European markets, subject to applicable requirements and availability. The report does not specify the procedures covered, launch timing, or whether the platform has authorization in other regions. This is a regulatory and commercial milestone, not a report of a clinical-outcomes finding.",
+      "practice_change_ar": "قد تصبح المنصة متاحة لجراحي الأنف والأذن والحنجرة في أوروبا لإجراءات مؤهلة، لكن ينبغي التحقق من توافرها محلياً والاستخدامات المعتمدة ومتطلبات التدريب والأدلة السريرية الداعمة.",
+      "practice_change_en": "ENT surgeons in Europe may see the platform become available for eligible procedures, but should confirm local availability, approved uses, training requirements, and supporting clinical evidence.",
+      "future_impact_ar": "قد يعزز هذا الإنجاز المنافسة والاهتمام بالجراحة الروبوتية في مجال الأنف والأذن والحنجرة بأوروبا، فيما سيعتمد التبني السريري على الأدلة وملاءمة سير العمل والتدريب والتكلفة.",
+      "future_impact_en": "The milestone could broaden competition and interest in robotic ENT surgery in Europe, with clinical uptake likely to depend on evidence, workflow fit, training, and cost.",
+      "why_important_ar": "تمثل علامة CE خطوة مهمة لإتاحة التقنية الروبوتية في سوق جراحات الأنف والأذن والحنجرة، لكنها لا تثبت بحد ذاتها الفائدة السريرية أو مدى انتشار استخدامها.",
+      "why_important_en": "The CE mark is an important market-access step for robotic technology in ENT, although it does not by itself establish clinical benefit or adoption.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خبر تنظيمي وتجاري مهم بشأن تقنية جراحية جديدة، لكن أثرها السريري ومدى توافرها لم يتضحا بعد.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية على علامة CE لاستخدامها في جراحات الأنف والأذن والحنجرة، بحسب تقرير نشره موقع MassDevice. وتمثل هذه العلامة خطوة تنظيمية تتيح للمنصة الوصول إلى الأسواق الأوروبية وفق المتطلبات المعمول بها، لكنها لا تعني وحدها أن التقنية متاحة فوراً في كل مستشفى أو لجميع الإجراءات.\n\nبالنسبة إلى جراحي الأنف والأذن والحنجرة، قد تفتح هذه الخطوة الباب أمام خيار تقني جديد، لكن من المهم انتظار تفاصيل الاستخدامات المعتمدة، والتوافر المحلي، ومتطلبات التدريب. كما ينبغي تقييم الأدلة السريرية، ومدى ملاءمة المنصة لسير العمل، والتكلفة مقارنة بالبدائل.\n\nالتقرير لا يذكر الإجراءات المحددة التي يشملها الترخيص، ولا يقدم نتائج عن سلامة المنصة أو فعاليتها، كما لا يوضح وضعها التنظيمي خارج أوروبا. لذلك، يُعد الخبر في الوقت الحالي تطوراً تنظيمياً وتجارياً أكثر من كونه تغييراً مباشراً في الممارسة السريرية. وستتضح أهميته مع ظهور بيانات الاستخدام العملي وتفاصيل الإطلاق والتبني في المراكز الأوروبية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026123003",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-30",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت شركة Fortune Business Insights تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصته وتوقعات نموه حتى عام 2034. ولا يتضمن المحتوى المتاح سوى عنوان التقرير، من دون تقديرات للسوق أو معدلات نمو أو تفاصيل بحسب المناطق أو فئات الأجهزة. ولا يذكر الخبر استحواذًا أو قرارًا تنظيميًا أو تطورًا محددًا لدى شركة. لذلك لا يمكن تقييم النتائج التفصيلية للتقرير استنادًا إلى المعلومات المتاحة.",
+      "summary_en": "Fortune Business Insights has published a report on the size, share and projected growth of the ENT devices market through 2034. The available item provides only the report title and does not include market estimates, growth rates, regional breakdowns or device categories. No specific acquisition, regulatory decision or company development is described. The report's detailed findings cannot be assessed from the information provided.",
+      "practice_change_ar": "لا يقدم الإعلان عن هذا التقرير وحده معلومات من شأنها تغيير اختيار الأجهزة أو سير العمل السريري لدى جرّاحي الأنف والأذن والحنجرة.",
+      "practice_change_en": "This market report announcement alone does not provide information that would change device selection or clinical workflows for practicing ENT surgeons.",
+      "future_impact_ar": "قد يوفر التقرير سياقًا أوسع لقطاع أجهزة الأنف والأذن والحنجرة حتى عام 2034، لكن دلالاته تعتمد على نتائج غير واردة في هذا الخبر.",
+      "future_impact_en": "The report may offer broader context for the ENT device sector through 2034, but its implications will depend on the findings not provided in this item.",
+      "why_important_ar": "قد تساعد توقعات السوق في وضع سياق للنقاش حول توافر الأجهزة والاستثمار فيها، لكن الخبر لا يتضمن أرقامًا داعمة.",
+      "why_important_en": "Market forecasts may help frame discussions about device availability and investment, but no supporting figures are included here.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية السريرية محدودة، إذ لا يتضمن الخبر سوى عنوان تقرير سوق من دون بيانات أو نتائج تفصيلية.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزًا عن خبر في قطاع الأنف والأذن والحنجرة: أعلنت Fortune Business Insights عن تقرير يتناول حجم سوق أجهزة الأنف والأذن والحنجرة وحصته وتوقعات نموه حتى عام 2034. لكن المعلومات المنشورة في هذا الخبر تقتصر على عنوان التقرير، ولا تعرض تقديرات لحجم السوق أو معدل النمو، كما لا توضح الأجهزة أو المناطق التي يغطيها. لذلك لا يمكن استنتاج أثر محدد على توافر الأجهزة أو قرارات الشراء أو الممارسة السريرية. قد تكون تقارير السوق مفيدة لفهم اتجاهات القطاع والاستثمار، لكن تقييم هذا التقرير يتطلب الاطلاع على بياناته ومنهجيته ونتائجه التفصيلية. وبناءً على المعلومات المتاحة وحدها، لا يوجد تغيير فوري في الممارسة اليومية لجرّاحي الأنف والأذن والحنجرة.",
+      "mcq": []
+    }
+  ]
+}
