@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:38:45Z",
+  "articles": [
+    {
+      "pmid": "43259065",
+      "title_ar": "Diagnostic Spectrum of Laryngeal Disorders in a Tertiary Voice and Laryngology Clinic: A Retrospective Study of 2499 Patients.",
+      "title_en": "Diagnostic Spectrum of Laryngeal Disorders in a Tertiary Voice and Laryngology Clinic: A Retrospective Study of 2499 Patients.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-30",
+      "doi": "10.1016/j.jvoice.2026.11.043",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43259065/",
+      "pdf_url": null,
+      "study_design": "Retrospective single-center cross-sectional study, n=2499",
+      "summary_ar": "حللت هذه الدراسة بأثر رجعي بيانات 2499 مريضًا خضعوا لـvideolaryngostroboscopy في tertiary voice and laryngology clinic بين 2019 و2025. كان متوسط العمر 48.3 سنة، وكان vocal fold paralysis التشخيص الأكثر شيوعًا بنسبة 25.9%، يليه carcinoma بنسبة 10.8%، ثم polyps بنسبة 7.5% وsulcus vocalis بنسبة 7.4%. بعد ضبط العوامل، ارتبطت كل زيادة قدرها 10 pack-years بارتفاع odds of carcinoma (OR 1.32، 95% CI 1.22–1.42) وReinke's edema (OR 1.26، 95% CI 1.13–1.40). مقارنةً بسلاسل عيادات دولية منشورة، احتوت هذه العينة على نسبة أعلى من carcinoma ونسب أقل من functional dysphonia والتشخيصات المرتبطة بـreflux. تعكس النتائج case mix في مركز إحالة تخصصي، وقد تتأثر بعبء tobacco exposure وبخصائص الإحالة الجراحية والأورام. لذلك لا ينبغي تفسير هذه النسب على أنها تقديرات للانتشار في عموم السكان.",
+      "summary_en": "This retrospective cross-sectional study described 2,499 patients who underwent videolaryngostroboscopy at a tertiary voice and laryngology clinic between 2019 and 2025. Mean age was 48.3 years, and the most common diagnoses were vocal fold paralysis (25.9%), carcinoma (10.8%), polyps (7.5%), and sulcus vocalis (7.4%). After adjustment, each 10-pack-year increase in smoking exposure was associated with higher odds of carcinoma (OR 1.32, 95% CI 1.22–1.42) and Reinke's edema (OR 1.26, 95% CI 1.13–1.40). Compared with published international clinic-based series, this cohort had a higher proportion of carcinoma and lower proportions of functional dysphonia and reflux-related diagnoses. The findings describe a tertiary referral case mix that may reflect tobacco exposure and the center's surgical and oncologic referral patterns. They should not be interpreted as population-level prevalence estimates.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة مباشرة، لكنها تذكّر الأطباء بأن case mix في مراكز الإحالة قد يشمل أمراضًا تتجاوز dysphonia وأن تقييم smoking exposure مهم.",
+      "practice_change_en": "These findings do not directly change practice, but remind clinicians that tertiary referral case mix extends beyond dysphonia and that smoking exposure merits assessment.",
+      "future_impact_ar": "قد تساعد دراسات متعددة المراكز ذات عينات سكانية أوضح في تحديد مدى قابلية تعميم أنماط التشخيص وارتباطات smoking exposure.",
+      "future_impact_en": "Multicenter studies with more clearly defined population-based samples could establish how generalizable these diagnostic patterns and smoking associations are.",
+      "why_important_ar": "تقدم الدراسة وصفًا كبيرًا وحديثًا لتشخيصات laryngeal في عيادة إحالة تخصصية، وتوضح مخاطر تعميم بياناتها على السكان.",
+      "why_important_en": "The study provides a large, contemporary description of laryngeal diagnoses in a tertiary clinic and highlights the limits of generalizing referral data to the population.",
+      "vs_previous_ar": "تضيف هذه السلسلة بيانات حديثة من مركز إحالة واحد، وتُظهر case mix أعلى في carcinoma وأقل في functional dysphonia وreflux-related diagnoses مقارنةً بسلاسل منشورة، دون أن تثبت اختلافًا سكانيًا.",
+      "vs_previous_en": "This contemporary single-center series reports more carcinoma and fewer functional dysphonia and reflux-related diagnoses than published clinic-based series, without establishing a population-level difference.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقطعية استعادية كبيرة (n=2499) تقدم معلومات وصفية مفيدة وارتباطات معدّلة، لكن تصميمها أحادي المركز والإحالي لا يثبت السببية ولا يغيّر الممارسة مباشرة.",
+      "stars_reason_en": "This large retrospective cross-sectional study (n=2,499) offers useful descriptive data and adjusted associations, but its single-center referral design neither establishes causality nor directly changes practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تصلح للنقاش حول تفسير بيانات العيادات التخصصية، وتأثير referral bias، والتمييز بين الارتباط والسببية في نتائج smoking exposure.",
+      "jc_reason_en": "It is suitable for discussion of tertiary-clinic case mix, referral bias, and the distinction between association and causality in the smoking-exposure findings.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات مستقبلية متعددة المراكز بسجلات موحدة وعينات أقرب إلى السكان لتقدير قابلية تعميم التوزيع التشخيصي وتقييم أثر smoking exposure.",
+      "research_gap_en": "Multicenter prospective studies with standardized registries and more population-representative samples are needed to assess generalizability and further evaluate the effect of smoking exposure.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "تستعرض هذه الدراسة التشخيصات المسجلة لدى 2499 مريضًا في tertiary voice and laryngology clinic، خضعوا لـvideolaryngostroboscopy بين يناير 2019 ويناير 2025. التصميم استعادي ومقطعي ومن مركز واحد، لذا فالنتائج تصف العيادة ولا تمثل بالضرورة انتشار الأمراض في المجتمع.\n\nكان متوسط عمر المرضى 48.3 سنة. التشخيص الأكثر شيوعًا هو vocal fold paralysis، بنسبة 25.9%، يليه carcinoma بنسبة 10.8%، ثم polyps بنسبة 7.5% وsulcus vocalis بنسبة 7.4%. ومن اللافت أن هذا التوزيع يتجاوز الحالات الوظيفية المعتادة التي قد ترتبط بالشكاوى الصوتية، ويعكس طبيعة مركز إحالة تخصصي وجراحي وأورامي.\n\nفي التحليل المعدّل، ارتبطت كل زيادة بمقدار 10 pack-years بارتفاع odds of carcinoma بنسبة OR 1.32، مع 95% confidence interval من 1.22 إلى 1.42. كما ارتبطت بارتفاع odds of Reinke's edema بنسبة OR 1.26، و95% confidence interval من 1.13 إلى 1.40. هذه ارتباطات إحصائية، وليست إثباتًا للسببية.\n\nبالمقارنة مع سلاسل دولية منشورة، سجلت العينة نسبة أعلى من carcinoma ونسبًا أقل من functional dysphonia والتشخيصات المرتبطة بـreflux. قد يفسر ذلك عبء tobacco exposure أو خصائص الإحالة إلى المركز، ولذلك لا يصح استخدام هذه النسب كتقديرات سكانية.\n\nالخلاصة السريرية: لا تدعم الدراسة تغييرًا مباشرًا في التدبير، لكنها تقدم صورة واسعة ومفيدة عن case mix في عيادة إحالة لطب الحنجرة، وتؤكد أهمية أخذ smoking exposure في الاعتبار عند تقييم المرضى. وتبقى الحاجة قائمة إلى دراسات متعددة المراكز بعينات أكثر تمثيلًا للسكان لتحديد مدى تعميم هذه النتائج.",
+      "audio_script_en": "This study describes diagnoses among 2,499 patients who underwent videolaryngostroboscopy at a tertiary voice and laryngology clinic between January 2019 and January 2025. It was a retrospective, cross-sectional study from a single center, so it characterizes the clinic's case mix rather than disease prevalence in the general population.\n\nThe patients' mean age was 48.3 years. Vocal fold paralysis was the most frequent diagnosis, at 25.9%, followed by carcinoma at 10.8%, polyps at 7.5%, and sulcus vocalis at 7.4%. This pattern extends beyond functional voice complaints and likely reflects the clinic's tertiary surgical and oncologic referral role.\n\nIn adjusted analyses, each 10-pack-year increase in smoking exposure was associated with higher odds of carcinoma: OR 1.32, with a 95% confidence interval of 1.22 to 1.42. The same increment was associated with higher odds of Reinke's edema, with an OR of 1.26 and a 95% confidence interval of 1.13 to 1.40. These are statistical associations and do not establish causality.\n\nCompared with published international clinic-based series, this cohort had a higher proportion of carcinoma and lower proportions of functional dysphonia and reflux-related diagnoses. Differences could reflect tobacco exposure or the center's referral patterns, so these proportions should not be treated as population estimates.\n\nThe practical takeaway is that the study does not mandate a change in management, but it offers a useful overview of laryngeal diagnoses in a tertiary referral setting and underscores the relevance of smoking history. Multicenter research using more population-representative samples is needed to determine how broadly these findings apply.",
+      "mcq": [
+        {
+          "q_ar": "ما التشخيص الأكثر شيوعًا في هذه العينة؟",
+          "q_en": "Which diagnosis was most common in this cohort?",
+          "options_ar": [
+            "أ) carcinoma",
+            "ب) vocal fold paralysis",
+            "ج) polyps",
+            "د) sulcus vocalis"
+          ],
+          "options_en": [
+            "A) Carcinoma",
+            "B) Vocal fold paralysis",
+            "C) Polyps",
+            "D) Sulcus vocalis"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان vocal fold paralysis الأكثر شيوعًا، بنسبة 25.9% من المرضى.",
+          "explanation_en": "Vocal fold paralysis was the most frequent diagnosis, accounting for 25.9% of patients."
+        },
+        {
+          "q_ar": "ما الارتباط الذي أظهره التحليل المعدّل لكل زيادة بمقدار 10 pack-years؟",
+          "q_en": "What association did the adjusted analysis find for each 10-pack-year increase?",
+          "options_ar": [
+            "أ) انخفاض odds of carcinoma وReinke's edema",
+            "ب) ارتفاع odds of carcinoma وReinke's edema",
+            "ج) ارتفاع odds of polyps فقط",
+            "د) عدم وجود ارتباط مع أي تشخيص"
+          ],
+          "options_en": [
+            "A) Lower odds of carcinoma and Reinke's edema",
+            "B) Higher odds of carcinoma and Reinke's edema",
+            "C) Higher odds of polyps only",
+            "D) No association with any diagnosis"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبطت كل زيادة قدرها 10 pack-years بارتفاع odds of carcinoma وReinke's edema بعد الضبط.",
+          "explanation_en": "Each 10-pack-year increase was associated with higher adjusted odds of carcinoma and Reinke's edema."
+        },
+        {
+          "q_ar": "ما التفسير الأنسب لنسب التشخيصات الواردة في الدراسة؟",
+          "q_en": "What is the most appropriate interpretation of the diagnostic proportions reported?",
+          "options_ar": [
+            "أ) تقديرات مباشرة للانتشار في عموم السكان",
+            "ب) نتائج تثبت أن التدخين يسبب كل التشخيصات",
+            "ج) وصف لـcase mix في مركز إحالة تخصصي",
+            "د) نتائج من تجربة علاجية عشوائية"
+          ],
+          "options_en": [
+            "A) Direct estimates of prevalence in the general population",
+            "B) Evidence that smoking causes all diagnoses",
+            "C) A description of case mix at a tertiary referral center",
+            "D) Findings from a randomized treatment trial"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم استعادي ومن مركز إحالة واحد؛ لذلك تصف النتائج case mix ولا ينبغي تعميمها كتقديرات سكانية.",
+          "explanation_en": "The retrospective single-center referral design describes the clinic's case mix and should not be generalized as population prevalence."
+        }
+      ]
+    },
+    {
+      "pmid": "43253817",
+      "title_ar": "Long-term outcomes of dupilumab in chronic rhinosinusitis with nasal polyps: A 3-year real-world study focusing on olfactory function and safety.",
+      "title_en": "Long-term outcomes of dupilumab in chronic rhinosinusitis with nasal polyps: A 3-year real-world study focusing on olfactory function and safety.",
+      "journal": "Auris, nasus, larynx",
+      "pub_date": "2026-Dec-29",
+      "doi": "10.1016/j.anl.2026.10.001",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43253817/",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0385814626001550/pdf",
+      "study_design": "Retrospective single-center cohort n=61",
+      "summary_ar": "قيّمت هذه الدراسة retrospective أحادية المركز نتائج dupilumab لدى 61 مريضًا مصابًا بـ chronic rhinosinusitis with nasal polyps، مع بيانات متابعة لمدة 36 شهرًا لدى 54 مريضًا. تحسنت Nasal Polyp Score وSino-Nasal Outcome Test-22 وT&T olfactometry score وLund-Mackay score بصورة مستمرة خلال المتابعة. ارتبط كل من العمر الأكبر وارتفاع T&T score عند baseline بصورة مستقلة باحتمال عدم استعادة الشم بشكل كافٍ عند 36 شهرًا. كانت cutoffs المثلى 52 عامًا وbaseline T&T score يبلغ 5.8، وحقق وجود العاملين معًا sensitivity قدرها 69.6% وspecificity قدرها 80.6%. سُجلت 16 حالة TEAE لدى 14 مريضًا، وأوقف 7 مرضى dupilumab نهائيًا بسبب TEAEs، وكان ذلك لدى 5 منهم خلال أول 6 أشهر. تشير النتائج إلى فائدة سريرية مستدامة، مع أهمية مناقشة توقعات استعادة الشم ومراقبة السلامة مبكرًا.",
+      "summary_en": "This retrospective single-center study evaluated dupilumab in 61 patients with chronic rhinosinusitis with nasal polyps; 54 had 36-month outcome data. Nasal Polyp Score, Sino-Nasal Outcome Test-22, T&T olfactometry score, and Lund-Mackay score improved over follow-up. Older age and a higher baseline T&T score were independently associated with poor olfactory outcome at 36 months. The suggested optimal cutoffs were 52 years and a baseline T&T score of 5.8; meeting both had 69.6% sensitivity and 80.6% specificity. Sixteen TEAEs occurred in 14 patients, and 7 discontinued dupilumab permanently because of TEAEs, including 5 within the first 6 months. The findings support sustained benefit while highlighting the need to counsel patients about olfactory prognosis and monitor safety, particularly early in treatment.",
+      "practice_change_ar": "يمكن استخدام العمر وbaseline T&T score لتوجيه counseling حول احتمال تعافي الشم، مع تكثيف مراقبة TEAEs خلال أول 6 أشهر من dupilumab.",
+      "practice_change_en": "Age and baseline T&T score can inform counseling about olfactory recovery, while TEAEs should be monitored closely during the first 6 months of dupilumab.",
+      "future_impact_ar": "قد تساعد هذه النتائج في تطوير أدوات تنبؤ فردية، إذا جرى التحقق منها في دراسات مستقبلية متعددة المراكز.",
+      "future_impact_en": "These findings could inform individualized prediction tools if validated in prospective multicenter studies.",
+      "why_important_ar": "تقدم الدراسة متابعة واقعية لمدة 3 سنوات وتحدد عوامل baseline مرتبطة باستمرار ضعف الشم ومخاطر الانقطاع بسبب TEAEs.",
+      "why_important_en": "This study provides 3-year real-world follow-up and identifies baseline factors associated with persistent olfactory impairment and TEAE-related discontinuation.",
+      "vs_previous_ar": "تضيف الدراسة تقديرات طويلة الأمد لعلاقة العمر وbaseline olfactory dysfunction بنتيجة الشم، بدل الاكتفاء بإثبات تحسن الأعراض مع dupilumab.",
+      "vs_previous_en": "The study extends evidence beyond demonstrating symptomatic improvement by relating age and baseline olfactory dysfunction to long-term olfactory outcomes.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective أحادية المركز بحجم محدود، لكنها تقدم متابعة سريرية مفيدة لمدة 3 سنوات وعوامل prognostic عملية؛ تدعم counseling والمراقبة دون أن تغيّر الممارسة جذريًا.",
+      "stars_reason_en": "This small, single-center retrospective study offers useful 3-year follow-up and practical prognostic factors, supporting counseling and monitoring without substantially changing practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because of its long follow-up, definition of poor olfactory outcome, and the generalizability of cutoffs derived from a small single-center cohort.",
+      "watch": true,
+      "watch_detail_ar": "يستحق dupilumab المتابعة بوصفه biologic لـ CRSwNP، مع الانتباه إلى استدامة الفائدة وأن بعض TEAEs قد تؤدي إلى الإيقاف، خاصة في الأشهر الأولى.",
+      "watch_detail_en": "Dupilumab warrants continued tracking as a biologic for CRSwNP, given sustained benefit and TEAEs that may prompt discontinuation, particularly early in treatment.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم التحقق prospectively وبمراكز متعددة من cutoffs العمر وT&T score، وتوصيف أنواع TEAEs وتوقيت حدوثها في مجموعات أكبر.",
+      "research_gap_en": "Larger prospective multicenter cohorts should validate the age and T&T score cutoffs and better characterize TEAE types and timing.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة واقعية عن النتائج طويلة الأمد لاستخدام dupilumab لدى مرضى chronic rhinosinusitis with nasal polyps، مع اهتمام خاص بوظيفة الشم والسلامة. الدراسة retrospective ومن مركز واحد، وشملت 61 مريضًا، توفرت بيانات الشهر السادس والثلاثين لدى 54 منهم. قاس الباحثون النتائج عند baseline ثم بعد 4 و12 و24 و36 شهرًا.\n\nخلال المتابعة، تحسنت Nasal Polyp Score وSino-Nasal Outcome Test-22 وT&T olfactometry score وLund-Mackay score. ركز التحليل على من بقي لديهم ضعف في الشم؛ وعُرّف poor olfactory outcome بأنه mean recognition threshold أكبر من 2.5 على T&T olfactometry عند الشهر 36. ارتبط العمر الأكبر وارتفاع T&T score عند baseline بصورة مستقلة بهذه النتيجة. بلغت cutoffs المثلى 52 عامًا وT&T score قدره 5.8. وعند اجتماع العاملين، بلغت sensitivity 69.6% وspecificity 80.6%. هذه الأرقام قد تساعد في counseling، لكنها لا تعني أن استعادة الشم مستحيلة لدى من لديهم هذه العوامل، ولا ينبغي اعتبارها قاعدة تنبؤ مؤكدة بسبب حجم العينة وتصميم الدراسة.\n\nمن ناحية السلامة، وقعت 16 حالة TEAE لدى 14 مريضًا، أي 23 بالمئة من المجموعة. أوقف 7 مرضى dupilumab نهائيًا بسبب TEAEs، وكانت 5 حالات من الإيقاف خلال أول 6 أشهر. لذلك تدعم الدراسة الانتباه إلى السلامة في بداية العلاج، مع تقييم الأعراض والأحداث غير المرغوبة ومناقشة أثرها على استمرار العلاج.\n\nالخلاصة أن الدراسة وجدت تحسنًا سريريًا مستدامًا خلال 3 سنوات، وأضافت معلومات عن عوامل baseline المرتبطة بضعف تعافي الشم وعن توقيت بعض حالات الإيقاف. لا تغيّر هذه النتائج الممارسة وحدها، لكنها مفيدة لتحديد توقعات المرضى وتوجيه المتابعة. وبما أن النتائج مستمدة من cohort صغيرة retrospective أحادية المركز، فإن الخطوة التالية هي التحقق منها في دراسات prospective متعددة المراكز، مع تقييم أنواع TEAEs ومآلات الشم على نحو أكثر تفصيلًا.",
+      "audio_script_en": "Today we are reviewing a real-world study of long-term dupilumab outcomes in patients with chronic rhinosinusitis with nasal polyps, focusing on olfaction and safety. This was a retrospective, single-center cohort of 61 patients; 54 had 36-month outcome data. Assessments were made at baseline and at 4, 12, 24, and 36 months.\n\nNasal Polyp Score, Sino-Nasal Outcome Test-22, T&T olfactometry score, and Lund-Mackay score improved over follow-up. The investigators also examined persistent olfactory impairment, defining poor outcome as a mean recognition threshold greater than 2.5 on T&T olfactometry at 36 months. Older age and a higher baseline T&T score were independently associated with poor olfactory outcome. The proposed optimal cutoffs were age 52 years and a baseline T&T score of 5.8. When both thresholds were met, sensitivity was 69.6% and specificity was 80.6%. These findings may help structure counseling, but they should not be treated as a definitive prediction rule: the cohort was relatively small, and the cutoffs need external validation.\n\nFor safety, 16 TEAEs occurred in 14 patients, or 23% of the cohort. Seven patients permanently discontinued dupilumab because of TEAEs, and five of those discontinuations occurred within the first 6 months. This supports careful early safety follow-up and discussion of events that could affect treatment continuation.\n\nOverall, the study reports sustained clinical improvement over 3 years and adds real-world information about baseline factors associated with olfactory outcome and the timing of treatment discontinuation. It does not by itself mandate a change in management, but it can help clinicians set expectations and plan follow-up. The main limitations are the retrospective design, single-center setting, and limited sample size. Prospective multicenter validation of the olfactory cutoffs, along with more detailed reporting of TEAE types and timing, would strengthen these conclusions.",
+      "mcq": [
+        {
+          "q_ar": "ما العاملان اللذان ارتبطا بصورة مستقلة بـ poor olfactory outcome عند 36 شهرًا؟",
+          "q_en": "Which two factors were independently associated with poor olfactory outcome at 36 months?",
+          "options_ar": [
+            "أ) العمر الأكبر وارتفاع baseline T&T score",
+            "ب) انخفاض Lund-Mackay score وارتفاع SNOT-22",
+            "ج) الجنس ومدة المرض فقط",
+            "د) انخفاض Nasal Polyp Score وبدء العلاج بعد 6 أشهر"
+          ],
+          "options_en": [
+            "A) Older age and a higher baseline T&T score",
+            "B) Lower Lund-Mackay score and higher SNOT-22",
+            "C) Sex and disease duration only",
+            "D) Lower Nasal Polyp Score and starting treatment after 6 months"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبط العمر الأكبر وارتفاع T&T score عند baseline بصورة مستقلة باحتمال استمرار ضعف الشم عند 36 شهرًا.",
+          "explanation_en": "Older age and a higher baseline T&T score were independently associated with persistent olfactory impairment at 36 months."
+        },
+        {
+          "q_ar": "كم عدد المرضى الذين أوقفوا dupilumab نهائيًا بسبب TEAEs؟",
+          "q_en": "How many patients permanently discontinued dupilumab because of TEAEs?",
+          "options_ar": [
+            "أ) 2",
+            "ب) 5",
+            "ج) 7",
+            "د) 14"
+          ],
+          "options_en": [
+            "A) 2",
+            "B) 5",
+            "C) 7",
+            "D) 14"
+          ],
+          "answer": 2,
+          "explanation_ar": "أوقف 7 مرضى dupilumab نهائيًا بسبب TEAEs، وكان الإيقاف خلال أول 6 أشهر لدى 5 منهم.",
+          "explanation_en": "Seven patients permanently discontinued dupilumab because of TEAEs; five of these discontinuations occurred within the first 6 months."
+        },
+        {
+          "q_ar": "ما التصميم الأنسب لوصف هذه الدراسة؟",
+          "q_en": "Which description best characterizes the study design?",
+          "options_ar": [
+            "أ) RCT متعدد المراكز",
+            "ب) دراسة retrospective أحادية المركز شملت 61 مريضًا",
+            "ج) systematic review لـ 61 دراسة",
+            "د) دراسة prospective مضبوطة"
+          ],
+          "options_en": [
+            "A) Multicenter RCT",
+            "B) Single-center retrospective study of 61 patients",
+            "C) Systematic review of 61 studies",
+            "D) Prospective controlled study"
+          ],
+          "answer": 1,
+          "explanation_ar": "كانت الدراسة retrospective وأُجريت في مركز واحد، وشملت 61 مريضًا؛ توفرت بيانات 36 شهرًا لدى 54 مريضًا.",
+          "explanation_en": "The study was retrospective and single-center, included 61 patients, and had 36-month data for 54 patients."
+        }
+      ]
+    },
+    {
+      "pmid": "43254814",
+      "title_ar": "A Longitudinal Comparison of Standardized Cosmesis and Health Nasal Outcomes Survey and Postoperative Outcomes between Functional and Mixed Functional and Aesthetic Septorhinoplasty.",
+      "title_en": "A Longitudinal Comparison of Standardized Cosmesis and Health Nasal Outcomes Survey and Postoperative Outcomes between Functional and Mixed Functional and Aesthetic Septorhinoplasty.",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "pub_date": "2026-Dec-29",
+      "doi": "10.1177/26893614261518843",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254814/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort n=404",
+      "summary_ar": "قارنت هذه الدراسة retrospective cohort نتائج septorhinoplasty بين 299 مريضًا خضعوا لجراحة وظيفية و105 خضعوا لجراحة تجمع بين الأهداف الوظيفية والجمالية. جُمعت درجات SCHNOS قبل الجراحة وعند نحو 1 و3 و6 أشهر، وحتى 15 شهرًا بعدها، مع تقييم المضاعفات ومخاوف التعافي وrevision surgery. أظهرت المجموعتان تحسنًا مستمرًا في SCHNOS-O، مع تحسن مقداره 47.1 في المجموعة الوظيفية و43.3 في المجموعة المختلطة عند 15 شهرًا. كان تحسن SCHNOS-C أكبر في المجموعة المختلطة: 47.8 مقابل 20.4 في المجموعة الوظيفية. لم تختلف معدلات المضاعفات أو revision surgery بين المجموعتين، لكن swelling وnasal asymmetry ومراجعات العيادة مثل dorsal rasping كانت أكثر في المجموعة المختلطة. الدراسة retrospective ومن مركز واحد، كما اختلفت خصائص المرضى بين المجموعتين؛ لذلك تدعم النتائج تحسن الأعراض والمظهر دون إثبات تفوق سببي لإحدى الاستراتيجيتين.",
+      "summary_en": "This retrospective cohort compared 299 patients undergoing functional septorhinoplasty with 105 undergoing mixed functional-aesthetic septorhinoplasty. SCHNOS scores were assessed before surgery and at approximately 1, 3, and 6 months, and through 15 months, alongside complications, recovery concerns, and revision surgery. Both groups had sustained improvement in SCHNOS-O at 15 months: 47.1 points in the functional group and 43.3 in the mixed group. SCHNOS-C improvement was greater in the mixed group, at 47.8 versus 20.4 points. Overall complication and revision rates did not differ, although swelling, nasal asymmetry, and in-office procedures such as dorsal rasping were more frequent after mixed surgery. The retrospective, single-center design and differences in patient characteristics limit causal comparisons between groups.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة الحالية، لكنها تساعد في توضيح توقعات التحسن الوظيفي والجمالي ومخاوف التعافي عند مناقشة septorhinoplasty.",
+      "practice_change_en": "These findings do not change current practice, but can inform counseling about functional and aesthetic improvement and recovery concerns after septorhinoplasty.",
+      "future_impact_ar": "قد تساعد دراسات prospective متعددة المراكز في تحديد مدى استدامة التحسن وتوضيح عوامل خطر swelling وnasal asymmetry والحاجة إلى إجراءات إضافية.",
+      "future_impact_en": "Prospective multicenter studies could establish the durability of improvement and clarify predictors of swelling, nasal asymmetry, and additional procedures.",
+      "why_important_ar": "تقدم الدراسة متابعة طولية لدرجات SCHNOS وتقارن نتائج الجراحة الوظيفية والمختلطة في عينة سريرية كبيرة نسبيًا.",
+      "why_important_en": "The study provides longitudinal SCHNOS outcomes and compares functional and mixed procedures in a relatively large clinical cohort.",
+      "vs_previous_ar": "تضيف هذه الدراسة مقارنة طولية مباشرة بين مجموعتي septorhinoplasty، بينما لا تثبت النتائج تفوقًا جديدًا يتجاوز المعرفة بأن الجراحة قد تحسن الوظيفة والمظهر.",
+      "vs_previous_en": "This study adds a longitudinal comparison between septorhinoplasty groups, but does not establish new superiority beyond the established potential for functional and aesthetic improvement.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective cohort كبيرة نسبيًا (n=404) تقدم نتائج مفيدة عن التحسن ومخاوف التعافي، لكن اختلاف المجموعتين والتصميم غير العشوائي يحدان من قوة الاستدلال، ولا تغيّر النتائج الممارسة.",
+      "stars_reason_en": "This relatively large retrospective cohort (n=404) provides useful outcome and recovery information, but group differences and the nonrandomized design limit inference, and the findings do not change practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "Suitable for discussion of SCHNOS interpretation, balancing functional and aesthetic goals, and limitations of comparing groups with different baseline characteristics.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء prospective متعددة المراكز مع توثيق موحد لمؤشرات اختيار نوع الجراحة وقياسات SCHNOS طويلة الأمد ومعدلات الإجراءات الإضافية.",
+      "research_gap_en": "Prospective multicenter research is needed with standardized indications for procedure selection, long-term SCHNOS assessment, and reporting of additional procedures.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نستعرض اليوم دراسة قارنت النتائج الطولية بعد septorhinoplasty الوظيفية، وبعد الجراحة التي تجمع بين الأهداف الوظيفية والجمالية. شملت الدراسة retrospective cohort من مركز واحد، ضمت 404 بالغين عولجوا بين عامي 2019 و2023. خضع 299 مريضًا لجراحة وظيفية، بينما خضع 105 لجراحة مختلطة.\n\nكان مقياس النتائج الأساسي هو SCHNOS، الذي يقيس جوانب متعلقة بانسداد الأنف والمظهر، وجُمعت الدرجات قبل الجراحة وفي نقاط متابعة متعددة، وصولًا إلى 15 شهرًا. تحسنت درجات SCHNOS-O في المجموعتين: بلغ التغير المقدّر 47.1 نقطة في المجموعة الوظيفية و43.3 في المجموعة المختلطة. أما تحسن SCHNOS-C فكان أكبر في المجموعة المختلطة، 47.8 نقطة مقابل 20.4 في المجموعة الوظيفية.\n\nلم تظهر الدراسة اختلافًا في معدلات المضاعفات الكلية أو revision surgery. مع ذلك، أبلغ مرضى المجموعة المختلطة عن مزيد من مخاوف التعافي، ومنها swelling وnasal asymmetry، كما زادت مراجعات العيادة لإجراءات مثل dorsal rasping. هذه نقاط مهمة عند شرح مسار التعافي وتوقعات المريض قبل العملية.\n\nكيف نفسر ذلك؟ الدراسة كبيرة نسبيًا وتقدم متابعة طولية مفيدة، لكنها retrospective ومن مركز واحد. كما أن المجموعتين لم تكونا متطابقتين؛ فقد كان مرضى المجموعة الوظيفية أكبر سنًا، وأكثر احتمالًا لكونهم رجالًا أو لديهم أمراض مصاحبة أو جراحة أنفية سابقة. لذلك لا يمكن اعتبار الفروق دليلًا على أن نوعًا من الجراحة يسبب نتائج أفضل من الآخر.\n\nالخلاصة السريرية هي أن كلا النهجين ارتبط بتحسن مستمر في النتائج التي أبلغ عنها المرضى، مع تحسن أكبر في مقياس المظهر لدى المجموعة المختلطة، ودون اختلاف في المضاعفات أو revision surgery. لا تغيّر الدراسة الممارسة الحالية، لكنها مفيدة في counseling، خصوصًا عند مناقشة التوقعات الجمالية واحتمال swelling أو الحاجة إلى إجراءات عيادية إضافية. تبقى الحاجة قائمة إلى دراسات prospective متعددة المراكز لتأكيد هذه النتائج وتحديد من يستفيد أكثر من كل نهج.",
+      "audio_script_en": "Today we review a longitudinal comparison of functional septorhinoplasty and procedures combining functional and aesthetic goals. This single-center retrospective cohort included 404 adults treated between 2019 and 2023: 299 underwent functional surgery and 105 underwent mixed functional-aesthetic surgery.\n\nThe primary outcome was the SCHNOS, a patient-reported measure covering nasal obstruction and appearance. Scores were collected before surgery and at several postoperative time points, through 15 months. Both groups showed improvement in SCHNOS-O: the estimated change was 47.1 points in the functional group and 43.3 in the mixed group. Improvement in SCHNOS-C was greater in the mixed group, at 47.8 points compared with 20.4 points in the functional group.\n\nOverall complication and revision surgery rates did not differ. However, recovery concerns, including swelling and nasal asymmetry, were more frequent after mixed surgery. In-office revisions, such as dorsal rasping, were also more common. These findings may help clinicians set expectations during preoperative counseling.\n\nInterpretation requires caution. The cohort is relatively large and includes longitudinal follow-up, but the design is retrospective and from one center. The groups also differed at baseline: patients in the functional group were older and more often male, medically comorbid, or had a history of prior nasal surgery. Therefore, observed differences cannot establish that one procedure causes better outcomes than the other.\n\nThe practical takeaway is that both approaches were associated with sustained patient-reported improvement, while the mixed group had greater improvement in the appearance-related SCHNOS measure. The study does not change current practice, but it offers useful counseling information about expected aesthetic outcomes and possible recovery concerns or additional office procedures. Prospective, multicenter research is needed to confirm the findings and determine which patients are most likely to benefit from each approach.",
+      "mcq": [
+        {
+          "q_ar": "ما التغير المقدّر في SCHNOS-O بعد 15 شهرًا في المجموعة الوظيفية؟",
+          "q_en": "What was the estimated 15-month change in SCHNOS-O in the functional group?",
+          "options_ar": [
+            "أ) 20.4",
+            "ب) 43.3",
+            "ج) 47.1",
+            "د) 47.8"
+          ],
+          "options_en": [
+            "A) 20.4",
+            "B) 43.3",
+            "C) 47.1",
+            "D) 47.8"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغ التغير المقدّر في SCHNOS-O للمجموعة الوظيفية 47.1 عند 15 شهرًا.",
+          "explanation_en": "The estimated SCHNOS-O change in the functional group was 47.1 at 15 months."
+        },
+        {
+          "q_ar": "أي مجموعة أظهرت تحسنًا أكبر في SCHNOS-C؟",
+          "q_en": "Which group showed greater improvement in SCHNOS-C?",
+          "options_ar": [
+            "أ) المجموعة الوظيفية",
+            "ب) المجموعة المختلطة الوظيفية والجمالية",
+            "ج) لم يتحسن أي من المجموعتين",
+            "د) كان التحسن متساويًا تمامًا"
+          ],
+          "options_en": [
+            "A) The functional group",
+            "B) The mixed functional-aesthetic group",
+            "C) Neither group improved",
+            "D) Improvement was exactly equal"
+          ],
+          "answer": 1,
+          "explanation_ar": "كان تحسن SCHNOS-C في المجموعة المختلطة 47.8 مقابل 20.4 في المجموعة الوظيفية.",
+          "explanation_en": "SCHNOS-C improvement was 47.8 in the mixed group versus 20.4 in the functional group."
+        },
+        {
+          "q_ar": "ما القيد الأساسي عند تفسير المقارنة بين المجموعتين؟",
+          "q_en": "What is a key limitation when interpreting the comparison between groups?",
+          "options_ar": [
+            "أ) الدراسة تضمنت أقل من 10 مرضى",
+            "ب) لم تُقَس نتائج المرضى",
+            "ج) التصميم retrospective والمجموعتان اختلفتا في الخصائص الأساسية",
+            "د) لم تشمل الدراسة متابعة بعد الجراحة"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) Patient outcomes were not measured",
+            "C) The retrospective design and baseline differences between groups",
+            "D) The study had no postoperative follow-up"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم retrospective واختلاف خصائص المجموعتين يحدان من الاستدلال السببي على أثر نوع الجراحة.",
+          "explanation_en": "The retrospective design and baseline group differences limit causal conclusions about the effect of procedure type."
+        }
+      ]
+    },
+    {
+      "pmid": "43258932",
+      "title_ar": "Major Adverse Cardiac Events Across Otolaryngologic Procedure Subtypes: A National Database Study.",
+      "title_en": "Major Adverse Cardiac Events Across Otolaryngologic Procedure Subtypes: A National Database Study.",
+      "journal": "The Laryngoscope",
+      "pub_date": "2026-Dec-30",
+      "doi": "10.1002/lary.71144",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43258932/",
+      "pdf_url": null,
+      "study_design": "Retrospective cohort study, ACS-NSQIP database, n=114,159",
+      "summary_ar": "حللت هذه الدراسة بيانات ACS-NSQIP من 2020 إلى 2024 لتقدير معدل major adverse cardiac events (MACE) خلال 30 يومًا عبر 11 فئة من عمليات otolaryngology لدى 114,159 بالغًا. شملت النتيجة المركبة myocardial infarction أو cardiac arrest الذي يتطلب cardiopulmonary resuscitation أو all-cause mortality، وحدثت لدى 459 مريضًا (0.40%). تراوحت المعدلات غير المعدلة من 2.86% بعد head and neck surgery مع free flap reconstruction إلى 0.07% بعد otologic/lateral skull base surgery. مقارنةً بعمليات thyroid وparathyroid وthyroglossal duct، كان أعلى adjusted odds في laryngeal and airway surgery (aOR 4.79; 95% CI 2.78–8.23). كما ارتفعت adjusted odds في head and neck surgery مع free flap reconstruction، وtonsil/adenoid and sleep surgery، وmajor head and neck cancer surgery، وفئة other otolaryngologic. بقي ترتيب المخاطر العام مشابهًا في sensitivity analysis باستخدام multiple imputation. تشير النتائج إلى أن procedure-specific risk قد يضيف معلومات إلى تقييم مخاطر المريض، لكنها لا تثبت أن تغيير التدبير بناءً على هذه التقديرات يحسن النتائج.",
+      "summary_en": "This retrospective cohort study used ACS-NSQIP data from 2020–2024 to estimate 30-day major adverse cardiac events (MACE) across 11 otolaryngologic procedure categories in 114,159 adults. MACE comprised myocardial infarction, cardiac arrest requiring cardiopulmonary resuscitation, or all-cause mortality, and occurred in 459 patients (0.40%). Unadjusted rates ranged from 2.86% after head and neck surgery with free flap reconstruction to 0.07% after otologic/lateral skull base surgery. Compared with thyroid, parathyroid, and thyroglossal duct surgery, adjusted odds were highest for laryngeal and airway surgery (aOR 4.79; 95% CI 2.78–8.23). Elevated adjusted odds were also reported for free flap reconstruction, tonsil/adenoid and sleep surgery, major head and neck cancer surgery, and other otolaryngologic procedures. The overall risk hierarchy was similar in a multiple-imputation sensitivity analysis. These estimates may complement patient-level risk assessment, but the study does not establish that changing care based on them improves outcomes.",
+      "practice_change_ar": "لا تفرض النتائج تغييرًا فوريًا في التدبير، لكنها تدعم أخذ نوع العملية بعين الاعتبار عند مناقشة مخاطر MACE والتخطيط للتقييم المحيط بالجراحة.",
+      "practice_change_en": "The findings do not mandate an immediate change in management, but support considering procedure type when discussing MACE risk and planning perioperative assessment.",
+      "future_impact_ar": "قد تساعد دراسات التحقق المستقبلية على تطوير أدوات تقدير مخاطر تجمع بين نوع العملية وعوامل المريض لتوجيه التقييم والموارد المحيطة بالجراحة.",
+      "future_impact_en": "Future validation studies may support risk tools combining procedure type and patient factors to guide perioperative assessment and resource allocation.",
+      "why_important_ar": "توضح الدراسة أن خطر MACE يختلف بوضوح بين فئات عمليات otolaryngology، وهو تفاوت قد تخفيه التقديرات العامة للتخصص.",
+      "why_important_en": "The study shows that MACE risk differs substantially across otolaryngologic procedure categories, variation that specialty-wide estimates may obscure.",
+      "vs_previous_ar": "بدلًا من تقديم تقدير واحد لمخاطر عمليات otolaryngology، تقارن الدراسة المخاطر المعدلة عبر 11 فئة إجرائية باستخدام بيانات وطنية حديثة.",
+      "vs_previous_en": "Rather than providing a single risk estimate for otolaryngologic surgery, this study compares adjusted risk across 11 procedure categories using recent national data.",
+      "stars": 4,
+      "stars_reason_ar": "دراسة cohort استعادية كبيرة من قاعدة بيانات وطنية، منشورة في The Laryngoscope، وتقدم تقسيمًا إجرائيًا جديدًا ومفيدًا لمخاطر MACE؛ لكنها لا تثبت أن تغيير الممارسة يحسن النتائج، لذا تستحق 4 نجوم.",
+      "stars_reason_en": "This large retrospective national-database cohort in The Laryngoscope provides useful, novel procedure-specific MACE estimates, but does not show that changing practice improves outcomes; therefore, it merits 4 stars.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسبة لنقاش journal club لأنها تستخدم عينة وطنية كبيرة وتقارن فئات إجرائية متعددة، مع فرصة لمناقشة confounding وحدود تطبيق المعدلات على قرارات فردية.",
+      "jc_reason_en": "Suitable for journal club because it analyzes a large national cohort across multiple procedure categories and prompts discussion of confounding and the limits of applying group estimates to individual decisions.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات تحقق خارجية لتحديد ما إذا كانت هذه التقديرات الإجرائية تضيف قيمة تنبؤية إلى نماذج مخاطر المرضى، وما إذا كان استخدامها يغير التدبير أو النتائج.",
+      "research_gap_en": "External validation is needed to determine whether these procedure-specific estimates add predictive value to patient-level risk models and whether using them changes management or outcomes.",
+      "subspecialty": "general",
+      "audio_script_ar": "تتناول هذه الدراسة سؤالًا مهمًا في perioperative care: هل تختلف احتمالات major adverse cardiac events بحسب نوع عملية otolaryngology؟ استخدم الباحثون قاعدة ACS-NSQIP الوطنية لسنوات 2020 إلى 2024، وشملوا 114,159 بالغًا موزعين على 11 فئة من الإجراءات. عُرّف MACE خلال 30 يومًا بأنه myocardial infarction، أو cardiac arrest يتطلب cardiopulmonary resuscitation، أو الوفاة لأي سبب.\n\nحدثت النتيجة لدى 459 مريضًا، أي 0.40% من العينة. لكن المعدلات اختلفت بين فئات العمليات: كانت 2.86% في head and neck surgery مع free flap reconstruction، مقابل 0.07% في otologic/lateral skull base surgery. بعد ضبط العوامل المتاحة، وبالمقارنة مع thyroid وparathyroid وthyroglossal duct surgery، ظهرت أعلى adjusted odds في laryngeal and airway surgery، مع aOR قدره 4.79 و95% CI من 2.78 إلى 8.23. وظهرت أيضًا odds أعلى في عمليات free flap reconstruction، وtonsil/adenoid and sleep surgery، وmajor head and neck cancer surgery، وبعض الإجراءات الأخرى. ظل ترتيب المخاطر مشابهًا في sensitivity analysis.\n\nما أهمية ذلك سريريًا؟ قد يكون نوع العملية معلومة إضافية مفيدة عند مناقشة مخاطر القلب والتخطيط للتقييم المحيط بالجراحة، إلى جانب عوامل المريض. لكن هذه دراسة استعادية رصدية؛ لا تثبت أن اختيار فحص أو تدخل مختلف بناءً على فئة العملية سيقلل MACE. كما أن المعدلات على مستوى الفئة لا تستبدل التقييم الفردي، ويجب تفسيرها في ضوء خصائص المريض والظروف السريرية.\n\nتقدم الدراسة تقسيمًا أدق من التقدير الواحد لمخاطر تخصص otolaryngology، وتوفر مادة جيدة لـ journal club لمناقشة confounding وقابلية التعميم. الخطوة التالية هي التحقق الخارجي من هذه التقديرات، وقياس ما إذا كانت تضيف قيمة إلى نماذج مخاطر المرضى، ثم اختبار أثر استخدامها على القرارات والنتائج. الخلاصة: الاختلاف بين الإجراءات مهم للتوعية وتوليد الفرضيات، لكنه لا يفرض بمفرده تغييرًا فوريًا في الممارسة.",
+      "audio_script_en": "This study addresses a practical perioperative question: does the chance of a major adverse cardiac event vary by otolaryngologic procedure? The investigators used national ACS-NSQIP data from 2020 through 2024, including 114,159 adults grouped into 11 procedure categories. Thirty-day MACE was defined as myocardial infarction, cardiac arrest requiring cardiopulmonary resuscitation, or death from any cause.\n\nThere were 459 events, an overall rate of 0.40%. Rates differed substantially across categories: 2.86% after head and neck surgery with free flap reconstruction, compared with 0.07% after otologic/lateral skull base surgery. After adjustment, and using thyroid, parathyroid, and thyroglossal duct surgery as the reference, the highest odds were observed with laryngeal and airway surgery: an adjusted odds ratio of 4.79, with a 95% confidence interval of 2.78 to 8.23. Higher adjusted odds were also reported for free flap reconstruction, tonsil/adenoid and sleep surgery, major head and neck cancer surgery, and other otolaryngologic procedures. The overall hierarchy was similar in a sensitivity analysis.\n\nWhy does this matter? Procedure type may provide useful additional context when discussing cardiac risk and planning perioperative assessment, alongside patient-specific factors. However, this is a retrospective observational study. It does not show that performing additional testing or changing management based on procedure category will reduce MACE. Category-level estimates also cannot replace individual clinical assessment.\n\nThe study adds procedure-level detail to broad specialty-wide risk estimates and offers useful material for journal club discussion, especially around confounding and generalizability. Next steps include external validation, testing whether these estimates improve patient-level prediction, and determining whether their use changes decisions or outcomes. The takeaway is that procedure-specific variation is informative for counseling and future research, but does not by itself mandate an immediate practice change.",
+      "mcq": [
+        {
+          "q_ar": "ما تعريف النتيجة الأساسية MACE خلال 30 يومًا في هذه الدراسة؟",
+          "q_en": "How was the primary 30-day MACE outcome defined in this study?",
+          "options_ar": [
+            "أ) myocardial infarction أو cardiac arrest يتطلب cardiopulmonary resuscitation أو all-cause mortality",
+            "ب) أي اضطراب نظم قلبي أو دخول إلى المستشفى",
+            "ج) stroke أو pulmonary embolism أو الوفاة",
+            "د) myocardial infarction فقط"
+          ],
+          "options_en": [
+            "A) Myocardial infarction, cardiac arrest requiring cardiopulmonary resuscitation, or all-cause mortality",
+            "B) Any cardiac arrhythmia or hospital admission",
+            "C) Stroke, pulmonary embolism, or death",
+            "D) Myocardial infarction alone"
+          ],
+          "answer": 0,
+          "explanation_ar": "عرّفت الدراسة MACE بأنه composite من myocardial infarction وcardiac arrest الذي يتطلب cardiopulmonary resuscitation وall-cause mortality خلال 30 يومًا.",
+          "explanation_en": "The study defined MACE as a 30-day composite of myocardial infarction, cardiac arrest requiring cardiopulmonary resuscitation, and all-cause mortality."
+        },
+        {
+          "q_ar": "أي فئة إجرائية سجلت أعلى معدل MACE غير معدل؟",
+          "q_en": "Which procedure category had the highest unadjusted MACE rate?",
+          "options_ar": [
+            "أ) otologic/lateral skull base surgery",
+            "ب) thyroid وparathyroid وthyroglossal duct surgery",
+            "ج) head and neck surgery مع free flap reconstruction",
+            "د) laryngeal and airway surgery"
+          ],
+          "options_en": [
+            "A) Otologic/lateral skull base surgery",
+            "B) Thyroid, parathyroid, and thyroglossal duct surgery",
+            "C) Head and neck surgery with free flap reconstruction",
+            "D) Laryngeal and airway surgery"
+          ],
+          "answer": 2,
+          "explanation_ar": "بلغ معدل MACE غير المعدل 2.86% بعد head and neck surgery مع free flap reconstruction، وهو الأعلى بين الفئات المذكورة.",
+          "explanation_en": "The unadjusted MACE rate was 2.86% after head and neck surgery with free flap reconstruction, the highest rate reported."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب حول الأثر الفوري لهذه النتائج على الممارسة؟",
+          "q_en": "What is the most appropriate conclusion about the immediate practice impact of these findings?",
+          "options_ar": [
+            "أ) يجب إجراء cardiac testing إضافي لكل المرضى قبل laryngeal surgery",
+            "ب) يمكن أن تكمل تقديرات المخاطر حسب نوع العملية تقييم المريض، لكن الدراسة لا تثبت أن تغيير التدبير يحسن النتائج",
+            "ج) يمكن إيقاف perioperative assessment في الإجراءات منخفضة المخاطر",
+            "د) تثبت الدراسة أن نوع العملية هو سبب MACE"
+          ],
+          "options_en": [
+            "A) Additional cardiac testing should be performed for every patient before laryngeal surgery",
+            "B) Procedure-specific estimates may complement patient assessment, but the study does not show that changing management improves outcomes",
+            "C) Perioperative assessment can be stopped for low-risk procedures",
+            "D) The study proves that procedure type causes MACE"
+          ],
+          "answer": 1,
+          "explanation_ar": "النتائج رصدية وتصف ارتباطات ومعدلات حسب الفئة؛ يمكن أن تدعم التوعية والتقييم، لكنها لا تثبت السببية أو فائدة تغيير التدبير.",
+          "explanation_en": "The observational findings describe associations and category-level rates. They may inform counseling and assessment but do not establish causality or benefit from management changes."
+        }
+      ]
+    },
+    {
+      "pmid": "43254643",
+      "title_ar": "Aerodynamic Measurements of Vocally Healthy Individuals: A Comparative Study Across Age Groups.",
+      "title_en": "Aerodynamic Measurements of Vocally Healthy Individuals: A Comparative Study Across Age Groups.",
+      "journal": "Journal of voice : official journal of the Voice Foundation",
+      "pub_date": "2026-Dec-29",
+      "doi": "10.1016/j.jvoice.2026.11.063",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254643/",
+      "pdf_url": "https://www.jvoice.org/article/S0892-1997(26)00728-9/pdf",
+      "study_design": "Observational cross-sectional analytical study, n=144",
+      "summary_ar": "قارنت هذه الدراسة aerodynamic measurements لدى 144 شخصًا سليمًا صوتيًا، منهم 72 امرأة و72 رجلًا، ضمن ثلاث فئات عمرية. قاس الباحثون oral pressure (Poral)، subglottic pressure (Psub)، transglottic pressure (Ptrans)، transglottic flow، وglottal resistance أثناء إصدار [pa] بالنبرة والشدة المعتادتين. كما قاسوا phonation threshold pressure (PTP) باستخدام إصدار [pa] بأقل شدة ممكنة دون whispering. أظهر تحليل MANCOVA أن الرجال يميلون، بعد أخذ العمر في الحسبان، إلى قيم أعلى من Psub وtransglottic flow. وارتبط العمر بتغير PTP لدى الرجال والنساء، كما أثّر في Psub وtransglottic flow. تشير النتائج إلى أهمية مراعاة العمر والجنس عند تفسير القياسات aerodynamic، لكنها لا تثبت أن هذه الاختلافات تتطلب تغييرًا في التدبير السريري.",
+      "summary_en": "This cross-sectional study compared aerodynamic measurements in 144 vocally healthy participants: 72 women and 72 men across three age groups. Oral pressure (Poral), subglottic pressure (Psub), transglottic pressure (Ptrans), transglottic flow, and glottal resistance were assessed during usual-pitch and usual-loudness production of [pa]. Phonation threshold pressure (PTP) was measured during the softest possible non-whispered [pa]. MANCOVA found that men tended to have higher Psub and transglottic flow after accounting for age. Age affected PTP similarly in men and women, and also influenced Psub and transglottic flow. The findings support considering age and sex when interpreting aerodynamic measurements, but do not establish a need to change clinical management.",
+      "practice_change_ar": "لا يبرر هذا البحث تغيير التدبير الحالي، لكنه يدعم تفسير aerodynamic measurements مع مراعاة العمر والجنس.",
+      "practice_change_en": "This study does not justify changing current management, but supports interpreting aerodynamic measurements in light of age and sex.",
+      "future_impact_ar": "قد تساعد هذه النتائج في تطوير قيم مرجعية aerodynamic تراعي العمر والجنس عند تقييم اضطرابات الصوت.",
+      "future_impact_en": "These findings may help develop age- and sex-aware aerodynamic reference values for evaluating voice disorders.",
+      "why_important_ar": "توضح الدراسة أن العمر والجنس قد يؤثران في بعض القياسات aerodynamic لدى أشخاص أصحاء صوتيًا، ما قد يحسن تفسير نتائج تقييم الصوت.",
+      "why_important_en": "The study shows that age and sex may influence some aerodynamic measurements in vocally healthy people, potentially improving interpretation of voice assessments.",
+      "vs_previous_ar": "تضيف الدراسة مقارنة مباشرة بين الجنسين عبر فئات عمرية متعددة، لكنها لا تقدم دليلًا على تغيير إرشادات أو ممارسة قائمة.",
+      "vs_previous_en": "The study adds a direct comparison between sexes across age groups, but provides no evidence for changing existing guidelines or practice.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة مقطعية تحليلية ذات عينة متوسطة، وتقدم معرفة مفيدة عن أثر العمر والجنس في القياسات aerodynamic، لكن تصميمها الرصدي وأثرها السريري المحدود لا يدعمان تقييمًا أعلى.",
+      "stars_reason_en": "This cross-sectional analytical study has a moderate-sized sample and provides useful information about age and sex effects on aerodynamic measurements, but its observational design and limited clinical impact do not support a higher rating.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "The study merits discussion of how age and sex influence functional voice measurements, while considering the limitations of its cross-sectional design and clinical significance.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات طولية وتحديد قيم مرجعية حسب العمر والجنس، مع اختبار مدى ارتباط هذه الفروق بالنتائج السريرية لدى مرضى اضطرابات الصوت.",
+      "research_gap_en": "Longitudinal studies should establish age- and sex-specific reference values and test whether these differences relate to clinical outcomes in patients with voice disorders.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن aerodynamic measurements لدى أشخاص سليمين صوتيًا، وموضوعها مهم عند تفسير الفحوص الوظيفية للصوت. ضمت الدراسة 144 مشاركًا: 72 امرأة و72 رجلًا، موزعين على ثلاث فئات عمرية. التصميم observational cross-sectional، أي إن القياسات أُجريت للمقارنة بين مجموعات في نقطة زمنية واحدة، ولذلك لا يمكن استنتاج علاقة سببية أو تتبع التغير لدى الفرد بمرور الوقت.\n\nطلب الباحثون من المشاركين إصدار المقطع [pa] بالنبرة والشدة المعتادتين لقياس oral pressure (Poral)، وsubglottic pressure (Psub)، وtransglottic pressure (Ptrans)، وtransglottic flow، وglottal resistance. كما قاسوا phonation threshold pressure (PTP) أثناء إصدار [pa] بأقل شدة ممكنة من دون whispering. شملت العينة 144 شخصًا، واستخدم الباحثون MANCOVA لتحليل الفروق مع أخذ العمر في الحسبان.\n\nكانت النتيجة الأساسية أن الرجال يميلون إلى قيم أعلى من Psub وtransglottic flow عند مراعاة العمر. كما أثّر العمر في PTP لدى الرجال والنساء، وأشارت الخلاصة إلى تأثيره أيضًا في Psub وtransglottic flow. هذه النتائج مهمة لأنها تذكّر اختصاصيي laryngology بأن بعض الاختلافات في القياسات قد تعكس العمر والجنس، لا وجود اضطراب صوتي بالضرورة.\n\nمن ناحية التطبيق، لا تقدم الدراسة عتبات تشخيصية جديدة ولا تختبر تدخلًا علاجيًا، لذلك لا تستدعي تغيير الممارسة اليوم. فائدتها الحالية هي تحسين الحذر عند تفسير القياسات وربما دعم إعداد قيم مرجعية أكثر ملاءمة للعمر والجنس. تبقى هناك حاجة إلى دراسات طولية، وإلى بحث ما إذا كانت هذه الفروق لدى الأصحاء ترتبط بنتائج مهمة لدى مرضى اضطرابات الصوت. التقييم الإجمالي متوسط: العينة معقولة والسؤال ذو صلة سريرية، لكن التصميم المقطعي وغياب أثر علاجي مباشر يحدان من قوة الاستنتاجات.",
+      "audio_script_en": "Today’s paper examines aerodynamic measurements in vocally healthy people, a topic relevant to interpreting functional voice assessments. The study included 144 participants—72 women and 72 men—divided into three age groups. It was observational and cross-sectional, so it compared groups at one point in time rather than tracking individual change or testing causation.\n\nParticipants produced [pa] at their usual pitch and loudness to measure oral pressure (Poral), subglottic pressure (Psub), transglottic pressure (Ptrans), transglottic flow, and glottal resistance. Phonation threshold pressure (PTP) was assessed with the softest possible production of [pa] without whispering. The investigators used MANCOVA to evaluate differences while accounting for age.\n\nThe main finding was that men tended to have higher Psub and transglottic flow when age was taken into account. Age also affected PTP in both men and women, and the conclusions describe age-related effects on Psub and transglottic flow as well. For laryngology clinicians, this is a reminder that variation in some measurements may reflect age and sex rather than voice pathology alone.\n\nThe paper does not establish new diagnostic thresholds or evaluate a treatment, so it does not call for a change in practice today. Its immediate value is to encourage careful interpretation of aerodynamic results and may inform development of reference values that account for age and sex. Further longitudinal work is needed, as is research testing whether these differences in healthy participants relate to meaningful outcomes in patients with voice disorders. Overall, this is a moderately useful study: the sample is reasonable and the question is clinically relevant, but the cross-sectional design and lack of direct management impact limit the strength of its conclusions.",
+      "mcq": [
+        {
+          "q_ar": "كم عدد المشاركين في الدراسة؟",
+          "q_en": "How many participants were included in the study?",
+          "options_ar": [
+            "أ) 72",
+            "ب) 100",
+            "ج) 144",
+            "د) 216"
+          ],
+          "options_en": [
+            "A) 72",
+            "B) 100",
+            "C) 144",
+            "D) 216"
+          ],
+          "answer": 2,
+          "explanation_ar": "شملت الدراسة 144 شخصًا سليمًا صوتيًا، منهم 72 امرأة و72 رجلًا.",
+          "explanation_en": "The study included 144 vocally healthy people: 72 women and 72 men."
+        },
+        {
+          "q_ar": "ما القياسان اللذان كان الرجال يميلون إلى امتلاك قيم أعلى فيهما بعد أخذ العمر في الحسبان؟",
+          "q_en": "For which two measurements did men tend to have higher values after accounting for age?",
+          "options_ar": [
+            "أ) PTP وglottal resistance",
+            "ب) Psub وtransglottic flow",
+            "ج) Poral وPtrans",
+            "د) PTP وPoral"
+          ],
+          "options_en": [
+            "A) PTP and glottal resistance",
+            "B) Psub and transglottic flow",
+            "C) Poral and Ptrans",
+            "D) PTP and Poral"
+          ],
+          "answer": 1,
+          "explanation_ar": "أظهر التحليل أن الرجال يميلون إلى Psub وtransglottic flow أعلى عند أخذ العمر في الحسبان.",
+          "explanation_en": "The analysis found that men tended to have higher Psub and transglottic flow when age was considered."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر هذه الدراسة على الممارسة السريرية الحالية؟",
+          "q_en": "What is the most appropriate conclusion about this study’s effect on current clinical practice?",
+          "options_ar": [
+            "أ) تفرض تغييرًا فوريًا في علاج اضطرابات الصوت",
+            "ب) تثبت أن كل ارتفاع في Psub يدل على مرض",
+            "ج) تدعم مراعاة العمر والجنس عند تفسير القياسات، دون أن تفرض تغييرًا في التدبير",
+            "د) تثبت تفوق علاج محدد"
+          ],
+          "options_en": [
+            "A) It requires an immediate change in voice-disorder treatment",
+            "B) It proves that every increase in Psub indicates disease",
+            "C) It supports considering age and sex when interpreting measurements, without requiring a management change",
+            "D) It proves the superiority of a specific treatment"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة الرصدية تصف اختلافات في قياسات أشخاص أصحاء، ولا تختبر علاجًا أو تثبت ضرورة تغيير التدبير.",
+          "explanation_en": "This observational study describes measurement differences in healthy participants; it does not test a treatment or establish a need to change management."
+        }
+      ]
+    },
+    {
+      "pmid": "42904878",
+      "title_ar": "Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.",
+      "title_en": "Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.",
+      "journal": "The New England journal of medicine",
+      "pub_date": "2026-Dec-31",
+      "doi": "10.1056/NEJMoa2611477",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42904878/",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859167/pdf/nihms-2220703.pdf",
+      "study_design": "Two phase 3 randomized, double-blind, placebo-controlled trials; n=691",
+      "summary_ar": "قيّمت تجربتان phase 3 فعالية retatrutide الأسبوعي لدى بالغين لديهم moderate-to-severe obstructive sleep apnea (OSA) وBMI لا يقل عن 27، مع أو دون type 2 diabetes. شملت التجربتان 243 و448 مشاركًا، وكان متوسط baseline AHI نحو 59 و56 حدثًا في الساعة. عند الأسبوع 80، خفّضت جرعتا 9 mg و12 mg AHI أكثر من placebo في كلتا التجربتين، مع فروق تراوحت بين -14.4 و-24.4 حدثًا في الساعة وفق hybrid-treatment estimand. أظهر تحليل ITT نتائج متقاربة، ما يدعم ثبات اتجاه التأثير. تراوح متوسط انخفاض body weight مع retatrutide بين 12.1% و22.2%، مقابل 4.8% و5.6% مع placebo. كانت adverse events الأكثر شيوعًا gastrointestinal، ولا يحدد الملخص تفاصيل إضافية عن السلامة أو أثر العلاج على المدى الأطول.",
+      "summary_en": "Two phase 3 trials evaluated once-weekly retatrutide in adults with moderate-to-severe obstructive sleep apnea (OSA) and a BMI of at least 27, with or without type 2 diabetes.\nThe trials randomized 243 and 448 participants, whose mean baseline AHI was approximately 59 and 56 events per hour.\nAt week 80, 9-mg and 12-mg doses reduced AHI more than placebo in both trials; hybrid-treatment estimand differences ranged from -14.4 to -24.4 events per hour.\nIntention-to-treat analyses showed similar effects.\nMean body-weight reductions with retatrutide ranged from 12.1% to 22.2%, compared with 4.8% and 5.6% with placebo.\nGastrointestinal events were the most common adverse events; the abstract does not provide further safety detail or longer-term outcomes.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة اليوم؛ retatrutide دواء investigational، ولا تُغني النتائج عن العلاجات المعتمدة لـOSA أو المتابعة المعتادة.",
+      "practice_change_en": "These results do not change practice today: retatrutide is investigational and should not replace established OSA treatments or routine follow-up.",
+      "future_impact_ar": "إذا تأكدت الفعالية والسلامة وأُجيز الدواء، فقد يضيف retatrutide خيارًا دوائيًا يستهدف الوزن وOSA لدى مرضى مختارين.",
+      "future_impact_en": "If efficacy and safety are confirmed and the drug is approved, retatrutide may add a pharmacologic option addressing both weight and OSA in selected patients.",
+      "why_important_ar": "تقدم تجربتان كبيرتان من phase 3 دليلًا عشوائيًا على انخفاض AHI مع دواء جديد لدى مرضى OSA وارتفاع الوزن.",
+      "why_important_en": "Two large phase 3 randomized trials provide evidence that a novel drug reduces AHI in patients with OSA and elevated body weight.",
+      "vs_previous_ar": "على خلاف العلاجات المعتمدة التي تركز على دعم مجرى الهواء أو إنقاص الوزن بوسائل أخرى، تختبر هذه الدراسة retatrutide، وهو triple agonist investigational، مع قياس AHI مباشرة.",
+      "vs_previous_en": "Unlike established approaches focused on airway support or other weight-loss strategies, this study tests an investigational triple agonist and directly measures AHI.",
+      "stars": 4,
+      "stars_reason_ar": "تجربتان عشوائيتان phase 3 في NEJM تمنحان دليلًا قويًا ونتيجة مبتكرة على AHI، لكن الدواء investigational والنتائج لا تغيّر الممارسة الحالية.",
+      "stars_reason_en": "Two phase 3 randomized trials in NEJM provide strong evidence and a novel AHI finding, but the drug remains investigational and the results do not change current practice.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسب للنقاش بسبب تصميم phase 3، استخدام hybrid-treatment estimand، اختلاف النتائج بحسب وجود type 2 diabetes، وأهمية التمييز بين تحسن AHI وأثر إنقاص الوزن.",
+      "jc_reason_en": "Suitable for journal club because of its phase 3 design, hybrid-treatment estimand, results across diabetes subgroups, and the need to distinguish AHI improvement from weight-loss effects.",
+      "watch": true,
+      "watch_detail_ar": "تابع تطور retatrutide وبيانات السلامة والنتائج طويلة الأمد، إذ قد يصبح خيارًا دوائيًا جديدًا لمرضى OSA مع ارتفاع الوزن.",
+      "watch_detail_en": "Track retatrutide's development, safety, and long-term outcomes because it may become a new pharmacologic option for patients with OSA and elevated weight.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم توضيح مدى استمرار تحسن AHI، ومقدار ما يتوسطه فقدان الوزن، ومقارنة retatrutide مباشرةً بالعلاجات المعتمدة مع بيانات سلامة أطول.",
+      "research_gap_en": "Further studies should establish durability of AHI improvement, the extent mediated by weight loss, comparison with established treatments, and longer-term safety.",
+      "subspecialty": "sleep",
+      "audio_script_ar": "نراجع اليوم مقالًا في New England Journal of Medicine عن retatrutide مرة أسبوعيًا لعلاج obstructive sleep apnea، أو OSA. الدواء investigational ويعمل كـ triple agonist لمستقبلات GIP وGLP-1 وglucagon. هذه ليست تجربة واحدة، بل تجربتان phase 3 عشوائيتان، مزدوجتا التعمية ومضبوطتان بـplacebo، شملتا 691 بالغًا لديهم moderate-to-severe OSA وBMI لا يقل عن 27، سواء كان لديهم type 2 diabetes أم لا.\n\nكان متوسط AHI عند البداية مرتفعًا، نحو 59 حدثًا في الساعة في التجربة الأولى و56 في الثانية. عند الأسبوع 80، تفوقت جرعتا 9 و12 mg على placebo في خفض AHI. تراوحت الفروق عن placebo في التحليل الأساسي بين نحو 14 و24 حدثًا أقل في الساعة، وكانت نتائج ITT مشابهة. كذلك انخفض body weight بوضوح مع retatrutide، بنسب وصلت إلى 22.2%، مقارنة بانخفاض أقل مع placebo. وكانت gastrointestinal events الأكثر شيوعًا بحسب الملخص.\n\nنقاط القوة هي حجم العينة، التصميم العشوائي، المتابعة حتى 80 أسبوعًا، ووجود نتائج متقاربة في تحليلي hybrid-treatment وITT. لكن لا يمكننا من هذه النتائج وحدها معرفة مقدار التحسن الناتج مباشرة عن تأثير الدواء على OSA ومقدار ما يفسره فقدان الوزن. كما أن تفاصيل السلامة، والاستمرارية بعد التوقف، والمقارنة مع العلاجات المعتادة تحتاج إلى بيانات إضافية.\n\nالخلاصة السريرية: هذا دليل مهم يستحق المتابعة، لكنه لا يغيّر الممارسة اليوم لأن retatrutide investigational. لا ينبغي أن يحل محل العلاجات المعتمدة أو المتابعة المعتادة لمرضى OSA. إذا تأكدت الفعالية والسلامة وحصل الدواء على الموافقات اللازمة، فقد يوسّع خيارات العلاج للمرضى الذين يجمعون بين OSA وارتفاع الوزن. السؤال البحثي المهم هو مدى دوام خفض AHI، وما إذا كان التحسن مرتبطًا أساسًا بإنقاص الوزن، إلى جانب الحاجة إلى بيانات سلامة طويلة الأمد.",
+      "audio_script_en": "Today we review a New England Journal of Medicine article on once-weekly retatrutide for obstructive sleep apnea, or OSA. Retatrutide is an investigational triple agonist of GIP, GLP-1, and glucagon receptors. The report describes two phase 3 randomized, double-blind, placebo-controlled trials involving 691 adults with moderate-to-severe OSA and a BMI of at least 27, with or without type 2 diabetes.\n\nBaseline OSA was substantial: mean AHI was about 59 events per hour in the first trial and 56 in the second. At week 80, the 9-mg and 12-mg doses reduced AHI more than placebo. In the primary hybrid-treatment analyses, the differences versus placebo ranged from approximately 14 to 24 fewer events per hour. Intention-to-treat results were similar. Retatrutide also produced substantial weight loss, with mean reductions ranging up to 22.2%, compared with smaller reductions on placebo. Gastrointestinal events were the most common adverse events reported in the abstract.\n\nStrengths include the phase 3 randomized design, a sizable sample, follow-up to 80 weeks, and consistent findings across the hybrid-treatment and ITT analyses. Important questions remain. These results do not establish how much AHI improvement is a direct treatment effect versus a consequence of weight loss. The abstract also does not provide detailed safety results, outcomes after stopping treatment, or a comparison with established OSA therapies.\n\nThe clinical takeaway is that this is important evidence to watch, but it does not change practice today because retatrutide remains investigational. It should not replace established OSA treatments or routine follow-up. If efficacy and safety are confirmed and the drug is approved, it could expand options for patients with both OSA and elevated weight. Key research priorities include the durability of AHI improvement, the role of weight loss in that improvement, comparisons with standard care, and longer-term safety.",
+      "mcq": [
+        {
+          "q_ar": "ما نقطة النهاية الأولية التي قيّمتها التجربتان؟",
+          "q_en": "What primary end point did the trials assess?",
+          "options_ar": [
+            "أ) التغير في AHI عند الأسبوع 80",
+            "ب) التغير في oxygen saturation خلال أسبوعين",
+            "ج) التغير في blood pressure عند الأسبوع 12",
+            "د) الحاجة إلى جراحة OSA"
+          ],
+          "options_en": [
+            "A) Change in AHI at week 80",
+            "B) Change in oxygen saturation over two weeks",
+            "C) Change in blood pressure at week 12",
+            "D) Need for OSA surgery"
+          ],
+          "answer": 0,
+          "explanation_ar": "كانت نقطة النهاية الأولية هي التغير في AHI عند الأسبوع 80 مع جرعتي 9 mg و12 mg.",
+          "explanation_en": "The primary end point was change in AHI at week 80 with the 9-mg and 12-mg doses."
+        },
+        {
+          "q_ar": "ما الوصف الأدق لوضع retatrutide الحالي وفق المقال؟",
+          "q_en": "Which statement best describes retatrutide's current status according to the article?",
+          "options_ar": [
+            "أ) علاج معتمد يحل محل CPAP",
+            "ب) دواء investigational لا يغيّر الممارسة الحالية",
+            "ج) تدخل جراحي مثبت لـOSA",
+            "د) علاج غير فعال مقارنةً بـplacebo"
+          ],
+          "options_en": [
+            "A) An approved treatment that replaces CPAP",
+            "B) An investigational drug that does not change current practice",
+            "C) An established surgical intervention for OSA",
+            "D) A treatment shown to be ineffective versus placebo"
+          ],
+          "answer": 1,
+          "explanation_ar": "رغم تفوق retatrutide على placebo في خفض AHI، فهو investigational ولا ينبغي اعتباره بديلًا للعلاجات المعتمدة.",
+          "explanation_en": "Although retatrutide reduced AHI more than placebo, it remains investigational and should not be considered a replacement for established treatments."
+        },
+        {
+          "q_ar": "ما الحد البحثي المهم الذي لا تحسمه النتائج المعروضة؟",
+          "q_en": "Which important research question is not resolved by the reported results?",
+          "options_ar": [
+            "أ) هل لدى المشاركين OSA؟",
+            "ب) هل استُخدم placebo؟",
+            "ج) ما مقدار تحسن AHI الذي يُفسّره فقدان الوزن؟",
+            "د) هل كان تصميم الدراسة عشوائيًا؟"
+          ],
+          "options_en": [
+            "A) Whether participants had OSA",
+            "B) Whether placebo was used",
+            "C) How much AHI improvement is explained by weight loss",
+            "D) Whether the study was randomized"
+          ],
+          "answer": 2,
+          "explanation_ar": "تزامن انخفاض AHI مع انخفاض الوزن، لكن الملخص لا يحدد مقدار ما يتوسطه فقدان الوزن من أثر العلاج.",
+          "explanation_en": "AHI reduction occurred alongside weight loss, but the abstract does not establish how much of the treatment effect is mediated by weight loss."
+        }
+      ]
+    },
+    {
+      "pmid": "42689729",
+      "title_ar": "Unveiling the immune microenvironment in sinonasal intestinal type adenocarcinoma: new arguments for immunotherapy.",
+      "title_en": "Unveiling the immune microenvironment in sinonasal intestinal type adenocarcinoma: new arguments for immunotherapy.",
+      "journal": "Oncoimmunology",
+      "pub_date": "2026-Dec-31",
+      "doi": "10.1080/2162402X.2026.2725500",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42689729/",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/2162402X.2026.2725500?needAccess=true",
+      "study_design": "Translational observational study with tissue analyses and patient-derived explants, n=59",
+      "summary_ar": "درست هذه الدراسة tumor immune microenvironment في 59 حالة من sinonasal intestinal-type adenocarcinoma (ITAC) باستخدام immunohistochemistry وflow cytometry وtranscriptomic profiling. ارتبطت كثافة CD8⁺ T cells الأعلى بتحسن disease-free survival وoverall survival، وكانت عاملًا prognostic مستقلًا. عبّرت tumor-infiltrating lymphocytes عن immune checkpoints، خصوصًا PD1 وTIGIT وTIM-3، بينما أظهرت tumor cells تعبيرًا قويًا عن CD155 ولم تُظهر PDL1؛ وكان PDL1 موجودًا على myeloid cells. وُجد TIM-3 أيضًا على immunoregulatory macrophages، وأدى TIM-3 blockade في patient-derived explants إلى زيادة tumor cell apoptosis. كشف transcriptomic profiling عن cluster بسمات hot tumor وتنشيط adaptive immune response وإنذار أفضل وارتفاع immunotherapy response score، مقابل cluster بسمات cold tumor. تشير النتائج إلى أهداف محتملة للعلاج المناعي، لكنها استكشافية ولا تثبت فعالية علاجية سريرية.",
+      "summary_en": "This translational study characterized the tumor immune microenvironment in 59 cases of sinonasal intestinal-type adenocarcinoma (ITAC) using immunohistochemistry, flow cytometry, and transcriptomic profiling.\nHigher CD8⁺ T-cell density was associated with improved disease-free and overall survival and was an independent prognostic factor.\nTumor-infiltrating lymphocytes expressed immune checkpoints, especially PD1, TIGIT, and TIM-3; tumor cells strongly expressed CD155 but not PDL1, which was found on myeloid cells.\nTIM-3 was also expressed by immunoregulatory macrophages, and TIM-3 blockade increased tumor cell apoptosis in patient-derived explants.\nTranscriptomic analyses identified a better-prognosis, immune-active “hot” cluster with a higher immunotherapy response score, as well as a “cold” cluster.\nThese exploratory findings support further study of immunotherapy targets but do not establish clinical treatment efficacy.",
+      "practice_change_ar": "لا تغيّر هذه النتائج الممارسة السريرية حاليًا، ولا تبرر استخدام immune checkpoint inhibitors روتينيًا في ITAC خارج سياق الدراسات السريرية.",
+      "practice_change_en": "These findings do not change current practice or justify routine immune checkpoint inhibitor use for ITAC outside clinical studies.",
+      "future_impact_ar": "قد تساعد النتائج في تصميم دراسات مستقبلية تختبر TIM-3 blockade واستراتيجيات أخرى للعلاج المناعي مع تقييم المؤشرات الحيوية للاستجابة.",
+      "future_impact_en": "The findings may guide future studies testing TIM-3 blockade and other immunotherapy strategies alongside response biomarkers.",
+      "why_important_ar": "تقدم الدراسة توصيفًا مناعيًّا لورم نادر وتحدد ارتباط CD8⁺ T cells بالإنذار وأهدافًا محتملة للهروب المناعي.",
+      "why_important_en": "The study characterizes the immune landscape of a rare tumor, linking CD8⁺ T cells to prognosis and identifying potential immune-escape targets.",
+      "vs_previous_ar": "على خلاف المعرفة المحدودة السابقة عن ITAC، تصف الدراسة immune checkpoints والخلايا المناعية والأنماط transcriptomic، لكنها لا تقدم دليلًا علاجيًا سريريًا.",
+      "vs_previous_en": "Beyond the limited prior characterization of ITAC, this study profiles immune checkpoints, immune cells, and transcriptomic subgroups, but provides no clinical efficacy evidence.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة translational observational تضم 59 حالة مع تحليلات نسيجية وex vivo؛ نتائجها جديدة ومفيدة لتوليد الفرضيات، لكن غياب تجربة علاجية سريرية يحد من تأثيرها على الممارسة.",
+      "stars_reason_en": "This translational observational study includes 59 cases with tissue and ex vivo analyses. Its novel findings are useful for hypothesis generation, but the absence of a clinical treatment trial limits practice impact.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because it combines prognostic associations with functional immune analyses and proposes TIM-3 as a potential target, while requiring careful consideration of its exploratory limitations.",
+      "watch": true,
+      "watch_detail_ar": "يستحق TIM-3 blockade المتابعة بوصفه هدفًا علاجيًا مناعيًا واعدًا في ITAC، إذ زاد apoptosis في patient-derived explants دون إثبات فعالية سريرية.",
+      "watch_detail_en": "TIM-3 blockade is worth tracking as a potential immunotherapy target in ITAC; it increased apoptosis in patient-derived explants but has not demonstrated clinical efficacy.",
+      "watch_type": "drug",
+      "research_gap_ar": "يلزم التحقق في دراسات prospective وclinical trials مما إذا كانت أنماط hot وcold tumors أو تعبير TIM-3 تتنبأ باستجابة علاجية فعلية لدى مرضى ITAC.",
+      "research_gap_en": "Prospective studies and clinical trials are needed to determine whether hot/cold tumor profiles or TIM-3 expression predict actual treatment response in ITAC.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نستعرض اليوم دراسة عن sinonasal intestinal-type adenocarcinoma، أو ITAC، وهو ورم نادر يرتبط بقوة بالتعرض المهني لغبار الخشب. يبحث الباحثون عن خيارات للمرض المتقدم أو الناكس، إذ إن العلاجات الحالية محدودة الفائدة.\n\nشملت الدراسة 59 حالة، واستخدمت immunohistochemistry وflow cytometry وtranscriptomic profiling لفهم tumor immune microenvironment. ارتبط ارتفاع كثافة CD8⁺ T cells بتحسن disease-free survival وoverall survival، وظهر بوصفه عاملًا prognostic مستقلًا. هذه نتيجة مهمة لفهم اختلاف الإنذار بين الأورام، لكنها لا تعني أن تغيير العلاج بناءً عليها ثبت أنه يحسن النتائج.\n\nوجد الباحثون أن tumor-infiltrating lymphocytes تعبّر عن immune checkpoints، وأبرزها PD1 وTIGIT وTIM-3. كما عبّرت tumor cells بقوة عن CD155، وهو ligand لـTIGIT، لكنها لم تعبّر عن PDL1؛ في المقابل، وُجد PDL1 على myeloid cells. وظهر TIM-3 أيضًا على immunoregulatory macrophages. في patient-derived explants، أدت TIM-3 blockade إلى زيادة tumor cell apoptosis، وهي إشارة وظيفية مشجعة لكنها ليست دليلًا على فعالية علاجية لدى المرضى.\n\nأظهر transcriptomic profiling نمطين: مجموعة hot tumor ذات immune activation وإنذار أفضل وارتفاع immunotherapy response score، ومجموعة cold tumor. تقترح هذه النتائج أن ITAC قد لا يكون مرضًا مناعيًا متجانسًا، وأن اختيار العلاج مستقبلًا قد يستفيد من توصيف tumor microenvironment.\n\nالخلاصة السريرية: لا تغيّر الدراسة الممارسة الحالية، ولا تبرر وصف immunotherapy روتينيًا لمرضى ITAC. قيمتها أنها تقدم أساسًا لدراسات مستقبلية، خصوصًا حول TIM-3 blockade والمؤشرات الحيوية التي قد تتنبأ بالاستجابة. ينبغي اختبار هذه الفرضيات في نماذج إضافية ثم في clinical trials، مع التحقق من أن نتائج explants والأنماط transcriptomic تتنبأ فعلًا بنتائج العلاج لدى المرضى.",
+      "audio_script_en": "Today we review a study of sinonasal intestinal-type adenocarcinoma, or ITAC, a rare tumor strongly associated with occupational wood-dust exposure. Treatment options offer limited benefit in advanced or recurrent disease, prompting interest in immunotherapy.\n\nThe investigators studied 59 cases using immunohistochemistry, flow cytometry, and transcriptomic profiling to characterize the tumor immune microenvironment. Higher CD8⁺ T-cell density was associated with better disease-free and overall survival and was identified as an independent prognostic factor. This helps characterize prognosis, but does not show that changing treatment based on CD8⁺ density improves outcomes.\n\nThe tumor-infiltrating lymphocytes expressed immune checkpoints, particularly PD1, TIGIT, and TIM-3. Tumor cells strongly expressed CD155, a TIGIT ligand, but not PDL1; PDL1 was instead detected on myeloid cells. TIM-3 was also present on immunoregulatory macrophages. In patient-derived explants, TIM-3 blockade increased tumor cell apoptosis. This is a promising functional signal, but it is not evidence of treatment efficacy in patients.\n\nTranscriptomic analysis identified two broad patterns: a hot-tumor cluster with adaptive immune activation, better prognosis, and a higher immunotherapy response score, and a cold-tumor cluster. The results suggest that ITAC may have distinct immune subgroups and that future treatment selection could potentially use tumor-microenvironment profiling.\n\nFor clinical practice, there is no immediate change. The study does not support routine immunotherapy for ITAC. Its value is in establishing a rationale for further research, especially on TIM-3 blockade and biomarkers that might predict response. These hypotheses need validation in additional models and clinical trials, including confirmation that explant findings and transcriptomic subgroups predict outcomes in treated patients.",
+      "mcq": [
+        {
+          "q_ar": "ما العامل المناعي الذي ارتبط بتحسن disease-free survival وoverall survival في هذه الدراسة؟",
+          "q_en": "Which immune feature was associated with improved disease-free and overall survival in this study?",
+          "options_ar": [
+            "أ) ارتفاع كثافة CD8⁺ T cells",
+            "ب) غياب TIM-3 عن جميع الخلايا المناعية",
+            "ج) ارتفاع تعبير PDL1 على tumor cells",
+            "د) انخفاض تعبير CD155 على tumor cells"
+          ],
+          "options_en": [
+            "A) Higher CD8⁺ T-cell density",
+            "B) Absence of TIM-3 from all immune cells",
+            "C) Higher PDL1 expression on tumor cells",
+            "D) Lower CD155 expression on tumor cells"
+          ],
+          "answer": 0,
+          "explanation_ar": "ارتبطت كثافة CD8⁺ T cells الأعلى بتحسن disease-free survival وoverall survival، وكانت عاملًا prognostic مستقلًا.",
+          "explanation_en": "Higher CD8⁺ T-cell density was associated with better disease-free and overall survival and was an independent prognostic factor."
+        },
+        {
+          "q_ar": "ما النتيجة الوظيفية التي لوحظت بعد TIM-3 blockade في patient-derived explants؟",
+          "q_en": "What functional finding was observed after TIM-3 blockade in patient-derived explants?",
+          "options_ar": [
+            "أ) انخفاض tumor cell apoptosis",
+            "ب) زيادة tumor cell apoptosis",
+            "ج) اختفاء CD155 من tumor cells",
+            "د) تحسن سريري مثبت لدى المرضى"
+          ],
+          "options_en": [
+            "A) Decreased tumor cell apoptosis",
+            "B) Increased tumor cell apoptosis",
+            "C) Loss of CD155 from tumor cells",
+            "D) Demonstrated clinical improvement in patients"
+          ],
+          "answer": 1,
+          "explanation_ar": "زادت TIM-3 blockade من tumor cell apoptosis في explants، لكن ذلك لا يثبت فعالية سريرية لدى المرضى.",
+          "explanation_en": "TIM-3 blockade increased tumor cell apoptosis in explants, but this does not establish clinical efficacy in patients."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن أثر هذه الدراسة على الممارسة الحالية؟",
+          "q_en": "What is the most appropriate conclusion about this study's effect on current practice?",
+          "options_ar": [
+            "أ) تفرض استخدام immunotherapy روتينيًا لكل مرضى ITAC",
+            "ب) تثبت أن PDL1 inhibitors تعالج ITAC بفعالية",
+            "ج) تقدم أساسًا لدراسات مستقبلية ولا تغيّر الممارسة حاليًا",
+            "د) تثبت أن جميع ITACs هي hot tumors"
+          ],
+          "options_en": [
+            "A) It mandates routine immunotherapy for all patients with ITAC",
+            "B) It proves that PDL1 inhibitors effectively treat ITAC",
+            "C) It provides a rationale for future studies but does not change current practice",
+            "D) It proves that all ITACs are hot tumors"
+          ],
+          "answer": 2,
+          "explanation_ar": "الدراسة استكشافية وتقدم بيانات مناعية ونتائج explant، لكنها لا تتضمن إثباتًا لفعالية علاج مناعي سريريًا.",
+          "explanation_en": "The study is exploratory and provides immune profiling and explant findings, but does not demonstrate clinical efficacy of immunotherapy."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2026123101",
+      "title_ar": "ميدترونيك وكارل شتورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and Karl Storz Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-31",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت شركتا ميدترونيك وكارل شتورز تعاوناً يركز على حلول جراحية متكاملة في مجال الأنف والأذن والحنجرة، وفقاً للعنوان المنشور. ولا يوضح الخبر المتاح المنتجات أو التقنيات التي سيشملها التعاون، أو موعد توفرها، أو الشروط المالية للاتفاق. ولم يرد في الخبر إعلان عن قرار تنظيمي أو استحواذ أو تغيير في الممارسة السريرية الحالية.",
+      "summary_en": "Medtronic and Karl Storz have announced a collaboration focused on integrated surgical solutions for ear, nose and throat care, according to the headline. The available news item does not specify which products or technologies will be included, when they may become available, or the financial terms of the collaboration. No regulatory decision, acquisition, or change to current clinical practice is reported.",
+      "practice_change_ar": "لا يُتوقع حالياً أن يغيّر هذا التعاون الممارسة اليومية لجراحي الأنف والأذن والحنجرة؛ وقد يتيح مستقبلاً أدوات جراحية أكثر تكاملاً، لكن تفاصيل المنتجات لم تُعلن بعد.",
+      "practice_change_en": "For now, ENT surgeons should not expect a change in practice; the collaboration may eventually offer more integrated surgical tools, but product details are not yet provided.",
+      "future_impact_ar": "إذا أسفر التعاون عن منتجات متاحة ومتوافقة، فقد يؤثر في كيفية اختيار غرف عمليات الأنف والأذن والحنجرة للأنظمة الجراحية ودمجها.",
+      "future_impact_en": "If the collaboration results in available, compatible products, it could influence how ENT operating rooms select and integrate surgical systems.",
+      "why_important_ar": "قد يسهم التنسيق بين شركتين رئيسيتين للأجهزة الجراحية في تسهيل تكامل المعدات، لكن أي فائدة سريرية أو تحسن في سير العمل لم يتأكد بعد.",
+      "why_important_en": "Closer coordination between two major surgical-device companies could simplify equipment integration, although any clinical or workflow benefit remains unconfirmed.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري ذو صلة بالتخصص، لكن تفاصيل المنتجات والأثر السريري لم تُعلن.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم أبرز أخبار قطاع الأنف والأذن والحنجرة: أعلنت شركتا ميدترونيك وكارل شتورز عن تعاون يهدف إلى تقديم حلول جراحية متكاملة للتخصص. وقد يكون لهذا النوع من الشراكات أهمية لغرف العمليات، إذ يمكن أن يساعد على تنسيق الأجهزة والأنظمة المستخدمة أثناء الجراحة. لكن الخبر المتاح لا يحدد المنتجات المشمولة، أو موعد طرحها، أو الشروط المالية للتعاون. كما لا يتضمن إعلاناً عن تغيير تنظيمي أو سريري، لذلك لا يوجد في الوقت الراهن ما يستدعي تغيير الممارسة اليومية للجراحين. وسيعتمد الأثر الفعلي على ما ستطرحه الشركتان لاحقاً، ومدى توافق الحلول مع التجهيزات الحالية، وما إذا كانت ستقدم فائدة عملية في سير العمل أو رعاية المرضى. الخلاصة: تعاون يستحق المتابعة من زاوية الأعمال والتقنيات الجراحية، لكن تفاصيله ونتائجه السريرية لم تتضح بعد.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026123102",
+      "title_ar": "ميدترونيك تحصل على علامة المطابقة الأوروبية لمنصة Stealth AXiS الروبوتية لجراحة الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robot Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-31",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة المطابقة الأوروبية لمنصة Stealth AXiS الروبوتية المخصصة لجراحات الأنف والأذن والحنجرة، وفقاً لموقع MassDevice. وتتيح هذه العلامة للشركة تسويق الجهاز في الأسواق الأوروبية المعنية، مع مراعاة المتطلبات المحلية. ولم يتضمن الإعلان تفاصيل عن النتائج السريرية أو موعد التوافر أو الوضع التنظيمي في مناطق أخرى.",
+      "summary_en": "Medtronic has received CE marking for its Stealth AXiS robotic platform for ENT surgery, according to MassDevice. The mark allows the company to market the device in applicable European markets, subject to local requirements. The announcement does not provide details about clinical outcomes, availability, or regulatory status in other regions.",
+      "practice_change_ar": "قد تصبح المنصة متاحة لأطباء الأنف والأذن والحنجرة في أوروبا للنظر في استخدامها سريرياً، لكن ينبغي انتظار تفاصيل التوافر والتدريب والأدلة السريرية.",
+      "practice_change_en": "ENT surgeons in Europe may see the platform become available for consideration in surgical practice, but should await details on access, training, and clinical evidence.",
+      "future_impact_ar": "قد توسّع هذه الخطوة دور المنصات الروبوتية في تخصص الأنف والأذن والحنجرة، على أن يعتمد انتشارها على الأدلة السريرية والتدريب والقيمة العملية.",
+      "future_impact_en": "The milestone may broaden the role of robotic platforms in ENT, with adoption likely to depend on clinical evidence, training, and practical value.",
+      "why_important_ar": "تمثل علامة المطابقة الأوروبية خطوة تنظيمية مهمة نحو استخدام المنصة في أوروبا، لكنها لا تثبت بحد ذاتها تحسّن النتائج أو اتساع نطاق وصول المرضى إليها.",
+      "why_important_en": "The CE mark is an important regulatory step toward European use, but it does not by itself establish improved outcomes or broader patient access.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خطوة تنظيمية مهمة تفتح المجال للتسويق في أوروبا، لكن أثرها السريري والتوافر الفعلي غير واضحين بعد.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية المخصصة لجراحات الأنف والأذن والحنجرة على علامة المطابقة الأوروبية، وفقاً لموقع MassDevice. وتمثل هذه العلامة خطوة تنظيمية تتيح للشركة تسويق المنصة في الأسواق الأوروبية المعنية، مع الالتزام بالمتطلبات المحلية. لكن الإعلان لا يوضح موعد التوافر، أو تفاصيل التدريب المطلوب، أو النتائج السريرية، كما لا يحدد الوضع التنظيمي للجهاز خارج أوروبا. بالنسبة إلى أطباء التخصص، قد تتيح هذه الخطوة خياراً روبوتياً جديداً للنظر فيه، إلا أن قرار الاستخدام سيعتمد على الأدلة المنشورة، والملاءمة لحالات المرضى، وسهولة دمج المنصة في الممارسة اليومية. ومن المهم التمييز بين الحصول على الموافقة التنظيمية وإثبات تحسّن النتائج؛ فالأول يفتح الطريق إلى السوق، بينما يتطلب الثاني بيانات سريرية ومتابعة لا يوفرها هذا الإعلان وحده. وسيكون من المفيد متابعة معلومات الشركة بشأن الإطلاق الأوروبي، والتدريب، وأي دراسات أو بيانات لاحقة عن الأداء السريري.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2026123103",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share, and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2026-12-31",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت شركة فورتشن بيزنس إنسايتس تقريرًا بعنوان «حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه حتى عام 2034». لا يتضمن الخبر المتاح سوى عنوان التقرير، ولا يقدم تقديرات لحجم السوق أو معدلات نمو أو تفاصيل عن القطاعات أو الشركات. كما لا يشير إلى استحواذ أو قرار تنظيمي أو دعوى قضائية أو حدث صناعي محدد آخر.",
+      "summary_en": "Fortune Business Insights has published a report titled “ENT Devices Market Size, Share & Growth Report, 2034.” The supplied item contains only the report title and does not provide market estimates, growth rates, segment details, or company-specific findings. No acquisition, regulatory decision, lawsuit, or other discrete industry event is identified in the available information.",
+      "practice_change_ar": "لا يقدم العنوان وحده معلومات عملية يُرجح أن تغيّر اختيار الأجهزة أو الممارسة اليومية في طب الأنف والأذن والحنجرة.",
+      "practice_change_en": "The headline alone does not provide actionable information likely to change device selection or day-to-day ENT practice.",
+      "future_impact_ar": "إذا تضمن التقرير الكامل توقعات موثوقة واتجاهات مفصلة حسب القطاعات، فقد يساعد الأطباء والأنظمة الصحية على استشراف التغيرات في توافر الأجهزة والاستثمار فيها.",
+      "future_impact_en": "If the full report includes reliable forecasts and segment-level trends, it could help clinicians and health systems anticipate changes in device availability and investment.",
+      "why_important_ar": "قد يقدم التقرير سياقًا عن السوق، لكن لا يمكن تقييم أهميته السريرية أو العملية من دون الاطلاع على البيانات والنتائج التفصيلية.",
+      "why_important_en": "The report may offer market context, but its clinical or practice relevance cannot be assessed without the underlying data and findings.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "الأهمية محدودة؛ فالخبر لا يعرض سوى عنوان تقرير ولا يتضمن بيانات سوقية أو نتائج قابلة للتطبيق.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "إليكم موجزًا عن خبر في قطاع الأنف والأذن والحنجرة. نشرت فورتشن بيزنس إنسايتس تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه المتوقع حتى عام 2034. لكن المادة المتاحة لا تتضمن أرقامًا أو توقعات تفصيلية، ولا تحدد الأجهزة أو الشركات التي يتناولها التقرير. لذلك لا يمكن استخلاص أثر مباشر على اختيار الأجهزة أو القرارات السريرية في الوقت الحالي. قد يكون التقرير مفيدًا لفهم اتجاهات السوق عند الاطلاع على تفاصيله الكاملة، لكن الخبر بصيغته الحالية لا يقدم معلومات عملية كافية للأطباء أو المؤسسات الصحية.",
+      "mcq": []
+    }
+  ]
+}
