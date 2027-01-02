@@ -1,0 +1,883 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:15:18Z",
+  "articles": [
+    {
+      "pmid": "43262489",
+      "title_ar": "Predictors of clinical recovery in adults and children with probable bacterial acute sinusitis treated with antibiotics: A prognostic review.",
+      "title_en": "Predictors of clinical recovery in adults and children with probable bacterial acute sinusitis treated with antibiotics: A prognostic review.",
+      "journal": "PloS one",
+      "pub_date": "2026",
+      "doi": "10.1371/journal.pone.0353855",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262489/",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0353855&type=printable",
+      "study_design": "Systematic prognostic review of 8 studies",
+      "summary_ar": "هدفت هذه systematic review إلى تحديد العوامل السريرية والمخبرية التي تتنبأ بالتعافي أو التدهور لدى مرضى acute bacterial sinusitis الذين عولجوا بـ antibiotics. شملت المراجعة 8 دراسات، منها 4 RCTs و4 observational cohorts، ولم تكن أي دراسة مخصصة للأطفال حصراً. وُجدت في إحدى cohorts ارتباطات بين بطء التعافي وبين female sex، ومدة الأعراض لأكثر من 14 يوماً، والقدوم بسبب headache أو cold/cough، وغياب cervical lymphadenopathy. وفي دراسة صغيرة لمرضى لم يستجيبوا لـ amoxicillin، ارتبط ارتفاع CRP بزيادة disability، بينما لم يرتبط CT score بشدة الأعراض. كان خطر التحيز مرتفعاً في 6 دراسات، وصُنفت الأدلة إجمالاً بأنها منخفضة أو منخفضة جداً بسبب التحيز وصغر العينات واختلاف النتائج. لا تدعم النتائج تغيير antibiotics اعتماداً على عامل منفرد، ولا تثبت قيمة تنبؤية للتصوير؛ ويظل imaging مناسباً عند الاشتباه بحدوث complications.",
+      "summary_en": "This systematic prognostic review evaluated clinical and laboratory predictors of recovery or deterioration in antibiotic-treated probable bacterial acute sinusitis. Eight studies were included: four RCTs and four observational cohorts; none focused exclusively on children. One general-practice cohort linked slower recovery with female sex, symptoms lasting over 14 days, presentation for headache or cold/cough, and absence of cervical lymphadenopathy. In a small study of patients who had not responded to amoxicillin, higher CRP was associated with greater disability, whereas CT score did not correlate with symptom severity. Six studies had high risk of bias, and overall certainty was low or very low because of bias, small samples, indirectness, and heterogeneous outcomes. The evidence does not support changing antibiotics based on any single predictor, and imaging was not shown to predict recovery, although it remains appropriate when complications are suspected.",
+      "practice_change_ar": "لا تغيّر اختيار antibiotics اعتماداً على أي عامل تنبؤي منفرد، واستخدم imaging عند الاشتباه بـ complications فقط وفق السياق السريري.",
+      "practice_change_en": "Do not change antibiotic selection based on any single prognostic factor; use imaging when complications are clinically suspected.",
+      "future_impact_ar": "هناك حاجة إلى prospective cohorts أكبر تشمل الأطفال وتستخدم تعريفات ونتائج موحدة لتحديد عوامل تنبؤ موثوقة.",
+      "future_impact_en": "Larger prospective cohorts that include children and use standardized definitions and outcomes are needed to identify reliable predictors.",
+      "why_important_ar": "توضح المراجعة أن الأدلة المتاحة لا تكفي لتوجيه prognosis أو تعديل العلاج بالمضادات الحيوية لدى مرضى acute bacterial sinusitis.",
+      "why_important_en": "The review shows that current evidence is insufficient to guide prognosis or antibiotic changes in acute bacterial sinusitis.",
+      "vs_previous_ar": "بدلاً من تقديم توصية علاجية جديدة، تجمع هذه المراجعة الأدلة التنبؤية وتبرز ضعفها وغياب بيانات خاصة بالأطفال.",
+      "vs_previous_en": "Rather than offering a new treatment recommendation, this review synthesizes prognostic evidence and highlights its limitations and the lack of child-specific data.",
+      "stars": 3,
+      "stars_reason_ar": "مراجعة systematic review ذات تصميم قوي مبدئياً، لكن الدراسات الثماني متغايرة ومعظمها عالي خطر التحيز، لذا تقدم معرفة مفيدة دون أن تغيّر الممارسة.",
+      "stars_reason_en": "The systematic review has a strong design in principle, but its eight heterogeneous studies are mostly at high risk of bias, making it useful background rather than practice-changing evidence.",
+      "confidence": "🔴",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تقيّم سؤالاً سريرياً شائعاً، وتكشف محدودية أدلة التنبؤ وغياب الدراسات المخصصة للأطفال.",
+      "jc_reason_en": "It merits discussion because it addresses a common clinical question while exposing the limited prognostic evidence and absence of studies focused on children.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "توجد فجوة في دراسات prospective كبيرة تشمل الأطفال وتختبر عوامل سريرية ومخبرية محددة باستخدام outcomes موحدة.",
+      "research_gap_en": "There is a need for large prospective studies including children that assess defined clinical and laboratory predictors using standardized outcomes.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه المراجعة التنبؤية سؤالاً عملياً في rhinology: هل يمكن تحديد المرضى المصابين بـ acute bacterial sinusitis الذين سيتعافون ببطء أو قد يتدهورون رغم تلقيهم antibiotics؟ راجع الباحثون الأدبيات المنشورة حتى فبراير 2025، وأدرجوا 8 دراسات: 4 RCTs و4 observational cohorts، أُجريت غالباً في عيادات خارجية. لم تكن أي دراسة مخصصة للأطفال حصراً، وهذه فجوة مهمة لأن المراجعة شملت السؤال لدى البالغين والأطفال.\n\nكانت النتائج محدودة. في cohort واحدة من الرعاية الأولية، ارتبط بطء التعافي بـ female sex، واستمرار الأعراض لأكثر من 14 يوماً، والقدوم بسبب headache أو cold/cough، وغياب cervical lymphadenopathy. وفي دراسة صغيرة شملت مرضى لم يستجيبوا لـ amoxicillin، ارتبط ارتفاع CRP بزيادة disability، لكن CT score لم يرتبط بشدة الأعراض. كما أن الأدلة المتعلقة بالتصوير كانت محدودة وغير حاسمة.\n\nالأهم هو جودة الأدلة: أظهر تقييم QUIPS خطراً مرتفعاً للتحيز في 6 من الدراسات الثماني، وصُنفت المحصلة بأنها منخفضة أو منخفضة جداً بسبب صغر العينات، واختلاف النتائج، ومحدودية قابلية تعميم النتائج. لذلك لا توجد حالياً قاعدة موثوقة تسمح بتعديل antibiotics اعتماداً على أي عامل واحد. كذلك لم يظهر imaging قيمة تنبؤية للتعافي، لكنه يبقى مناسباً عند الاشتباه بـ complications.\n\nالخلاصة السريرية هي عدم تغيير التدبير الروتيني بناءً على هذه المؤشرات وحدها. أهمية المراجعة أنها تحدد ما نعرفه وما لا نعرفه، وتمنع المبالغة في تفسير نتائج ضعيفة. الخطوة البحثية التالية هي إجراء prospective cohorts أكبر تشمل الأطفال، مع تعريفات وoutcomes موحدة، وتقييم منظم للعوامل السريرية والمخبرية. تستحق الدراسة النقاش في journal club لأنها تتناول مشكلة شائعة، لكن ثقتها منخفضة ولا تقدم توصية practice-changing.",
+      "audio_script_en": "This prognostic review addresses a practical rhinology question: can clinicians identify patients with probable acute bacterial sinusitis who are likely to recover slowly or deteriorate despite antibiotic treatment? The authors reviewed studies published through February 2025 and included eight studies: four RCTs and four observational cohorts, mostly conducted in outpatient settings. No study focused exclusively on children, an important gap given the review’s intended relevance to both adults and children.\n\nThe findings were limited. In one general-practice cohort, slower recovery was associated with female sex, symptoms lasting more than 14 days, presentation for headache or cold/cough, and absence of cervical lymphadenopathy. In a small study of patients who had not responded to amoxicillin, higher CRP was associated with greater disability, but CT score was not associated with symptom severity. Evidence concerning imaging was limited and inconclusive.\n\nStudy quality is central to interpreting these results. QUIPS appraisal found high risk of bias in six of the eight studies. Overall certainty was low or very low because of small samples, heterogeneous outcomes, and limitations in generalizability. Accordingly, these findings do not provide a reliable basis for changing antibiotics based on any single factor. Imaging was not shown to have prognostic value for recovery, but it remains appropriate when complications are suspected.\n\nThe practical takeaway is not to alter routine management based on these predictors alone. The review is valuable because it clarifies the limits of current knowledge and cautions against overinterpreting weak findings. Future research should include larger prospective cohorts with children, standardized definitions and outcomes, and structured assessment of clinical and laboratory predictors. This is a worthwhile journal-club article because it addresses a common clinical problem, but its evidence is weak and it does not change practice today.",
+      "mcq": [
+        {
+          "q_ar": "كم دراسة أُدرجت في هذه systematic review؟",
+          "q_en": "How many studies were included in this systematic review?",
+          "options_ar": [
+            "أ) 4",
+            "ب) 6",
+            "ج) 8",
+            "د) 12"
+          ],
+          "options_en": [
+            "A) 4",
+            "B) 6",
+            "C) 8",
+            "D) 12"
+          ],
+          "answer": 2,
+          "explanation_ar": "أُدرجت 8 دراسات، منها 4 RCTs و4 observational cohorts.",
+          "explanation_en": "Eight studies were included: four RCTs and four observational cohorts."
+        },
+        {
+          "q_ar": "ما النتيجة المتعلقة بـ CT score في الدراسة الصغيرة لمرضى لم يستجيبوا لـ amoxicillin؟",
+          "q_en": "What was the finding regarding CT score in the small study of patients who did not respond to amoxicillin?",
+          "options_ar": [
+            "أ) ارتبط بزيادة disability",
+            "ب) لم يرتبط بشدة الأعراض",
+            "ج) تنبأ بالحاجة إلى surgery",
+            "د) أثبت وجود complications"
+          ],
+          "options_en": [
+            "A) It was associated with greater disability",
+            "B) It did not correlate with symptom severity",
+            "C) It predicted the need for surgery",
+            "D) It confirmed complications"
+          ],
+          "answer": 1,
+          "explanation_ar": "لم يرتبط CT score بشدة الأعراض في تلك الدراسة.",
+          "explanation_en": "CT score did not correlate with symptom severity in that study."
+        },
+        {
+          "q_ar": "ما الاستنتاج العملي الأنسب بشأن antibiotic treatment؟",
+          "q_en": "What is the most appropriate practical conclusion regarding antibiotic treatment?",
+          "options_ar": [
+            "أ) تغيير antibiotics عند وجود female sex",
+            "ب) تغيير antibiotics إذا تجاوزت الأعراض 14 يوماً",
+            "ج) تغيير antibiotics اعتماداً على CT score",
+            "د) عدم تغيير antibiotics بناءً على عامل منفرد"
+          ],
+          "options_en": [
+            "A) Change antibiotics when the patient is female",
+            "B) Change antibiotics when symptoms exceed 14 days",
+            "C) Change antibiotics based on CT score",
+            "D) Do not change antibiotics based on a single factor"
+          ],
+          "answer": 3,
+          "explanation_ar": "الأدلة منخفضة أو منخفضة جداً ولا تدعم تغيير antibiotics اعتماداً على أي عامل منفرد.",
+          "explanation_en": "The evidence is low or very low certainty and does not support changing antibiotics based on any single factor."
+        }
+      ]
+    },
+    {
+      "pmid": "42692406",
+      "title_ar": "Exhalation delivery system with fluticasone in chronic rhinosinusitis by eosinophil count and asthma and allergy status.",
+      "title_en": "Exhalation delivery system with fluticasone in chronic rhinosinusitis by eosinophil count and asthma and allergy status.",
+      "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+      "pub_date": "2027-Jan",
+      "doi": "10.1016/j.anai.2026.08.024",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42692406/",
+      "pdf_url": "https://doi.org/10.1016/j.anai.2026.08.024",
+      "study_design": "Pooled subgroup analysis of two randomized, placebo-controlled trials (N=547)",
+      "summary_ar": "حللت هذه الدراسة بيانات مشاركين من تجربتي RCT لتقييم استجابة مرضى chronic rhinosinusitis إلى EDS-FLU بحسب asthma وenvironmental allergy وblood eosinophil count. تلقى المشاركون EDS-FLU بجرعتي 186 أو 372 μg، أو EDS-placebo، مرتين يوميًا لمدة 24 أسبوعًا. تحسن composite symptom score مع EDS-FLU مقارنةً بـ EDS-placebo في جميع المجموعات الفرعية عند الأسبوع 12، وكانت الفروق ذات دلالة إحصائية. ظهرت نتائج متوافقة في SNOT-22 وPatient Global Impression of Change عند الأسبوع 24. لم يظهر تفاعل بين العلاج والمجموعات الفرعية، ما يشير إلى فائدة متقاربة بصرف النظر عن asthma أو allergy أو eosinophil count. تظل النتائج محدودة بطبيعة تحليل المجموعات الفرعية، لذا لا تثبت أن الاستجابة متطابقة تمامًا لدى جميع المرضى.",
+      "summary_en": "This analysis pooled data from two randomized, placebo-controlled trials to assess EDS-FLU response by asthma, environmental allergy, and baseline blood eosinophil count. Participants received EDS-FLU 186 or 372 μg, or EDS-placebo, twice daily for 24 weeks. At week 12, composite symptom scores improved more with EDS-FLU than with placebo across all analyzed subgroups. Similar findings were reported for SNOT-22 and Patient Global Impression of Change at week 24. No treatment-by-subgroup interaction was detected, suggesting benefits were not confined to patients with asthma, allergy, or higher eosinophil counts. The subgroup analysis has limitations and does not establish identical effects in every patient group.",
+      "practice_change_ar": "لا تدعم النتائج حصر استخدام EDS-FLU في مرضى chronic rhinosinusitis بحسب وجود asthma أو allergy أو ارتفاع eosinophil count، مع مراعاة الاستطبابات والملاءمة الفردية.",
+      "practice_change_en": "The findings do not support restricting EDS-FLU use in chronic rhinosinusitis based on asthma, allergy, or elevated eosinophil count, while individual suitability and indications still apply.",
+      "future_impact_ar": "قد تساعد دراسات مستقبلية مصممة مسبقًا لتحليل المجموعات الفرعية في تحديد ما إذا كانت سمات الالتهاب تتنبأ بفروق سريرية مهمة في الاستجابة.",
+      "future_impact_en": "Future studies with prespecified subgroup analyses may clarify whether inflammatory features predict clinically meaningful differences in response.",
+      "why_important_ar": "توضح النتائج أن comorbid asthma وallergy وارتفاع eosinophil count لا تبدو شروطًا لازمة للاستفادة من EDS-FLU.",
+      "why_important_en": "The findings suggest that comorbid asthma, allergy, and elevated eosinophil count are not prerequisites for benefit from EDS-FLU.",
+      "vs_previous_ar": "تضيف هذه الدراسة تحليلًا لمجموعات فرعية يدعم فاعلية EDS-FLU عبر سمات التهابية وحالات مصاحبة شائعة، بدل افتراض أن الاستجابة تقتصر على نمط محدد.",
+      "vs_previous_en": "This study adds subgroup evidence that EDS-FLU is effective across common inflammatory features and comorbidities, rather than only in a presumed specific phenotype.",
+      "stars": 4,
+      "stars_reason_ar": "تحليل مجموعات فرعية لبيانات تجربتي RCT مضبوطتين وبحجم إجمالي 547 مشاركًا يقدم دليلًا مفيدًا على اتساق الفائدة، لكن التحليل لا يغير الممارسة بوضوح وتبقى له قيود.",
+      "stars_reason_en": "A subgroup analysis of two placebo-controlled RCTs involving 547 participants provides useful evidence of consistent benefit, but it is not clearly practice-changing and has analytical limitations.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "مناسب للنقاش بسبب أهمية اختيار العلاج بحسب phenotype، مع الحاجة إلى تقييم حدود تحليل المجموعات الفرعية وغياب التفاعل الإحصائي.",
+      "jc_reason_en": "Suitable for discussion because treatment selection by phenotype is clinically relevant, while the limitations of subgroup analyses and the absence of interaction require critical appraisal.",
+      "watch": true,
+      "watch_detail_ar": "تستحق متابعة EDS-FLU، إذ يتيح نظام التوصيل exhalation delivery استخدام fluticasone في chronic rhinosinusitis مع فائدة ظهرت عبر المجموعات الفرعية.",
+      "watch_detail_en": "EDS-FLU merits tracking because its exhalation delivery system provides fluticasone for chronic rhinosinusitis, with benefit observed across the analyzed subgroups.",
+      "watch_type": "drug",
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية ذات تحليلات مجموعات فرعية محددة مسبقًا وتقييم مدة الاستجابة والنتائج طويلة الأمد.",
+      "research_gap_en": "Future studies should use prespecified subgroup analyses and assess durability of response and longer-term outcomes.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "نتناول اليوم دراسة عن EDS-FLU لدى مرضى chronic rhinosinusitis، مع التركيز على ما إذا كانت asthma أو environmental allergy أو blood eosinophil count تغيّر الاستجابة. جمعت الدراسة بيانات من تجربتي RCT عشوائيتين ومضبوطتين بـ placebo، شملتا 547 مريضًا. قورنت جرعتا EDS-FLU، وهما 186 و372 μg، مع EDS-placebo، واستُخدم العلاج مرتين يوميًا لمدة 24 أسبوعًا.\n\nكانت النتيجة الأساسية ذات الصلة تحسن composite symptom score عند الأسبوع 12. شوهد تحسن أكبر مع EDS-FLU مقارنةً بـ placebo لدى المرضى المصابين بـ asthma وغير المصابين بها، وكذلك لدى من لديهم allergy أو لا لديهم، وفي فئتي eosinophil count الأقل من 300 أو التي تساوي 300 cells/µL أو تتجاوزها. وكانت النتائج متوافقة أيضًا مع SNOT-22 وPatient Global Impression of Change عند الأسبوع 24. لم يكشف تحليل التفاعل عن اختلاف واضح في فائدة العلاج بحسب هذه السمات.\n\nالمغزى العملي هو أن هذه البيانات لا تدعم حصر EDS-FLU في phenotype محدد أو اشتراط وجود asthma أو allergy أو eosinophilia للاستفادة منه. مع ذلك، لا تعني النتائج أن الاستجابة متطابقة عند كل مريض، ولا تلغي أهمية التقييم السريري الفردي. كذلك، تحليل المجموعات الفرعية قد يكون أقل قدرة على كشف فروق حقيقية، والنتائج لا تثبت أثرًا طويل الأمد خارج مدة الدراسة.\n\nتستحق الورقة النقاش في journal club لأنها تربط سؤالًا سريريًا مهمًا باختبارات RCT، لكنها تظل تحليلًا للمجموعات الفرعية وليست تجربة مصممة أساسًا لمقارنة هذه الأنماط. الخلاصة: EDS-FLU أظهر فائدة عبر المجموعات التي جرى تحليلها، وينبغي تفسير النتائج كدليل داعم لا كإثبات نهائي لانعدام الفروق. وستكون الخطوة التالية دراسات تحدد مسبقًا المجموعات الفرعية وتقيس الاستجابة طويلة الأمد.",
+      "audio_script_en": "Today’s article examines EDS-FLU for chronic rhinosinusitis and asks whether asthma, environmental allergy, or baseline blood eosinophil count changes treatment response. The analysis pooled two randomized, placebo-controlled trials with 547 participants. Patients received EDS-FLU at 186 or 372 μg, or EDS-placebo, twice daily for 24 weeks.\n\nThe key reported outcome was change in composite symptom score at week 12. Greater improvement with EDS-FLU than placebo was observed both in patients with asthma and those without asthma, in patients with and without allergy, and in both eosinophil count groups: below 300 versus at least 300 cells per microliter. Findings were similar for SNOT-22 and Patient Global Impression of Change at week 24. The treatment-by-subgroup analysis did not identify a clear difference in benefit across these features.\n\nClinically, the findings do not support limiting EDS-FLU to a particular phenotype or requiring asthma, allergy, or eosinophilia to expect benefit. They do not mean that every patient responds identically, and individual assessment remains important. Subgroup analyses may have limited ability to detect genuine differences, and the study does not establish long-term outcomes beyond the trial period.\n\nThis paper is useful for journal club because it addresses a practical treatment-selection question using data from randomized trials. However, it is a subgroup analysis, not a trial designed primarily to compare these phenotypes. The takeaway is that EDS-FLU showed benefit across the groups analyzed, but the results should be interpreted as supportive evidence rather than definitive proof that responses never differ. Future studies with prespecified subgroup analyses and longer follow-up would help clarify this question.",
+      "mcq": [
+        {
+          "q_ar": "ما التصميم الذي استند إليه هذا التحليل؟",
+          "q_en": "What study design underlies this analysis?",
+          "options_ar": [
+            "أ) تجربة واحدة مفتوحة",
+            "ب) تحليل مجموعات فرعية لبيانات تجربتي RCT مضبوطتين بـ placebo",
+            "ج) دراسة أتراب استعادية",
+            "د) سلسلة حالات"
+          ],
+          "options_en": [
+            "A) A single open-label trial",
+            "B) A subgroup analysis of two placebo-controlled RCTs",
+            "C) A retrospective cohort study",
+            "D) A case series"
+          ],
+          "answer": 1,
+          "explanation_ar": "حللت الدراسة بيانات ReOpen1 وReOpen2، وهما تجربتا RCT مضبوطتان بـ placebo.",
+          "explanation_en": "The analysis used data from ReOpen1 and ReOpen2, both randomized, placebo-controlled trials."
+        },
+        {
+          "q_ar": "ما المجموعات الفرعية التي دُرست؟",
+          "q_en": "Which subgroups were evaluated?",
+          "options_ar": [
+            "أ) العمر والجنس فقط",
+            "ب) وجود asthma وallergy وblood eosinophil count",
+            "ج) التدخين ونوع الجراحة السابقة",
+            "د) شدة فقدان الشم فقط"
+          ],
+          "options_en": [
+            "A) Age and sex only",
+            "B) Asthma, allergy, and blood eosinophil count",
+            "C) Smoking and prior surgery type",
+            "D) Severity of smell loss only"
+          ],
+          "answer": 1,
+          "explanation_ar": "قُسم المرضى وفق وجود asthma أو environmental allergy، وكذلك وفق eosinophil count أقل من 300 أو لا يقل عن 300 cells/µL.",
+          "explanation_en": "Patients were grouped by asthma and environmental allergy status, and by eosinophil count below 300 versus at least 300 cells/µL."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب من نتائج التفاعل بين العلاج والمجموعات الفرعية؟",
+          "q_en": "What is the most appropriate interpretation of the treatment-by-subgroup findings?",
+          "options_ar": [
+            "أ) اقتصرت فائدة EDS-FLU على مرضى asthma",
+            "ب) لم تظهر فائدة مقارنةً بـ placebo في أي مجموعة",
+            "ج) ظهرت فائدة عبر المجموعات، دون دليل واضح على اختلافها بحسب السمات المدروسة",
+            "د) أثبتت الدراسة تطابق الاستجابة تمامًا لدى كل مريض"
+          ],
+          "options_en": [
+            "A) EDS-FLU benefit was limited to patients with asthma",
+            "B) No benefit over placebo was seen in any group",
+            "C) Benefit was observed across groups, with no clear evidence that it differed by the features studied",
+            "D) The study proved identical responses in every patient"
+          ],
+          "answer": 2,
+          "explanation_ar": "أظهرت النتائج فائدة عبر المجموعات، ولم يظهر تفاعل واضح؛ لكن ذلك لا يثبت تطابق الاستجابة لدى جميع الأفراد.",
+          "explanation_en": "Benefit was observed across subgroups without a clear interaction, but this does not prove identical responses in all individuals."
+        }
+      ]
+    },
+    {
+      "pmid": "43148118",
+      "title_ar": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+      "title_en": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+      "journal": "Neurology",
+      "pub_date": "2027-Jan",
+      "doi": "10.1212/WNL.0000000000218862",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148118/",
+      "pdf_url": "https://www.neurology.org/doi/pdf/10.1212/WNL.0000000000218862",
+      "study_design": "Prospective cohort study with cross-sectional imaging analyses",
+      "summary_ar": "في UK Biobank، ارتبطت chronic sinusitis بزيادة مخاطر ischemic stroke وCHD وdementia خلال متابعة وسيطة بلغت 14.1 سنة. شملت الدراسة 499,162 مشاركًا، منهم 5,000 لديهم chronic sinusitis، وكانت تقديرات المخاطر HR 1.394 لـ ischemic stroke، و1.166 لـ CHD، و1.692 لـ dementia. توسطت مؤشرات الالتهاب، ومنها CRP وIL-6، جزءًا صغيرًا من بعض هذه الارتباطات، بنسب تراوحت تقريبًا بين 1% و10.7%. وفي مجموعة cSVD تضم 678 مشاركًا، ارتبط ارتفاع Lund-Mackay score بزيادة lacunes وcerebral microbleeds. لم تُظهر النتائج ارتباطًا واضحًا مع مؤشرات الضرر المنتشر للمادة البيضاء أو CSF dynamics أو 11C-PK11195 PET. تظل النتائج رصدية ولا تثبت أن chronic sinusitis تسبب هذه النتائج العصبية أو الوعائية.",
+      "summary_en": "In the UK Biobank cohort, chronic sinusitis was associated with increased risks of ischemic stroke, CHD, and dementia over a median follow-up of 14.1 years. Among 499,162 participants, 5,000 had chronic sinusitis; the reported HRs were 1.394 for ischemic stroke, 1.166 for CHD, and 1.692 for dementia. Inflammatory markers, including CRP and IL-6, mediated a small proportion of some associations, approximately 1% to 10.7%. In a separate cSVD cohort of 678 participants, higher Lund-Mackay scores were associated with more lacunes and cerebral microbleeds. Associations with diffuse white matter injury, CSF dynamics, and 11C-PK11195 PET ligand binding were weak or absent. The observational findings do not establish that chronic sinusitis causes these vascular or cognitive outcomes.",
+      "practice_change_ar": "لا تغيّر هذه النتائج التدبير الحالي لـ chronic sinusitis، ولا تبرر فحصًا عصبيًا أو وعائيًا روتينيًا لمجرد وجودها.",
+      "practice_change_en": "These findings do not change current chronic sinusitis management or justify routine neurologic or vascular screening solely because sinusitis is present.",
+      "future_impact_ar": "قد تدعم النتائج دراسات طولية وتدخلية تختبر ما إذا كان ضبط الالتهاب المرتبط بـ chronic sinusitis يحد من مخاطر cSVD أو النتائج المعرفية.",
+      "future_impact_en": "The findings may motivate longitudinal and interventional studies testing whether control of chronic sinusitis-related inflammation reduces cSVD or cognitive outcomes.",
+      "why_important_ar": "تربط الدراسة chronic sinusitis بنتائج وعائية ومعرفية مهمة، مع إشارة إلى أن الارتباطات قد تتركز في lacunes وcerebral microbleeds.",
+      "why_important_en": "The study links chronic sinusitis with important vascular and cognitive outcomes and suggests associations may be concentrated in lacunes and cerebral microbleeds.",
+      "vs_previous_ar": "تضيف الدراسة بيانات prospective واسعة وتحليلًا لمؤشرات cSVD وCSF dynamics إلى أدلة سابقة يغلب عليها التصميم المقطعي، لكنها لا تثبت السببية.",
+      "vs_previous_en": "It adds large prospective data and analyses of cSVD imaging and CSF dynamics to an evidence base often dominated by cross-sectional studies, without establishing causality.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة cohort prospective كبيرة مع تحليلات تصويرية، ما يمنحها قيمة معرفية جيدة، لكن التصميم الرصدي وعدم إثبات السببية وعدم وجود تغيير مباشر في الممارسة يحدّ من التقييم.",
+      "stars_reason_en": "This is a large prospective cohort with imaging analyses and useful clinical associations, but its observational design, lack of causal evidence, and absence of an immediate practice change limit the score.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because of the large cohort, associations with stroke and dementia, differing findings for lacunes and cerebral microbleeds versus CSF dynamics, and the need to assess residual confounding and causality.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات طولية وتدخلية تضبط عوامل الالتباس وتختبر ما إذا كان علاج chronic sinusitis أو تقليل الالتهاب يغيّر خطر cSVD أو stroke أو dementia.",
+      "research_gap_en": "Longitudinal and interventional studies are needed to address confounding and test whether treating chronic sinusitis or reducing inflammation changes cSVD, stroke, or dementia risk.",
+      "subspecialty": "rhinology",
+      "audio_script_ar": "تتناول هذه الدراسة ارتباط chronic sinusitis بمخاطر stroke وCHD وdementia، كما تبحث في مؤشرات تصويرية لـ cSVD ومسارات الالتهاب وCSF dynamics. اعتمد الجزء الأول على UK Biobank، وشمل 499,162 مشاركًا، من بينهم 5,000 لديهم chronic sinusitis، مع متابعة وسيطة بلغت 14.1 سنة. ارتبطت chronic sinusitis بزيادة خطر ischemic stroke، إذ بلغ HR 1.394، وبزيادة خطر CHD مع HR 1.166، وكذلك dementia مع HR 1.692.\n\nبحث الباحثون أيضًا دور مؤشرات الالتهاب. ارتبطت CRP وwhite blood cell count وneutrophil-to-lymphocyte ratio وIL-6 بجزء محدود من بعض العلاقات، مع mediation تراوح تقريبًا بين 1% و10.7%. وظهر أن IL-6 توسط 2.8% من ارتباط chronic sinusitis بـ dementia. هذه النسب تشير إلى مساهمة محتملة للالتهاب، لكنها لا تفسر معظم الارتباطات ولا تثبت آلية سببية.\n\nفي مجموعة منفصلة من 678 مشاركًا لديهم symptomatic cSVD، ارتبط ارتفاع Lund-Mackay score بزيادة lacunes وcerebral microbleeds. بالمقابل، كانت العلاقة ضعيفة أو غير موجودة مع WMH وmean diffusivity، ولم تظهر ارتباطات مع 11C-PK11195 ligand binding أو مؤشرات CSF dynamics. لذلك لا تدعم النتائج بصورة واضحة فرضية أن اضطراب CSF dynamics يفسر هذه الارتباطات.\n\nبالنسبة إلى أطباء ENT، لا توصي الدراسة بتغيير تدبير chronic sinusitis أو بإجراء screening عصبي روتيني للمرضى. أهميتها أنها تضيف أدلة prospective واسعة تربط chronic sinusitis بنتائج وعائية ومعرفية، وتحدد إشارات تستحق البحث، خصوصًا ارتباطات lacunes وcerebral microbleeds. لكن الدراسة رصدية، وقد تبقى عوامل confounding غير مقاسة، لذلك لا يمكن استنتاج أن sinusitis تسبب stroke أو dementia. الخطوة التالية هي دراسات طولية وتدخلية تختبر ما إذا كان علاج المرض أو خفض الالتهاب يغيّر هذه المخاطر.",
+      "audio_script_en": "This study examines associations between chronic sinusitis and stroke, CHD, and dementia, while also exploring cSVD imaging markers, inflammation, and CSF dynamics. The first analysis used the UK Biobank and included 499,162 participants, of whom 5,000 had chronic sinusitis, with a median follow-up of 14.1 years. Chronic sinusitis was associated with higher risk of ischemic stroke, with an HR of 1.394; CHD, with an HR of 1.166; and dementia, with an HR of 1.692.\n\nThe researchers also assessed inflammatory markers. CRP, white blood cell count, neutrophil-to-lymphocyte ratio, and IL-6 mediated a limited proportion of some associations, approximately 1% to 10.7%. IL-6 mediated 2.8% of the association between chronic sinusitis and dementia. These findings suggest a possible contribution from inflammation, but they explain only a small part of the observed associations and do not establish a causal pathway.\n\nIn a separate cohort of 678 participants with symptomatic cSVD, higher Lund-Mackay scores were associated with more lacunes and cerebral microbleeds. Associations with WMH and mean diffusivity were weak or absent, and there was no association with 11C-PK11195 ligand binding or CSF dynamics markers. Thus, the findings do not clearly support impaired CSF dynamics as an explanation for the observed associations.\n\nFor ENT clinicians, this study does not call for a change in chronic sinusitis management or routine neurologic screening. Its value is the large prospective dataset linking chronic sinusitis with vascular and cognitive outcomes, alongside imaging findings that may warrant further study, particularly the associations with lacunes and cerebral microbleeds. However, the evidence remains observational, and residual confounding is possible; sinusitis cannot be said to cause stroke or dementia based on these results. Future longitudinal and interventional studies should test whether treating sinusitis or reducing inflammation changes these risks.",
+      "mcq": [
+        {
+          "q_ar": "ما النتائج التي ارتبط بها chronic sinusitis في UK Biobank؟",
+          "q_en": "Which outcomes were associated with chronic sinusitis in the UK Biobank?",
+          "options_ar": [
+            "أ) Ischemic stroke وCHD وdementia",
+            "ب) Hemorrhagic stroke فقط",
+            "ج) Parkinson disease فقط",
+            "د) لا توجد نتائج وعائية أو معرفية"
+          ],
+          "options_en": [
+            "A) Ischemic stroke, CHD, and dementia",
+            "B) Hemorrhagic stroke only",
+            "C) Parkinson disease only",
+            "D) No vascular or cognitive outcomes"
+          ],
+          "answer": 0,
+          "explanation_ar": "وجدت الدراسة ارتباط chronic sinusitis بزيادة مخاطر ischemic stroke وCHD وdementia في cohort UK Biobank.",
+          "explanation_en": "The study found chronic sinusitis was associated with increased risks of ischemic stroke, CHD, and dementia in the UK Biobank cohort."
+        },
+        {
+          "q_ar": "في مجموعة cSVD، ما مؤشرا التصوير اللذان ارتبطا بارتفاع Lund-Mackay score؟",
+          "q_en": "In the cSVD cohort, which imaging markers were associated with higher Lund-Mackay scores?",
+          "options_ar": [
+            "أ) WMH وmean diffusivity",
+            "ب) Lacunes وcerebral microbleeds",
+            "ج) CSF dynamics و11C-PK11195 ligand binding",
+            "د) لا شيء من المؤشرات المذكورة"
+          ],
+          "options_en": [
+            "A) WMH and mean diffusivity",
+            "B) Lacunes and cerebral microbleeds",
+            "C) CSF dynamics and 11C-PK11195 ligand binding",
+            "D) None of the listed markers"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبط ارتفاع Lund-Mackay score بزيادة lacunes وcerebral microbleeds، بينما كانت الارتباطات مع مؤشرات أخرى ضعيفة أو غير موجودة.",
+          "explanation_en": "Higher Lund-Mackay scores were associated with more lacunes and cerebral microbleeds, while associations with other markers were weak or absent."
+        },
+        {
+          "q_ar": "ما الاستنتاج الأنسب بشأن السببية والتطبيق السريري؟",
+          "q_en": "What is the most appropriate conclusion about causality and clinical application?",
+          "options_ar": [
+            "أ) تثبت الدراسة أن chronic sinusitis تسبب dementia",
+            "ب) ينبغي فحص كل مريض chronic sinusitis عصبيًا بصورة روتينية",
+            "ج) النتائج ارتباطية ولا تثبت السببية أو تفرض تغييرًا فوريًا في الممارسة",
+            "د) يثبت غياب mediation للالتهاب أن الارتباطات غير حقيقية"
+          ],
+          "options_en": [
+            "A) The study proves chronic sinusitis causes dementia",
+            "B) Every patient with chronic sinusitis should receive routine neurologic screening",
+            "C) The findings are associative and do not establish causality or require an immediate practice change",
+            "D) The absence of complete inflammatory mediation proves the associations are not real"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم الرصدي لا يثبت السببية، والنتائج لا تبرر حاليًا تغيير التدبير أو screening روتينيًا.",
+          "explanation_en": "The observational design cannot establish causality, and the findings do not currently justify a change in management or routine screening."
+        }
+      ]
+    },
+    {
+      "pmid": "42963910",
+      "title_ar": "Laser-Assisted Transoral Robotic Supraglottic Laryngectomy",
+      "title_en": "Laser-Assisted Transoral Robotic Supraglottic Laryngectomy",
+      "journal": "Head & neck",
+      "pub_date": "2027-Jan",
+      "doi": "10.1002/hed.70516",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42963910/",
+      "pdf_url": null,
+      "study_design": "Operative video and technical description; no patient cohort reported",
+      "summary_ar": "يعرض المقال setup وخطوات laser-assisted transoral robotic supraglottic laryngectomy باستخدام da Vinci SP وflexible CO2 laser. تشمل الخطوات laser-safe airway management، وtransoral exposure باستخدام Feyh-Kastenbauer retractor، ثم robotic docking ووضع laser fiber عبر distal drop-in guide. يؤكد الفريق aiming beam قبل noncontact laser dissection، مع تنسيق bedside suction وbipolar hemostasis. يصف المقال ترتيبًا يبدأ بـ inferior release ثم lateral وsuperior release لكشف pre-epiglottic space وتحريك specimen. تهدف التقنية إلى en bloc resection مع margin assessment والحفاظ على uninvolved glottic وsubglottic structures. لا يقدم الملخص بيانات عن عدد المرضى أو النتائج السريرية طويلة الأمد، لذلك تظل الفائدة العملية بحاجة إلى تقييم سريري مقارن.",
+      "summary_en": "This operative video describes laser-assisted transoral robotic supraglottic laryngectomy using the da Vinci SP platform and a flexible CO2 laser.\nKey steps include laser-safe airway management, exposure with a Feyh-Kastenbauer retractor, robotic docking, and laser-fiber placement.\nThe team confirms the aiming beam before noncontact laser dissection and coordinates bedside suction with bipolar hemostasis.\nAn inferior, lateral, then superior release sequence helps expose the pre-epiglottic space and mobilize the specimen.\nThe intended advantages are en bloc resection, margin assessment, and preservation of uninvolved glottic and subglottic structures.\nNo patient cohort or comparative clinical outcomes are reported, so effectiveness and generalizability remain unestablished.",
+      "practice_change_ar": "لا تدعم هذه technical description تغييرًا فوريًا في الممارسة، لكنها تقدم workflow قابلًا للنظر فيه لدى فرق laryngology ذات الخبرة عند اختيار المرضى بعناية.",
+      "practice_change_en": "This technical description does not support an immediate change in practice, but offers a workflow for experienced laryngology teams to consider with careful patient selection.",
+      "future_impact_ar": "قد توسع التقنية خيارات transoral surgery إذا أكدت دراسات سريرية مستقبلية سلامتها ونتائجها وجودة margin assessment.",
+      "future_impact_en": "The technique may expand transoral surgery options if future clinical studies confirm its safety, outcomes, and margin-assessment performance.",
+      "why_important_ar": "توضح المقالة workflow تفصيليًا يجمع CO2 laser precision مع visualization وdexterity الخاصة بـ single-port robotic surgery.",
+      "why_important_en": "The article outlines a detailed workflow combining CO2 laser precision with the visualization and dexterity of single-port robotic surgery.",
+      "vs_previous_ar": "بدل الاكتفاء بوصف مبادئ transoral laser surgery، يشرح المقال دمج flexible CO2 laser مع da Vinci SP وخطوات release مرتبة، من دون إثبات تفوق سريري.",
+      "vs_previous_en": "Rather than describing transoral laser surgery in general, the article details integration of a flexible CO2 laser with da Vinci SP and a sequenced release technique, without demonstrating clinical superiority.",
+      "stars": 3,
+      "stars_reason_ar": "هذا operative video وtechnical description بلا cohort أو نتائج مقارنة؛ يحصل على 3 نجوم لفائدته التقنية وصدوره في Head & Neck، مع بقاء الدليل السريري محدودًا.",
+      "stars_reason_en": "This is an operative video and technical description without a cohort or comparative outcomes; it earns 3 stars for its technical utility and publication in Head & Neck, while clinical evidence remains limited.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion by laryngology teams to review laser safety, procedural sequencing, and coordination requirements while recognizing the absence of outcome data.",
+      "watch": true,
+      "watch_detail_ar": "تستحق منصة da Vinci SP مع flexible CO2 laser المتابعة لمعرفة مدى قابلية workflow للتطبيق ونتائجه السريرية.",
+      "watch_detail_en": "The da Vinci SP platform combined with a flexible CO2 laser is worth tracking for workflow feasibility and clinical outcomes.",
+      "watch_type": "technology",
+      "research_gap_ar": "هناك حاجة إلى prospective clinical studies تقارن safety وmargin status وfunctional outcomes مع الخيارات الجراحية المعتمدة.",
+      "research_gap_en": "Prospective clinical studies are needed to compare safety, margin status, and functional outcomes with established surgical options.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نراجع اليوم مقالًا بعنوان Laser-Assisted Transoral Robotic Supraglottic Laryngectomy، منشورًا في Head & Neck. هذه المادة operative video وtechnical description، وليست دراسة سريرية تتضمن cohort أو مقارنة للنتائج.\n\nيشرح المؤلفون استخدام da Vinci SP مع flexible CO2 laser لإجراء supraglottic laryngectomy عبر الفم. يبدأ workflow بـ laser-safe airway management وtransoral exposure باستخدام Feyh-Kastenbauer retractor، ثم robotic docking ووضع laser fiber عبر distal drop-in guide. بعد التأكد من aiming beam، تُجرى noncontact laser dissection، بالتزامن مع bedside suction وbipolar hemostasis. ويُعرض ترتيب عملي يبدأ بـ inferior release، ثم lateral وsuperior release، بهدف كشف pre-epiglottic space وتحريك specimen وإتمام en bloc resection مع الحفاظ على uninvolved glottic وsubglottic structures.\n\nالأهمية هنا تقنية وتعليمية: دمج CO2 laser precision مع visualization وdexterity الخاصة بـ single-port robotic surgery، مع التأكيد على laser safety والعمل المنظم للفريق. لكن المقال لا يثبت أن هذه الطريقة تحسن النتائج أو تتفوق على الخيارات القائمة؛ فلا توجد بيانات مرضى أو نتائج طويلة الأمد في الملخص. لذلك لا تبرر المادة وحدها تغييرًا فوريًا في الممارسة، لكنها قد تساعد الفرق المتمرسة على تقييم workflow لدى مرضى مختارين بعناية.\n\nالتقييم ثلاث نجوم وثقة متوسطة: الفكرة مفيدة ومحددة، والمجلة ذات صلة، لكن الدليل محدود بوصف تقني. ومن نقاط النقاش في journal club مدى قابلية التطبيق، ومتطلبات التدريب والسلامة. وتستحق منصة da Vinci SP مع flexible CO2 laser المتابعة، مع الحاجة إلى prospective studies تقيس safety وmargin status والوظيفة مقارنة بالجراحة المعتمدة.",
+      "audio_script_en": "Today’s article is titled “Laser-Assisted Transoral Robotic Supraglottic Laryngectomy,” published in Head & Neck. It is an operative video and technical description, not a clinical cohort study or comparative trial.\n\nThe authors demonstrate supraglottic laryngectomy using the da Vinci SP platform and a flexible CO2 laser. The workflow begins with laser-safe airway management and transoral exposure using a Feyh-Kastenbauer retractor, followed by robotic docking and laser-fiber placement through a distal drop-in guide. After confirming the aiming beam, the surgeon performs noncontact laser dissection, coordinated with bedside suction and bipolar hemostasis. The described sequence is inferior release, followed by lateral and superior release. This is intended to expose the pre-epiglottic space, mobilize the specimen, and support en bloc resection while preserving uninvolved glottic and subglottic structures.\n\nThe main value is technical: the approach combines CO2 laser precision with the visualization and dexterity of single-port robotic surgery, and emphasizes laser safety and coordinated team workflow. However, the abstract provides no patient cohort or long-term outcomes and does not show that the approach improves results or outperforms established options. It therefore does not justify an immediate practice change, though experienced teams may find the workflow useful when considering carefully selected patients.\n\nThe article receives three stars with moderate confidence: it offers a specific, potentially useful technique in a relevant journal, but the evidence is limited to a technical demonstration. For journal club, discuss feasibility, training, safety, and how the steps might be incorporated into local workflows. The da Vinci SP and flexible CO2 laser combination is worth tracking. Prospective studies should assess safety, margin status, and functional outcomes against established surgical approaches.",
+      "mcq": [
+        {
+          "q_ar": "ما المنصة الروبوتية المستخدمة في التقنية الموصوفة؟",
+          "q_en": "Which robotic platform is used in the described technique?",
+          "options_ar": [
+            "أ) da Vinci SP",
+            "ب) da Vinci Xi",
+            "ج) Hugo RAS",
+            "د) نظام روبوتي غير محدد"
+          ],
+          "options_en": [
+            "A) da Vinci SP",
+            "B) da Vinci Xi",
+            "C) Hugo RAS",
+            "D) An unspecified robotic system"
+          ],
+          "answer": 0,
+          "explanation_ar": "يذكر الملخص استخدام da Vinci SP مع flexible CO2 laser.",
+          "explanation_en": "The abstract specifies the da Vinci SP platform with a flexible CO2 laser."
+        },
+        {
+          "q_ar": "ما التسلسل الذي يصفه المقال لتحرير الأنسجة؟",
+          "q_en": "What tissue-release sequence does the article describe?",
+          "options_ar": [
+            "أ) Superior ثم inferior ثم lateral",
+            "ب) Inferior ثم lateral ثم superior",
+            "ج) Lateral ثم superior ثم inferior",
+            "د) لا يحدد المقال تسلسلًا"
+          ],
+          "options_en": [
+            "A) Superior, then inferior, then lateral",
+            "B) Inferior, then lateral, then superior",
+            "C) Lateral, then superior, then inferior",
+            "D) No sequence is specified"
+          ],
+          "answer": 1,
+          "explanation_ar": "يذكر المقال deliberate sequence يبدأ بـ inferior release، ثم lateral وsuperior release.",
+          "explanation_en": "The article describes a deliberate sequence of inferior, lateral, and then superior release."
+        },
+        {
+          "q_ar": "ما أبرز قيد على قوة الاستنتاجات السريرية؟",
+          "q_en": "What is the main limitation on the strength of the clinical conclusions?",
+          "options_ar": [
+            "أ) لا يتناول المقال laryngology",
+            "ب) التقنية أُجريت في دراسة حيوانية",
+            "ج) لا تُعرض cohort أو نتائج سريرية مقارنة",
+            "د) المقال meta-analysis صغير"
+          ],
+          "options_en": [
+            "A) The article is not about laryngology",
+            "B) The technique was studied in animals",
+            "C) No cohort or comparative clinical outcomes are reported",
+            "D) The article is a small meta-analysis"
+          ],
+          "answer": 2,
+          "explanation_ar": "المادة operative video وtechnical description ولا تقدم عدد مرضى أو نتائج مقارنة، ما يحد من تقدير الفعالية والتعميم.",
+          "explanation_en": "The article is an operative video and technical description without patient numbers or comparative outcomes, limiting assessment of effectiveness and generalizability."
+        }
+      ]
+    },
+    {
+      "pmid": "43262328",
+      "title_ar": "Intraoperative Enhanced Recovery after Surgery in Patients Undergoing Rhinoplasty: Association with Improved Recovery in the Postanesthesia Care Unit.",
+      "title_en": "Intraoperative Enhanced Recovery after Surgery in Patients Undergoing Rhinoplasty: Association with Improved Recovery in the Postanesthesia Care Unit.",
+      "journal": "Facial plastic surgery & aesthetic medicine",
+      "pub_date": "2026-Dec-31",
+      "doi": "10.1177/26893614261521725",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262328/",
+      "pdf_url": null,
+      "study_design": "Retrospective before-and-after cohort, n=175",
+      "summary_ar": "قارن هذا retrospective cohort بين 175 مريضًا خضعوا لـ rhinoplasty قبل وبعد اعتماد intraoperative ERAS regimen، قبل تطبيق بقية مراحل البروتوكول. كان المرضى الذين تلقوا ERAS أكبر سنًا، بينما كانت خصائص الجنس وحالة revision ووجود comorbidity مرتبطة بالألم متشابهة بين المجموعتين. عند الوصول إلى PACU، أبلغ 63.6% من مجموعة ERAS عن no or mild pain، مقارنةً بـ42.6% من مجموعة standard care، بفارق 21.0% و95% confidence interval من 5.9 إلى 36.1. عند الخروج من PACU، كانت نسبة no or mild pain متساوية في المجموعتين عند 48.5%. كان median PACU stay أقصر بنسبة 15% مع ERAS، أي 72.8 مقابل 85.7 دقيقة، مع log-rank p-value قدره 0.02. لم تختلف opioid administration أو adverse events بين المجموعتين، وتشير النتائج إلى تحسن التعافي المبكر دون زيادة مرصودة في هذه النتائج غير المرغوبة.",
+      "summary_en": "This retrospective before-and-after cohort compared 175 adults undergoing rhinoplasty before and after adoption of an intraoperative ERAS regimen, ahead of the pathway’s other phases.\nPatients receiving ERAS were older, while sex, revision status, and pain-associated comorbidities were similar between cohorts.\nOn PACU arrival, 63.6% of ERAS patients versus 42.6% of standard-care patients reported no or mild pain, a 21.0% difference (95% confidence interval, 5.9–36.1).\nAt PACU discharge, the proportion reporting no or mild pain was identical at 48.5% in both groups.\nMedian PACU stay was 72.8 versus 85.7 minutes, a 15% reduction with ERAS (log-rank p = 0.02).\nOpioid administration and adverse events did not differ, suggesting better early recovery without a detected increase in these outcomes.",
+      "practice_change_ar": "يمكن اعتبار تطبيق intraoperative ERAS ضمن rhinoplasty خيارًا لتحسين الراحة والوصول إلى خروج أسرع من PACU، لكن هذه النتائج الرصدية وحدها لا تبرر تغييرًا إلزاميًا في الممارسة.",
+      "practice_change_en": "Intraoperative ERAS may be considered to improve comfort and shorten PACU stay after rhinoplasty, but this observational evidence alone does not justify a mandatory practice change.",
+      "future_impact_ar": "قد تدعم هذه النتائج تقييم intraoperative ERAS في prospective multicenter studies لتحديد استمرارية الأثر والمرضى الأكثر استفادة.",
+      "future_impact_en": "These findings may support prospective multicenter evaluation of intraoperative ERAS to establish durability of benefit and identify patients most likely to benefit.",
+      "why_important_ar": "تعزل الدراسة أثر المرحلة intraoperative من ERAS وتربطه بتحسن pain عند الوصول إلى PACU وقصر مدة الإقامة دون اختلاف مرصود في opioid administration أو adverse events.",
+      "why_important_en": "The study isolates the intraoperative ERAS phase and associates it with less pain on PACU arrival and shorter stays, without detected differences in opioid administration or adverse events.",
+      "vs_previous_ar": "على خلاف تقييم ERAS كحزمة متكاملة، تفحص هذه الدراسة المرحلة intraoperative وحدها قبل تطبيق بقية مراحل البروتوكول، لكنها لا تثبت السببية.",
+      "vs_previous_en": "Unlike evaluations of ERAS as a bundled pathway, this study examines the intraoperative phase alone before other protocol phases were introduced, although it cannot establish causality.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective before-and-after بحجم n=175 تقدم فائدة سريرية محتملة عبر تحسن pain عند الوصول إلى PACU وقصر الإقامة، لكن غياب randomization واحتمال confounding يحدان من قوة الاستنتاج.",
+      "stars_reason_en": "This retrospective before-and-after study of 175 patients suggests clinically useful improvements in pain on PACU arrival and length of stay, but lack of randomization and possible confounding limit the strength of the conclusions.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion because it isolates one ERAS phase and reports practical outcomes, while allowing appraisal of before-and-after bias and uncontrolled confounding.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء prospective randomized أو multicenter study مع ضبط اختلافات المرضى والبروتوكولات لتحديد ما إذا كان intraoperative ERAS هو سبب تحسن التعافي.",
+      "research_gap_en": "A prospective randomized or multicenter study accounting for patient and protocol differences is needed to determine whether intraoperative ERAS itself causes improved recovery.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "نراجع اليوم دراسة عن intraoperative Enhanced Recovery After Surgery أو ERAS لدى مرضى rhinoplasty، مع تركيز خاص على التعافي في Postanesthesia Care Unit، أو PACU. أهمية التصميم هنا أن الباحثين درسوا المرحلة intraoperative وحدها، بدل إدخال المراحل preoperative وintraoperative ومرحلة الخروج معًا، وهو ما قد يساعد على فهم مساهمة كل جزء من المسار.\n\nهذه retrospective before-and-after cohort شملت 175 بالغًا. تلقى 102 مريضًا، أي 58.3%، regimen الـERAS بعد اعتماده. كانت مجموعة ERAS أكبر سنًا، لكن الجنس، وحالة revision، ووجود comorbidity مرتبطة بالألم كانت متشابهة. عند الوصول إلى PACU، كان لدى 63.6% من مجموعة ERAS no or mild pain، مقابل 42.6% في standard care. بلغ الفرق 21 نقطة مئوية، وامتد 95% confidence interval من 5.9 إلى 36.1. عند الخروج، تساوت النسبتان عند 48.5%، لذلك لم يظهر فرق في pain عند تلك النقطة.\n\nكان median PACU stay أقصر في مجموعة ERAS: 72.8 دقيقة مقابل 85.7 دقيقة، أي انخفاض بنحو 15%، مع log-rank p-value يساوي 0.02. لم تسجل الدراسة اختلافًا في opioid administration أو adverse events. عمليًا، قد يكون intraoperative ERAS خيارًا لتحسين الراحة وتسريع الخروج من PACU، لكن النتائج لا تبرر وحدها فرض تغيير على كل الممارسات.\n\nنقطة القوة هي محاولة عزل أثر مرحلة واحدة من ERAS، مع نتائج مباشرة الصلة بالتعافي. أما القيود، فتشمل التصميم retrospective قبل وبعد، واحتمال وجود تغييرات زمنية أو عوامل مربكة، إضافة إلى عدم مساواة العمر بين المجموعتين. لذلك لا يمكن إثبات أن regimen نفسه تسبب في التحسن. تستحق الدراسة journal club، وتدعم إجراء prospective randomized أو multicenter studies لتأكيد الأثر، وتقييم استمراريته، ومعرفة المرضى الأكثر استفادة. الخلاصة: إشارة واعدة ومفيدة سريريًا، لكنها ليست دليلًا حاسمًا بعد.",
+      "audio_script_en": "Today’s article examines an intraoperative Enhanced Recovery After Surgery, or ERAS, regimen for patients undergoing rhinoplasty, focusing on recovery in the postanesthesia care unit, or PACU. The study is notable because it evaluates the intraoperative phase separately, rather than introducing preoperative, intraoperative, and discharge interventions together. That separation may help clarify which parts of an ERAS pathway contribute to outcomes.\n\nThis was a retrospective before-and-after cohort of 175 adults. A total of 102 patients, or 58.3%, received the regimen after its adoption. ERAS patients were older, while sex, revision status, and pain-associated comorbidities were similar. On arrival in PACU, 63.6% of patients in the ERAS cohort had no or mild pain, compared with 42.6% receiving standard care. The difference was 21 percentage points, with a 95% confidence interval from 5.9 to 36.1. By PACU discharge, however, the proportion with no or mild pain was the same in both cohorts, at 48.5%.\n\nMedian PACU stay was shorter with ERAS: 72.8 minutes versus 85.7 minutes, a reduction of about 15%, with a log-rank p-value of 0.02. The study found no difference in opioid administration or adverse events. In practice, intraoperative ERAS may be considered to improve early comfort and speed PACU discharge, but these results do not, by themselves, support mandating a change in care.\n\nA strength is the attempt to isolate one phase of ERAS and measure outcomes that matter directly to recovery. The main limitations are the retrospective before-and-after design, possible secular changes and confounding, and the age difference between cohorts. The study therefore cannot establish that the regimen caused the observed improvement. It is appropriate for journal club discussion and supports prospective randomized or multicenter research to confirm the effect, assess its durability, and identify which patients benefit most. The takeaway is a clinically relevant and promising signal, but not definitive evidence.",
+      "mcq": [
+        {
+          "q_ar": "ما النتيجة التي اختلفت عند الوصول إلى PACU بين مجموعتي ERAS وstandard care؟",
+          "q_en": "Which outcome differed between the ERAS and standard-care groups on PACU arrival?",
+          "options_ar": [
+            "أ) نسبة المرضى الذين أبلغوا عن no or mild pain",
+            "ب) نسبة المرضى الذين أبلغوا عن no or mild pain عند الخروج فقط",
+            "ج) opioid administration",
+            "د) adverse events"
+          ],
+          "options_en": [
+            "A) The proportion of patients reporting no or mild pain",
+            "B) The proportion reporting no or mild pain only at discharge",
+            "C) Opioid administration",
+            "D) Adverse events"
+          ],
+          "answer": 0,
+          "explanation_ar": "عند الوصول إلى PACU، أبلغ 63.6% من مجموعة ERAS عن no or mild pain مقابل 42.6% من مجموعة standard care؛ أما opioid administration وadverse events فلم يختلفا.",
+          "explanation_en": "On PACU arrival, 63.6% of ERAS patients reported no or mild pain versus 42.6% with standard care; opioid administration and adverse events did not differ."
+        },
+        {
+          "q_ar": "ما قيمة median PACU stay في مجموعة ERAS مقارنةً بمجموعة standard care؟",
+          "q_en": "What was the median PACU stay with ERAS compared with standard care?",
+          "options_ar": [
+            "أ) 72.8 مقابل 85.7 دقيقة",
+            "ب) 85.7 مقابل 72.8 دقيقة",
+            "ج) 48.5 مقابل 63.6 دقيقة",
+            "د) لم تختلف المدة بين المجموعتين"
+          ],
+          "options_en": [
+            "A) 72.8 versus 85.7 minutes",
+            "B) 85.7 versus 72.8 minutes",
+            "C) 48.5 versus 63.6 minutes",
+            "D) There was no difference in duration"
+          ],
+          "answer": 0,
+          "explanation_ar": "كان median PACU stay أقصر مع ERAS: 72.8 دقيقة مقابل 85.7 دقيقة في مجموعة standard care.",
+          "explanation_en": "Median PACU stay was shorter with ERAS: 72.8 minutes compared with 85.7 minutes in the standard-care group."
+        },
+        {
+          "q_ar": "ما أهم قيد في تفسير هذه النتائج؟",
+          "q_en": "What is the key limitation when interpreting these findings?",
+          "options_ar": [
+            "أ) الدراسة retrospective قبل وبعد، لذا لا تثبت السببية وقد تتأثر بـconfounding",
+            "ب) اقتصرت الدراسة على أقل من 10 مرضى",
+            "ج) لم تتضمن الدراسة نتائج سريرية",
+            "د) كانت الدراسة animal study"
+          ],
+          "options_en": [
+            "A) The retrospective before-and-after design cannot establish causality and may be affected by confounding",
+            "B) The study included fewer than 10 patients",
+            "C) The study reported no clinical outcomes",
+            "D) The study was an animal study"
+          ],
+          "answer": 0,
+          "explanation_ar": "لأن الدراسة retrospective before-and-after وليست randomized، قد تفسر عوامل مربكة أو تغيرات زمنية التحسن، ولا يمكن إثبات أن ERAS هو السبب.",
+          "explanation_en": "Because this was a retrospective before-and-after study rather than a randomized trial, confounding or temporal changes could explain the improvement, and causality cannot be established."
+        }
+      ]
+    },
+    {
+      "pmid": "42760584",
+      "title_ar": "Supraglottic Botulinum Toxin Injection Improves Symptoms of Laryngeal Sensory Dysfunction",
+      "title_en": "Supraglottic Botulinum Toxin Injection Improves Symptoms of Laryngeal Sensory Dysfunction",
+      "journal": "The Laryngoscope",
+      "pub_date": "2027-Jan",
+      "doi": "10.1002/lary.70841",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42760584/",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lary.70841",
+      "study_design": "Retrospective cohort n=80",
+      "summary_ar": "قيّمت هذه الدراسة retrospective cohort نتائج supraglottic BoNT-A injection لدى 80 مريضًا لديهم refractory laryngeal sensory dysfunction (LSD). بعد العلاج، تحسّن Newcastle Laryngeal Hypersensitivity Questionnaire (LHQ) بمتوسط 3.1 نقاط، وانخفض Reflux Symptom Index (RSI) بمقدار 7.9 نقاط وCough Severity Index (CSI) بمقدار 5.7 نقاط، مع دلالة إحصائية لهذه التغيرات. لم يتغير Voice Handicap Index-10 (VHI-10) بشكل ذي دلالة، ما يشير إلى عدم وجود أثر واضح على وظيفة الصوت في فترة المتابعة المدروسة. حقق 64% من المرضى minimal clinically important difference (MCID) في LHQ و56% في RSI، وأبلغ 71% عن تحسن سريري ملحوظ. ارتبطت الاستجابة الإيجابية السابقة لـ superior laryngeal nerve (SLN) block بزيادة احتمال الاستجابة لـ BoNT-A. لم تُسجّل مضاعفات خطيرة، لكن التصميم retrospective وعدم وجود مجموعة مقارنة يحدّان من قوة الاستنتاجات.",
+      "summary_en": "This retrospective cohort evaluated supraglottic BoNT-A injection in 80 patients with refractory laryngeal sensory dysfunction (LSD). After treatment, the Newcastle Laryngeal Hypersensitivity Questionnaire (LHQ) improved by 3.1 points, while the Reflux Symptom Index (RSI) decreased by 7.9 points and the Cough Severity Index (CSI) by 5.7 points; these changes were statistically significant. The Voice Handicap Index-10 (VHI-10) did not change significantly, suggesting no clear short-term voice-function impact. Minimal clinically important difference (MCID) was achieved by 64% for LHQ and 56% for RSI, and 71% reported clinically relevant improvement. A positive response to a prior superior laryngeal nerve (SLN) block was associated with a greater likelihood of response to BoNT-A. No serious complications were reported, although the retrospective design and lack of a comparator limit causal conclusions.",
+      "practice_change_ar": "يمكن للأطباء التفكير في supraglottic BoNT-A injection كخيار انتقائي لـ refractory LSD، خصوصًا عند وجود استجابة سابقة لـ SLN block، مع توضيح محدودية الدليل retrospective.",
+      "practice_change_en": "Clinicians may consider supraglottic BoNT-A injection as a selective option for refractory LSD, particularly after a positive SLN block, while explaining the limitations of retrospective evidence.",
+      "future_impact_ar": "قد تساعد prospective controlled studies مع متابعة أطول في تحديد المرضى الأكثر استفادة ومدة الاستجابة ومخاطر العلاج.",
+      "future_impact_en": "Prospective controlled studies with longer follow-up may clarify which patients benefit most, how long responses last, and the treatment’s risks.",
+      "why_important_ar": "تقدّم الدراسة خيارًا علاجيًا موجّهًا للأعراض الحسية المستعصية مع تحسن ملحوظ لدى كثير من المرضى ودون إشارة إلى تدهور الصوت.",
+      "why_important_en": "The study offers a targeted option for refractory sensory symptoms, with meaningful improvement in many patients and no detected worsening in voice scores.",
+      "vs_previous_ar": "تضيف الدراسة نتائج سريرية لـ supraglottic BoNT-A في LSD وتطرح الاستجابة لـ SLN block كعامل محتمل لاختيار المرضى، لكنها لا تثبت التفوق على العلاج المعتاد.",
+      "vs_previous_en": "The study adds clinical outcome data for supraglottic BoNT-A in LSD and suggests SLN block response as a potential selection marker, but it does not establish superiority over usual care.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective cohort بحجم 80 مريضًا منشورة في The Laryngoscope، مع تحسن سريري وابتكار تطبيقي مفيد؛ إلا أن غياب مجموعة مقارنة واحتمال التحيز يمنعان اعتبارها دليلًا يغيّر الممارسة على نطاق واسع.",
+      "stars_reason_en": "This retrospective cohort of 80 patients in The Laryngoscope reports clinically relevant improvement and a useful novel application, but the lack of a comparator and potential bias prevent it from being practice-changing evidence.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "This merits discussion because of the BoNT-A application for LSD and the potential use of SLN block to predict response, alongside critical appraisal of the absent comparator and patient-reported outcomes.",
+      "watch": true,
+      "watch_detail_ar": "راقبوا supraglottic BoNT-A كخيار دوائي ناشئ لـ refractory LSD، مع الحاجة إلى بيانات مقارنة وقياس السلامة والاستدامة.",
+      "watch_detail_en": "Track supraglottic BoNT-A as an emerging pharmacologic option for refractory LSD, with comparative data and durability and safety outcomes still needed.",
+      "watch_type": "drug",
+      "research_gap_ar": "هناك حاجة إلى prospective controlled trials لتحديد الجرعة المثلى، ومدة التأثير، ومعدلات الأعراض الجانبية، ودقة SLN block في التنبؤ بالاستجابة.",
+      "research_gap_en": "Prospective controlled trials are needed to determine optimal dosing, duration of effect, adverse-event rates, and the predictive accuracy of SLN block.",
+      "subspecialty": "laryngology",
+      "audio_script_ar": "نراجع اليوم دراسة عن supraglottic Botulinum toxin type A، أو BoNT-A، لعلاج laryngeal sensory dysfunction، أو LSD، لدى مرضى لم يستجيبوا للعلاج الطبي أو السلوكي. هذه retrospective cohort شملت 80 مريضًا، بمتوسط عمر 58.3 سنة، ونُشرت في The Laryngoscope. قاس الباحثون الأعراض باستخدام LHQ وRSI وCSI وVHI-10 قبل العلاج وبعده.\n\nكانت النتائج إيجابية في مجالات فرط الحساسية والسعال والأعراض التي يقيسها RSI. تحسّن LHQ بمقدار 3.1 نقاط، وانخفض RSI بمقدار 7.9 نقاط وCSI بمقدار 5.7 نقاط، وكانت التغيرات ذات دلالة إحصائية. بلغ MCID لدى 64% في LHQ و56% في RSI، وأفاد 71% بتحسن سريري ملحوظ. في المقابل، لم يتغير VHI-10 بشكل ذي دلالة، ولم تُسجّل مضاعفات خطيرة خلال المتابعة المبلغ عنها.\n\nمن النقاط العملية المهمة أن المرضى ذوي الاستجابة الإيجابية السابقة لـ superior laryngeal nerve block كانوا أكثر احتمالًا للاستجابة لـ BoNT-A. قد يكون ذلك مفيدًا عند اختيار المرشحين، لكنه ارتباط رصدي وليس اختبارًا مثبتًا بشكل نهائي. كما أن الدراسة لا تتضمن مجموعة مقارنة، لذا لا يمكن استبعاد أثر التوقعات أو التغيرات الزمنية أو العلاجات المصاحبة، ولا نعرف من الملخص مدة استمرار الفائدة.\n\nالخلاصة: يمكن التفكير في supraglottic BoNT-A كخيار انتقائي للمرضى ذوي LSD المستعصي، مع مناقشة أن الدليل ما يزال محدودًا. لا تبرر هذه النتائج وحدها تغييرًا واسعًا في الممارسة. الخطوة التالية هي prospective controlled trials لتحديد الجرعة والمدة والسلامة، والتحقق من قيمة SLN block في التنبؤ بالاستجابة.",
+      "audio_script_en": "Today we are reviewing supraglottic botulinum toxin type A, or BoNT-A, for laryngeal sensory dysfunction, or LSD, in patients whose symptoms were refractory to medical or behavioral therapy. This retrospective cohort included 80 patients, with a mean age of 58.3 years, and was published in The Laryngoscope. Outcomes were assessed using the LHQ, RSI, CSI, and VHI-10 before and after treatment.\n\nThe main findings were improvements in hypersensitivity, cough, and RSI-measured symptoms. The LHQ improved by 3.1 points, while the RSI decreased by 7.9 points and the CSI by 5.7 points; these changes were statistically significant. MCID was reached by 64% of patients for LHQ and 56% for RSI, and 71% reported clinically relevant improvement. In contrast, VHI-10 did not change significantly. No serious complications were reported in the study period.\n\nA potentially useful clinical observation is that patients who had responded positively to a prior superior laryngeal nerve, or SLN, block were more likely to respond to BoNT-A. This may help inform patient selection, but it is an observational association rather than a validated predictive test. The study had no comparison group, so placebo effects, time effects, and concurrent treatments cannot be excluded. The abstract also does not establish how durable the improvement is.\n\nThe takeaway is that supraglottic BoNT-A may be considered selectively for refractory LSD, with clear counseling that the evidence remains limited. These findings alone do not support a broad change in practice. Prospective controlled trials should clarify optimal dosing, duration, safety, and whether SLN block reliably predicts treatment response.",
+      "mcq": [
+        {
+          "q_ar": "ما نوع التصميم البحثي المستخدم في هذه الدراسة؟",
+          "q_en": "What study design was used?",
+          "options_ar": [
+            "أ) RCT",
+            "ب) retrospective cohort",
+            "ج) systematic review",
+            "د) prospective controlled study"
+          ],
+          "options_en": [
+            "A) RCT",
+            "B) Retrospective cohort",
+            "C) Systematic review",
+            "D) Prospective controlled study"
+          ],
+          "answer": 1,
+          "explanation_ar": "راجعت الدراسة بأثر رجعي نتائج 80 مريضًا تلقوا supraglottic BoNT-A injection.",
+          "explanation_en": "The study retrospectively reviewed outcomes in 80 patients treated with supraglottic BoNT-A injection."
+        },
+        {
+          "q_ar": "أي مقياس لم يُظهر تغيرًا ذا دلالة إحصائية بعد العلاج؟",
+          "q_en": "Which measure did not show a statistically significant change after treatment?",
+          "options_ar": [
+            "أ) LHQ",
+            "ب) RSI",
+            "ج) CSI",
+            "د) VHI-10"
+          ],
+          "options_en": [
+            "A) LHQ",
+            "B) RSI",
+            "C) CSI",
+            "D) VHI-10"
+          ],
+          "answer": 3,
+          "explanation_ar": "لم يتغير VHI-10 بشكل ذي دلالة إحصائية، بخلاف LHQ وRSI وCSI.",
+          "explanation_en": "VHI-10 did not change significantly, unlike LHQ, RSI, and CSI."
+        },
+        {
+          "q_ar": "ما العامل المرتبط باحتمال أكبر للاستجابة لـ supraglottic BoNT-A؟",
+          "q_en": "Which factor was associated with a greater likelihood of response to supraglottic BoNT-A?",
+          "options_ar": [
+            "أ) ارتفاع VHI-10 قبل العلاج",
+            "ب) استجابة إيجابية سابقة لـ SLN block",
+            "ج) غياب السعال",
+            "د) العمر الأصغر من 40 سنة"
+          ],
+          "options_en": [
+            "A) Higher baseline VHI-10",
+            "B) A positive prior response to SLN block",
+            "C) Absence of cough",
+            "D) Age under 40 years"
+          ],
+          "answer": 1,
+          "explanation_ar": "ارتبطت الاستجابة الإيجابية السابقة لـ SLN block بزيادة احتمال الاستجابة، لكن هذا الارتباط يحتاج إلى تحقق prospective.",
+          "explanation_en": "A positive prior response to SLN block was associated with greater response likelihood, although this finding requires prospective validation."
+        }
+      ]
+    },
+    {
+      "pmid": "42467617",
+      "title_ar": "Clarification and Classification of Dorsal Preservation Rhinoplasty: Lessons from a Continuous 1191-Case Experience.",
+      "title_en": "Clarification and Classification of Dorsal Preservation Rhinoplasty: Lessons from a Continuous 1191-Case Experience.",
+      "journal": "Plastic and reconstructive surgery",
+      "pub_date": "2027-Jan-01",
+      "doi": "10.1097/PRS.0000000000013339",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42467617/",
+      "pdf_url": null,
+      "study_design": "Retrospective single-surgeon case series n=1191",
+      "summary_ar": "راجعت هذه الدراسة 1191 حالة primary rhinoplasty أجراها جراح واحد بين 2010 و2024، وقسمت الخبرة إلى ثلاث فترات متتابعة. في الفترة الأولى، استُخدمت pushdown وletdown osteotomies في حالات مختارة، وبلغت نسبة revision 3.4%. ارتفعت النسبة إلى 9.9% خلال الفترة الثانية مع توسيع indications إلى morphologies أكثر تعقيدًا. في الفترة الثالثة، أدى تطبيق إطار موحد لتحسين patient selection والقرارات الجراحية إلى انخفاض revision إلى 3.3%. كان الاختلاف بين الفترات ذا دلالة إحصائية (χ²(2)=21.61، P<0.001)، لكن التصميم retrospective ومن جراح واحد، لذلك لا يثبت السببية أو قابلية التعميم. يقترح المؤلفون pyramidal classification مع named septoplasty modulators وW-point septoplasty لتوحيد المصطلحات والمنهجية.",
+      "summary_en": "This retrospective study reviewed 1,191 primary rhinoplasties performed by one senior surgeon from 2010 to 2024, divided into three chronological series. In the first series, pushdown and letdown osteotomies were used in selected cases, with an 3.4% revision rate. Revisions rose to 9.9% in the second series as indications expanded to more complex morphologies. In the third series, a unified framework for patient selection and operative decision-making was associated with a reduction in revisions to 3.3%. Revision rates differed significantly across the three series (χ²(2)=21.61, P<0.001), although the retrospective single-surgeon design cannot establish causality or broad generalizability. The authors propose a pyramidal classification with named septoplasty modulators and W-point septoplasty to clarify terminology and methodology.",
+      "practice_change_ar": "يمكن للجراحين استخدام هذا التصنيف لتنظيم اختيار المرضى والقرارات التقنية في dorsal preservation rhinoplasty، مع عدم اعتبار النتائج دليلًا كافيًا لتغيير الممارسة منفردة.",
+      "practice_change_en": "Surgeons can use this classification to structure patient selection and technical decisions in dorsal preservation rhinoplasty, but these results alone are insufficient to mandate a practice change.",
+      "future_impact_ar": "قد يساعد الإطار الموحد في تطوير دراسات متعددة المراكز تقارن التقنيات والنتائج باستخدام مصطلحات متسقة.",
+      "future_impact_en": "The unified framework may support multicenter studies comparing techniques and outcomes using consistent terminology.",
+      "why_important_ar": "توضح الخبرة الطويلة كيف ارتبط توسيع indications بزيادة revisions، وكيف تزامن تحسين الاختيار والتصنيف مع عودة النسبة إلى مستوى منخفض.",
+      "why_important_en": "The long experience illustrates how broader indications coincided with more revisions and how refined selection and classification coincided with a return to a low revision rate.",
+      "vs_previous_ar": "بدلًا من عرض تقنية منفردة، تجمع الدراسة dorsal preservation rhinoplasty ضمن تصنيف هرمي يتضمن named septoplasty modulators وW-point septoplasty.",
+      "vs_previous_en": "Rather than presenting a single technique, the study organizes dorsal preservation rhinoplasty into a pyramidal classification that includes named septoplasty modulators and W-point septoplasty.",
+      "stars": 3,
+      "stars_reason_ar": "دراسة retrospective كبيرة تضم 1191 حالة، وتقدم تصنيفًا عمليًا وبيانات revision مفيدة؛ لكن كونها من جراح واحد وغياب المقارنة المضبوطة يحدان من قوة الاستنتاج والتعميم.",
+      "stars_reason_en": "This large retrospective series of 1,191 cases offers a practical classification and useful revision data, but its single-surgeon design and lack of a controlled comparison limit inference and generalizability.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "jc_reason_en": "It merits discussion because of the large series, the substantial variation in revisions across periods, and the questions it raises about learning curves and patient selection versus the technique itself.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "يلزم إجراء دراسات prospective متعددة المراكز تستخدم تعريفات موحدة وتقارن framework بتقنيات أخرى مع ضبط morphology وخبرة الجراح.",
+      "research_gap_en": "Prospective multicenter studies using standardized definitions are needed to compare the framework with other techniques while accounting for morphology and surgeon experience.",
+      "subspecialty": "facial_plastics",
+      "audio_script_ar": "تتناول هذه الدراسة توضيح وتصنيف dorsal preservation rhinoplasty اعتمادًا على خبرة متتابعة شملت 1191 حالة primary rhinoplasty أجراها جراح واحد بين عامي 2010 و2024. قُسمت الحالات إلى ثلاث فترات زمنية، ما يسمح بملاحظة تطور الاختيارات والنتائج مع تراكم الخبرة.\n\nفي الفترة الأولى، استخدم الجراح pushdown وletdown osteotomies في حالات مختارة، وكانت نسبة revision 3.4%. وفي الفترة الثانية، توسعت indications لتشمل morphologies أكثر تعقيدًا، وارتفعت النسبة إلى 9.9%. أما في الفترة الثالثة، وبعد تحسين patient selection والقرارات الجراحية ضمن framework موحد، انخفضت revision إلى 3.3%. كان الفرق بين الفترات ذا دلالة إحصائية، مع χ² يساوي 21.61 وP أقل من 0.001.\n\nالرسالة العملية هي أن توسيع indications دون إطار واضح قد يرتبط بزيادة revisions، وأن تصنيف الحالات وتحسين الاختيار قد يساعدان على ضبط النتائج. يقترح المؤلفون pyramidal classification يتضمن named septoplasty modulators وW-point septoplasty، بهدف توحيد المصطلحات والمنهجية في هذا المجال.\n\nلكن يجب تفسير النتائج بحذر. هذه دراسة retrospective من جراح واحد، والفترات الزمنية تختلف أيضًا في تراكم الخبرة وربما في عوامل أخرى؛ لذلك لا يمكن فصل أثر التصنيف عن أثر learning curve أو إثبات أن framework وحده سبب انخفاض revisions. كما أن النتائج لا تثبت قابلية التعميم على جراحين أو مراكز أخرى.\n\nتستحق الدراسة النقاش في journal club بسبب حجمها الكبير والتغير الواضح في revision عبر المراحل، لكنها لا تفرض تغييرًا فوريًا في الممارسة. يمكن للجراحين الاستفادة من التصنيف عند التخطيط واختيار الحالات، مع الحاجة إلى دراسات prospective متعددة المراكز، بتعريفات موحدة ومقارنات مباشرة بين التقنيات.",
+      "audio_script_en": "This article aims to clarify and classify dorsal preservation rhinoplasty using a consecutive experience of 1,191 primary rhinoplasties performed by one senior surgeon from 2010 through 2024. The authors divided the cases into three chronological series, allowing them to describe how indications and outcomes evolved over time.\n\nIn the first series, pushdown and letdown osteotomies were used in selected cases, and the revision rate was 3.4%. In the second series, indications expanded to more complex morphologies, and revisions increased to 9.9%. In the third series, the surgeon refined patient selection and operative decisions within a unified framework; revisions fell to 3.3%. The differences across the three series were statistically significant, with a chi-square value of 21.61 and P less than 0.001.\n\nThe practical message is that expanding indications without a clear framework may coincide with more revisions, while structured classification and patient selection may help improve outcomes. The authors propose a pyramidal classification with named septoplasty modulators and W-point septoplasty to standardize terminology and methodology.\n\nThese results need cautious interpretation. This is a retrospective study from a single surgeon, and the periods also reflect accumulating experience and potentially other changes in practice. The study cannot isolate the effect of the classification from the learning curve or prove that the framework itself caused the lower revision rate. Its generalizability to other surgeons and centers is also uncertain.\n\nThis paper merits journal club discussion because of its large cohort and marked variation in revisions across the three periods, but it does not by itself require an immediate change in practice. Surgeons may find the classification useful when planning cases and selecting patients. Prospective multicenter studies with standardized definitions and direct comparisons of techniques are needed to determine how broadly these findings apply.",
+      "mcq": [
+        {
+          "q_ar": "كم بلغ عدد حالات primary rhinoplasty التي شملتها الدراسة؟",
+          "q_en": "How many primary rhinoplasty cases were included in the study?",
+          "options_ar": [
+            "أ) 320",
+            "ب) 352",
+            "ج) 519",
+            "د) 1191"
+          ],
+          "options_en": [
+            "A) 320",
+            "B) 352",
+            "C) 519",
+            "D) 1191"
+          ],
+          "answer": 3,
+          "explanation_ar": "شملت الدراسة 1191 حالة متتابعة، ثم قسمت إلى ثلاث فترات زمنية.",
+          "explanation_en": "The study included 1,191 consecutive cases, divided into three chronological series."
+        },
+        {
+          "q_ar": "في أي فترة كانت revision rate الأعلى؟",
+          "q_en": "During which series was the revision rate highest?",
+          "options_ar": [
+            "أ) Series 1، بنسبة 3.4%",
+            "ب) Series 2، بنسبة 9.9%",
+            "ج) Series 3، بنسبة 3.3%",
+            "د) كانت النسبة متساوية في الفترات الثلاث"
+          ],
+          "options_en": [
+            "A) Series 1, at 3.4%",
+            "B) Series 2, at 9.9%",
+            "C) Series 3, at 3.3%",
+            "D) The rate was identical in all three series"
+          ],
+          "answer": 1,
+          "explanation_ar": "سجلت Series 2 أعلى revision rate، بالتزامن مع توسيع indications إلى morphologies أكثر تعقيدًا.",
+          "explanation_en": "Series 2 had the highest revision rate, coinciding with expanded indications to more complex morphologies."
+        },
+        {
+          "q_ar": "ما أهم قيد منهجي يمنع اعتبار النتائج دليلًا حاسمًا على أثر framework؟",
+          "q_en": "What major methodological limitation prevents the results from proving the effect of the framework?",
+          "options_ar": [
+            "أ) الدراسة اقتصرت على n<10",
+            "ب) الدراسة حيوانية",
+            "ج) الدراسة retrospective ومن جراح واحد، دون مقارنة مضبوطة",
+            "د) لم تتضمن أي نتائج سريرية"
+          ],
+          "options_en": [
+            "A) The study included fewer than 10 patients",
+            "B) The study was conducted in animals",
+            "C) It was retrospective, from one surgeon, and lacked a controlled comparison",
+            "D) It reported no clinical outcomes"
+          ],
+          "answer": 2,
+          "explanation_ar": "التصميم retrospective ومن جراح واحد، لذلك لا يمكن إثبات السببية أو ضمان قابلية تعميم النتائج.",
+          "explanation_en": "The retrospective single-surgeon design cannot establish causality or ensure that findings generalize to other settings."
+        }
+      ]
+    },
+    {
+      "pmid": "42608235",
+      "title_ar": "Global incidence of submandibular gland involvement in oral squamous cell carcinoma and its impact on the prognosis: Systematic review and meta-analysis.",
+      "title_en": "Global incidence of submandibular gland involvement in oral squamous cell carcinoma and its impact on the prognosis: Systematic review and meta-analysis.",
+      "journal": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2027-Jan",
+      "doi": "10.1016/j.ijom.2026.07.016",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42608235/",
+      "pdf_url": null,
+      "study_design": "Systematic review and meta-analysis of 32 studies",
+      "summary_ar": "هدفت هذه systematic review وmeta-analysis إلى تقدير incidence of submandibular gland (SMG) involvement في oral squamous cell carcinoma (OSCC) وتقييم أثره على prognosis. شملت 32 دراسة و6495 مريضًا خضعوا لاستئصال 6790 SMG. بلغ pooled incidence of SMG involvement لكل مريض 2.1% (95% confidence interval: 1.5%-2.8%)، ولكل SMG نحو 2.0% (95% confidence interval: 1.4%-2.7%). كان SMG involvement عند حدوثه غالبًا بسبب direct tumour invasion أو extracapsular spread. تشير الأدلة المتاحة إلى أن involvement قد يؤثر في overall prognosis، لكن دراسات survival data كانت محدودة. تدعم النتائج إمكانية selective SMG preservation لدى مرضى OSCC المختارين، مع ضرورة تفسير ذلك بحذر بسبب محدودية بيانات النتائج طويلة الأمد.",
+      "summary_en": "This systematic review and meta-analysis assessed the incidence of submandibular gland (SMG) involvement in oral squamous cell carcinoma (OSCC) and its prognostic impact. It included 32 studies with 6,495 patients and 6,790 SMG removals. Pooled SMG involvement was 2.1% per OSCC patient (95% confidence interval 1.5%-2.8%) and 2.0% per SMG (95% confidence interval 1.4%-2.7%). When present, involvement was primarily attributed to direct tumour invasion or extracapsular spread. SMG involvement may affect overall prognosis, but relatively few studies reported survival data. The findings suggest that selective SMG preservation may be oncologically safe in appropriately selected OSCC patients, although the limited prognostic evidence warrants caution.",
+      "practice_change_ar": "لا تبرر هذه النتائج تغييرًا عامًا وفوريًا، لكنها تدعم التفكير في selective SMG preservation لدى مرضى OSCC المختارين بعد تقييم الامتداد الورمي.",
+      "practice_change_en": "These findings do not justify a universal immediate change, but support considering selective SMG preservation in appropriately selected OSCC patients after assessment of tumour extent.",
+      "future_impact_ar": "قد تؤدي دراسات مستقبلية موحدة مع survival data طويلة الأمد إلى تحديد معايير أدق للحفاظ على SMG.",
+      "future_impact_en": "Future standardized studies with long-term survival data may define clearer criteria for SMG preservation.",
+      "why_important_ar": "تُظهر الدراسة أن SMG involvement نادر في OSCC، ما يضعف مبرر الاستئصال الروتيني عندما لا توجد دلائل على إصابة الغدة.",
+      "why_important_en": "The review shows that SMG involvement is uncommon in OSCC, challenging the rationale for routine gland removal when there is no evidence of involvement.",
+      "vs_previous_ar": "تجمع هذه الدراسة تقديرات incidence من دراسات متعددة وتوضح أن أغلب حالات SMG involvement ترتبط بالامتداد المباشر أو extracapsular spread، مع بقاء أثرها على survival غير محسوم.",
+      "vs_previous_en": "This review pools incidence estimates across multiple studies and identifies direct invasion or extracapsular spread as the main routes of SMG involvement, while the survival impact remains uncertain.",
+      "stars": 4,
+      "stars_reason_ar": "هذه systematic review وmeta-analysis كبيرة نسبيًا، وتقدم تقديرًا مفيدًا لانخفاض incidence؛ لكنها لا تغيّر الممارسة وحدها لأن بيانات prognosis وsurvival محدودة.",
+      "stars_reason_en": "This is a reasonably large systematic review and meta-analysis providing useful evidence that involvement is uncommon, but limited prognostic and survival data prevent it from changing practice on its own.",
+      "confidence": "🟡",
+      "reject": false,
+      "reject_reason": null,
+      "journal_club": true,
+      "jc_reason_ar": "تستحق النقاش لأنها تتناول جدوى الحفاظ على SMG في OSCC، مع إبراز التباين بين ندرة الإصابة وقلة بيانات النتائج طويلة الأمد.",
+      "jc_reason_en": "It merits discussion because it addresses the potential safety of SMG preservation in OSCC while highlighting the gap between low involvement rates and limited long-term outcome data.",
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_detail_en": null,
+      "watch_type": null,
+      "research_gap_ar": "هناك حاجة إلى دراسات مستقبلية متعددة المراكز مع معايير اختيار موحدة وبيانات survival طويلة الأمد لتحديد سلامة selective SMG preservation.",
+      "research_gap_en": "Prospective multicentre studies with standardized selection criteria and long-term survival outcomes are needed to establish the safety of selective SMG preservation.",
+      "subspecialty": "head_neck",
+      "audio_script_ar": "تتناول هذه الدراسة سؤالًا جراحيًا مهمًا في علاج oral squamous cell carcinoma: ما مدى شيوع إصابة submandibular gland، وهل يستلزم ذلك استئصالها بصورة روتينية؟ أجرى الباحثون systematic review وmeta-analysis شملت 32 دراسة، بإجمالي 6495 مريضًا و6790 عملية إزالة للغدة. بلغ pooled incidence of SMG involvement نحو 2.1% لكل مريض، و2.0% لكل SMG. وعندما وُجدت الإصابة، كانت غالبًا نتيجة direct tumour invasion أو extracapsular spread. هذه النسبة المنخفضة تثير تساؤلًا حول الحاجة إلى إزالة الغدة في كل حالة، خصوصًا إذا لم توجد دلائل سريرية أو شعاعية أو جراحية على إصابتها. تشير النتائج إلى أن selective SMG preservation قد يكون خيارًا آمنًا من الناحية oncologic لدى مرضى مختارين. لكن ينبغي عدم المبالغة في الاستنتاج: عدد الدراسات التي أبلغت عن survival data كان محدودًا، كما أن البيانات المتاحة لا تكفي لتحديد أثر SMG involvement على prognosis بدقة أو لإقرار قاعدة موحدة للحفاظ على الغدة. لذلك لا تدعم الدراسة تغييرًا شاملًا في الممارسة اليوم، لكنها توفر أساسًا لمناقشة الحفاظ الانتقائي على الغدة مع مراعاة امتداد الورم وخصائص الحالة. الخلاصة العملية هي أن إصابة SMG نادرة، وأن القرار يجب أن يكون فرديًا لا روتينيًا، مع الحاجة إلى دراسات مستقبلية متعددة المراكز ونتائج طويلة الأمد.",
+      "audio_script_en": "This review addresses an important surgical question in oral squamous cell carcinoma: how often is the submandibular gland involved, and does that justify routine removal? The authors conducted a systematic review and meta-analysis of 32 studies, including 6,495 patients and 6,790 gland removals. The pooled incidence of SMG involvement was approximately 2.1% per patient and 2.0% per gland. When involvement occurred, it was primarily related to direct tumour invasion or extracapsular spread. This low incidence raises the question of whether the gland needs to be removed in every case, particularly when there is no clinical, radiological, or intraoperative evidence of involvement. The findings suggest that selective SMG preservation may be oncologically safe in appropriately selected patients. However, the evidence should be interpreted cautiously: relatively few studies reported survival data, so the prognostic impact of SMG involvement remains uncertain. The review therefore does not establish a universal practice change, but it supports individualized consideration of gland preservation based on tumour extent and patient-specific findings. The key take-home message is that SMG involvement is uncommon, and the decision to remove or preserve the gland should not be automatic. Further multicentre research with standardized selection criteria and long-term survival outcomes is needed.",
+      "mcq": [
+        {
+          "q_ar": "ما pooled incidence of SMG involvement لكل مريض في هذه الدراسة؟",
+          "q_en": "What was the pooled incidence of SMG involvement per patient?",
+          "options_ar": [
+            "أ) 0.2%",
+            "ب) 2.1%",
+            "ج) 10%",
+            "د) 21%"
+          ],
+          "options_en": [
+            "A) 0.2%",
+            "B) 2.1%",
+            "C) 10%",
+            "D) 21%"
+          ],
+          "answer": 1,
+          "explanation_ar": "بلغ pooled incidence لكل OSCC patient نحو 0.021، أي 2.1%.",
+          "explanation_en": "The pooled incidence per OSCC patient was 0.021, or 2.1%."
+        },
+        {
+          "q_ar": "ما السببان الرئيسيان لحدوث SMG involvement وفقًا للمراجعة؟",
+          "q_en": "What were the main causes of SMG involvement according to the review?",
+          "options_ar": [
+            "أ) Direct tumour invasion أو extracapsular spread",
+            "ب) Infection أو trauma",
+            "ج) Radiation injury أو medication toxicity",
+            "د) Congenital abnormality أو autoimmune disease"
+          ],
+          "options_en": [
+            "A) Direct tumour invasion or extracapsular spread",
+            "B) Infection or trauma",
+            "C) Radiation injury or medication toxicity",
+            "D) Congenital abnormality or autoimmune disease"
+          ],
+          "answer": 0,
+          "explanation_ar": "كانت الحالات المرتبطة بإصابة SMG غالبًا بسبب direct tumour invasion أو extracapsular spread.",
+          "explanation_en": "SMG involvement was primarily attributed to direct tumour invasion or extracapsular spread."
+        },
+        {
+          "q_ar": "ما أهم قيد يحد من الاستنتاج بشأن prognosis؟",
+          "q_en": "What is the main limitation affecting conclusions about prognosis?",
+          "options_ar": [
+            "أ) عدم وجود أي دراسات ضمن المراجعة",
+            "ب) اقتصار البيانات على animal studies",
+            "ج) محدودية عدد الدراسات التي أبلغت عن survival data",
+            "د) عدم قياس incidence of SMG involvement"
+          ],
+          "options_en": [
+            "A) No studies were included in the review",
+            "B) The evidence consisted only of animal studies",
+            "C) Few studies reported survival data",
+            "D) The incidence of SMG involvement was not measured"
+          ],
+          "answer": 2,
+          "explanation_ar": "أشارت الدراسة إلى أن عدد الدراسات التي تقدم survival data محدود، لذلك يبقى الأثر prognostic غير محسوم.",
+          "explanation_en": "The review noted that few studies provided survival data, leaving the prognostic impact uncertain."
+        }
+      ]
+    },
+    {
+      "pmid": "BIZ2027010201",
+      "title_ar": "ميدترونيك وكارل ستورز تتعاونان لتطوير حلول جراحية متكاملة للأنف والأذن والحنجرة",
+      "title_en": "Medtronic and KARL STORZ Collaborate on Integrated ENT Surgical Solutions",
+      "journal": "ENT Industry News",
+      "pub_date": "2027-01-02",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "أعلنت ميدترونيك وكارل ستورز تعاونهما بشأن حلول جراحية متكاملة لرعاية الأنف والأذن والحنجرة، بحسب عنوان الخبر. ويشير الإعلان إلى تعاون بين الشركتين في دمج التقنيات المستخدمة في جراحات هذا التخصص أو تنسيقها. ولا تتضمن المعلومات المتاحة تفاصيل عن المنتجات المعنية أو موعد طرحها أو الشروط التجارية أو ما إذا كان التعاون يقتصر على إجراءات أو أسواق معينة.",
+      "summary_en": "Medtronic and KARL STORZ are collaborating on integrated surgical solutions for ear, nose, and throat care, according to the headline. The announcement signals cooperation between the companies in combining or coordinating technologies used in ENT surgery. The available report details do not specify the products involved, launch timing, commercial terms, or whether the collaboration is limited to particular procedures or markets.",
+      "practice_change_ar": "ينبغي لجراحي الأنف والأذن والحنجرة متابعة تفاصيل المنتجات وسير العمل السريري المعني قبل استنتاج أي تغييرات على تجهيزات غرفة العمليات أو الممارسة.",
+      "practice_change_en": "ENT surgeons should watch for further details on the products and clinical workflows involved before drawing conclusions about changes to their operating-room setup or practice.",
+      "future_impact_ar": "قد يمهّد هذا التعاون لتقديم تقنيات أكثر تكاملاً في تخصص الأنف والأذن والحنجرة، لكن أثره العملي سيتوقف على الحلول التي ستُعلن في النهاية ومدى اعتماد الأطباء لها.",
+      "future_impact_en": "The partnership may foreshadow more coordinated ENT technology offerings, but its practical impact will depend on the solutions ultimately announced and their adoption by clinicians.",
+      "why_important_ar": "إذا أسفر التعاون عن أدوات متوافقة ومتكاملة، فقد يؤثر في اختيار المعدات وسير العمل داخل غرف عمليات الأنف والأذن والحنجرة، لكن المعلومات المتاحة لا تثبت أي فوائد سريرية.",
+      "why_important_en": "If the collaboration produces compatible, integrated tools, it could affect equipment choices and workflow in ENT operating rooms, although no clinical benefits are established in the available information.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 2,
+      "stars_reason_ar": "تعاون تجاري قد يؤثر مستقبلاً في خيارات المعدات، لكن تفاصيل المنتجات والأثر السريري غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "في خبر يهم قطاع تقنيات الأنف والأذن والحنجرة، أعلنت شركتا ميدترونيك وكارل ستورز تعاونهما لتطوير حلول جراحية متكاملة. يشير الإعلان إلى تنسيق بين الشركتين في تقنيات تُستخدم في جراحات التخصص، لكن المعلومات المتاحة لا توضح بعد ماهية المنتجات أو الإجراءات التي ستشملها الشراكة. كما لم تُذكر مواعيد الإطلاق أو الأسواق المستهدفة أو الشروط التجارية. بالنسبة للجراحين، لا يوجد حتى الآن ما يؤكد تغييراً مباشراً في الممارسة أو تحسناً سريرياً محدداً. الأهم هو متابعة الإعلانات المقبلة لمعرفة ما إذا كانت الحلول ستجمع أنظمة أو أدوات قائمة بطريقة تغيّر اختيار التجهيزات أو سير العمل في غرفة العمليات. لذلك يُعد الخبر مؤشراً تجارياً يستحق المتابعة، لا دليلاً على فائدة سريرية مثبتة.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2027010202",
+      "title_ar": "ميدترونيك تحصل على علامة CE لمنصة Stealth AXiS الروبوتية لجراحة الأنف والأذن والحنجرة",
+      "title_en": "Medtronic Earns CE Mark for Stealth AXiS Robot Platform in ENT Surgery",
+      "journal": "ENT Industry News",
+      "pub_date": "2027-01-02",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "حصلت ميدترونيك على علامة CE لمنصة Stealth AXiS الروبوتية المخصصة للاستخدام في جراحة الأنف والأذن والحنجرة، وفقًا لموقع MassDevice. وتدعم العلامة إتاحة المنصة في الأسواق الأوروبية المعنية. ولم يوضح التقرير الإجراءات المحددة التي تشملها المنصة، أو موعد بدء طرحها تجاريًا، أو نتائج أدائها في الدراسات السريرية. ويمثل الإعلان خطوة تنظيمية تتيح الوصول إلى الأسواق، ولا يشير بحد ذاته إلى تغيير في الإرشادات السريرية.",
+      "summary_en": "Medtronic has earned a CE mark for its Stealth AXiS robot platform for use in ENT surgery, according to MassDevice. The mark supports the platform’s availability in applicable European markets. The report does not specify which ENT procedures are covered, when commercial rollout will begin, or how the platform performed in clinical studies. The announcement is a regulatory and market-access milestone, not evidence of a change in clinical guidelines.",
+      "practice_change_ar": "قد تتيح علامة CE لجراحي الأنف والأذن والحنجرة في أوروبا خيارًا إضافيًا من المنصات الروبوتية، لكن قيمتها العملية ستعتمد على توافرها واستخداماتها المعتمدة والأدلة السريرية والتكاليف المحلية.",
+      "practice_change_en": "For ENT surgeons in Europe, the CE mark may bring another robotic platform into consideration, but its practical value will depend on availability, approved uses, evidence, and local costs.",
+      "future_impact_ar": "سيتوقف انتشار المنصة على طرحها الفعلي في أوروبا، والأدلة المتعلقة بإجراءات محددة، ومدى اقتناع المستشفيات بأن فوائدها تبرر الاستثمار فيها.",
+      "future_impact_en": "The platform’s adoption will depend on its eventual European rollout, procedure-specific evidence, and whether hospitals find its benefits worth the investment.",
+      "why_important_ar": "قد تسهم هذه الخطوة في توسيع إتاحة التكنولوجيا الروبوتية في تخصص الأنف والأذن والحنجرة، لكن الإعلان لا يثبت فائدة سريرية أو تحسنًا محددًا في النتائج.",
+      "why_important_en": "The milestone may expand access to robotic technology in ENT, although no specific clinical benefit or outcome is established by the announcement.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 3,
+      "stars_reason_ar": "خطوة تنظيمية مهمة قد توسع الخيارات الروبوتية، لكن تفاصيل الاستخدام والأدلة السريرية غير متاحة.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت ميدترونيك حصول منصة Stealth AXiS الروبوتية المخصصة لجراحة الأنف والأذن والحنجرة على علامة CE، وفقًا لموقع MassDevice. وتمثل هذه الخطوة إنجازًا تنظيميًا قد يدعم إتاحة المنصة في الأسواق الأوروبية المعنية، لكنها لا تعني بحد ذاتها أن التقنية أصبحت متاحة فورًا في كل مستشفى أو لكل إجراء.\n\nحتى الآن، لا يوضح التقرير الإجراءات التي تشملها المنصة، أو موعد بدء طرحها تجاريًا، كما لا يعرض نتائج سريرية تثبت تحسنًا في الدقة أو السلامة أو نتائج المرضى. لذلك، ينبغي النظر إلى الخبر بوصفه تطورًا في الوصول إلى السوق، لا توصية بتغيير الممارسة السريرية.\n\nبالنسبة إلى جراحي الأنف والأذن والحنجرة، قد تضيف المنصة خيارًا تقنيًا جديدًا عند توافرها، لكن قرار استخدامها سيتطلب معرفة الاستخدامات المعتمدة، والأدلة الخاصة بكل إجراء، والتدريب المطلوب، والتكلفة. وستتضح أهميتها الفعلية مع بدء الطرح وظهور بيانات الاستخدام والنتائج السريرية.",
+      "mcq": []
+    },
+    {
+      "pmid": "BIZ2027010203",
+      "title_ar": "تقرير حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها ونموها حتى عام 2034",
+      "title_en": "ENT Devices Market Size, Share and Growth Report Through 2034",
+      "journal": "ENT Industry News",
+      "pub_date": "2027-01-02",
+      "doi": "",
+      "pubmed_url": "",
+      "pdf_url": null,
+      "summary_ar": "نشرت Fortune Business Insights تقريرًا عن حجم سوق أجهزة الأنف والأذن والحنجرة وحصتها ونموها المتوقع حتى عام 2034. ولا يتضمن الخبر قيمة السوق أو معدل النمو أو توزيعًا جغرافيًا أو نتائج خاصة بفئات معينة من الأجهزة. كما لا يتناول صفقة أو قرارًا تنظيميًا أو تغييرًا في الإرشادات السريرية.",
+      "summary_en": "Fortune Business Insights published a report on the size, share and projected growth of the ENT devices market through 2034. The news item provides no market valuation, growth rate, regional breakdown or device-specific findings. It also does not describe a transaction, regulatory decision or change in clinical guidance.",
+      "practice_change_ar": "لا يقدم الإعلان عن التقرير وحده معلومات من شأنها تغيير اختيار جرّاح الأنف والأذن والحنجرة للأجهزة أو ممارسته السريرية.",
+      "practice_change_en": "The report announcement alone does not provide information that would change an ENT surgeon’s device selection or clinical practice.",
+      "future_impact_ar": "قد يساعد التقرير في رسم توقعات لقطاع أجهزة الأنف والأذن والحنجرة حتى عام 2034، لكن لا يمكن تقييم دلالاته دون الاطلاع على البيانات والمنهجية.",
+      "future_impact_en": "The report may help frame expectations about the ENT device sector through 2034, but its implications cannot be assessed without the underlying data and methodology.",
+      "why_important_ar": "قد توفر توقعات السوق سياقًا تجاريًا، لكن الخبر المتاح لا يتضمن نتائج محددة ذات آثار سريرية أو عملية مباشرة.",
+      "why_important_en": "Market forecasts may offer business context, but the supplied item contains no specific findings with direct clinical or practice implications.",
+      "vs_previous_ar": "",
+      "vs_previous_en": "",
+      "stars": 1,
+      "stars_reason_ar": "إعلان عن تقرير سوقي بلا أرقام أو نتائج محددة ذات تأثير مباشر على الممارسة السريرية.",
+      "journal_club": false,
+      "jc_reason_ar": null,
+      "watch": false,
+      "watch_detail_ar": null,
+      "watch_type": null,
+      "research_gap_ar": null,
+      "subspecialty": "business",
+      "audio_script_ar": "أعلنت شركة Fortune Business Insights عن تقرير يتناول حجم سوق أجهزة الأنف والأذن والحنجرة وحصته ونموه المتوقع حتى عام 2034. لكن الخبر المتاح لا يورد أرقامًا عن قيمة السوق أو معدل النمو، ولا يوضح المناطق أو أنواع الأجهزة التي قد تقود هذا النمو. كذلك لا يتضمن الإعلان تفاصيل عن صفقة تجارية أو قرار تنظيمي أو تغيير في الممارسة السريرية. لذلك، لا توجد في المعلومات المنشورة هنا نتائج يمكن أن تغيّر قرارات جرّاحي الأنف والأذن والحنجرة بشأن الأجهزة أو رعاية المرضى. وقد يكون التقرير مفيدًا لفهم الاتجاهات التجارية للقطاع، لكن تقييم دلالاته يتطلب الاطلاع على بياناته ومنهجيته الكاملة.",
+      "mcq": []
+    }
+  ]
+}
